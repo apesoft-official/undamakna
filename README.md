@@ -4,23 +4,13 @@
 
 The register contains 4,116 distinct provisional headwords from research records 001–048 and verified records 050–066. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
-[Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [Recorded results](results-048.txt)
+[Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
 
-- [Latest verified numbered sweep 066](research/Undamakna-066.md); all covered increments have language-only numbered manifests, sources and results.
-
-- [Latest verified numbered sweep 064](research/Undamakna-064.md); all covered increments have language-only numbered manifests, sources and results.
-
-- [Latest verified numbered sweep 061](research/Undamakna-061.md); all covered increments have language-only numbered manifests, sources and results.
-
-- [Latest verified numbered sweep 058](research/Undamakna-058.md); all covered increments have language-only numbered manifests, sources and results.
-
-- [Sweep 050](research/Undamakna-050.md) registers 64 new timing and experiment terms; the older register is unchanged. Sweeps 051–054 add 256 further defined words. Numbered source archive catch-up is in progress, so earlier raw artifacts and later sweeps are not yet fully mirrored.
-
-- [Records 001–066](RECORDS.md) connects the dictionary to the grammar and the experiments behind it.
-- [Comparing two events](proposals/intervals.md) tests 13 draft relations. They have no assigned codes and do not count toward the 4,116 active entries.
-- Run `node verify.cjs` in the repository root to compare the TSV and all dictionary pages, check the draft vocabulary, and rerun the endpoint experiment.
+- [Edition 066](research/Undamakna-066.md) adds 64 words and reports 21 minimum-length capture designs in its bounded model. [See the record guide](RECORDS.md) for earlier additions and the gap at 049.
+- [Uncertain timing](proposals/timing.md) adds 12 experimental predicates to the [13 proposed interval relations](proposals/intervals.md). All 25 remain outside the active count.
+- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the separate uncertainty experiment.
 
 ## Your first sentence
 
@@ -40,6 +30,8 @@ A single word names an event. A second word tells you what changed.
 Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begins and the flash ends. Use **tas** only when you observe repetition. See [the event grammar](GRAMMAR.md#listening-for-a-change--002003) for scope and grouping.
 
 ## Evidence and limits
+
+The [066 study](research/Undamakna-066.md) reports that four repeated captures left 16 source pairs unresolved. Five repeats of its selected setting distinguished all 28 pairs under the specified aggregate error bounds. The result depends on those bounds.
 
 The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that share sources. It records 48 successful guided waveform conditions and 12 ambiguous replays in which the learner withheld an answer. Independent blind decipherment and spoken pronunciation remain unverified.
 
