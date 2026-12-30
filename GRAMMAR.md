@@ -1,4 +1,4 @@
-# Undamakna grammar · 079
+# Undamakna grammar · 080
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [079 export](research/Undamakna-079-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [080 export](research/Undamakna-080-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-079.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-080.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -382,3 +382,9 @@ Use **fenmin** for feasibility with at most one miss among all six modulo-seven 
 For correctly declared tags and remaining unordered output values, **vraquf**, **vraqem** assert zero or one labelled mismatch; **vraqir**, **vraqol** assert zero or one unmatched bag occurrence. **Vraqun** says every acquired tag is wrong and **vraqash** that no bag occurrence matches; both require their respective part to be nonempty. **Vraqesh** requires discrepancies in both parts of the same candidate. **Vraqish** requires strictly more than half the acquired bag occurrences to match.
 
 In a diagnostic family of constant polynomials zero and one, tag coordinate zero with value zero and supply an unlabelled value one. The candidates have discrepancy pairs (0,1) and (1,0). **Zulkav vraqem** and **zulkav vraqol** are both true, but **zulkav varkor vraqem vraqol** is false: no single candidate has both. **Zulvar varkal vraqem vraqol** is true. Keep outer scope explicit, and return unknown with no candidates or no observations. See [the experiment](research/Undamakna-079.md) and [64 new definitions](dictionary/sweep-079.md).
+
+## Shared coordinate-map scope · 080
+
+**Srekuv** asserts exact companion shift compatibility with a present companion. **Srekem** requires a nonempty pilot set and zero pilot misses; **srekir** asserts exactly one pilot miss. **Srekol** identifies a matching first reference and **srekun** a mismatching last reference. **Srekash** is the identity coordinate map; **srekesh** is a nonidentity pure translation; **srekish** is nonunit slope.
+
+Suppose q1(t)=t and q2(t)=t+1 in F7, the first linear coordinate witness at receiver coordinate zero is zero, and the diagnostic candidate family contains the identity and translation by one. Both map candidates explain the shift; only the identity matches the witness. **Zulkav srekem** and **zulkav srekesh** are true, but **zulkav varkor srekem srekesh** is false because neither candidate has both properties. **Zulvar srekuv** is true. A diagnostic family need not equal the strict fit family. For this association grammar, an empty candidate family or absence of both companion and references produces unknown outer scope; the primary vector alone is not association evidence. See [record 080](research/Undamakna-080.md) and [definitions](dictionary/sweep-080.md).

@@ -1,0 +1,258 @@
+[
+  [
+    "srekuv",
+    "A second acquired polynomial is present and the selected affine coordinate map explains its declared unit-shift relation to the first."
+  ],
+  [
+    "srekem",
+    "At least one modular reference response exists and every such response agrees with the selected coordinate map."
+  ],
+  [
+    "srekir",
+    "Exactly one acquired modular reference response disagrees with its prediction under the selected coordinate map."
+  ],
+  [
+    "srekol",
+    "The first acquired modular reference response exists and equals its prediction under the selected coordinate map."
+  ],
+  [
+    "srekun",
+    "The last acquired modular reference response exists and differs from its prediction under the selected coordinate map."
+  ],
+  [
+    "srekash",
+    "The selected affine coordinate map has both unit slope and zero offset."
+  ],
+  [
+    "srekesh",
+    "The selected affine coordinate map is a nonidentity pure translation, with slope one and nonzero offset."
+  ],
+  [
+    "srekish",
+    "The selected affine coordinate map has a slope other than one in the finite field."
+  ],
+  [
+    "alsrevan",
+    "Shared reindexing premise: two acquired polynomial evaluation sequences use the same unknown affine coordinate map."
+  ],
+  [
+    "belsrevan",
+    "Receiver-to-source coordinate direction: the declared interpretation of t as receiver coordinate and g(t) as source coordinate."
+  ],
+  [
+    "celsrevan",
+    "Source-to-receiver inverse: affine map g inverse sending source coordinate s to a inverse times (s minus b), modulo seven."
+  ],
+  [
+    "delsrevan",
+    "Receiver-indexed first response polynomial: q1(t) equals the source polynomial evaluated at g(t)."
+  ],
+  [
+    "elsrevan",
+    "Source-shifted companion polynomial: p2(s) is p1(s+1) with the displacement specified before reindexing."
+  ],
+  [
+    "felsrevan",
+    "Receiver-indexed companion shift: q2(t) equals q1(t+a inverse) when both acquisitions share the affine map."
+  ],
+  [
+    "gelsrevan",
+    "Shift conjugacy displacement: receiver increment a inverse corresponding to one unit of source increment."
+  ],
+  [
+    "helsrevan",
+    "Slope displacement inversion: infer the map slope by taking the multiplicative inverse of a nonzero observed shift."
+  ],
+  [
+    "ilsrevan",
+    "Offset cancellation in a shift contrast: the shared additive offset disappears when comparing g(t+d) and g(t)."
+  ],
+  [
+    "jelsrevan",
+    "Translation-rigid nonconstant polynomial function: no nonzero field translation preserves its entire seven-value vector."
+  ],
+  [
+    "kelsrevan",
+    "Constant-response displacement degeneracy: every nonzero cyclic displacement fits a constant polynomial evaluation vector."
+  ],
+  [
+    "melsrevan",
+    "Relative-map slope family: set of slopes consistent with a pair of complete response vectors and its unit-shift contract."
+  ],
+  [
+    "nelsrevan",
+    "Relative-map offset freedom: every field offset remains feasible when only the same-map unit-shift relation is supplied."
+  ],
+  [
+    "pelsrevan",
+    "Slope-conditioned map slice: seven affine maps having one specified nonzero slope."
+  ],
+  [
+    "qelsrevan",
+    "Correct-map retention: generating affine coordinate map belongs to the admitted map family."
+  ],
+  [
+    "relsrevan",
+    "Payload retention despite map exclusion: reconstructed source polynomial survives through another map although its generating map is absent."
+  ],
+  [
+    "alsrekav",
+    "Modular reference law: externally stipulated function r(s) predicting a measured calibration response at a source coordinate."
+  ],
+  [
+    "belsrekav",
+    "Reference sampling argument: receiver coordinate t at which a known reference function is queried."
+  ],
+  [
+    "celsrekav",
+    "Linear coordinate witness: reference response equal to the source coordinate rather than an unknown polynomial value."
+  ],
+  [
+    "delsrekav",
+    "Square-coordinate witness: modular reference response s squared, invariant under reflection about zero."
+  ],
+  [
+    "elsrekav",
+    "Shifted square-coordinate witness: modular reference response (s−1) squared, invariant under reflection about one."
+  ],
+  [
+    "felsrekav",
+    "Square reflection ambiguity: nonzero source coordinate s and its additive inverse give the same square witness."
+  ],
+  [
+    "gelsrekav",
+    "Square zero exception: source coordinate zero is the only field value with square equal to zero."
+  ],
+  [
+    "helsrekav",
+    "Paired square reference subtraction: difference s squared minus (s−1) squared equals 2s−1 in the field."
+  ],
+  [
+    "ilsrekav",
+    "Paired-square coordinate solution: source coordinate equals the difference of the two squared references plus one, divided by two modulo seven."
+  ],
+  [
+    "jelsrekav",
+    "One-tag slope-assisted calibration: one exact linear witness fixes offset when slope is already uniquely determined."
+  ],
+  [
+    "kelsrekav",
+    "Two-tag slope-free calibration: linear witnesses at receiver coordinates zero and one fix offset and slope by subtraction without a companion."
+  ],
+  [
+    "melsrekav",
+    "Reference-only error budget: permitted number of reference mismatches while requiring the companion relation exactly."
+  ],
+  [
+    "nelsrekav",
+    "Companion-only rejection gate: discard a map if its shifted-pair relation fails regardless of the reference mismatch budget."
+  ],
+  [
+    "pelsrekav",
+    "Reference equation residual: measured modular pilot value minus its predicted value at the mapped coordinate."
+  ],
+  [
+    "qelsrekav",
+    "Reference-consistent offset intersection: offsets admitted simultaneously by all selected pilot constraints for one slope."
+  ],
+  [
+    "relsrekav",
+    "Reference vacuity distinction: no acquired reference produces zero mismatch count but does not assert actual reference agreement."
+  ],
+  [
+    "alsreken",
+    "Anchor-subset census: enumerate every subset of the seven evaluation coordinates as the tagged part of a mixed observation."
+  ],
+  [
+    "belsreken",
+    "Subset mask identifier: sum of powers of two corresponding to selected tagged coordinate indices."
+  ],
+  [
+    "celsreken",
+    "Tag-count design range: smallest and largest singleton-payload counts across all subsets of a fixed tag cardinality."
+  ],
+  [
+    "delsreken",
+    "Tag-location sensitivity: two schedules with identical tag counts have unequal numbers of uniquely recoverable payloads."
+  ],
+  [
+    "elsreken",
+    "Best singleton-yield schedule: tagged subset maximizing unique-payload count over the declared finite source census."
+  ],
+  [
+    "felsreken",
+    "Worst singleton-yield schedule: tagged subset minimizing unique-payload count over the declared finite source census."
+  ],
+  [
+    "gelsreken",
+    "Tag-budget guaranteed identifiability: every subset of the specified cardinality uniquely identifies every payload under exact complete data."
+  ],
+  [
+    "helsreken",
+    "Anchor subset equivalence by affine action: one tagged subset can be transformed into the other by an invertible affine coordinate map."
+  ],
+  [
+    "ilsreken",
+    "Mixed-signature ordered tag vector: values of selected coordinates listed in increasing coordinate index, not sorted by value."
+  ],
+  [
+    "jelsreken",
+    "Mixed-signature complement histogram: multiplicities of values at precisely the coordinates outside the selected subset."
+  ],
+  [
+    "kelsreken",
+    "Equal-budget yield spread: maximum minus minimum unique-payload count at one fixed tag cardinality."
+  ],
+  [
+    "melsreken",
+    "Tag schedule census aggregate: summarize all tested subsets of one cardinality without extrapolating beyond the finite field."
+  ],
+  [
+    "nelsreken",
+    "Map-to-payload projection: reconstruct canonical source coefficient vectors from the admitted affine maps and deduplicate them."
+  ],
+  [
+    "pelsreken",
+    "Map-versus-payload ambiguity gap: difference between the number of admitted maps and the number of distinct reconstructed payloads."
+  ],
+  [
+    "qelsreken",
+    "Inverse reindexing oracle: reconstruct source-ordered vectors under each proposed map and directly compare their unit-shift relation."
+  ],
+  [
+    "relsreken",
+    "Relation-versus-reference diagnostic partition: categorize a candidate by exact companion compatibility and its reference mismatch count separately."
+  ],
+  [
+    "alsrekem",
+    "No-reference paired-data control: acquire both originally related polynomials without a calibration witness."
+  ],
+  [
+    "belsrekem",
+    "Single-polynomial map-ambiguity control: acquire only the reindexed first polynomial and no reference or companion."
+  ],
+  [
+    "celsrekem",
+    "Single-reference substitution control: alter the acquired coordinate-zero linear witness by one modular unit."
+  ],
+  [
+    "delsrekem",
+    "Two-reference partial corruption control: replace the coordinate-zero witness while leaving the coordinate-one witness unchanged."
+  ],
+  [
+    "elsrekem",
+    "Coherently displaced reference control: render both linear witnesses using an affine map with the correct slope but offset incremented by one."
+  ],
+  [
+    "felsrekem",
+    "Companion-only displaced acquisition control: render the shifted source polynomial using a map whose offset differs from the first map by one."
+  ],
+  [
+    "gelsrekem",
+    "Pilot relation mismatch rescue ambiguity: two distinct maps remain when conflicting references each permit one mismatch under a fixed slope."
+  ],
+  [
+    "helsrekem",
+    "Cross-calibration trust boundary: consistency of shared shift and pilot equations is conditional on the external reference law and actual acquisition association."
+  ]
+]

@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 079 · 30 December 2026**
+**Public edition 080 · 30 December 2026**
 
-The register contains 4,948 distinct provisional headwords from research records 001–048 and verified records 050–079. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 5,012 distinct provisional headwords from research records 001–048 and verified records 050–080. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 080](research/Undamakna-080.md) adds 64 defined words and tests shared affine association. A shifted companion fixes slope for all nonconstant finite-field cases; an exact linear coordinate reference fixes offset. Coherently displaced references still produce 40 false singletons.
 
 - [Which signal ended first?](GRAMMAR.md#which-signal-ended-first) uses words from records 002 and 003. In [301 overlapping pairs](endpoints-results.json), the flash ended first in 105, the pulse in 105 and both ended together in 91. This lesson leaves the headword count unchanged.
 
@@ -88,9 +90,11 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 079 guide check](guide-079-results.json) · All 48 early examples, 30 later record totals and 4,948 definitions on 46 pages agree with the register. The edition archived 159 drafts through [pause length](proposals/pause.md). All [176 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-079.cjs` from the repository root.
+[Edition 080 guide check](guide-080-results.json) · All 48 early examples, 31 later record totals and 5,012 definitions on 47 pages agree with the register. The edition archived 176 drafts through [return order](proposals/returns.md). All [176 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-080.cjs` from the repository root.
 
-[Register comparison](register-079-results.json) · All 4,948 headwords match the [079 research export](research/Undamakna-079-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-079.cjs` to reproduce the comparison.
+[Register comparison](register-080-results.json) · All 5,012 headwords match the [080 research export](research/Undamakna-080-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-080.cjs` to reproduce the comparison.
+
+The [080 experiment](research/Undamakna-080.md) evaluated 307,328 subset/payload signatures, 100,842 source/map cases, 5,840 simulated captures and 4,416 scoped structures. Shared shifts and exact pilots resolve association under stated premises, not authenticity.
 
 The [079 experiment](research/Undamakna-079.md) processed 2,760 simulated captures, 960,400 candidate trials and 4,416 scoped structures. Coordinate uncertainty can defeat recovery even with zero detector errors; no independent blind recovery.
 
@@ -176,5 +180,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 077 additions](dictionary/sweep-077.md) (64)
 - [Sweep 078 additions](dictionary/sweep-078.md) (64)
 - [Sweep 079 additions](dictionary/sweep-079.md) (64)
+- [Sweep 080 additions](dictionary/sweep-080.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.
