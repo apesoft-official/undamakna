@@ -2,6 +2,12 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Edition 066 audit and uncertainty experiment
+
+The TSV and 33 dictionary pages agree on 4,116 entries. The [interval result file](proposals/interval-results.json) now reports the current inventory instead of the earlier 3,028 entries. The earlier 1,296 pair classifications are unchanged. No active entries were added or retired in this review.
+
+The [new experiment](proposals/timing.md) evaluates 12 proposed timing predicates over all 8,191 nonempty relation sets. The V8 run passed 98,292 atomic comparisons and 32,764 composition checks. Nine malformed inputs were rejected. All 12 truth functions differ. No proposed spelling matched an active spelling or two registered labels joined together. Normalized definitions had no exact collision. This is a finite symbolic test of a supplied grammar. It does not establish independent comprehension, semantic novelty or pronunciation.
+
 ## 29 December 2026 · Publication review and an unnumbered timing experiment
 
 The [record guide](RECORDS.md) now covers all 48 records. We checked the 12 foundational meanings against record 001, reconstructed all 64 stem and selector combinations in 003, and matched the other 2,952 definition rows against their source registers. The 16 Markdown pages and TSV agree in order, spelling, definition and record number. The earlier correction **huf** for “below” remains in place. No active spellings, codes or meanings changed.
@@ -28,7 +34,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050
+## Numbered continuation 050–066
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
