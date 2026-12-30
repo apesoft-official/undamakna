@@ -100,4 +100,4 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 ## Unnumbered studies
 
-The [interval study](proposals/intervals.md), [uncertainty extension](proposals/timing.md), [order extension](proposals/order.md) and [single-timing questions](proposals/witness.md) contain 13, 12, 12 and 12 draft labels respectively. All 49 are excluded from the cumulative count.
+The [interval study](proposals/intervals.md), [uncertainty extension](proposals/timing.md), [order extension](proposals/order.md), [single-timing questions](proposals/witness.md) and [three-event comparison](proposals/gap.md) contain 13, 12, 12, 12 and 13 draft labels respectively. All 62 are excluded from the cumulative count.
