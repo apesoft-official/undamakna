@@ -95,3 +95,5 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 067 — Asymmetric corruption profiles and identity-conditioned sensing](research/Undamakna-067.md) — exact records, source, simulated failures and limitations.
 
 - [Undamakna 068 — Unknown corruption policy and shared-world inference](research/Undamakna-068.md) — exact records, 64 definitions, reproducible source, raw simulations and model violations.
+
+- [Undamakna 069 — Bounded piecewise policy inference and cautious decisions](research/Undamakna-069.md) — 64 definitions, exact dynamic program and oracle, fresh simulated pulse data, calibration/holdout results, failure cases and limitations.

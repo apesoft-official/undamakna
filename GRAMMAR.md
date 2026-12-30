@@ -181,3 +181,7 @@ Eight new predicates evaluate typed ordered budget profiles. Example: **varkor y
 ## Unknown policy and shared-world scope (068)
 
 Eight new typed predicates distinguish same-policy, independent rival-world policy, envelope and sum-cap inference. **varkor zundren zunmin** asserts that all rivals are separated both under one same policy in both worlds and under independent competing policy choices. **varkor zunmur krevneg zuntor** remains unknown when the triangle context does not supply an envelope result. Prefix connectives inherit three-valued occurrence semantics; do not mistake jointly assumed policy for proven policy. [Grammar and worked examples](research/Undamakna-068.md).
+
+## Piecewise policy and change scope (069)
+
+Eight new predicates describe ordered compatible policy paths under bounded changes. **varkor prazmin prazrel** asserts that a path exists with at most two changes and that at least one change is needed; **krevneg praztor** remains unknown for an absent path set or observation context. The inherited prefix connectives keep their three-valued occurrence semantics. [Grammar and worked examples](research/Undamakna-069.md).

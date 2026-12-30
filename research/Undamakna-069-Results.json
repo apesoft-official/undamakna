@@ -1,0 +1,5262 @@
+{
+  "ledger": {
+    "inherited": 4244,
+    "new": 64,
+    "retired": 0,
+    "active": 4308,
+    "base": 4180,
+    "lexicalizedCompounds": 128
+  },
+  "signal": {
+    "seed": 69031,
+    "policies": [
+      {
+        "name": "alternating-clean-double",
+        "budgets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "alternating-clean-double-reverse",
+        "budgets": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "alternating-deletion-insertion",
+        "budgets": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "alternating-deletion-insertion-reverse",
+        "budgets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "ramp",
+        "budgets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ramp-reverse",
+        "budgets": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "batches": 120,
+    "messages": 720
+  },
+  "inference": {
+    "small": {
+      "cases": 512,
+      "bounds": 1536,
+      "errors": 0,
+      "paths": 1728
+    },
+    "audit": {
+      "batches": 120,
+      "bounds": 720,
+      "pathEnumeration": 334112,
+      "oracleErrors": 0,
+      "incidenceChecks": 34560,
+      "incidenceErrors": 0,
+      "monotoneChecks": 3600,
+      "monotoneErrors": 0,
+      "tupleBatches": 40,
+      "tupleCandidates": 7004,
+      "tupleErrors": 0,
+      "projectionProductExcess": 7947,
+      "supportTraces": 1800,
+      "supportExact": 1800
+    },
+    "tupleModes": {
+      "stable": 8,
+      "one-change": 8,
+      "two-change": 8,
+      "three-change": 8,
+      "out-width": 8
+    },
+    "calibration": [
+      {
+        "messages": 216,
+        "truth": 165,
+        "uniqueCorrect": 120,
+        "falseUnique": 2,
+        "ambiguous": 46,
+        "conflict": 48,
+        "policyTruth": 126,
+        "policyUniqueCorrect": 75,
+        "paths": 39,
+        "exactPathRetained": 12,
+        "batches": 36,
+        "cutTP": 0,
+        "cutFP": 0,
+        "cutFN": 36,
+        "possibleCutMiss": 36,
+        "unmodeledTruth": 0
+      },
+      {
+        "messages": 216,
+        "truth": 214,
+        "uniqueCorrect": 142,
+        "falseUnique": 2,
+        "ambiguous": 72,
+        "conflict": 0,
+        "policyTruth": 201,
+        "policyUniqueCorrect": 40,
+        "paths": 681,
+        "exactPathRetained": 24,
+        "batches": 36,
+        "cutTP": 2,
+        "cutFP": 1,
+        "cutFN": 34,
+        "possibleCutMiss": 6,
+        "unmodeledTruth": 0
+      },
+      {
+        "messages": 216,
+        "truth": 216,
+        "uniqueCorrect": 136,
+        "falseUnique": 0,
+        "ambiguous": 80,
+        "conflict": 0,
+        "policyTruth": 216,
+        "policyUniqueCorrect": 23,
+        "paths": 5510,
+        "exactPathRetained": 36,
+        "batches": 36,
+        "cutTP": 1,
+        "cutFP": 0,
+        "cutFN": 35,
+        "possibleCutMiss": 0,
+        "unmodeledTruth": 0
+      },
+      {
+        "messages": 216,
+        "truth": 216,
+        "uniqueCorrect": 136,
+        "falseUnique": 0,
+        "ambiguous": 80,
+        "conflict": 0,
+        "policyTruth": 216,
+        "policyUniqueCorrect": 22,
+        "paths": 25488,
+        "exactPathRetained": 36,
+        "batches": 36,
+        "cutTP": 1,
+        "cutFP": 0,
+        "cutFN": 35,
+        "possibleCutMiss": 0,
+        "unmodeledTruth": 0
+      },
+      {
+        "messages": 216,
+        "truth": 216,
+        "uniqueCorrect": 136,
+        "falseUnique": 0,
+        "ambiguous": 80,
+        "conflict": 0,
+        "policyTruth": 216,
+        "policyUniqueCorrect": 22,
+        "paths": 69817,
+        "exactPathRetained": 36,
+        "batches": 36,
+        "cutTP": 1,
+        "cutFP": 0,
+        "cutFN": 35,
+        "possibleCutMiss": 0,
+        "unmodeledTruth": 0
+      },
+      {
+        "messages": 216,
+        "truth": 216,
+        "uniqueCorrect": 136,
+        "falseUnique": 0,
+        "ambiguous": 80,
+        "conflict": 0,
+        "policyTruth": 216,
+        "policyUniqueCorrect": 22,
+        "paths": 109200,
+        "exactPathRetained": 36,
+        "batches": 36,
+        "cutTP": 1,
+        "cutFP": 0,
+        "cutFN": 35,
+        "possibleCutMiss": 0,
+        "unmodeledTruth": 0
+      }
+    ],
+    "chosen": 2,
+    "summaries": [
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 55,
+            "falseUnique": 0,
+            "ambiguous": 17,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 42,
+            "paths": 17,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 49,
+            "falseUnique": 0,
+            "ambiguous": 23,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 17,
+            "paths": 224,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 12,
+            "paths": 1545,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 12,
+            "paths": 6338,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 12,
+            "paths": 16292,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 12,
+            "paths": 24792,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 55,
+          "falseUnique": 0,
+          "ambiguous": 17,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 42,
+          "paths": 17,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 48,
+          "falseUnique": 0,
+          "ambiguous": 24,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 12,
+          "paths": 1545,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 48,
+          "falseUnique": 0,
+          "ambiguous": 24,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 52,
+            "falseUnique": 0,
+            "ambiguous": 20,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 48,
+            "paths": 17,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 45,
+            "falseUnique": 0,
+            "ambiguous": 27,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 17,
+            "paths": 275,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 9,
+            "paths": 2308,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 9,
+            "paths": 11145,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 9,
+            "paths": 31106,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 9,
+            "paths": 49440,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 52,
+          "falseUnique": 0,
+          "ambiguous": 20,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 48,
+          "paths": 17,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 44,
+          "falseUnique": 0,
+          "ambiguous": 28,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 9,
+          "paths": 2308,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 44,
+          "falseUnique": 0,
+          "ambiguous": 28,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 57,
+            "uniqueCorrect": 40,
+            "falseUnique": 2,
+            "ambiguous": 18,
+            "conflict": 12,
+            "policyTruth": 38,
+            "policyUniqueCorrect": 23,
+            "paths": 14,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 12,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 42,
+            "falseUnique": 0,
+            "ambiguous": 30,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 10,
+            "paths": 286,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 11,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 39,
+            "falseUnique": 0,
+            "ambiguous": 33,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 2511,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 39,
+            "falseUnique": 0,
+            "ambiguous": 33,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 12380,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 39,
+            "falseUnique": 0,
+            "ambiguous": 33,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 34877,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 39,
+            "falseUnique": 0,
+            "ambiguous": 33,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 55464,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 69,
+          "uniqueCorrect": 50,
+          "falseUnique": 2,
+          "ambiguous": 20,
+          "conflict": 0,
+          "policyTruth": 50,
+          "policyUniqueCorrect": 26,
+          "paths": 30,
+          "exactPathRetained": 2,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 0,
+          "cutFN": 11,
+          "possibleCutMiss": 10,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 39,
+          "falseUnique": 0,
+          "ambiguous": 33,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 5,
+          "paths": 2511,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 12,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 39,
+          "falseUnique": 0,
+          "ambiguous": 33,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 40,
+            "uniqueCorrect": 26,
+            "falseUnique": 0,
+            "ambiguous": 16,
+            "conflict": 30,
+            "policyTruth": 27,
+            "policyUniqueCorrect": 10,
+            "paths": 13,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 12,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 45,
+            "falseUnique": 0,
+            "ambiguous": 27,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 16,
+            "paths": 265,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 15,
+            "paths": 2430,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 14,
+            "paths": 12030,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 14,
+            "paths": 33641,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 44,
+            "falseUnique": 0,
+            "ambiguous": 28,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 14,
+            "paths": 53558,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 12,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 70,
+          "uniqueCorrect": 46,
+          "falseUnique": 0,
+          "ambiguous": 26,
+          "conflict": 0,
+          "policyTruth": 57,
+          "policyUniqueCorrect": 21,
+          "paths": 45,
+          "exactPathRetained": 5,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 12,
+          "possibleCutMiss": 7,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 44,
+          "falseUnique": 0,
+          "ambiguous": 28,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 15,
+          "paths": 2430,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 0,
+          "cutFN": 12,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 44,
+          "falseUnique": 0,
+          "ambiguous": 28,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 36,
+            "uniqueCorrect": 25,
+            "falseUnique": 0,
+            "ambiguous": 11,
+            "conflict": 36,
+            "policyTruth": 16,
+            "policyUniqueCorrect": 10,
+            "paths": 8,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 24,
+            "possibleCutMiss": 24,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 70,
+            "uniqueCorrect": 51,
+            "falseUnique": 2,
+            "ambiguous": 19,
+            "conflict": 0,
+            "policyTruth": 57,
+            "policyUniqueCorrect": 13,
+            "paths": 171,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 1,
+            "cutFN": 23,
+            "possibleCutMiss": 6,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 49,
+            "falseUnique": 0,
+            "ambiguous": 23,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 6,
+            "paths": 1454,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 49,
+            "falseUnique": 0,
+            "ambiguous": 23,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 6770,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 49,
+            "falseUnique": 0,
+            "ambiguous": 23,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 18648,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 49,
+            "falseUnique": 0,
+            "ambiguous": 23,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 5,
+            "paths": 28944,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 70,
+          "uniqueCorrect": 55,
+          "falseUnique": 2,
+          "ambiguous": 15,
+          "conflict": 0,
+          "policyTruth": 37,
+          "policyUniqueCorrect": 21,
+          "paths": 27,
+          "exactPathRetained": 0,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 1,
+          "cutFN": 23,
+          "possibleCutMiss": 18,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 49,
+          "falseUnique": 0,
+          "ambiguous": 23,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 6,
+          "paths": 1454,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 0,
+          "cutFN": 23,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 49,
+          "falseUnique": 0,
+          "ambiguous": 23,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 17,
+            "uniqueCorrect": 8,
+            "falseUnique": 1,
+            "ambiguous": 9,
+            "conflict": 54,
+            "policyTruth": 9,
+            "policyUniqueCorrect": 7,
+            "paths": 5,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 24,
+            "possibleCutMiss": 24,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 66,
+            "uniqueCorrect": 42,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 6,
+            "policyTruth": 52,
+            "policyUniqueCorrect": 13,
+            "paths": 160,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 24,
+            "possibleCutMiss": 9,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 46,
+            "falseUnique": 0,
+            "ambiguous": 26,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 9,
+            "paths": 1650,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 46,
+            "falseUnique": 0,
+            "ambiguous": 26,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 7,
+            "paths": 8354,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 46,
+            "falseUnique": 0,
+            "ambiguous": 26,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 7,
+            "paths": 23556,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 46,
+            "falseUnique": 0,
+            "ambiguous": 26,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 7,
+            "paths": 37338,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 23,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 71,
+          "uniqueCorrect": 49,
+          "falseUnique": 1,
+          "ambiguous": 22,
+          "conflict": 0,
+          "policyTruth": 50,
+          "policyUniqueCorrect": 20,
+          "paths": 62,
+          "exactPathRetained": 1,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 1,
+          "cutFN": 23,
+          "possibleCutMiss": 13,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 46,
+          "falseUnique": 0,
+          "ambiguous": 26,
+          "conflict": 0,
+          "policyTruth": 72,
+          "policyUniqueCorrect": 9,
+          "paths": 1650,
+          "exactPathRetained": 12,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 0,
+          "cutFN": 23,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 46,
+          "falseUnique": 0,
+          "ambiguous": 26,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 30,
+            "uniqueCorrect": 20,
+            "falseUnique": 3,
+            "ambiguous": 13,
+            "conflict": 36,
+            "policyTruth": 12,
+            "policyUniqueCorrect": 8,
+            "paths": 7,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 36,
+            "possibleCutMiss": 36,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 54,
+            "uniqueCorrect": 30,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 18,
+            "policyTruth": 42,
+            "policyUniqueCorrect": 13,
+            "paths": 106,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 35,
+            "possibleCutMiss": 16,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 65,
+            "policyUniqueCorrect": 18,
+            "paths": 806,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 5,
+            "cutFP": 1,
+            "cutFN": 31,
+            "possibleCutMiss": 5,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 14,
+            "paths": 3599,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 5,
+            "cutFP": 0,
+            "cutFN": 31,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 14,
+            "paths": 9498,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 5,
+            "cutFP": 0,
+            "cutFN": 31,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 48,
+            "falseUnique": 0,
+            "ambiguous": 24,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 14,
+            "paths": 14940,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 5,
+            "cutFP": 0,
+            "cutFN": 31,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 66,
+          "uniqueCorrect": 51,
+          "falseUnique": 3,
+          "ambiguous": 18,
+          "conflict": 0,
+          "policyTruth": 37,
+          "policyUniqueCorrect": 20,
+          "paths": 30,
+          "exactPathRetained": 0,
+          "batches": 12,
+          "cutTP": 5,
+          "cutFP": 1,
+          "cutFN": 31,
+          "possibleCutMiss": 27,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 48,
+          "falseUnique": 0,
+          "ambiguous": 24,
+          "conflict": 0,
+          "policyTruth": 65,
+          "policyUniqueCorrect": 18,
+          "paths": 806,
+          "exactPathRetained": 0,
+          "batches": 12,
+          "cutTP": 5,
+          "cutFP": 1,
+          "cutFN": 31,
+          "possibleCutMiss": 5,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 48,
+          "falseUnique": 0,
+          "ambiguous": 24,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 44,
+            "uniqueCorrect": 31,
+            "falseUnique": 2,
+            "ambiguous": 15,
+            "conflict": 24,
+            "policyTruth": 17,
+            "policyUniqueCorrect": 13,
+            "paths": 10,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 36,
+            "possibleCutMiss": 36,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 64,
+            "uniqueCorrect": 37,
+            "falseUnique": 2,
+            "ambiguous": 27,
+            "conflict": 6,
+            "policyTruth": 53,
+            "policyUniqueCorrect": 11,
+            "paths": 199,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 36,
+            "possibleCutMiss": 8,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 41,
+            "falseUnique": 0,
+            "ambiguous": 31,
+            "conflict": 0,
+            "policyTruth": 69,
+            "policyUniqueCorrect": 6,
+            "paths": 1924,
+            "exactPathRetained": 0,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 35,
+            "possibleCutMiss": 1,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 41,
+            "falseUnique": 0,
+            "ambiguous": 31,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 6,
+            "paths": 10227,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 35,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 41,
+            "falseUnique": 0,
+            "ambiguous": 31,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 6,
+            "paths": 30642,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 35,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          },
+          {
+            "messages": 72,
+            "truth": 72,
+            "uniqueCorrect": 41,
+            "falseUnique": 0,
+            "ambiguous": 31,
+            "conflict": 0,
+            "policyTruth": 72,
+            "policyUniqueCorrect": 6,
+            "paths": 50328,
+            "exactPathRetained": 12,
+            "batches": 12,
+            "cutTP": 1,
+            "cutFP": 0,
+            "cutFN": 35,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 0
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 68,
+          "uniqueCorrect": 43,
+          "falseUnique": 2,
+          "ambiguous": 27,
+          "conflict": 0,
+          "policyTruth": 34,
+          "policyUniqueCorrect": 20,
+          "paths": 49,
+          "exactPathRetained": 0,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 0,
+          "cutFN": 35,
+          "possibleCutMiss": 27,
+          "unmodeledTruth": 0
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 41,
+          "falseUnique": 0,
+          "ambiguous": 31,
+          "conflict": 0,
+          "policyTruth": 69,
+          "policyUniqueCorrect": 6,
+          "paths": 1924,
+          "exactPathRetained": 0,
+          "batches": 12,
+          "cutTP": 1,
+          "cutFP": 0,
+          "cutFN": 35,
+          "possibleCutMiss": 1,
+          "unmodeledTruth": 0
+        },
+        "local": {
+          "messages": 72,
+          "truth": 72,
+          "uniqueCorrect": 41,
+          "falseUnique": 0,
+          "ambiguous": 31,
+          "conflict": 0
+        }
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 11,
+            "uniqueCorrect": 7,
+            "falseUnique": 1,
+            "ambiguous": 4,
+            "conflict": 60,
+            "policyTruth": 6,
+            "policyUniqueCorrect": 6,
+            "paths": 2,
+            "exactPathRetained": 1,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 11
+          },
+          {
+            "messages": 72,
+            "truth": 12,
+            "uniqueCorrect": 2,
+            "falseUnique": 0,
+            "ambiguous": 10,
+            "conflict": 60,
+            "policyTruth": 11,
+            "policyUniqueCorrect": 0,
+            "paths": 35,
+            "exactPathRetained": 1,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 11
+          },
+          {
+            "messages": 72,
+            "truth": 18,
+            "uniqueCorrect": 6,
+            "falseUnique": 0,
+            "ambiguous": 12,
+            "conflict": 54,
+            "policyTruth": 16,
+            "policyUniqueCorrect": 3,
+            "paths": 302,
+            "exactPathRetained": 1,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 11
+          },
+          {
+            "messages": 72,
+            "truth": 18,
+            "uniqueCorrect": 6,
+            "falseUnique": 0,
+            "ambiguous": 12,
+            "conflict": 54,
+            "policyTruth": 16,
+            "policyUniqueCorrect": 2,
+            "paths": 1515,
+            "exactPathRetained": 1,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 11
+          },
+          {
+            "messages": 72,
+            "truth": 18,
+            "uniqueCorrect": 6,
+            "falseUnique": 0,
+            "ambiguous": 12,
+            "conflict": 54,
+            "policyTruth": 16,
+            "policyUniqueCorrect": 2,
+            "paths": 4312,
+            "exactPathRetained": 1,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 11
+          },
+          {
+            "messages": 72,
+            "truth": 18,
+            "uniqueCorrect": 6,
+            "falseUnique": 0,
+            "ambiguous": 12,
+            "conflict": 54,
+            "policyTruth": 16,
+            "policyUniqueCorrect": 2,
+            "paths": 6780,
+            "exactPathRetained": 1,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 11
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 17,
+          "uniqueCorrect": 11,
+          "falseUnique": 1,
+          "ambiguous": 6,
+          "conflict": 54,
+          "policyTruth": 11,
+          "policyUniqueCorrect": 9,
+          "paths": 7,
+          "exactPathRetained": 1,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 1,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 11
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 18,
+          "uniqueCorrect": 6,
+          "falseUnique": 0,
+          "ambiguous": 12,
+          "conflict": 54,
+          "policyTruth": 16,
+          "policyUniqueCorrect": 3,
+          "paths": 302,
+          "exactPathRetained": 1,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 1,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 11
+        },
+        "local": {
+          "messages": 72,
+          "truth": 63,
+          "uniqueCorrect": 40,
+          "falseUnique": 0,
+          "ambiguous": 23,
+          "conflict": 9
+        }
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "bounds": [
+          {
+            "messages": 72,
+            "truth": 12,
+            "uniqueCorrect": 7,
+            "falseUnique": 0,
+            "ambiguous": 5,
+            "conflict": 60,
+            "policyTruth": 12,
+            "policyUniqueCorrect": 6,
+            "paths": 3,
+            "exactPathRetained": 2,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 10
+          },
+          {
+            "messages": 72,
+            "truth": 29,
+            "uniqueCorrect": 18,
+            "falseUnique": 1,
+            "ambiguous": 11,
+            "conflict": 42,
+            "policyTruth": 23,
+            "policyUniqueCorrect": 1,
+            "paths": 66,
+            "exactPathRetained": 2,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 0,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 10
+          },
+          {
+            "messages": 72,
+            "truth": 36,
+            "uniqueCorrect": 18,
+            "falseUnique": 0,
+            "ambiguous": 18,
+            "conflict": 36,
+            "policyTruth": 32,
+            "policyUniqueCorrect": 3,
+            "paths": 541,
+            "exactPathRetained": 2,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 10
+          },
+          {
+            "messages": 72,
+            "truth": 36,
+            "uniqueCorrect": 17,
+            "falseUnique": 0,
+            "ambiguous": 19,
+            "conflict": 36,
+            "policyTruth": 32,
+            "policyUniqueCorrect": 1,
+            "paths": 2641,
+            "exactPathRetained": 2,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 10
+          },
+          {
+            "messages": 72,
+            "truth": 36,
+            "uniqueCorrect": 17,
+            "falseUnique": 0,
+            "ambiguous": 19,
+            "conflict": 36,
+            "policyTruth": 32,
+            "policyUniqueCorrect": 1,
+            "paths": 7697,
+            "exactPathRetained": 2,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 10
+          },
+          {
+            "messages": 72,
+            "truth": 36,
+            "uniqueCorrect": 17,
+            "falseUnique": 0,
+            "ambiguous": 19,
+            "conflict": 36,
+            "policyTruth": 32,
+            "policyUniqueCorrect": 1,
+            "paths": 12528,
+            "exactPathRetained": 2,
+            "batches": 12,
+            "cutTP": 0,
+            "cutFP": 1,
+            "cutFN": 0,
+            "possibleCutMiss": 0,
+            "unmodeledTruth": 10
+          }
+        ],
+        "parsimony": {
+          "messages": 72,
+          "truth": 35,
+          "uniqueCorrect": 21,
+          "falseUnique": 1,
+          "ambiguous": 14,
+          "conflict": 36,
+          "policyTruth": 28,
+          "policyUniqueCorrect": 8,
+          "paths": 29,
+          "exactPathRetained": 2,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 1,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 10
+        },
+        "calibrated": {
+          "messages": 72,
+          "truth": 36,
+          "uniqueCorrect": 18,
+          "falseUnique": 0,
+          "ambiguous": 18,
+          "conflict": 36,
+          "policyTruth": 32,
+          "policyUniqueCorrect": 3,
+          "paths": 541,
+          "exactPathRetained": 2,
+          "batches": 12,
+          "cutTP": 0,
+          "cutFP": 1,
+          "cutFN": 0,
+          "possibleCutMiss": 0,
+          "unmodeledTruth": 10
+        },
+        "local": {
+          "messages": 72,
+          "truth": 66,
+          "uniqueCorrect": 42,
+          "falseUnique": 0,
+          "ambiguous": 24,
+          "conflict": 6
+        }
+      }
+    ],
+    "counterexamples": {
+      "tuple": {
+        "mode": "stable",
+        "t": 0,
+        "phase": "calibration",
+        "tuples": {
+          "counts": [
+            100,
+            140,
+            144,
+            144,
+            144,
+            144
+          ],
+          "tested": 144,
+          "projectionProducts": [
+            100,
+            144,
+            144,
+            144,
+            144,
+            144
+          ],
+          "excess": [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "fixed": {
+        "mode": "one-change",
+        "t": 3,
+        "phase": "calibration",
+        "path": [
+          1,
+          1,
+          1,
+          1,
+          4,
+          4
+        ],
+        "truth": [
+          4,
+          5,
+          2,
+          4,
+          0,
+          3
+        ],
+        "fixed": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "robust": [
+          [
+            4
+          ],
+          [
+            5
+          ],
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            3
+          ]
+        ],
+        "minimum": 1
+      },
+      "parsimony": {
+        "mode": "one-change",
+        "t": 10,
+        "phase": "calibration",
+        "truth": [
+          2,
+          2,
+          5,
+          2,
+          1,
+          3
+        ],
+        "path": [
+          3,
+          3,
+          3,
+          5,
+          5,
+          5
+        ],
+        "minimum": 0,
+        "minSources": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            4
+          ]
+        ],
+        "robust": [
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            1,
+            2,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    "contexts": [
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "calibration",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 22,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "stable",
+        "phase": "holdout",
+        "t": 23,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 3,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 8,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "calibration",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 13,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 14,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 19,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 20,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 22,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "one-change",
+        "phase": "holdout",
+        "t": 23,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 4,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 6,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 7,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 8,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 9,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "calibration",
+        "t": 11,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 12,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 13,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 14,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 15,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 16,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 17,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 19,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 22,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "two-change",
+        "phase": "holdout",
+        "t": 23,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 1,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 2,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 5,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 7,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 9,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "calibration",
+        "t": 11,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 12,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 14,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 17,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 19,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 22,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "phase": "holdout",
+        "t": 23,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 1,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 2,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 3,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 5,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 6,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 7,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 8,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 9,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 10,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "calibration",
+        "t": 11,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 13,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 14,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 15,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 16,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 17,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 18,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 19,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 20,
+        "context": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 22,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "mode": "out-width",
+        "phase": "holdout",
+        "t": 23,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          0,
+          2
+        ]
+      },
+      {
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 419520,
+    "errors": 0,
+    "truthProfiles": 113,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor prazmin prazrel",
+        1
+      ],
+      [
+        "krevneg praztor",
+        2
+      ]
+    ],
+    "grammarScenes": [
+      "prazdren",
+      "prazmin",
+      "praztor",
+      "prazsek",
+      "prazpem",
+      "prazsol",
+      "prazmur",
+      "prazrel",
+      "varkor prazdren prazdren",
+      "varkal prazdren prazdren",
+      "varkor prazmin prazdren",
+      "varkal prazmin prazdren",
+      "varkor praztor prazdren",
+      "varkal praztor prazdren",
+      "varkor prazsek prazdren",
+      "varkal prazsek prazdren",
+      "varkor prazpem prazdren",
+      "varkal prazpem prazdren",
+      "varkor prazsol prazdren",
+      "varkal prazsol prazdren",
+      "varkor prazmur prazdren",
+      "varkal prazmur prazdren",
+      "varkor prazrel prazdren",
+      "varkal prazrel prazdren",
+      "varkor varkor prazdren prazdren prazdren",
+      "varkor varkor prazdren prazmur prazmur",
+      "varkal varkal prazdren prazpem prazpem",
+      "varkor varkor prazmin prazsek prazsek",
+      "varkal varkal prazmin prazmin prazmin",
+      "varkor varkor praztor prazdren prazdren",
+      "varkor varkor praztor prazmur prazmur",
+      "varkal varkal praztor prazpem prazpem",
+      "varkor varkor prazsek prazsek prazsek",
+      "varkal varkal prazsek prazmin prazmin",
+      "varkor varkor prazpem prazdren prazdren",
+      "varkor varkor prazpem prazmur prazmur",
+      "varkal varkal prazpem prazpem prazpem",
+      "varkor varkor prazsol prazsek prazsek",
+      "varkal varkal prazsol prazmin prazmin",
+      "varkor varkor prazmur prazdren prazdren",
+      "varkor varkor prazmur prazmur prazmur",
+      "varkal varkal prazmur prazpem prazpem",
+      "varkor varkor prazrel prazsek prazsek",
+      "varkal varkal prazrel prazmin prazmin",
+      "varkor varkor varkor prazdren prazdren prazdren prazdren",
+      "varkor varkor varkor prazdren prazmur prazmur prazmur",
+      "varkal varkal varkal prazdren prazpem prazpem prazpem",
+      "varkor varkor varkor prazmin prazsek prazsek prazsek",
+      "varkal varkal varkal prazmin prazmin prazmin prazmin",
+      "varkor varkor varkor praztor prazdren prazdren prazdren",
+      "varkor varkor varkor praztor prazmur prazmur prazmur",
+      "varkal varkal varkal praztor prazpem prazpem prazpem",
+      "varkor varkor varkor prazsek prazsek prazsek prazsek",
+      "varkal varkal varkal prazsek prazmin prazmin prazmin",
+      "varkor varkor varkor prazpem prazdren prazdren prazdren",
+      "varkor varkor varkor prazpem prazmur prazmur prazmur",
+      "varkal varkal varkal prazpem prazpem prazpem prazpem",
+      "varkor varkor varkor prazsol prazsek prazsek prazsek",
+      "varkal varkal varkal prazsol prazmin prazmin prazmin",
+      "varkor varkor varkor prazmur prazdren prazdren prazdren",
+      "varkor varkor varkor prazmur prazmur prazmur prazmur",
+      "varkal varkal varkal prazmur prazpem prazpem prazpem",
+      "varkor varkor varkor prazrel prazsek prazsek prazsek",
+      "varkal varkal varkal prazrel prazmin prazmin prazmin"
+    ]
+  },
+  "wire": {
+    "old": 4244,
+    "new": 64,
+    "retired": 0,
+    "active": 4308,
+    "base": 4180,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4244,
+    "oldNormalizedGlosses": 4244,
+    "allCodes": 4308,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 38360,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4308,
+    "opticalWords": 4308,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "prazdren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          9
+        ]
+      ],
+      [
+        "prazmin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          10
+        ]
+      ],
+      [
+        "praztor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          11
+        ]
+      ],
+      [
+        "prazsek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          12
+        ]
+      ],
+      [
+        "prazpem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          13
+        ]
+      ],
+      [
+        "prazsol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          14
+        ]
+      ],
+      [
+        "prazmur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          15
+        ]
+      ],
+      [
+        "prazrel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          16
+        ]
+      ],
+      [
+        "arvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          9,
+          17
+        ]
+      ],
+      [
+        "bervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          9
+        ]
+      ],
+      [
+        "cirvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          10
+        ]
+      ],
+      [
+        "dorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          11
+        ]
+      ],
+      [
+        "ervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          12
+        ]
+      ],
+      [
+        "forvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          13
+        ]
+      ],
+      [
+        "gervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          14
+        ]
+      ],
+      [
+        "horvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          15
+        ]
+      ],
+      [
+        "irvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          16
+        ]
+      ],
+      [
+        "jorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          10,
+          17
+        ]
+      ],
+      [
+        "kervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          9
+        ]
+      ],
+      [
+        "lorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          10
+        ]
+      ],
+      [
+        "mervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          11
+        ]
+      ],
+      [
+        "norvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          12
+        ]
+      ],
+      [
+        "orvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          13
+        ]
+      ],
+      [
+        "porvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          14
+        ]
+      ],
+      [
+        "qervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          15
+        ]
+      ],
+      [
+        "rorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          16
+        ]
+      ],
+      [
+        "servpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          11,
+          17
+        ]
+      ],
+      [
+        "torvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          9
+        ]
+      ],
+      [
+        "urvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          10
+        ]
+      ],
+      [
+        "vorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          11
+        ]
+      ],
+      [
+        "wervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          12
+        ]
+      ],
+      [
+        "xorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          13
+        ]
+      ],
+      [
+        "yervpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          14
+        ]
+      ],
+      [
+        "zorvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          15
+        ]
+      ],
+      [
+        "avpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          16
+        ]
+      ],
+      [
+        "bevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          12,
+          17
+        ]
+      ],
+      [
+        "cavpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          9
+        ]
+      ],
+      [
+        "devpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          10
+        ]
+      ],
+      [
+        "evpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          11
+        ]
+      ],
+      [
+        "fevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          12
+        ]
+      ],
+      [
+        "gavpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          13
+        ]
+      ],
+      [
+        "hevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          14
+        ]
+      ],
+      [
+        "ivpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          15
+        ]
+      ],
+      [
+        "jevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          16
+        ]
+      ],
+      [
+        "kevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          13,
+          17
+        ]
+      ],
+      [
+        "levpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          9
+        ]
+      ],
+      [
+        "mevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          10
+        ]
+      ],
+      [
+        "nevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          11
+        ]
+      ],
+      [
+        "ovpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          12
+        ]
+      ],
+      [
+        "pevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          13
+        ]
+      ],
+      [
+        "qevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          14
+        ]
+      ],
+      [
+        "revpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          15
+        ]
+      ],
+      [
+        "sevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          16
+        ]
+      ],
+      [
+        "tevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          14,
+          17
+        ]
+      ],
+      [
+        "uvpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          9
+        ]
+      ],
+      [
+        "vevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          10
+        ]
+      ],
+      [
+        "wevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          11
+        ]
+      ],
+      [
+        "xevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          12
+        ]
+      ],
+      [
+        "yevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          13
+        ]
+      ],
+      [
+        "zevpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          14
+        ]
+      ],
+      [
+        "avunpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          15
+        ]
+      ],
+      [
+        "bevunpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          16
+        ]
+      ],
+      [
+        "cevunpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          15,
+          17
+        ]
+      ],
+      [
+        "devunpraznen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          10,
+          16,
+          9
+        ]
+      ]
+    ]
+  }
+}
