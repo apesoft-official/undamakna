@@ -1,7 +1,10 @@
 {
-  "definitions": 9,
+  "definitions": 11,
   "pairs": 36,
   "checks": 216,
+  "scopedEvaluations": 5760,
+  "orientedInputs": 576,
+  "unknownRejected": 4,
   "trueCases": {
     "dapdin ven pavdin": 15,
     "pavdin torf dapdin": 15,
@@ -10,5 +13,5 @@
     "nim dapdin ven pavdin": 21,
     "kev nim dapdin ven pavdin nim pavdin ven dapdin": 6
   },
-  "outsideFragment": 6
+  "outsideFragment": 9
 }

@@ -8,6 +8,8 @@ The register contains 4,820 distinct provisional headwords from research records
 
 ## What changed
 
+- [What repeats, and what ends?](GRAMMAR.md#what-repeats-and-what-ends) shows how to combine an onset comparison with a repeated signal and how to limit a negation to one observation. [The guided test](onset-results.json) checked 5,760 readings and rejected four uses of an unknown end measurement.
+
 - [Edition 077](research/Undamakna-077.md) adds 64 defined words and tests fresh modular probes against repeated and substituted responses. Fresh probes resolved 39 of 40 paired simulated cases, while substituted responses gave false unique conclusions in all 40. Compatibility is not authentication.
 
 - [Where did the sound stop?](proposals/silence.md) adds 12 written proposals for possible silence and for cases where only one instrument covers a gap. In a guided test the earlier coverage questions distinguished 12 sets of answers. The expanded questions distinguished all 8,191 modeled sets of possibilities. [See the results](proposals/silence-results.json).

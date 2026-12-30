@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Repetition and scope
+
+[Lesson](GRAMMAR.md#what-repeats-and-what-ends) · [Check](check-onsets.cjs) · [Results](onset-results.json)
+
+The existing records 002 and 003 support the new examples. Run `node check-onsets.cjs` to reproduce the original 216 checks and the added 5,760 evaluations. For each of 36 start pairs and each orientation, vary three supplied facts independently. These describe whether the focal signal ended, whether the flash repeated and whether the pulse repeated. Two readings of a negated end and eight readings combining a strict comparison with a repetition were checked for each input. All matched. Four attempts to evaluate an unknown end were rejected.
+
+These are guided truth evaluations. The input supplies the repetition facts and end observation. The check does not infer them from a recording or measure comprehension. No headwords or pronunciation rules changed.
+
 ## 30 December 2026 · Fresh modular probes · 077
 
 [Record](research/Undamakna-077.md) · [Runner](research/Undamakna-077-Run.js) · [Results](research/Undamakna-077-Results.json) · [Manifest](research/Undamakna-077-Public-Export-Manifest.json)

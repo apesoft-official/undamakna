@@ -71,6 +71,19 @@ Suppose you heard a pulse and saw a flash. You know both happened during the obs
 
 If the flash starts at tick 2 and the pulse at tick 4, the second and third rows describe the same observation. Move both starts to tick 2. The first, fifth and sixth rows now hold. A missing timestamp gives no evidence of a tie.
 
+### What repeats, and what ends?
+
+Suppose the flash begins at tick 1, the pulse begins at tick 3 and a second pulse arrives at tick 5. At tick 1 you can observe that the flash has begun and has yet to end. At tick 5 you can report which signal began first and which repeated.
+
+| Expression | Reading |
+| --- | --- |
+| `kev dap nel nim dap vor` | The flash begins and does not end in this observation. |
+| `kev nim dap vor dap nel` | The same two facts with the negated clause first. |
+| `kev dapdin ven pavdin pav tas` | The flash begins before the pulse, and the pulse repeats. |
+| `kev pav tas pavdin torf dapdin` | The pulse repeats, and its onset was later than the flash onset. |
+
+Keep the first onset of each signal as the reference for these comparisons. **Nim** applies only to the following clause. A missing end measurement cannot justify `nim dap vor`. **Kev** joins two observations without saying which happened first. If the starts coincide, the last two claims are false even if the pulse repeats.
+
 [Check the examples](check-onsets.cjs) · [Results](onset-results.json)
 
 ## Order changes the answer · 005
