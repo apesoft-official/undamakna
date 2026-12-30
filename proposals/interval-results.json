@@ -1,0 +1,25 @@
+{
+  "active": 3028,
+  "pages": 16,
+  "proposals": 13,
+  "orderedPairs": 1296,
+  "counts": [
+    126,
+    84,
+    126,
+    84,
+    126,
+    84,
+    36,
+    84,
+    126,
+    84,
+    126,
+    84,
+    126
+  ],
+  "examples": 2592,
+  "invalidRejected": 9,
+  "comparisonSignatures": 13,
+  "ambiguousPairs": 672
+}
