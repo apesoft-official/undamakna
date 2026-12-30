@@ -32,6 +32,8 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 ## Evidence and limits
 
+[Register comparison](register-067-results.json) · All 4,180 headwords match the [067 research export](research/Undamakna-067-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-067.cjs` to reproduce the comparison.
+
 The [067 experiment](research/Undamakna-067.md) records 288/288 correct known-code simulated cases under the assigned budgets, and 203 conflicts under reversed budget assignment. Physical tests and independent decipherment remain untested.
 
 The [066 study](research/Undamakna-066.md) reports that four repeated captures left 16 source pairs unresolved. Five repeats of its selected setting distinguished all 28 pairs under the specified aggregate error bounds. The result depends on those bounds.
