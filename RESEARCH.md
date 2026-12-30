@@ -1,6 +1,12 @@
-# Undamakna research · 081
+# Undamakna research · 082
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Minimum-cost group allocation · 082
+
+[Record](research/Undamakna-082.md) · [Runner](research/Undamakna-082-Run.js) · [Results](research/Undamakna-082-Results.json) · [Manifest](research/Undamakna-082-Public-Export-Manifest.json)
+
+64 additions, 5,140 active, zero retired. Four scalar references are minimum within the six-law catalogue for three uniformly injective groups. In 4,536 hard substitutions, nominal assumption gives 396 wrong unique decisions when alternate layouts govern injection; union retains truth in all one-group controls. 6,428 simulated captures with zero detector errors. Engineering 90% unchanged; blind and physical tests absent.
 
 ## 30 December 2026 · Two observations of continuous signals
 
@@ -8,7 +14,7 @@
 
 All 16 transitions occurred in 9,261 interval and sample combinations on ticks 0–6. In 798 of the 1,631 cases with two empty readings, at least one signal was active at an intervening tick. Empty samples alone cannot establish silence throughout the gap.
 
-Of 64 three-reading patterns, 49 occurred across 15,435 cases. Each of the other 15 requires at least one signal to be present, absent, then present again. The conclusion depends on both signals being uninterrupted. Four grammar expressions passed 37,044 guided evaluations. No blind inference, physical capture or pronunciation testing was performed. These 16 unnumbered proposals bring the [draft index](proposals/index.md) to 208. Active headwords remain at 5,076.
+Of 64 three-reading patterns, 49 occurred across 15,435 cases. Each of the other 15 requires at least one signal to be present, absent, then present again. The conclusion depends on both signals being uninterrupted. Four grammar expressions passed 37,044 guided evaluations. No blind inference, physical capture or pronunciation testing was performed. These 16 unnumbered proposals bring the [draft index](proposals/index.md) to 208. At the time of that independent draft study, edition 081 contained 5,076 active headwords.
 
 ## 30 December 2026 · End order and duration
 
@@ -328,7 +334,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–081
+## Numbered continuation 050–082
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -378,6 +384,7 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 079 — Association ambiguity](research/Undamakna-079.md) · [Measurements](research/Undamakna-079-Results.json) · [Register comparison](register-079-results.json)
 - [Undamakna 080 — Shared coordinate recovery](research/Undamakna-080.md) · [Measurements](research/Undamakna-080-Results.json) · [Register comparison](register-080-results.json)
 - [Undamakna 081 — Correlated reference groups](research/Undamakna-081.md) · [Measurements](research/Undamakna-081-Results.json) · [Register comparison](register-081-results.json)
+- [Undamakna 082 — Minimum-cost reference groups](research/Undamakna-082.md) · [Measurements](research/Undamakna-082-Results.json) · [Register comparison](register-082-results.json)
 - [Undamakna 077 — Fresh modular probes](research/Undamakna-077.md) · [Measurements](research/Undamakna-077-Results.json) · [Register comparison](register-077-results.json)
 - [Undamakna 076 — Distinct observations and quorum](research/Undamakna-076.md) · [Measurements](research/Undamakna-076-Results.json) · [Register comparison](register-076-results.json)
 - [Undamakna 075 — Scoped contract and abstention](research/Undamakna-075.md) · [Measurements](research/Undamakna-075-Results.json) · [Register comparison](register-075-results.json)

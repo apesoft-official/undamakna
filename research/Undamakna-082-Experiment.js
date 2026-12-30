@@ -1,0 +1,38 @@
+// Undamakna 082: cost-optimal grouped calibration within a six-law catalog and uncertain partitions.
+module.exports=function(){
+const P=[0,1,2,3,4,5,6],mod=x=>((x%7)+7)%7,inv=a=>P.find(b=>mod(a*b)===1),same=(a,b)=>JSON.stringify(a)===JSON.stringify(b),assert=(x,m)=>{if(!x)throw Error(m)};
+const laws=[["linear",0,0],["linear",1,0],["square",0,0],["square",1,0],["square",0,1],["square",1,1]],lab=["L0","L1","S0","S1","T0","T1"],value=(a,b,i)=>{const [k,t,h]=laws[i],z=mod(a*t+b-h);return k==="linear"?z:mod(z*z)};
+const pairs=P.flatMap(b=>P.filter(c=>c>b).map(c=>[b,c])),slopes=P.slice(1),keys=Array.from({length:42},(_,i)=>[1+Math.floor(i/7),i%7]),ids=P.map(b=>b);
+function dist(a,b,c,G){return G.filter(g=>g.some(i=>value(a,b,i)!==value(a,c,i))).length}
+function census(G){let hist=[0,0,0,0];for(let a of slopes)for(let [b,c] of pairs)hist[dist(a,b,c,G)]++;return {hist,min:hist.findIndex(x=>x>0)}}
+let designRows=[],costs={};for(let k=0;k<4096;k++){let groups=[[],[],[]];for(let i=0,n=k;i<6;i++,n=Math.floor(n/4)){let d=n%4;if(d)groups[d-1].push(i)}if(groups.some(x=>!x.length)||!(groups[0][0]<groups[1][0]&&groups[1][0]<groups[2][0]))continue;
+let cost=groups.flat().length,stat=census(groups),oracle=groups.every(g=>slopes.every(a=>new Set(P.map(b=>g.map(i=>value(a,b,i)).join(","))).size===7));assert(oracle===(stat.min===3),"injectivity oracle");let o=costs[cost]??={total:0,d3:0,distance:[0,0,0,0]};o.total++;o.d3+=Number(oracle);o.distance[stat.min]++;designRows.push({groups,cost,...stat,injective:oracle})}
+const selected=[0,1,2,4],partitions=[];for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)partitions.push([[i,j],...Array.from({length:4},(_,k)=>k).filter(k=>k!==i&&k!==j).map(k=>[k])]);
+const nominal=partitions.findIndex(g=>same(g[0],[2,3])),actualLinear=partitions.findIndex(g=>same(g[0],[0,1]));
+function missVector(a,b,obs){return obs.map((m,i)=>m===null?null:!(m&(1<<value(a,b,selected[i]))))}
+function profile(a,b,obs){let v=missVector(a,b,obs),scalar=v.filter(x=>x===true).length,misses=partitions.map(g=>g.filter(group=>group.some(i=>v[i]===true)).length);return {v,scalar,misses,admitted:misses.map(x=>x<=1)}}
+function oracle(a,b,obs){let bad=new Set();for(let i=0;i<obs.length;i++)if(obs[i]!==null){let possibilities=P.filter(x=>obs[i]&(1<<x));if(!possibilities.includes(value(a,b,selected[i])))bad.add(i)}
+let scalar=bad.size,misses=partitions.map(g=>new Set([...bad].map(i=>g.findIndex(h=>h.includes(i)))).size);
+return {v:obs.map((z,i)=>z===null?null:bad.has(i)),scalar,misses,admitted:misses.map(x=>x<=1)}}
+function family(a,obs,idx=nominal){let ps=P.map(b=>profile(a,b,obs)),res={nominal:P.filter(b=>ps[b].admitted[nominal]),actual:P.filter(b=>ps[b].admitted[idx]),union:P.filter(b=>ps[b].admitted.some(Boolean)),intersection:P.filter(b=>ps[b].admitted.every(Boolean)),strict:P.filter(b=>ps[b].scalar===0)};return res}
+let hard=[],hardSummary={},oracleChecks=0,oracleFailures=0;
+function compare(a,obs){for(let b of P){oracleChecks++;oracleFailures+=Number(!same(profile(a,b,obs),oracle(a,b,obs)))}}
+function score(out,b,F){out.n++;out.retained+=Number(F.includes(b));if(F.length===0)out.empty++;else if(F.length===1)out[F[0]===b?"correct":"wrong"]++;else out.ambiguous++}
+const empty=()=>({n:0,retained:0,correct:0,wrong:0,empty:0,ambiguous:0});
+function add(obj,k,b,F){if(!obj[k])obj[k]=empty();score(obj[k],b,F)}
+function obsAt(a,b){return selected.map(i=>1<<value(a,b,i))}
+for(let a of slopes)for(let b of P)for(let c of P)if(b!==c)for(let part=0;part<partitions.length;part++)for(let g=0;g<3;g++){let obs=obsAt(a,b),alt=obsAt(a,c);for(let i of partitions[part][g])obs[i]=alt[i];let F=family(a,obs,part);compare(a,obs);let key=part===nominal?"nominalFault":"otherFault",out=hardSummary[key]??={};for(let k of Object.keys(F))add(out,k,b,F[k]);hard.push({a,b,c,part,g,obs,F})}
+let guidedRows=[],ambiguity={unionEquivalent:0,intersectionEquivalent:0,queries:0};for(let a of slopes)for(let b of P)for(let mask=0;mask<16;mask++){let obs=obsAt(a,b).map((m,i)=>mask&(1<<i)?(127^m):m),p=profile(a,b,obs);guidedRows.push({a,b,mask,target:p.scalar<=2,predictions:{strict:p.scalar===0,nominal:p.admitted[nominal],union:p.admitted.some(Boolean),intersection:p.admitted.every(Boolean),always:true,never:false}});ambiguity.queries++;ambiguity.unionEquivalent+=Number(p.admitted.some(Boolean)===(p.scalar<=2));ambiguity.intersectionEquivalent+=Number(p.admitted.every(Boolean)===(p.scalar<=1))}
+let train=guidedRows.filter(r=>r.a===1&&r.b===0&&[3,7].includes(r.mask)),held=guidedRows.filter(r=>!train.includes(r)),candidates=Object.keys(train[0].predictions),survivors=candidates.filter(k=>train.every(r=>r.predictions[k]===r.target)),guided={train,candidates,survivors,held:held.length,correct:held.filter(r=>r.predictions[survivors[0]]===r.target).length};assert(same(survivors,["union"])&&guided.correct===held.length,"guided roles");
+let seed=82081;function rand(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+let C=Array.from({length:2401},(_,id)=>{let a=P.slice(0,4).map((_,i)=>Math.floor(id/7**i)%7);return {id,y:P.map(t=>mod(a[0]+a[1]*t+a[2]*t*t+a[3]*t*t*t))}}),index=new Map(C.map(x=>[x.y.join(","),x.id])),choose=C.filter(x=>new Set(x.y).size>1);for(let i=choose.length-1;i>0;i--){let j=Math.floor(rand()*(i+1));[choose[i],choose[j]]=[choose[j],choose[i]]}choose=choose.slice(0,40);
+let captures=0,softCaptures=0,detectorErrors=0;function cap(mask){captures++;softCaptures+=Number((mask&(mask-1))!==0);let gain=.55+.4*rand(),means=P.map(i=>Array.from({length:6},()=>((mask&(1<<i))?gain:0)+.16*rand()-.08).reduce((s,x)=>s+x,0)/6),detected=means.reduce((m,x,i)=>x>=.3?m|(1<<i):m,0);detectorErrors+=Number(detected!==mask);return {mask,detected,means,gain}}
+let modes=["clean","nominalFault","linearPairFault","otherFault","twoDomains","faultErasure","cleanSoft","faultSoft","pairedSoft"],logs=[],wave={},shift=(q,k)=>P.map(t=>q[mod(t+k)]);
+for(let x of choose){let a=1+Math.floor(rand()*6),b=Math.floor(rand()*7),c=mod(b+1+Math.floor(rand()*6)),g=Math.floor(rand()*3),other=(nominal+1+Math.floor(rand()*5))%6;
+for(let mode of modes){let part=mode==="linearPairFault"?actualLinear:mode==="otherFault"?other:nominal,groups=partitions[part],bad=mode==="linearPairFault"?[0]:["nominalFault","otherFault","faultErasure","faultSoft"].includes(mode)?[g]:mode==="twoDomains"?[g,(g+1)%3]:[],erased=mode==="faultErasure"?[(g+1)%3]:[];
+let q1m=P.map(t=>cap(1<<x.y[mod(a*t+b)])),q2m=P.map(t=>cap(1<<x.y[mod(a*t+b+1)])),q1=q1m.map(z=>P.find(v=>z.detected&(1<<v))),q2=q2m.map(z=>P.find(v=>z.detected&(1<<v))),A=slopes.filter(s=>same(q2,shift(q1,inv(s))));assert(same(A,[a]),"slope");
+let ref=selected.map((law,i)=>{let group=groups.findIndex(h=>h.includes(i));if(erased.includes(group))return null;let y=value(a,bad.includes(group)?c:b,law),m=1<<y;if(mode==="cleanSoft"||mode==="faultSoft")m|=1<<mod(y+1+Math.floor(rand()*6));if(mode==="pairedSoft")m|=1<<value(a,c,law);return cap(m)});
+let obs=ref.map(r=>r===null?null:r.detected),F=family(a,obs,part);compare(a,obs);let payloads={};for(let k of Object.keys(F))payloads[k]=[...new Set(F[k].map(d=>index.get(P.map(s=>q1[mod(inv(a)*(s-d))]).join(","))))];let w=wave[mode]??={};for(let k of Object.keys(F))add(w,k,x.id,payloads[k]);
+logs.push({source:x.id,a,b,c,mode,part,g,bad,erased,q1,q2,q1m,q2m,ref,obs,F,payloads})}}
+assert(!oracleFailures&&!detectorErrors,"wave/oracle");return {stats:{costs,designCount:designRows.length,hardSummary,ambiguity,guided,hardRows:hard.length,modes,wave,captures,softCaptures,detectorErrors,oracleChecks,oracleFailures,nominal,actualLinear,selected,partitions},designRows,hard,logs,profile,oracle,value};
+};

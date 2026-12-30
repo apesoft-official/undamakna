@@ -1,4 +1,4 @@
-# Undamakna grammar · 081
+# Undamakna grammar · 082
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [081 export](research/Undamakna-081-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [082 export](research/Undamakna-082-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-081.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-082.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -458,3 +458,11 @@ Take q1(t)=t and q2(t)=t+1, with diagnostic candidate offsets 0 and 1 at unit sl
 Eight atoms, two binary connectives and eight right operands give 16-fold left-branching growth at each depth, 8, 128, 2,048 expressions at depths 0–2. Add eight unary and sixteen complement controls, then two outer scopes: 4,416 different syntactic structures, 26 evidence contexts, 114,816 direct vs bitset evaluations, zero mismatches and zero parse round-trip failures, eight malformed inputs rejected. 144 distinct finite-suite truth profiles, not 4,416 independent meanings. Generated phrases are not vocabulary entries.
 
 See [record 081](research/Undamakna-081.md) and [definitions](dictionary/sweep-081.md).
+
+## Uncertain reference layout scope · 082
+
+Eight new atoms measure admission by the six layouts and particular evidence patterns. Existing prefix varkor (AND), varkal (OR), krevneg (NOT); outer zulvar (all candidates), zulkav (some candidate). Unknown when candidate family empty or all positions absent. In a diagnostic family with offsets 0 and 2, slope 1 and support singleton readings [2,3,0,1], candidate 0 has two misses (linear pair) so precisely one layout admits it; candidate 2 has one miss so all six admit it. **Zulkav plenkem** (some candidate has exactly one admitting layout) and **zulkav plenkir** (some candidate has all six admitting layouts) are individually true; **zulkav varkor plenkem plenkir** is false because no single candidate satisfies both. The expressions require a joint witness, not separate witnesses. The grammar diagnoses a declared family; a diagnostic family need not be the strict fit family.
+
+Eight atoms and two binary operators with an eight-choice right operand yield 16-fold branching per depth: 8,128,2,048 left-branch expressions at depths zero through two. Eight unary and sixteen complement controls plus two scopes give 4,416 different syntactic structures. Evaluated across 42 contexts (including explicit hard miss masks and missing/off-support cases), 185,472 direct-versus-bitset evaluations, zero mismatches or parser round-trip failures; 8/8 malformed inputs rejected. 76 observed finite-context truth profiles; not 4,416 distinct meanings, not a universal equivalence test.
+
+See [record 082](research/Undamakna-082.md) and [definitions](dictionary/sweep-082.md).

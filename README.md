@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 081 · 30 December 2026**
+**Public edition 082 · 30 December 2026**
 
-The register contains 5,076 distinct provisional headwords from research records 001–048 and verified records 050–081. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 5,140 distinct provisional headwords from research records 001–048 and verified records 050–082. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 082](research/Undamakna-082.md) adds 64 defined words. Four scalar references suffice for three injective groups in the tested six-law catalogue; uncertain group placement makes 40 otherwise false unique simulated interpretations ambiguous under union.
 
 - [What did you see at each tone?](proposals/probes.md) introduces 16 draft words for two observations. All 16 transitions occur. Only 49 of 64 three-reading patterns fit two continuous signals. [Grammar](GRAMMAR.md#two-tone-onsets-draft) · [Measured counts](proposals/probes-results.json). The active register is unchanged.
 
@@ -100,9 +102,11 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 081 guide check](guide-081-results.json) · All 48 early examples, 32 later record totals and 5,076 definitions on 48 pages agree with the register. The edition archived 176 drafts through [return order](proposals/returns.md). All [208 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-081.cjs` from the repository root.
+[Edition 082 guide check](guide-082-results.json) · All 48 early examples, 33 later record totals and 5,140 definitions on 49 pages agree with the register. The edition archived 192 drafts through [shared time](proposals/shares.md). All [208 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-082.cjs` from the repository root.
 
-[Register comparison](register-081-results.json) · All 5,076 headwords match the [081 research export](research/Undamakna-081-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-081.cjs` to reproduce the comparison.
+[Register comparison](register-082-results.json) · All 5,140 headwords match the [082 research export](research/Undamakna-082-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-082.cjs` to reproduce the comparison.
+
+The [082 experiment](research/Undamakna-082.md) checked 350 catalogue designs, 4,536 coherent hard substitutions, 6,428 simulated captures and 4,416 scoped structures. A four-scalar optimum holds only within the declared catalogue.
 
 The [081 experiment](research/Undamakna-081.md) tested 756 one-group hard faults per design, 8,560 simulated captures and 4,416 scoped structures. The guaranteed correction holds only within the hard fault bound.
 
@@ -194,5 +198,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 079 additions](dictionary/sweep-079.md) (64)
 - [Sweep 080 additions](dictionary/sweep-080.md) (64)
 - [Sweep 081 additions](dictionary/sweep-081.md) (64)
+- [Sweep 082 additions](dictionary/sweep-082.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

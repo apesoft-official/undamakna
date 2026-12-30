@@ -1,0 +1,59 @@
+{
+  "sourceSweep": "082",
+  "archivedDraftCount": 192,
+  "currentDraftCount": 208,
+  "newConcurrentDrafts": 16,
+  "addedWordCollisions": 0,
+  "note": "Retained independently published two-observation study and all historical records. The 16 additional drafts are excluded from active vocabulary; no numbered experiment changed.",
+  "tests": [
+    {
+      "command": "check-register-082.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"082\",\"headwords\":5140,\"compounds\":128,\"normalizedMatches\":5072,\"documentedVariants\":68}"
+      ]
+    },
+    {
+      "command": "check-guide-082.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"082\",\"pages\":49,\"examples\":48,\"first48\":3028,\"later\":33,\"active\":5140,\"base\":5012,\"compounds\":128,\"archivedDraftCount\":192,\"fifteenStudyDraftCount\":192,\"activeDraftOverlap\":0}"
+      ]
+    },
+    {
+      "command": "check-vocabulary-082.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"previous\":5076,\"draftsExcluded\":192,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}"
+      ]
+    },
+    {
+      "command": "check-publication.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"082\",\"active\":5140,\"pages\":49,\"drafts\":208}"
+      ]
+    },
+    {
+      "command": "probes.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\n  \"draftWords\": 16,\n  \"indexedDrafts\": 208,\n  \"pairs\": 9261,\n  \"counts\": {\n    \"zomnulnul\": 1631,\n    \"zomnulfes\": 476,\n    \"zomnulpul\": 476,\n    \"zomnuldar\": 406,\n    \"zomfesnul\": 1092,\n    \"zomfesfes\": 476,\n    \"zomfespul\": 294,\n    \"zomfesdar\": 294,\n    \"zompulnul\": 1092,\n    \"zompulfes\": 294,\n    \"zompulpul\": 476,\n    \"zompuldar\": 294,\n    \"zomdarnul\": 966,\n    \"zomdarfes\": 294,\n    \"zomdarpul\": 294,\n    \"zomdardar\": 406\n  },\n  \"hiddenBetweenEmptyReadings\": 798,\n  \"checks\": 37044,\n  \"threeSamples\": 15435,\n  \"observedTriples\": 49,\n  \"impossible\": 15\n}"
+      ]
+    },
+    {
+      "command": "verify.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"active\":5140,\"pages\":49,\"proposals\":13,\"orderedPairs\":1296,\"counts\":[126,84,126,84,126,84,36,84,126,84,126,84,126],\"examples\":2592,\"invalidRejected\":9,\"comparisonSignatures\":13,\"ambiguousPairs\":672}"
+      ]
+    },
+    {
+      "command": "check-span.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\n  \"pairs\": 301,\n  \"flashEndsFirst\": 105,\n  \"pulseLonger\": 81,\n  \"equal\": 13,\n  \"flashLonger\": 11,\n  \"forms\": 8,\n  \"checks\": 2408\n}"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "runtime": "JavaScript executed in memory using an explicit read-only virtual file adapter for Node-dependent scripts. Native filesystem/Node unavailable; no physical acquisition.",
+  "initialFailures": [
+    {
+      "command": "check-guide-082.cjs",
+      "exit": 1,
+      "error": "missing research/Undamakna-050.md",
+      "status": "missing in-memory dependency, fetched pinned repository bytes and reran"
+    },
+    {
+      "command": "check-guide-081.cjs",
+      "exit": 1,
+      "error": "missing research/Undamakna-050.md",
+      "status": "missing in-memory dependency, fetched pinned repository bytes and reran"
+    },
+    {
+      "command": "check-vocabulary-081.cjs",
+      "exit": 1,
+      "error": "missing research/Undamakna-081-Words.json",
+      "status": "missing in-memory dependency, fetched pinned repository bytes and reran"
+    },
+    {
+      "command": "verify.cjs",
+      "exit": 1,
+      "error": "missing results-048.txt",
+      "status": "missing in-memory dependency, fetched pinned repository bytes and reran"
+    }
+  ],
+  "tests": [
+    {
+      "command": "research/Undamakna-082-Run.js",
+      "exit": 0,
+      "stdout": [
+        "{\"active\":5140,\"designs\":350,\"hardCases\":4536,\"freshCaptures\":6428,\"pairedCases\":360,\"candidateTrials\":34272,\"grammar\":4416,\"evaluations\":185472,\"wireDigits\":53704,\"allResultsAndLogsMatch\":true}"
+      ]
+    },
+    {
+      "command": "check-register-082.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"082\",\"headwords\":5140,\"compounds\":128,\"normalizedMatches\":5072,\"documentedVariants\":68}"
+      ]
+    },
+    {
+      "command": "check-guide-082.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"082\",\"pages\":49,\"examples\":48,\"first48\":3028,\"later\":33,\"active\":5140,\"base\":5012,\"compounds\":128,\"archivedDraftCount\":192,\"fifteenStudyDraftCount\":192,\"activeDraftOverlap\":0}"
+      ]
+    },
+    {
+      "command": "check-vocabulary-082.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"previous\":5076,\"draftsExcluded\":192,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}"
+      ]
+    },
+    {
+      "command": "check-publication.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"082\",\"active\":5140,\"pages\":49,\"drafts\":192}"
+      ]
+    },
+    {
+      "command": "check-register-081.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"081\",\"headwords\":5076,\"compounds\":128,\"normalizedMatches\":5008,\"documentedVariants\":68}"
+      ]
+    },
+    {
+      "command": "check-guide-081.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"edition\":\"081\",\"pages\":48,\"examples\":48,\"first48\":3028,\"later\":32,\"active\":5076,\"base\":4948,\"compounds\":128,\"archivedDraftCount\":176,\"fourteenStudyDraftCount\":176,\"activeDraftOverlap\":0}"
+      ]
+    },
+    {
+      "command": "check-vocabulary-081.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"previous\":5012,\"draftsExcluded\":176,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}"
+      ]
+    },
+    {
+      "command": "verify.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\"active\":5140,\"pages\":49,\"proposals\":13,\"orderedPairs\":1296,\"counts\":[126,84,126,84,126,84,36,84,126,84,126,84,126],\"examples\":2592,\"invalidRejected\":9,\"comparisonSignatures\":13,\"ambiguousPairs\":672}"
+      ]
+    },
+    {
+      "command": "check-span.cjs",
+      "exit": 0,
+      "stdout": [
+        "{\n  \"pairs\": 301,\n  \"flashEndsFirst\": 105,\n  \"pulseLonger\": 81,\n  \"equal\": 13,\n  \"flashLonger\": 11,\n  \"forms\": 8,\n  \"checks\": 2408\n}"
+      ]
+    }
+  ],
+  "priorRegression": {
+    "experiment": true,
+    "grammar": true,
+    "wire": true
+  },
+  "collisionReview": "All 5076 inherited words and 192 drafts checked; zero exact spelling and normalized definition collisions; semantic distinction reviewed but not proof of no synonym."
+}
