@@ -1,6 +1,12 @@
-# Undamakna research · 067
+# Undamakna research · 068
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Register 068 and single-timing evidence
+
+The [068 comparison](register-068-results.json) matches 4,244 headwords and record numbers, including 64 new entries from the numbered study. All 35 dictionary pages match the TSV. The 3,028 entries through 048 remain present. No active terms or codes changed in this review.
+
+The [unnumbered extension](proposals/witness.md) adds 12 written proposals and reuses the equality predicate. The [guided run](proposals/witness-results.json) checked 106,483 membership answers, 16,382 compositions and nine invalid inputs. The test reproduced 3,600 sets where separate possibilities lack a common witness. The 13 membership answers encode the relation set directly, so perfect recovery under the supplied grammar is expected. This does not demonstrate independent comprehension.
 
 ## 30 December 2026 · Separate possibilities and joint evidence
 
