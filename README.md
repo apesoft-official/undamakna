@@ -8,6 +8,8 @@ The register contains 5,076 distinct provisional headwords from research records
 
 ## What changed
 
+- [Does ending later mean lasting longer?](GRAMMAR.md#does-ending-later-mean-lasting-longer) Of 105 overlapping examples where a pulse ended after a flash, it lasted longer in 81, equally long in 13 and less time in 11. [Check the eight readings](check-span.cjs) · [Results](span-results.json). The lesson uses existing words.
+
 - [Edition 081](research/Undamakna-081.md) adds 64 words and corrects one bounded correlated reference-group fault in all 756 exhaustive hard cases and 40 simulated source cases; two faulty groups give false singleton recovery.
 
 - [How much of each signal is shared?](proposals/shares.md) gives 16 draft words for comparing two durations. All sixteen meanings occur on ticks 0–6. [Try the grammar examples](GRAMMAR.md#comparing-shared-time-draft) or [inspect the counts](proposals/shares-results.json). This draft study added no active headwords.

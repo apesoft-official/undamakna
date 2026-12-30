@@ -86,6 +86,19 @@ The last two expressions emphasize that the later event also ended. Compare the 
 
 [Check the examples](check-endpoints.cjs) · [Results](endpoints-results.json)
 
+### Does ending later mean lasting longer?
+
+A flash runs from tick 0 to tick 4. A pulse ends at tick 5. If it starts at tick 0, it lasts longer than the flash. If it starts at tick 1 they last equally long. If it starts at tick 2, the pulse is shorter even though it ends later.
+
+Use **ven** and **torf** for the order of endpoints. Use **sen** and **lum** to compare durations. Only the first example above supports both parts of these two statements.
+
+- `kev pavnuv sen dapnuv dapyafn ven pavyafn` — The pulse lasts longer than the flash and the flash ends earlier than the pulse.
+- `kev pavyafn torf dapyafn dapnuv lum pavnuv` — The pulse ends later than the flash and the flash lasts less time than the pulse.
+
+Either comparison can lead. Reversing its arguments requires the converse relation. Together these choices give eight ways to express the same two facts. If the starts are unknown, a reliable upper bound on the flash duration and a strictly greater observed lower bound on the pulse duration also justify the duration claim. Otherwise leave it open.
+
+[Guided comparison](check-span.cjs) · [Results](span-results.json)
+
 ### Which signal lasted beyond the other?
 
 A flash starts at tick 1 and a pulse at tick 2. Both are present at tick 3. The start order alone leaves the end order open. Use **kev** to join a comparison of starts to a comparison of ends. Either comparison can come first.

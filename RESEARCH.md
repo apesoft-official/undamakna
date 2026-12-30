@@ -2,6 +2,12 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · End order and duration
+
+[Examples](GRAMMAR.md#does-ending-later-mean-lasting-longer) · [Run the check](check-span.cjs) · [Results](span-results.json)
+
+On ticks 0–6, 301 ordered flash and pulse pairs of positive duration overlap for positive time. The flash ends first in 105. The pulse is longer in 81, equally long in 13 and shorter in 11. Counting occupied ticks independently agrees with all 2,408 evaluations of eight equivalent conjunctions. The timing model supplies the readings. This guided check uses records 002 and 003 and adds no headwords, numbered edition or blind evidence. Run `node check-span.cjs` at the root.
+
 ## 30 December 2026 · Correlated reference groups · 081
 
 [Record](research/Undamakna-081.md) · [Runner](research/Undamakna-081-Run.js) · [Results](research/Undamakna-081-Results.json) · [Manifest](research/Undamakna-081-Public-Export-Manifest.json)
