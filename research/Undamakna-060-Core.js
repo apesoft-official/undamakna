@@ -1,0 +1,36 @@
+const core59=require('./Undamakna-059-Core.js');
+function core60(){
+const B=core59(),{norm,pk,fc,line,hk,clip,initial,gap,combinations,vertexOracle,rng,sjson,ratio,clean,point}=B;
+const cmp=(x,y)=>x<y?-1:x>y?1:0;
+function canonical(P,strict){let V=P.V.slice().sort((a,b)=>pk(a)<pk(b)?-1:pk(a)>pk(b)?1:0),full=(1n<<BigInt(V.length))-1n,M=new Map();for(let h of strict){let mask=0n;for(let i=0;i<V.length;i++)if(line(h,V[i])===0n)mask|=1n<<BigInt(i);if(mask===full)return null;if(mask)M.set(mask,h)}
+let masks=[...M.keys()].filter(a=>![...M.keys()].some(b=>a!==b&&(a&b)===a)).sort(cmp),S=masks.map(a=>M.get(a));return {V,H:P.H,S,key:V.map(pk).join(";")+"|"+masks.join(",")}}
+function addConst(h,v){let a=h.slice();a[a.length-1]+=BigInt(v);return hk(a)}
+function strictConstraints(n,xi,y){let G=[];for(let j=1;j<xi.length;j++)for(let i=0;i<j;i++)G.push({g:gap(n,xi[i],xi[j]),d:BigInt(y[j]-y[i])});let M=new Map(),put=a=>{a=hk(a);M.set(pk(a),a)};for(let p of G){put(addConst(p.g.map(v=>3n*v),-2n*(p.d+1n)));put(addConst(p.g.map(v=>-5n*v),p.d-1n));for(let q of G)put(p.g.map((v,i)=>(q.d-1n)*v-(p.d+1n)*q.g[i]))}return [...M.values()]}
+function branches(n,y,c){let out=[];for(let k=Math.max(c.m,n-c.D,y.length-c.E);k<=Math.min(n,y.length);k++)for(let a of combinations(n,k))for(let b of combinations(y.length,k))out.push(strictConstraints(n,a,b.map(i=>y[i])));return out}
+function cut(P,H,stats,relax=false){let q=P;for(let h of H){q=clip(q,h,stats);if(!q)return null;if(!relax&&q.V.every(v=>line(h,v)===0n)){stats.strictEmpty++;return null}}let out=canonical(q,relax?[]:[...P.S,...H]);if(!out)stats.strictEmpty++;return out}
+function valid(obs,c,ns,cap){return c&&["lo","hi","D","E","m"].every(k=>Number.isSafeInteger(c[k]))&&c.lo>0&&c.hi>=c.lo&&c.hi<=120&&c.D>=0&&c.D<=2&&c.E>=0&&c.E<=2&&c.m>=2&&c.m<=5&&Array.isArray(ns)&&ns.length&&new Set(ns).size===ns.length&&ns.every(n=>[3,4,5].includes(n))&&Number.isSafeInteger(cap)&&cap>0&&Array.isArray(obs)&&obs.every(y=>Array.isArray(y)&&y.length<=7&&y.every((v,i)=>Number.isSafeInteger(v)&&Math.abs(v)<=1000000&&(!i||v>y[i-1])))}
+function solve(obs,c,ns=[3,4,5],cap=400,relax=false){let stats={crossPairs:0,edgeCrosses:0,attempts:0,peak:0,strictEmpty:0},ret=(state,ar=[],steps=[])=>({state,ar,steps,stats});if(!valid(obs,c,ns,cap))return ret("invalid");
+let ar=ns.map(n=>({n,P:initial(n,c,stats)})).filter(z=>z.P).map(z=>({n:z.n,P:[canonical(z.P,[])]})),steps=[],info=0;
+for(let y of obs){if(y.length<c.m){steps.push({skip:true,counts:ar.map(z=>[z.n,z.P.length])});continue}info++;let next=[];for(let z of ar){let M=new Map(),bs=branches(z.n,y,c);for(let P of z.P)for(let H of bs){stats.attempts++;let q=cut(P,H,stats,relax);if(q){M.set(q.key,q);if(M.size>cap){stats.peak=Math.max(stats.peak,M.size);return ret("resource",[],steps)}}}if(M.size)next.push({n:z.n,P:[...M.values()]});stats.peak=Math.max(stats.peak,M.size)}ar=next;steps.push({skip:false,counts:ar.map(z=>[z.n,z.P.length])})}return ret(!info?"unresolved":ar.length?"valid":"conflict",ar,steps)}
+function support(s,n,p,closure=false){if(s.state!=="valid"||p.length!==n-1)return false;return !!s.ar.find(z=>z.n===n)?.P.some(P=>P.H.every(h=>line(h,p)<=0n)&&(closure||P.S.every(h=>line(h,p)<0n)))}
+function centroid(V){let d=V[0].length-1,D=V.reduce((a,v)=>a*v[d],1n);return norm([...Array.from({length:d},(_,i)=>V.reduce((a,v)=>a+v[i]*(D/v[d]),0n)),D*BigInt(V.length)])}
+function endpointAttained(P,F){return P.S.every(h=>F.some(p=>line(h,p)<0n))}
+function branchInterval(P,n,i,j){let F=P.V.map(p=>({p,v:ratio(n,p,i,j)})).sort((a,b)=>cmp(fc(a.v,b.v),0n)),lo=F[0].v,hi=F.at(-1).v;return {lo,hi,lc:endpointAttained(P,F.filter(z=>fc(z.v,lo)===0n).map(z=>z.p)),hc:endpointAttained(P,F.filter(z=>fc(z.v,hi)===0n).map(z=>z.p))}}
+function merge(intervals){let I=intervals.slice().sort((a,b)=>cmp(fc(a.lo,b.lo),0n)||Number(b.lc)-Number(a.lc)),out=[];for(let q of I){if(fc(q.lo,q.hi)>0n||fc(q.lo,q.hi)===0n&&!(q.lc&&q.hc))continue;let p=out.at(-1),t=p?fc(p.hi,q.lo):-1n;if(p&&(t>0n||t===0n&&(p.hc||q.lc))){if(fc(p.lo,q.lo)===0n)p.lc||=q.lc;let e=fc(q.hi,p.hi);if(e>0n){p.hi=q.hi;p.hc=q.hc}else if(e===0n)p.hc||=q.hc}else out.push({...q})}return out}
+function project(s,n,i,j){let z=s.state==="valid"?s.ar.find(z=>z.n===n):null;if(!z||i<0||j>=n||i>=j)return [];return merge(z.P.map(P=>branchInterval(P,n,i,j)))}
+function inI(I,v){return I.some(q=>{let a=fc(v,q.lo),b=fc(v,q.hi);return (a>0n||a===0n&&q.lc)&&(b<0n||b===0n&&q.hc)})}
+function singleton(s){if(s.state!=="valid"||s.ar.length!==1)return null;let z=s.ar[0],m=new Map(z.P.flatMap(p=>p.V.map(v=>[pk(v),v])));return m.size===1?{n:z.n,p:[...m.values()][0]}:null}
+function matchFixed(x,y,c,mode="rate",a=null,b=null){let n=x.length,u=[],v=[];function test(u,v){let den=x[0][1];if(mode==="oracle"){let H=[[-2n*den,0n,3n],[den,0n,-5n]],S=[];for(let i=0;i<u.length;i++){let X=u[i][0],k=BigInt(v[i]);H.push([-2n*X,-2n,2n*k-1n]);let h=[2n*X,2n,-2n*k-1n];H.push(h);S.push(h)}let V=vertexOracle(H,2);return V.length>0&&S.every(h=>V.some(p=>line(h,p)<0n))}
+if(mode==="known"){return u.every((q,i)=>round(q,a,b)===v[i])}
+let lo=a??[3n,2n],hi=a??[5n,1n],lc=true,hc=true;for(let i=0;i<u.length;i++)for(let j=i+1;j<u.length;j++){let G=u[j][0]-u[i][0],d=BigInt(v[j]-v[i]),L=norm([(d-1n)*den,G]),H=norm([(d+1n)*den,G]),l=fc(L,lo),h=fc(H,hi);if(l>=0n){lo=L;lc=false}if(h<=0n){hi=H;hc=false}}let t=fc(lo,hi);return t<0n||t===0n&&lc&&hc}
+function rec(i,j,d,e){if(d>c.D||e>c.E)return false;if(i===n&&j===y.length)return u.length>=c.m&&test(u,v);if(i<n&&j<y.length){u.push(x[i]);v.push(y[j]);let ok=rec(i+1,j+1,d,e);u.pop();v.pop();if(ok)return true}return i<n&&rec(i+1,j,d+1,e)||j<y.length&&rec(i,j+1,d,e+1)}
+return rec(0,0,0,0)}
+function coords(p){let d=p.at(-1);return [0n,...p.slice(0,-1),120n*d].map(x=>[x,d])}
+function fixed(n,p,obs,c,mode="rate",cal=[]){let x=coords(p),d=p.at(-1);if(x.length!==n||x.some((v,i)=>i&&(v[0]-x[i-1][0]<BigInt(c.lo)*d||v[0]-x[i-1][0]>BigInt(c.hi)*d)))return false;return obs.some(y=>y.length>=c.m)&&obs.every((y,i)=>y.length<c.m||matchFixed(x,y,c,mode,cal[i]?.a??null,cal[i]?.b??null))}
+function round(q,a,b){let v=q[1]*a[1]*b[1],u=q[0]*a[0]*b[1]+b[0]*a[1]*q[1];let z=2n*u+v,D=2n*v,k=z/D;if(z<0n&&z%D!==0n)k--;return Number(k)}
+function synth(p,a,b){return coords(p).map(q=>round(q,a,b))}
+const summ=s=>({state:s.state,counts:s.ar.map(z=>[z.n,z.P.length]),stats:s.stats});
+function wave(p,a,b,del,ins,jitter,shape,rand){let ri=(a,b)=>a+Math.floor(rand()*(b-a+1)),emit=synth(p,a,b);for(let i=0;i<del;i++)emit.splice(ri(0,emit.length-1),1);if(jitter){let i=ri(0,emit.length-1);emit[i]+=ri(0,1)?jitter:-jitter}for(let i=0;i<ins;i++){let t=ri(3,emit.at(-1)+20);while(emit.some(v=>Math.abs(v-t)<6))t=ri(3,emit.at(-1)+20);emit.push(t);emit.sort((a,b)=>a-b)}let gain=.28+.72*rand(),P=shape?[.8,1,.8]:[1,1,1],v=new Float64Array(emit.at(-1)+8);for(let t of emit)for(let i=0;i<3;i++)v[t+i]+=gain*P[i];for(let i=0;i<v.length;i++)v[i]+=(2*rand()-1)*.04;let det=[],width=[];for(let i=0;i<v.length;i++)if(v[i]>.1&&(!i||v[i-1]<=.1)){det.push(i);let j=i;while(j<v.length&&v[j]>.1)j++;width.push(j-i)}return {emit,det,width}}
+return {...B,canonical,strictConstraints,branches,cut,solve,support,centroid,endpointAttained,branchInterval,merge,project,inI,singleton,matchFixed,fixed,coords,round,synth,wave,summ,base:B};
+}
+module.exports=core60;

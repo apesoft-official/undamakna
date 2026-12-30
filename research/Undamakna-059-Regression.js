@@ -1,0 +1,10 @@
+const core59=require('./Undamakna-059-Core.js');
+const fs=require('fs');
+function regression59(source,prev){
+let run=source.slice(0,source.lastIndexOf("\nconsole.log"));let r=eval("("+run+")")();let same=JSON.stringify(r)===JSON.stringify(prev.continuousEdited);
+let s=source.slice(0,source.indexOf("let seed=58029;"))+"return {solve,support,pt};\n}";let old=eval("("+s+")")(),C=core59(),rand=C.rng(59091),ri=(a,b)=>a+Math.floor(rand()*(b-a+1));let tests=0,err=0,countChecks=0,countErr=0,initChecks=0,initErr=0;
+for(let n of [3,4,5])for(let j=0;j<30;j++){let c={...C.clean,lo:ri(1,45),hi:ri(46,120)},stats={crossPairs:0,edgeCrosses:0},P=C.initial(n,c,stats),H=[];for(let i=0;i<n-1;i++){let h=C.gap(n,i,i+1),g=h.map(v=>-v);g[g.length-1]+=BigInt(c.lo);h[h.length-1]-=BigInt(c.hi);H.push(h,g)}let got=(P?.V||[]).map(C.pk).sort(),want=C.vertexOracle(H,n-2).map(C.pk).sort();initChecks++;initErr+=Number(JSON.stringify(got)!==JSON.stringify(want))}
+for(let k=0;k<24;k++){let n=3+k%2,x=n===3?[0,ri(12,108),120]:[0,ri(12,80),0,120];if(n===4)x[2]=ri(x[1]+12,108);let c={...(k%3===0?C.clean:k%3===1?C.edit:C.del),lo:12},obs=Array.from({length:3},()=>C.capture(x,ri(2,4),[1,1,1],c.D?ri(0,c.D):0,c.E?ri(0,c.E):0,c.J?1:0,rand).det);let a=C.solve(obs,c,[3,4],2000),b=old.solve(obs,c,[3,4],2000);countChecks++;countErr+=Number(JSON.stringify(a.ar.map(z=>z.n))!==JSON.stringify(b.ar.map(z=>z.n))||a.state!==b.state);for(let N of [3,4])for(let j=0;j<40;j++){let u=ri(12,N===3?108:96),v=N===3?0:ri(u+12,108);tests++;err+=Number(C.support(a,N,C.norm(N===3?[u,1]:[u,v,1]))!==old.support(b,N,old.pt(u,v)))}}
+return {previous058Same:same,tests,err,countChecks,countErr,initChecks,initErr,seed:59091}
+}
+console.log(JSON.stringify(regression59(fs.readFileSync('Undamakna-058-Region.js','utf8'),JSON.parse(fs.readFileSync('Undamakna-058-Results.json','utf8'))),null,2));

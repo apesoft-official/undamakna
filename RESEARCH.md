@@ -1,4 +1,4 @@
-# Undamakna research · 058
+# Undamakna research · 061
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -47,3 +47,9 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 057 — Count-varying rational templates and exact continuous shape inference](research/Undamakna-057.md) — exact research, reproducible source, results and limitations.
 
 - [Undamakna 058 — Exact continuous edited-shape unions](research/Undamakna-058.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 059 — Three-dimensional shape recovery and active rounding experiments](research/Undamakna-059.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 060 — Exact open-face edited rounding and active discrimination](research/Undamakna-060.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 061 — Aggregate edit budgets and minimum active observation schedules](research/Undamakna-061.md) — exact research, reproducible source, results and limitations.

@@ -1,0 +1,82 @@
+{
+  "sourceSweep": "061",
+  "baseSweep": "060 verified",
+  "status": "reviewed public-ready increment, not published; full seed review pending",
+  "files": {
+    "Undamakna-061.md": {
+      "sha256": "f85dd60c769bb3d1e8c708ee6fdcf0e8b9445997969e40832da14e78c071ee63",
+      "characters": 25469
+    },
+    "Undamakna-061-Schedule.js": {
+      "sha256": "4aea32093d6202e3871c44e68991c2049915ded8e36636087c4ed637dacb30fb",
+      "characters": 10405
+    },
+    "Undamakna-061-Grammar.js": {
+      "sha256": "b63820178d6091d24b222ad06cb7c20bb54584bfaa10f4f7201fe90001eb40c2",
+      "characters": 2400
+    },
+    "Undamakna-061-Lexicon.js": {
+      "sha256": "1c76ce3afc3b1775f40e98a254ef415e5055146fe4e31f6965fb011d3fa7f363",
+      "characters": 3871
+    },
+    "Undamakna-061-Words.json": {
+      "sha256": "81a8f2e977f4b65f9fd6d42c95cb42cf2c147deb837675ac6a79880bb1c53479",
+      "characters": 11869
+    },
+    "Undamakna-061-Statements.json": {
+      "sha256": "78694e49203e4594d98f8dfed6181679afdb92bed201265c29d97b6e8de692b1",
+      "characters": 2583
+    },
+    "Undamakna-061-Results.json": {
+      "sha256": "ca07355f6f39891a62794c34c7c61169dbbf543898f25b56e22c7d94bcc39333",
+      "characters": 51911
+    },
+    "Undamakna-061-Wave-Log.jsonl": {
+      "sha256": "ac44daff1a68f895cbdd8ab5500d00ea084abf587f53755a8c209f3d46c134b6",
+      "characters": 111811
+    },
+    "Undamakna-061-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-061-Dictionary-Manifest.json": {
+      "sha256": "c1db90c0e8e76334313e20ea8b1780a3195bb0ddc33d1276977fd411fe5cb8b6",
+      "characters": 8271
+    },
+    "Undamakna-061-Run.js": {
+      "sha256": "e0caf098e43caa721befb7997ca08a3902f1f941300fd2d120ba004e5ecb729a",
+      "characters": 670
+    }
+  },
+  "dependencies": {
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551",
+      "source": "059"
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65",
+      "source": "060"
+    },
+    "Undamakna-059-Rounding.js": {
+      "sha256": "87f2321de8ce540b9626bcd6e7041ccd3d5e437c04d88c7fe8600500954305ac",
+      "source": "059"
+    },
+    "Undamakna-059-Results.json": {
+      "sha256": "d4f4eb1b56d6f15cc1beda7f6346d676df33af58ed94e55e9768d0bc75a776d7",
+      "source": "059"
+    },
+    "Undamakna-060-Audit.js": {
+      "sha256": "beb3d3f86d9842a949ae5f34bb8993237a17ee6eb2a0a408e6916edcdfa5c0e5",
+      "source": "060"
+    },
+    "Undamakna-060-Signed-Rounding.js": {
+      "sha256": "4a957d844501435b3e3b5a89fd72e78b4506c964e776c38f85855932050d7f59",
+      "source": "060"
+    }
+  },
+  "dictionary": {
+    "Undamakna-060-Dictionary.jsonl": "4129ce1f2b985a3014d933f7220f7140d385d82d369a1bd3b30f7bb7daf3ca26",
+    "Undamakna-061-Dictionary.jsonl": "dc21ac2b7a6c66acf0412c355772e5dfef855b2a7e841d17bd543642b2b7a739"
+  },
+  "review": "Language definitions, logic, deterministic source, logs, actual negative controls and known-code assumptions; no sealed challenge materials or keys, credentials, account data, private metadata, private game source or history. Historical full seed and retirement ledger still need verification before release. No license granted or changed."
+}

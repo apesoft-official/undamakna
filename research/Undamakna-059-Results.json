@@ -1,0 +1,1760 @@
+{
+  "ledger": {
+    "inherited": 3604,
+    "new": 64,
+    "retired": 0,
+    "active": 3668,
+    "base": 3540,
+    "compounds": 128
+  },
+  "geometry": {
+    "checks": 360,
+    "err": 0,
+    "pointChecks": 2592,
+    "pointErr": 0,
+    "vert": 2388,
+    "vertErr": 0,
+    "proj": 16596,
+    "projErr": 0,
+    "truth": 36,
+    "truthMiss": 0,
+    "resources": 0,
+    "peak": 186,
+    "states": {
+      "valid": 36
+    },
+    "forced": {
+      "state": "resource",
+      "counts": [],
+      "stats": {
+        "crossPairs": 1645,
+        "edgeCrosses": 203,
+        "attempts": 5,
+        "peak": 2
+      }
+    },
+    "deg": {
+      "state": "valid",
+      "counts": [
+        [
+          5,
+          1
+        ]
+      ],
+      "stats": {
+        "crossPairs": 0,
+        "edgeCrosses": 0,
+        "attempts": 1,
+        "peak": 1
+      }
+    },
+    "degPoint": {
+      "n": 5,
+      "p": [
+        "30",
+        "60",
+        "90",
+        "1"
+      ]
+    },
+    "invalid": {
+      "state": "invalid",
+      "counts": [],
+      "stats": {
+        "crossPairs": 0,
+        "edgeCrosses": 0,
+        "attempts": 0,
+        "peak": 0
+      }
+    },
+    "unknown": {
+      "state": "unresolved",
+      "counts": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          5,
+          1
+        ]
+      ],
+      "stats": {
+        "crossPairs": 0,
+        "edgeCrosses": 0,
+        "attempts": 0,
+        "peak": 0
+      }
+    },
+    "fixture": {
+      "obs": [
+        [
+          10,
+          30,
+          50,
+          70
+        ]
+      ],
+      "c": {
+        "lo": 8,
+        "hi": 120,
+        "J": 1,
+        "D": 1,
+        "E": 0,
+        "m": 2
+      },
+      "a": [
+        "8",
+        "16",
+        "24",
+        "1"
+      ],
+      "b": [
+        "44",
+        "80",
+        "120",
+        "3"
+      ],
+      "q": [
+        "24",
+        "80",
+        "120",
+        "3"
+      ],
+      "projections": [
+        [
+          [
+            [
+              "1",
+              "15"
+            ],
+            [
+              "11",
+              "90"
+            ]
+          ],
+          [
+            [
+              "59",
+              "90"
+            ],
+            [
+              "4",
+              "5"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "2",
+              "15"
+            ],
+            [
+              "7",
+              "30"
+            ]
+          ],
+          [
+            [
+              "23",
+              "30"
+            ],
+            [
+              "13",
+              "15"
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              "1",
+              "5"
+            ],
+            [
+              "31",
+              "90"
+            ]
+          ],
+          [
+            [
+              "79",
+              "90"
+            ],
+            [
+              "14",
+              "15"
+            ]
+          ]
+        ]
+      ],
+      "regions": 2
+    }
+  },
+  "wave": {
+    "seed": 59037,
+    "summary": {
+      "clean": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 18,
+        "uniqueCount": 18,
+        "singleton": 18,
+        "correctPoint": 18,
+        "wrongPoint": 0,
+        "frozen": 18,
+        "held": 18,
+        "peak": 1
+      },
+      "edited": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 18,
+        "uniqueCount": 17,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "frozen": 0,
+        "held": 0,
+        "peak": 176
+      },
+      "persistent": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 18,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "frozen": 0,
+        "held": 0,
+        "peak": 5
+      },
+      "falseclean": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 18,
+        "singleton": 18,
+        "correctPoint": 0,
+        "wrongPoint": 18,
+        "frozen": 18,
+        "held": 18,
+        "peak": 1
+      },
+      "lowgap": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 18,
+        "uniqueCount": 18,
+        "singleton": 18,
+        "correctPoint": 18,
+        "wrongPoint": 0,
+        "frozen": 18,
+        "held": 18,
+        "peak": 1
+      },
+      "falsegap": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 0,
+        "conflict": 18,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "frozen": 0,
+        "held": 0,
+        "peak": 0
+      },
+      "uppervalid": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 18,
+        "uniqueCount": 18,
+        "singleton": 18,
+        "correctPoint": 18,
+        "wrongPoint": 0,
+        "frozen": 18,
+        "held": 18,
+        "peak": 1
+      },
+      "upperfalse": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 0,
+        "conflict": 18,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "frozen": 0,
+        "held": 0,
+        "peak": 0
+      },
+      "shift": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 0,
+        "conflict": 18,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "frozen": 18,
+        "held": 0,
+        "peak": 1
+      },
+      "offgrid": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 18,
+        "conflict": 0,
+        "resource": 0,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 18,
+        "uniqueCount": 18,
+        "singleton": 18,
+        "correctPoint": 18,
+        "wrongPoint": 0,
+        "frozen": 18,
+        "held": 18,
+        "peak": 1
+      },
+      "cap": {
+        "batches": 18,
+        "traces": 90,
+        "onset": 90,
+        "width": 90,
+        "valid": 0,
+        "conflict": 0,
+        "resource": 18,
+        "invalid": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "frozen": 0,
+        "held": 0,
+        "peak": 2
+      }
+    },
+    "batches": 198,
+    "traces": 990
+  },
+  "rounding": {
+    "seed": 59061,
+    "A": [
+      "30",
+      "60",
+      "90",
+      "1"
+    ],
+    "B": [
+      "753",
+      "1500",
+      "2250",
+      "25"
+    ],
+    "checks": 480,
+    "err": 0,
+    "truth": 160,
+    "truthMiss": 0,
+    "summary": {
+      "low": {
+        "batches": 24,
+        "traces": 72,
+        "onset": 72,
+        "knownA": 24,
+        "knownB": 24,
+        "phaseA": 24,
+        "phaseB": 24,
+        "anyA": 24,
+        "anyB": 24,
+        "j1A": 24,
+        "j1B": 24,
+        "j2A": 24,
+        "j2B": 24,
+        "truthExact": 24,
+        "strictVsClosed": 0
+      },
+      "highB": {
+        "batches": 24,
+        "traces": 24,
+        "onset": 24,
+        "knownA": 0,
+        "knownB": 24,
+        "phaseA": 0,
+        "phaseB": 24,
+        "anyA": 0,
+        "anyB": 24,
+        "j1A": 24,
+        "j1B": 24,
+        "j2A": 24,
+        "j2B": 24,
+        "truthExact": 24,
+        "strictVsClosed": 24
+      },
+      "highA": {
+        "batches": 24,
+        "traces": 24,
+        "onset": 24,
+        "knownA": 24,
+        "knownB": 0,
+        "phaseA": 24,
+        "phaseB": 24,
+        "anyA": 24,
+        "anyB": 24,
+        "j1A": 24,
+        "j1B": 24,
+        "j2A": 24,
+        "j2B": 24,
+        "truthExact": 24,
+        "strictVsClosed": 0
+      },
+      "dither": {
+        "batches": 24,
+        "traces": 24,
+        "onset": 24,
+        "knownA": 0,
+        "knownB": 24,
+        "phaseA": 0,
+        "phaseB": 24,
+        "anyA": 0,
+        "anyB": 24,
+        "j1A": 24,
+        "j1B": 24,
+        "j2A": 24,
+        "j2B": 24,
+        "truthExact": 24,
+        "strictVsClosed": 24
+      },
+      "jitter": {
+        "batches": 24,
+        "traces": 24,
+        "onset": 24,
+        "knownA": 12,
+        "knownB": 0,
+        "phaseA": 12,
+        "phaseB": 12,
+        "anyA": 12,
+        "anyB": 12,
+        "j1A": 24,
+        "j1B": 24,
+        "j2A": 24,
+        "j2B": 24,
+        "truthExact": 12,
+        "strictVsClosed": 12
+      }
+    },
+    "phaseGrid": [
+      {
+        "rate": 2,
+        "steps": 100,
+        "split": 24,
+        "expected": 24
+      },
+      {
+        "rate": 3,
+        "steps": 100,
+        "split": 36,
+        "expected": 36
+      },
+      {
+        "rate": 4,
+        "steps": 100,
+        "split": 48,
+        "expected": 48
+      },
+      {
+        "rate": 5,
+        "steps": 100,
+        "split": 60,
+        "expected": 60
+      }
+    ]
+  },
+  "regression": {
+    "previous058Same": true,
+    "tests": 1920,
+    "err": 0,
+    "countChecks": 24,
+    "countErr": 0,
+    "initChecks": 90,
+    "initErr": 0,
+    "seed": 59091
+  },
+  "grammar": {
+    "contexts": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 419520,
+    "errors": 0,
+    "truthProfiles": 134,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor trezshun trezbir",
+        1
+      ],
+      [
+        "varkor trezfen trezgak",
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "trezvak",
+      "trezmek",
+      "trezshun",
+      "trezkor",
+      "trezfen",
+      "trezbir",
+      "trezgak",
+      "trezpaz",
+      "varkor trezvak trezvak",
+      "varkal trezvak trezvak",
+      "varkor trezmek trezvak",
+      "varkal trezmek trezvak",
+      "varkor trezshun trezvak",
+      "varkal trezshun trezvak",
+      "varkor trezkor trezvak",
+      "varkal trezkor trezvak",
+      "varkor trezfen trezvak",
+      "varkal trezfen trezvak",
+      "varkor trezbir trezvak",
+      "varkal trezbir trezvak",
+      "varkor trezgak trezvak",
+      "varkal trezgak trezvak",
+      "varkor trezpaz trezvak",
+      "varkal trezpaz trezvak",
+      "varkor varkor trezvak trezvak trezvak",
+      "varkor varkor trezvak trezgak trezgak",
+      "varkal varkal trezvak trezfen trezfen",
+      "varkor varkor trezmek trezkor trezkor",
+      "varkal varkal trezmek trezmek trezmek",
+      "varkor varkor trezshun trezvak trezvak",
+      "varkor varkor trezshun trezgak trezgak",
+      "varkal varkal trezshun trezfen trezfen",
+      "varkor varkor trezkor trezkor trezkor",
+      "varkal varkal trezkor trezmek trezmek",
+      "varkor varkor trezfen trezvak trezvak",
+      "varkor varkor trezfen trezgak trezgak",
+      "varkal varkal trezfen trezfen trezfen",
+      "varkor varkor trezbir trezkor trezkor",
+      "varkal varkal trezbir trezmek trezmek",
+      "varkor varkor trezgak trezvak trezvak",
+      "varkor varkor trezgak trezgak trezgak",
+      "varkal varkal trezgak trezfen trezfen",
+      "varkor varkor trezpaz trezkor trezkor",
+      "varkal varkal trezpaz trezmek trezmek",
+      "varkor varkor varkor trezvak trezvak trezvak trezvak",
+      "varkor varkor varkor trezvak trezgak trezgak trezgak",
+      "varkal varkal varkal trezvak trezfen trezfen trezfen",
+      "varkor varkor varkor trezmek trezkor trezkor trezkor",
+      "varkal varkal varkal trezmek trezmek trezmek trezmek",
+      "varkor varkor varkor trezshun trezvak trezvak trezvak",
+      "varkor varkor varkor trezshun trezgak trezgak trezgak",
+      "varkal varkal varkal trezshun trezfen trezfen trezfen",
+      "varkor varkor varkor trezkor trezkor trezkor trezkor",
+      "varkal varkal varkal trezkor trezmek trezmek trezmek",
+      "varkor varkor varkor trezfen trezvak trezvak trezvak",
+      "varkor varkor varkor trezfen trezgak trezgak trezgak",
+      "varkal varkal varkal trezfen trezfen trezfen trezfen",
+      "varkor varkor varkor trezbir trezkor trezkor trezkor",
+      "varkal varkal varkal trezbir trezmek trezmek trezmek",
+      "varkor varkor varkor trezgak trezvak trezvak trezvak",
+      "varkor varkor varkor trezgak trezgak trezgak trezgak",
+      "varkal varkal varkal trezgak trezfen trezfen trezfen",
+      "varkor varkor varkor trezpaz trezkor trezkor trezkor",
+      "varkal varkal varkal trezpaz trezmek trezmek trezmek"
+    ]
+  },
+  "wire": {
+    "old": 3604,
+    "new": 64,
+    "retired": 0,
+    "active": 3668,
+    "base": 3540,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3604,
+    "oldNormalizedGlosses": 3604,
+    "allCodes": 3668,
+    "prefixFree": true,
+    "digits": 30320,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 3668,
+    "opticalWords": 3668,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "trezvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "trezmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "trezshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "trezkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "trezfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "trezbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "trezgak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "trezpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "altrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "beltrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "celtrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "deltrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "eltrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "feltrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "geltrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "heltrezan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "altrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "beltrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "celtrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "deltrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "eltrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "feltrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "geltrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "heltrezik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "altrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "beltrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "celtrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "deltrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "eltrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "feltrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "geltrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "heltrezom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "altrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "beltrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "celtrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "deltrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "eltrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "feltrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "geltrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "heltrezun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "altrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "beltrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "celtrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "deltrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "eltrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "feltrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "geltrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "heltrezel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "altrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "beltrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "celtrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "deltrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "eltrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "feltrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "geltrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "heltrezav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "altrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "beltrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "celtrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "deltrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "eltrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "feltrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "geltrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "heltrezek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "milestones": {
+    "engineering": 90,
+    "changePoints": 0,
+    "independentBlind": "not performed"
+  }
+}

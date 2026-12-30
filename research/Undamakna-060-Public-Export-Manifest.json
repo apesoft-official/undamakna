@@ -1,0 +1,99 @@
+{
+  "sourceSweep": "060",
+  "baseSweep": "059 verified",
+  "status": "reviewed public-ready increment, cumulative first publication still requires earlier verified archives, retirement ledger, grammar, speech, script and protocol specs; no publication performed",
+  "notes": "No credentials, private repository metadata, account details, sealed challenge material or private game history in artifacts. Public-readable license unspecified. Reconstruct exact UTF-8 fence interiors, join multipart artifacts by one LF, no terminal LF.",
+  "sourceFiles": [
+    {
+      "name": "Undamakna-060.md",
+      "sha256": "96de9f2ed2fe82f7128d54c8e87a106fe55304a56a1dc2fb024ef27b6201b9c5"
+    },
+    {
+      "name": "Undamakna-060-Core.js",
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65"
+    },
+    {
+      "name": "Undamakna-060-Geometry.js",
+      "sha256": "dbdf1d422c7b6b60e11fbd7a06d48b3b68d6f3ef2efb0a844bb250780eeb2e0b"
+    },
+    {
+      "name": "Undamakna-060-Wave.js",
+      "sha256": "64ade72a0c17e3718fea2d86449af5a94a3b4886c5b90fa66cc28183f7283a4c"
+    },
+    {
+      "name": "Undamakna-060-Audit.js",
+      "sha256": "beb3d3f86d9842a949ae5f34bb8993237a17ee6eb2a0a408e6916edcdfa5c0e5"
+    },
+    {
+      "name": "Undamakna-060-Grammar.js",
+      "sha256": "255e3979f4fab981fd9cef433c50d936e3807adc5834cfe16202c73cb6176a6a"
+    },
+    {
+      "name": "Undamakna-060-Signed-Rounding.js",
+      "sha256": "4a957d844501435b3e3b5a89fd72e78b4506c964e776c38f85855932050d7f59"
+    },
+    {
+      "name": "Undamakna-060-Lexicon.js",
+      "sha256": "efc3c568cd5290b6550730983fd84e21c440c2704501a25950df614ea1d11a87"
+    },
+    {
+      "name": "Undamakna-060-Words.json",
+      "sha256": "ee50229f45a5349b8b482fb0dc1eab20ffd32ccb57449c9b0e12e13bbf728cb2"
+    },
+    {
+      "name": "Undamakna-060-Statements.json",
+      "sha256": "d99f53c8d3f2285b719a5a071d994ee11f94b02d8fe1dda228dea0759c6eb124"
+    },
+    {
+      "name": "Undamakna-060-Results.json",
+      "sha256": "005946dd127e46c1db86a4a8fe416d86a03cd828f88ef96f766e95dcb0ae3ed8"
+    },
+    {
+      "name": "Undamakna-060-Wave-Batch-Log.jsonl",
+      "sha256": "9a503b6719d4fad4924d3529cf914e3f02037c5fc1462f8b427fe315f8009d70"
+    },
+    {
+      "name": "Undamakna-060-Design-Log.jsonl",
+      "sha256": "123ce67d80dcc3cde8497a9394e76f1435238f056b6dc6003cb546ab3f20a65b"
+    },
+    {
+      "name": "Undamakna-060-Geometry-Log.jsonl",
+      "sha256": "a69f8f4dc1f73b2780e9a8fe62db1b2e82238383e83b014cecf5d3d46e60877f"
+    },
+    {
+      "name": "Undamakna-060-Milestones.md",
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5"
+    },
+    {
+      "name": "Undamakna-060-Dictionary-Manifest.json",
+      "sha256": "534cdd9a0cd9c99b17f75ded53dfab845b9ebcafb4431d748a6e60d2c8cad701"
+    }
+  ],
+  "dependencyFiles": [
+    {
+      "name": "Undamakna-059-Core.js",
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551",
+      "purpose": "Inherited geometry core"
+    },
+    {
+      "name": "Undamakna-059-Rounding.js",
+      "sha256": "87f2321de8ce540b9626bcd6e7041ccd3d5e437c04d88c7fe8600500954305ac",
+      "purpose": "Prior regression source"
+    },
+    {
+      "name": "Undamakna-059-Results.json",
+      "sha256": "d4f4eb1b56d6f15cc1beda7f6346d676df33af58ed94e55e9768d0bc75a776d7",
+      "purpose": "Reference regression result"
+    },
+    {
+      "name": "Undamakna-059-Dictionary.jsonl",
+      "sha256": "a6670db55c46579cf01042a3d3b80576cda73bee1068fade1248b67a4e6da84f",
+      "purpose": "Stable codebook collision audit"
+    },
+    {
+      "name": "Undamakna-060-Dictionary.jsonl",
+      "sha256": "4129ce1f2b985a3014d933f7220f7140d385d82d369a1bd3b30f7bb7daf3ca26",
+      "purpose": "Full current active dictionary"
+    }
+  ]
+}
