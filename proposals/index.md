@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 147 written proposals across twelve studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 159 written proposals across thirteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -31,6 +31,18 @@
 | zavmamar | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
 | zavmamel | In every admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
 | zavmamin | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
+| zefrasar | In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is longer than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefrasin | In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is equal to the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefrasul | In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefrimar | In at least one admissible timing, silence occurs only between the sounds and the middle pause is longer than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefrimin | In at least one admissible timing, silence occurs only between the sounds and the middle pause is equal to the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefrimul | In at least one admissible timing, silence occurs only between the sounds and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefverar | In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is longer than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefverin | In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is equal to the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefverul | In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefvosar | In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is longer than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefvosin | In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is equal to the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefvosul | In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
 | zemkanar | In at least one admissible timing, B starts a necessary handoff at exact contact and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zemkanel | In at least one admissible timing, B starts a necessary handoff at exact contact and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zemkanin | In at least one admissible timing, B starts a necessary handoff at exact contact and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |

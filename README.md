@@ -8,6 +8,8 @@ The register contains 4,820 distinct provisional headwords from research records
 
 ## What changed
 
+- [How long was the pause?](proposals/pause.md) adds twelve written proposals for comparing a pause with the sounds around it. In 98 of 912 eligible one-tick changes, a longer pause became a shorter one without an equal step. [Examples and measured results](proposals/pause-results.json).
+
 - [What repeats, and what ends?](GRAMMAR.md#what-repeats-and-what-ends) shows how to combine an onset comparison with a repeated signal and how to limit a negation to one observation. [The guided test](onset-results.json) checked 5,760 readings and rejected four uses of an unknown end measurement.
 
 - [Edition 077](research/Undamakna-077.md) adds 64 defined words and tests fresh modular probes against repeated and substituted responses. Fresh probes resolved 39 of 40 paired simulated cases, while substituted responses gave false unique conclusions in all 40. Compatibility is not authentication.
@@ -52,8 +54,8 @@ The register contains 4,820 distinct provisional headwords from research records
 - [Can one flash do both?](proposals/order.md) adds 12 proposed order predicates. The combined questions distinguish 128 answer patterns, up from 12.
 - [Can a single timing support the claim?](proposals/witness.md) adds 12 proposed questions that distinguish all 8,191 possible nonempty relation sets together with the existing equality question.
 
-- [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. The [draft dictionary](proposals/index.md) lists all 147 timing proposals across twelve studies. All are excluded from the active count.
-- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations and `node gap.cjs` for the three-event comparison. Run `node handoff.cjs` to test joint coverage and `node reliability.cjs` to check uncertain coverage. Run `node direction.cjs` for handoff direction and `node duration.cjs` for clipped duration. Run `node starter.cjs` for starter and duration. Run `node joint.cjs` for the three conditions together. Run `node silence.cjs` for coverage outside a handoff and `node check-publication.cjs` for the full [draft index](proposals/index.md).
+- [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. The [draft dictionary](proposals/index.md) lists all 159 timing proposals across thirteen studies. All are excluded from the active count.
+- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations and `node gap.cjs` for the three-event comparison. Run `node handoff.cjs` to test joint coverage and `node reliability.cjs` to check uncertain coverage. Run `node direction.cjs` for handoff direction and `node duration.cjs` for clipped duration. Run `node starter.cjs` for starter and duration. Run `node joint.cjs` for the three conditions together. Run `node silence.cjs` for coverage outside a handoff, `node pause.cjs` for the middle pause and `node check-publication.cjs` for the full [draft index](proposals/index.md).
 
 ## Your first sentence
 
@@ -76,7 +78,7 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 077 guide check](guide-077-results.json) · All 48 early examples, 28 later record totals and 4,820 definitions on 44 pages agree with the register. The edition archived 147 drafts through [silence across alternatives](proposals/silence.md). All [147 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-077.cjs` from the repository root.
+[Edition 077 guide check](guide-077-results.json) · All 48 early examples, 28 later record totals and 4,820 definitions on 44 pages agree with the register. The edition archived 147 drafts through [silence across alternatives](proposals/silence.md). All [159 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-077.cjs` from the repository root.
 
 [Register comparison](register-077-results.json) · All 4,820 headwords match the [077 research export](research/Undamakna-077-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-077.cjs` to reproduce the comparison.
 

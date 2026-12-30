@@ -160,6 +160,21 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Comparing the middle pause (draft)
+
+The [pause lesson](proposals/pause.md) compares one stretch of silence with the combined time occupied by two sounds. In a gap [0,7), let B run from 0 to 1 and D from 5 to 7. The pause lasts four ticks and the sounds last three altogether. This supports `zefrimar`. If B ends at tick 2 instead, the pause lasts three ticks and the sounds last four. This supports `zefrimul`. Both readings satisfy the earlier `zesrim`.
+
+Each proposed word describes a possibility. Keep the observation window fixed across readings. When both readings above are admissible, the first expression below holds even though no single timing can have both properties.
+
+| Expression | Meaning across the admissible readings |
+| --- | --- |
+| `kev zefrimul zefrimar` | A short middle pause is possible and a long one is possible, each with no silence at the edges. |
+| `kev zesrim nim zefrimar` | Silence only in the middle is possible, but in no such reading is it longer than the sounds combined. |
+| `roz zefverin zefrasin` | Equality is possible with additional silence only at the left edge, only at the right edge, or in both arrangements across readings. |
+| `nim roz zefvosul zefvosar` | No reading has silence at both edges and a middle pause shorter or longer than the sounds combined. |
+
+The last row does not prove equality. If the sounds meet in every reading, there is no middle pause to compare. To require an equal middle pause with silence at both edges in at least one reading, use `zefvosin`. Missing data leave the claim unevaluated.
+
 ### Silence across alternatives (draft)
 
 The [silence lesson](proposals/silence.md) asks what might happen in a fixed gap between two sounds. Each of two other sounds, B and D, must occupy a positive part of the gap. Keep their identities fixed. An unknown recording is insufficient evidence for silence.

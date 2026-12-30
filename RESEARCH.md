@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Comparing the middle pause
+
+[Lesson](proposals/pause.md) · [Definitions](proposals/pause.tsv) · [Grammar](GRAMMAR.md#comparing-the-middle-pause-draft) · [Test](pause.cjs) · [Results](proposals/pause-results.json)
+
+Twelve unnumbered written proposals distinguish the duration of the pause between two sounds from silence at the edges. The [draft dictionary](proposals/index.md) now contains 159 entries across thirteen studies. The edition 077 export retains its original 147 excluded drafts. All 3,028 rows from the [edition 048 register](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) matched their current spellings, definitions and record numbers. The active count remains 4,820.
+
+Two methods agreed on 7,571 ordered interval pairs. Extending the earlier sound by one tick while retaining a positive pause changed 312 of 912 comparisons. In 98 cases the pause switched directly from longer to shorter. With all twelve categories available in an eight-tick window, four compound expressions passed 16,380 evaluations over 4,095 nonempty subsets. These guided results concern supplied timings and definitions. Pronunciation, transmission codes and independent comprehension remain untested.
+
 ## 30 December 2026 · Repetition and scope
 
 [Lesson](GRAMMAR.md#what-repeats-and-what-ends) · [Check](check-onsets.cjs) · [Results](onset-results.json)

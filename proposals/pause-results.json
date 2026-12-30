@@ -1,0 +1,91 @@
+{
+  "draftWords": 12,
+  "indexedDrafts": 159,
+  "orderedPairs": 7571,
+  "separated": 1542,
+  "grid": [
+    {
+      "ticks": 6,
+      "pairs": 441,
+      "eligible": 70,
+      "distinct": 11,
+      "absent": [
+        "zefvosar"
+      ]
+    },
+    {
+      "ticks": 7,
+      "pairs": 784,
+      "eligible": 140,
+      "distinct": 11,
+      "absent": [
+        "zefrimin"
+      ]
+    },
+    {
+      "ticks": 8,
+      "pairs": 1296,
+      "eligible": 252,
+      "distinct": 12,
+      "absent": []
+    },
+    {
+      "ticks": 9,
+      "pairs": 2025,
+      "eligible": 420,
+      "distinct": 11,
+      "absent": [
+        "zefrimin"
+      ]
+    },
+    {
+      "ticks": 10,
+      "pairs": 3025,
+      "eligible": 660,
+      "distinct": 12,
+      "absent": []
+    }
+  ],
+  "counts": {
+    "zefrimul": 164,
+    "zefrimin": 18,
+    "zefrimar": 38,
+    "zefverul": 312,
+    "zefverin": 38,
+    "zefverar": 60,
+    "zefrasul": 312,
+    "zefrasin": 38,
+    "zefrasar": 60,
+    "zefvosul": 386,
+    "zefvosin": 60,
+    "zefvosar": 56
+  },
+  "moves": 912,
+  "changed": 312,
+  "reversed": 98,
+  "earlierProfiles": 15,
+  "profiles": 4095,
+  "withoutOne": [
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559,
+    2559
+  ],
+  "compositionChecks": 16380,
+  "trueCases": {
+    "kev zefrimul zefrimar": 1024,
+    "kev zesrim nim zefrimar": 1536,
+    "roz zefverin zefrasin": 3072,
+    "nim roz zefvosul zefvosar": 1023
+  },
+  "lessonExamples": 12,
+  "invalidRejected": 15
+}

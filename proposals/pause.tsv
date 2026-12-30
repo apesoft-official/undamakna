@@ -1,0 +1,13 @@
+proposal	placement	comparison	definition
+zefrimul	M	short	In at least one admissible timing, silence occurs only between the sounds and the middle pause is shorter than the combined duration of both sounds inside the gap.
+zefrimin	M	equal	In at least one admissible timing, silence occurs only between the sounds and the middle pause is equal to the combined duration of both sounds inside the gap.
+zefrimar	M	long	In at least one admissible timing, silence occurs only between the sounds and the middle pause is longer than the combined duration of both sounds inside the gap.
+zefverul	LM	short	In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is shorter than the combined duration of both sounds inside the gap.
+zefverin	LM	equal	In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is equal to the combined duration of both sounds inside the gap.
+zefverar	LM	long	In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is longer than the combined duration of both sounds inside the gap.
+zefrasul	MR	short	In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is shorter than the combined duration of both sounds inside the gap.
+zefrasin	MR	equal	In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is equal to the combined duration of both sounds inside the gap.
+zefrasar	MR	long	In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is longer than the combined duration of both sounds inside the gap.
+zefvosul	LMR	short	In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is shorter than the combined duration of both sounds inside the gap.
+zefvosin	LMR	equal	In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is equal to the combined duration of both sounds inside the gap.
+zefvosar	LMR	long	In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is longer than the combined duration of both sounds inside the gap.
