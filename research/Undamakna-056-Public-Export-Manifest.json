@@ -1,0 +1,134 @@
+{
+  "sourceSweep": "056",
+  "baseSweep": "055 verified",
+  "status": "reviewed public-ready incremental export; not published",
+  "scope": "Language research only. Does not include sealed blind materials, keys, account metadata, unrelated game source, or private Git history. No license change.",
+  "files": {
+    "Undamakna-056.md": {
+      "sha256": "20836ab70da82bbc897cca1c98167185487eda25ad5bd75375c9a776d9be38ac",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Schedule.js": {
+      "sha256": "a484365e7b800224f09c96ffb4bada0765ff64fd146c63ff398ef95f151c90c6",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Grammar.js": {
+      "sha256": "5130fc667ffa5c8c794ef39a70ff556cbd9957c3e269f5af940a0a67db6676d5",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Lexicon.js": {
+      "sha256": "108e37d6cc39263c64b1b42e1b64f9a6d77e0da448869371916bbc8b82a5bc6b",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Words.json": {
+      "sha256": "4cb4e49d706bda41ca44e698aeb38e894b5300f4f086ffa2ff16cbbd63e28ecf",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Statements.json": {
+      "sha256": "96ea4c250bc6886f026b4c4c97da6e128d9d78b686afef388bff0473fa6b396e",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Results.json": {
+      "sha256": "1891a32d5fe427b4a0ffcda331b28af0b218749f64b9fd824aeb27957d84a5c3",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Batch-Log.jsonl": {
+      "sha256": "4e0bb45bf0b6b9a5d4798d7fbe663d774b4b12f3380a5e237d8ea0f646270bd1",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Dictionary-Manifest.json": {
+      "sha256": "cf4c2a9da09c45deb2836b8435fa8c7f3ca72250491e8eda1bd840cc01c911ef",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-056-Dictionary.jsonl": {
+      "sha256": "96c7fcc06023ca1a872e63c4ec2043573bbff06699a2b10c75767a84a37d393c",
+      "encoding": "UTF-8, no terminal LF"
+    }
+  },
+  "dependencies": {
+    "Undamakna-055-Dictionary.jsonl": "f2de1d65570093eb921c8c75f9d0f68fc28d903b94abad7c852b755bc99a8ba1"
+  },
+  "batchLogParts": [
+    {
+      "part": 1,
+      "records": 48,
+      "sha256": "321a82f72a1efafa40f9a2335735198e89096a35a6da8b599b2074fecfa06808"
+    },
+    {
+      "part": 2,
+      "records": 48,
+      "sha256": "4ce6bbc4eccc77e5c48fb21af94b1dbd4b081a25b96dcae9e40e0e770985610b"
+    },
+    {
+      "part": 3,
+      "records": 48,
+      "sha256": "59680dff0e632bd1e06f38e7e8b8abab81d2b13d8e4a13564f89c4dba3b0559b"
+    },
+    {
+      "part": 4,
+      "records": 48,
+      "sha256": "519e4dcfcde477b4e697184346bb2f8cd313fac7d8d7cc0e1cca6f6f3cece166"
+    },
+    {
+      "part": 5,
+      "records": 48,
+      "sha256": "3c34b8f04a4753c69a6b8bd792642a42a569b9cf41d238d646acf95cf0a265e4"
+    },
+    {
+      "part": 6,
+      "records": 48,
+      "sha256": "845ad1117c99f8c48d9386917c323085dfc7e57ed3e37625c7d278e08dc3f1a4"
+    },
+    {
+      "part": 7,
+      "records": 48,
+      "sha256": "f87a640aa6bf6f803e0829b0a6701b4ce55b460a2bc881822d3a2ead9200a8fd"
+    },
+    {
+      "part": 8,
+      "records": 48,
+      "sha256": "4b20c496e945f90229954c06b89e7d146fe0fc9adac172d1950ce3aceff14d2e"
+    },
+    {
+      "part": 9,
+      "records": 48,
+      "sha256": "a83d09faefe826c64e4c32241a4210e2a0539e266ea628bee0bbd273e9e49863"
+    }
+  ],
+  "cumulativeDictionary": {
+    "active": 3476,
+    "base": 3348,
+    "lexicalizedCompounds": 128,
+    "new": 64,
+    "retiredThisSweep": 0,
+    "sha256": "96c7fcc06023ca1a872e63c4ec2043573bbff06699a2b10c75767a84a37d393c"
+  },
+  "reproduction": [
+    "node Undamakna-056-Schedule.js",
+    "node Undamakna-056-Grammar.js",
+    "node Undamakna-056-Lexicon.js"
+  ],
+  "limits": "Complete first public seed requires all earlier reviewed exports and retirement/correction records, plus authorized target verification; no publication or repo synchronization yet.",
+  "resultsParts": [
+    {
+      "part": 1,
+      "sha256": "f6ed0b821d009494ae40a44ad867de28b64bbfdcd3de69ee0549fe2d26d41abf"
+    },
+    {
+      "part": 2,
+      "sha256": "67e39a7be5112c213e4a4c139d5807771d9921234bcec6a8563fc8bb0bf3831f"
+    },
+    {
+      "part": 3,
+      "sha256": "f1716cf39fbf07044be4a3bc94af074fccd97cfa3576ec53ff157ee31277cb31"
+    },
+    {
+      "part": 4,
+      "sha256": "7b127182313810b9b3c78ef076f28e85eaec0cb8dad251ea5fbb42d5f575c92b"
+    }
+  ]
+}

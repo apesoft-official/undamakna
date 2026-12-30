@@ -1,4 +1,4 @@
-# Undamakna research · 054
+# Undamakna research · 058
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -39,3 +39,11 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 053 — Correlated receiver clocks and measured sparse-period ambiguity](research/Undamakna-053.md) — exact research, reproducible source, results, limitations and dictionary additions.
 
 - [Undamakna 054 — Reference-grounded receiver calibration and uncertain clock partitions](research/Undamakna-054.md) — exact research, reproducible source, results, limitations and dictionary additions.
+
+- [Undamakna 055 — Unlabelled reference alignment and disconnected clock calibration](research/Undamakna-055.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 056 — Reconstructing normalized reference shapes from repeated waves](research/Undamakna-056.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 057 — Count-varying rational templates and exact continuous shape inference](research/Undamakna-057.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 058 — Exact continuous edited-shape unions](research/Undamakna-058.md) — exact research, reproducible source, results and limitations.

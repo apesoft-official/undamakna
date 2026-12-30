@@ -1,0 +1,68 @@
+{
+  "sourceSweep": "058",
+  "baseSweep": "057 verified",
+  "status": "reviewed public-ready increment; cumulative first publication requires earlier source archives, retirement ledger, grammar/speech/script and milestone records; no publication performed",
+  "notes": "No sealed independent challenge data, credentials, private account information, private repository metadata, unrelated game source or private history included. Public-readable license unspecified. No claims of universal proof. All hashes exact UTF-8 contents, no terminal LF. For ordered multipart code/data use one LF between fence contents.",
+  "sourceFiles": [
+    {
+      "name": "Undamakna-058.md",
+      "sha256": "b248568d7c4b3119ffc006ec3cf3e55aef261f958f46ccf45299efe4f85ce453"
+    },
+    {
+      "name": "Undamakna-058-Region.js",
+      "sha256": "8c73cce32753cd93e6a9eaf3a6708f9c0330216da5504c1d8abe0d0e80149447"
+    },
+    {
+      "name": "Undamakna-058-Direct.js",
+      "sha256": "fcc1c9d8d9203583f3f73d485dd62c2cebe953c0c9043500a9b3b184d6fdb709"
+    },
+    {
+      "name": "Undamakna-058-Wave.js",
+      "sha256": "b9d1027fbcfd01cdd8116f3ba6a94ef40b26d860e557b721063a7241c70a38c4"
+    },
+    {
+      "name": "Undamakna-058-Grammar.js",
+      "sha256": "49fac15209677859db37897efae2c882050e29059591aa5aaa163915cc4cbd2c"
+    },
+    {
+      "name": "Undamakna-058-Lexicon.js",
+      "sha256": "d964ffc99e77f5cb590a2480d67b6c026fd97a46705f901e1686d90780cbd04a"
+    },
+    {
+      "name": "Undamakna-058-Words.json",
+      "sha256": "7f28bdc8f0cb04fae50d836f157bc3f8ba73ee654a7cf6417b6f229a5adfd34c"
+    },
+    {
+      "name": "Undamakna-058-Statements.json",
+      "sha256": "9eba5996367cd760ec8272ff2133cc6a6dc1fd74aa4256a7ddcee3a31b12a825"
+    },
+    {
+      "name": "Undamakna-058-Results.json",
+      "sha256": "5803115d97e00f634151f32c6d3dec79b17238c1c4ee8eac664c3714916a9258"
+    },
+    {
+      "name": "Undamakna-058-Batch-Log.jsonl",
+      "sha256": "94f39ec9f1c4ecaebc608c7f4b98579ab5121e443855d8a5d21276512190a377"
+    },
+    {
+      "name": "Undamakna-058-Milestones.md",
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5"
+    },
+    {
+      "name": "Undamakna-058-Dictionary-Manifest.json",
+      "sha256": "ace82df744c1f5654fbfe60a2777cde4c187f4278c03894740c02420435173fe"
+    }
+  ],
+  "dependencyFiles": [
+    {
+      "name": "Undamakna-057-Dictionary.jsonl",
+      "sha256": "541abecc12b6961913dbe5ea9453502cb61f6ea02b9b8c074bf7409f875793be",
+      "purpose": "Stable codebook and collision audit input"
+    },
+    {
+      "name": "Undamakna-058-Dictionary.jsonl",
+      "sha256": "f1bb6b2236504cf1c70c1a377be2c853c228e2b7499af999b1bfb86b99ebf7cf",
+      "purpose": "Full active dictionary, registration order"
+    }
+  ]
+}

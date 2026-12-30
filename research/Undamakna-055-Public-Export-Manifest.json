@@ -1,0 +1,61 @@
+{
+  "sourceSweep": "055",
+  "baseSweep": "054 verified",
+  "status": "reviewed incremental public-ready export; not published",
+  "scope": "Language research only. No private account metadata, repo metadata, sealed blind challenge assets, private history, or related game source. No license change.",
+  "files": {
+    "Undamakna-055.md": {
+      "sha256": "25eedf58a3e146becf3be80117c80756ee35317393cf3304d34f117bc5832544",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Reference.js": {
+      "sha256": "31922283162b6c07491976c918b2ba2fa6bd26d6a222031987664861e25c5470",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Grammar.js": {
+      "sha256": "4d126a1c4706a01f8c478576da835dd225a87d9b0ac49303e10d184dc0996e0d",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Lexicon.js": {
+      "sha256": "cf763a4ae385ff2f75a5c122c0f500d96894e8159ee0efb9d4a09076619bd539",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Words.json": {
+      "sha256": "20349f8cf5a62ce6093450527590dc8a5ecf023957f155d633b8edceba6033f4",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Statements.json": {
+      "sha256": "4ce30a1e28f979b6a0b4bbb85a45c0e45f2d25e7037586f5651e1ce7a5817a73",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Results.json": {
+      "sha256": "63f524cc81972ef70aafcd94398b10e72c41cf46354e59d9e67b634cccf37b30",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "encoding": "UTF-8, no trailing LF"
+    },
+    "Undamakna-055-Dictionary.jsonl": {
+      "sha256": "f2de1d65570093eb921c8c75f9d0f68fc28d903b94abad7c852b755bc99a8ba1",
+      "encoding": "UTF-8, no trailing LF"
+    }
+  },
+  "dependencies": {
+    "Undamakna-054-Dictionary.jsonl": "deba6f777b25a6d1d745445edc7b29c3ed64c9e519ccefc15e52973b59a4b6f4"
+  },
+  "cumulativeDictionary": {
+    "active": 3412,
+    "base": 3284,
+    "lexicalizedCompounds": 128,
+    "new": 64,
+    "retiredThisSweep": 0,
+    "sha256": "f2de1d65570093eb921c8c75f9d0f68fc28d903b94abad7c852b755bc99a8ba1"
+  },
+  "reproduction": [
+    "node Undamakna-055-Reference.js",
+    "node Undamakna-055-Grammar.js",
+    "node Undamakna-055-Lexicon.js"
+  ],
+  "limits": "Complete public history seed still requires previous reviewed exports; no claim of publication or cumulative archive synchronization."
+}

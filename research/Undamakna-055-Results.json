@@ -1,0 +1,1862 @@
+{
+  "ledger": {
+    "inherited": 3348,
+    "new": 64,
+    "retired": 0,
+    "active": 3412,
+    "base": 3284,
+    "lexicalizedCompounds": 128
+  },
+  "milestones": {
+    "passed": 9,
+    "total": 10,
+    "completionPercent": 90,
+    "deltaPoints": 0,
+    "independentBlind": "not conducted"
+  },
+  "reference": {
+    "alignment": {
+      "checks": 5208,
+      "errors": 0,
+      "noMatches": 369,
+      "ambiguous": 319
+    },
+    "family": {
+      "partitionChecks": 40000,
+      "partitionErrors": 0,
+      "periodChecks": 401664,
+      "periodErrors": 0,
+      "familyChecks": 96000,
+      "familyErrors": 0,
+      "empty": 2916,
+      "hullFalse": 9212,
+      "depends": 2436
+    },
+    "gap": {
+      "status": "valid",
+      "support": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      ],
+      "matches": [
+        {
+          "xi": [
+            0,
+            1,
+            2
+          ],
+          "yi": [
+            0,
+            1,
+            2
+          ],
+          "interval": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "xi": [
+            0,
+            2,
+            4
+          ],
+          "yi": [
+            0,
+            1,
+            2
+          ],
+          "interval": [
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        },
+        {
+          "xi": [
+            1,
+            2,
+            3
+          ],
+          "yi": [
+            0,
+            1,
+            2
+          ],
+          "interval": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "xi": [
+            2,
+            3,
+            4
+          ],
+          "yi": [
+            0,
+            1,
+            2
+          ],
+          "interval": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      ],
+      "examined": 10
+    },
+    "contexts": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "wave": [
+      {
+        "medium": "square",
+        "style": "nonuniform-narrow",
+        "batches": 80,
+        "referenceTraces": 240,
+        "payloadTraces": 240,
+        "exactReference": 240,
+        "exactPayload": 240,
+        "valid": 240,
+        "unique": 155,
+        "ambiguous": 85,
+        "disconnected": 9,
+        "assignmentRetained": 240,
+        "scaleRetained": 240,
+        "truthPartition": 80,
+        "positive": 40,
+        "positiveRetained": 40,
+        "taggedPositive": 40,
+        "negative": 40,
+        "negativeExcluded": 40,
+        "taggedNegativeExcluded": 40,
+        "hullFalseAt30": 0,
+        "unresolved": 0
+      },
+      {
+        "medium": "square",
+        "style": "regular-wide",
+        "batches": 80,
+        "referenceTraces": 240,
+        "payloadTraces": 240,
+        "exactReference": 240,
+        "exactPayload": 240,
+        "valid": 240,
+        "unique": 80,
+        "ambiguous": 160,
+        "disconnected": 52,
+        "assignmentRetained": 240,
+        "scaleRetained": 240,
+        "truthPartition": 80,
+        "positive": 40,
+        "positiveRetained": 40,
+        "taggedPositive": 40,
+        "negative": 40,
+        "negativeExcluded": 38,
+        "taggedNegativeExcluded": 40,
+        "hullFalseAt30": 0,
+        "unresolved": 0
+      },
+      {
+        "medium": "square",
+        "style": "nonuniform-wide",
+        "batches": 80,
+        "referenceTraces": 240,
+        "payloadTraces": 240,
+        "exactReference": 240,
+        "exactPayload": 240,
+        "valid": 240,
+        "unique": 127,
+        "ambiguous": 113,
+        "disconnected": 73,
+        "assignmentRetained": 240,
+        "scaleRetained": 240,
+        "truthPartition": 80,
+        "positive": 40,
+        "positiveRetained": 40,
+        "taggedPositive": 40,
+        "negative": 40,
+        "negativeExcluded": 40,
+        "taggedNegativeExcluded": 40,
+        "hullFalseAt30": 0,
+        "unresolved": 0
+      },
+      {
+        "medium": "shaped",
+        "style": "nonuniform-narrow",
+        "batches": 80,
+        "referenceTraces": 240,
+        "payloadTraces": 240,
+        "exactReference": 240,
+        "exactPayload": 240,
+        "valid": 240,
+        "unique": 144,
+        "ambiguous": 96,
+        "disconnected": 10,
+        "assignmentRetained": 240,
+        "scaleRetained": 240,
+        "truthPartition": 80,
+        "positive": 40,
+        "positiveRetained": 40,
+        "taggedPositive": 40,
+        "negative": 40,
+        "negativeExcluded": 40,
+        "taggedNegativeExcluded": 40,
+        "hullFalseAt30": 0,
+        "unresolved": 0
+      },
+      {
+        "medium": "shaped",
+        "style": "regular-wide",
+        "batches": 80,
+        "referenceTraces": 240,
+        "payloadTraces": 240,
+        "exactReference": 240,
+        "exactPayload": 240,
+        "valid": 240,
+        "unique": 79,
+        "ambiguous": 161,
+        "disconnected": 58,
+        "assignmentRetained": 240,
+        "scaleRetained": 240,
+        "truthPartition": 80,
+        "positive": 40,
+        "positiveRetained": 40,
+        "taggedPositive": 40,
+        "negative": 40,
+        "negativeExcluded": 38,
+        "taggedNegativeExcluded": 40,
+        "hullFalseAt30": 0,
+        "unresolved": 0
+      },
+      {
+        "medium": "shaped",
+        "style": "nonuniform-wide",
+        "batches": 80,
+        "referenceTraces": 240,
+        "payloadTraces": 240,
+        "exactReference": 240,
+        "exactPayload": 240,
+        "valid": 240,
+        "unique": 116,
+        "ambiguous": 124,
+        "disconnected": 82,
+        "assignmentRetained": 240,
+        "scaleRetained": 240,
+        "truthPartition": 80,
+        "positive": 40,
+        "positiveRetained": 40,
+        "taggedPositive": 40,
+        "negative": 40,
+        "negativeExcluded": 40,
+        "taggedNegativeExcluded": 40,
+        "hullFalseAt30": 0,
+        "unresolved": 0
+      }
+    ]
+  },
+  "totals": {
+    "batches": 480,
+    "referenceTraces": 1440,
+    "payloadTraces": 1440,
+    "exactReference": 1440,
+    "exactPayload": 1440,
+    "valid": 1440,
+    "unique": 701,
+    "ambiguous": 739,
+    "disconnected": 284,
+    "assignmentRetained": 1440,
+    "scaleRetained": 1440,
+    "truthPartition": 480,
+    "positive": 240,
+    "positiveRetained": 240,
+    "taggedPositive": 240,
+    "negative": 240,
+    "negativeExcluded": 236,
+    "taggedNegativeExcluded": 240,
+    "hullFalseAt30": 0,
+    "unresolved": 0
+  },
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "unary": 8,
+    "structures": 2192,
+    "uniqueSyntax": 2192,
+    "roundtripFailures": 0,
+    "evaluations": 19728,
+    "errors": 0,
+    "truthProfiles": 63,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor zrelshun zrelkor",
+        1
+      ],
+      [
+        "varkor zrelmek krevneg zrelshun",
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "zrelvak",
+      "varkal zrelmek zrelshun",
+      "varkal zrelkor zrelfen",
+      "varkal zrelbir zrelgak",
+      "varkor varkor zrelvak zrelvak zrelvak",
+      "varkor varkor zrelvak zrelshun zrelshun",
+      "varkor varkor zrelvak zrelfen zrelfen",
+      "varkor varkor zrelvak zrelgak zrelgak",
+      "varkal varkal zrelvak zrelvak zrelvak",
+      "varkal varkal zrelvak zrelshun zrelshun",
+      "varkal varkal zrelvak zrelfen zrelfen",
+      "varkal varkal zrelvak zrelgak zrelgak",
+      "varkor varkor zrelmek zrelmek zrelvak",
+      "varkor varkor zrelmek zrelkor zrelshun",
+      "varkor varkor zrelmek zrelbir zrelfen",
+      "varkor varkor zrelmek zrelpaz zrelgak",
+      "varkal varkal zrelmek zrelmek zrelvak",
+      "varkal varkal zrelmek zrelkor zrelshun",
+      "varkal varkal zrelmek zrelbir zrelfen",
+      "varkal varkal zrelmek zrelpaz zrelgak",
+      "varkor varkor zrelshun zrelshun zrelvak",
+      "varkor varkor zrelshun zrelfen zrelshun",
+      "varkor varkor zrelshun zrelgak zrelfen",
+      "varkor varkal zrelshun zrelvak zrelgak",
+      "varkal varkal zrelshun zrelshun zrelvak",
+      "varkal varkal zrelshun zrelfen zrelshun",
+      "varkal varkal zrelshun zrelgak zrelfen",
+      "varkal varkor zrelkor zrelvak zrelgak",
+      "varkor varkor zrelkor zrelkor zrelvak",
+      "varkor varkor zrelkor zrelbir zrelshun",
+      "varkor varkor zrelkor zrelpaz zrelfen",
+      "varkor varkal zrelkor zrelmek zrelgak",
+      "varkal varkal zrelkor zrelkor zrelvak",
+      "varkal varkal zrelkor zrelbir zrelshun",
+      "varkal varkal zrelkor zrelpaz zrelfen",
+      "varkal varkor zrelfen zrelmek zrelgak",
+      "varkor varkor zrelfen zrelfen zrelvak",
+      "varkor varkor zrelfen zrelgak zrelshun",
+      "varkor varkal zrelfen zrelvak zrelfen",
+      "varkor varkal zrelfen zrelshun zrelgak",
+      "varkal varkal zrelfen zrelfen zrelvak",
+      "varkal varkal zrelfen zrelgak zrelshun",
+      "varkal varkor zrelbir zrelvak zrelfen",
+      "varkal varkor zrelbir zrelshun zrelgak",
+      "varkor varkor zrelbir zrelbir zrelvak",
+      "varkor varkor zrelbir zrelpaz zrelshun",
+      "varkor varkal zrelbir zrelmek zrelfen",
+      "varkor varkal zrelbir zrelkor zrelgak",
+      "varkal varkal zrelbir zrelbir zrelvak",
+      "varkal varkal zrelbir zrelpaz zrelshun",
+      "varkal varkor zrelgak zrelmek zrelfen",
+      "varkal varkor zrelgak zrelkor zrelgak",
+      "varkor varkor zrelgak zrelgak zrelvak",
+      "varkor varkal zrelgak zrelvak zrelshun",
+      "varkor varkal zrelgak zrelshun zrelfen",
+      "varkor varkal zrelgak zrelfen zrelgak",
+      "varkal varkal zrelgak zrelgak zrelvak",
+      "varkal varkor zrelpaz zrelvak zrelshun",
+      "varkal varkor zrelpaz zrelshun zrelfen",
+      "varkal varkor zrelpaz zrelfen zrelgak",
+      "varkor varkor zrelpaz zrelpaz zrelvak",
+      "varkor varkal zrelpaz zrelmek zrelshun",
+      "varkor varkal zrelpaz zrelkor zrelfen",
+      "varkor varkal zrelpaz zrelbir zrelgak"
+    ]
+  },
+  "wire": {
+    "old": 3348,
+    "new": 64,
+    "retired": 0,
+    "active": 3412,
+    "base": 3284,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3348,
+    "oldNormalizedGlosses": 3348,
+    "allCodes": 3412,
+    "prefixFree": true,
+    "digits": 27886,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 3412,
+    "opticalWords": 3412,
+    "grammarStatements": 64,
+    "grammarWordTokens": 310,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "zrelvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          9
+        ]
+      ],
+      [
+        "zrelmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          10
+        ]
+      ],
+      [
+        "zrelshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          11
+        ]
+      ],
+      [
+        "zrelkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          12
+        ]
+      ],
+      [
+        "zrelfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          13
+        ]
+      ],
+      [
+        "zrelbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          14
+        ]
+      ],
+      [
+        "zrelgak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          15
+        ]
+      ],
+      [
+        "zrelpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          16
+        ]
+      ],
+      [
+        "alzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          9,
+          17
+        ]
+      ],
+      [
+        "belzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          9
+        ]
+      ],
+      [
+        "celzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          10
+        ]
+      ],
+      [
+        "delzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          11
+        ]
+      ],
+      [
+        "elzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          12
+        ]
+      ],
+      [
+        "felzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          14
+        ]
+      ],
+      [
+        "helzekin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          15
+        ]
+      ],
+      [
+        "alzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          16
+        ]
+      ],
+      [
+        "belzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          10,
+          17
+        ]
+      ],
+      [
+        "celzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          9
+        ]
+      ],
+      [
+        "delzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          10
+        ]
+      ],
+      [
+        "elzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          11
+        ]
+      ],
+      [
+        "felzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          12
+        ]
+      ],
+      [
+        "gelzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          13
+        ]
+      ],
+      [
+        "helzekem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          14
+        ]
+      ],
+      [
+        "alzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          15
+        ]
+      ],
+      [
+        "belzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          16
+        ]
+      ],
+      [
+        "celzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          11,
+          17
+        ]
+      ],
+      [
+        "delzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          9
+        ]
+      ],
+      [
+        "elzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          10
+        ]
+      ],
+      [
+        "felzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          11
+        ]
+      ],
+      [
+        "gelzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          12
+        ]
+      ],
+      [
+        "helzefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          13
+        ]
+      ],
+      [
+        "alzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          14
+        ]
+      ],
+      [
+        "belzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          15
+        ]
+      ],
+      [
+        "celzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          16
+        ]
+      ],
+      [
+        "delzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          12,
+          17
+        ]
+      ],
+      [
+        "elzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          9
+        ]
+      ],
+      [
+        "felzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          10
+        ]
+      ],
+      [
+        "gelzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          11
+        ]
+      ],
+      [
+        "helzeren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          12
+        ]
+      ],
+      [
+        "alzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          13
+        ]
+      ],
+      [
+        "belzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          14
+        ]
+      ],
+      [
+        "celzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          15
+        ]
+      ],
+      [
+        "delzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          16
+        ]
+      ],
+      [
+        "elzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          13,
+          17
+        ]
+      ],
+      [
+        "felzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          9
+        ]
+      ],
+      [
+        "gelzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          10
+        ]
+      ],
+      [
+        "helzurun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          11
+        ]
+      ],
+      [
+        "alzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          12
+        ]
+      ],
+      [
+        "belzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          13
+        ]
+      ],
+      [
+        "celzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          14
+        ]
+      ],
+      [
+        "delzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          15
+        ]
+      ],
+      [
+        "elzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          16
+        ]
+      ],
+      [
+        "felzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          14,
+          17
+        ]
+      ],
+      [
+        "gelzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          9
+        ]
+      ],
+      [
+        "helzetal",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          10
+        ]
+      ],
+      [
+        "alzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          11
+        ]
+      ],
+      [
+        "belzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          12
+        ]
+      ],
+      [
+        "celzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          13
+        ]
+      ],
+      [
+        "delzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          14
+        ]
+      ],
+      [
+        "elzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          15
+        ]
+      ],
+      [
+        "felzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          16
+        ]
+      ],
+      [
+        "gelzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          15,
+          17
+        ]
+      ],
+      [
+        "helzetin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          13,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression054": {
+    "exactMatch": true,
+    "results": {
+      "anchorTests": 7776,
+      "anchorErrors": 0,
+      "partitionChecks": 69120,
+      "partitionErrors": 0,
+      "periodChecks": 480384,
+      "periodErrors": 0,
+      "familyChecks": 110592,
+      "familyErrors": 0,
+      "referenceRejected": 9072,
+      "dependent": 15804,
+      "waves": [
+        {
+          "media": "square",
+          "kind": "shared",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 118,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 0,
+          "referenceHypotheses": 400,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 0,
+          "refExcluded": 38,
+          "refOnlyExclusions": 38,
+          "uniqueReferencePartition": 0,
+          "sharedCandidateExcluded": 0,
+          "necessityIncludesTruth": 20,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "square",
+          "kind": "near",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 127,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 2,
+          "referenceHypotheses": 398,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 0,
+          "refExcluded": 36,
+          "refOnlyExclusions": 36,
+          "uniqueReferencePartition": 0,
+          "sharedCandidateExcluded": 1,
+          "necessityIncludesTruth": 20,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "square",
+          "kind": "separated",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 124,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 216,
+          "referenceHypotheses": 184,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 12,
+          "refExcluded": 36,
+          "refOnlyExclusions": 24,
+          "uniqueReferencePartition": 0,
+          "sharedCandidateExcluded": 72,
+          "necessityIncludesTruth": 16,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "square",
+          "kind": "independent",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 111,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 288,
+          "referenceHypotheses": 112,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 0,
+          "refExcluded": 38,
+          "refOnlyExclusions": 38,
+          "uniqueReferencePartition": 72,
+          "sharedCandidateExcluded": 72,
+          "necessityIncludesTruth": 16,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "shaped",
+          "kind": "shared",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 118,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 0,
+          "referenceHypotheses": 400,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 0,
+          "refExcluded": 30,
+          "refOnlyExclusions": 30,
+          "uniqueReferencePartition": 0,
+          "sharedCandidateExcluded": 0,
+          "necessityIncludesTruth": 20,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "shaped",
+          "kind": "near",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 118,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 0,
+          "referenceHypotheses": 400,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 0,
+          "refExcluded": 35,
+          "refOnlyExclusions": 35,
+          "uniqueReferencePartition": 0,
+          "sharedCandidateExcluded": 0,
+          "necessityIncludesTruth": 20,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "shaped",
+          "kind": "separated",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 133,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 216,
+          "referenceHypotheses": 184,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 8,
+          "refExcluded": 37,
+          "refOnlyExclusions": 29,
+          "uniqueReferencePartition": 0,
+          "sharedCandidateExcluded": 72,
+          "necessityIncludesTruth": 16,
+          "unresolvedFamily": 0
+        },
+        {
+          "media": "shaped",
+          "kind": "independent",
+          "batches": 80,
+          "traces": 480,
+          "detected": 480,
+          "refTraces": 240,
+          "refTrue": 240,
+          "refUnresolved": 24,
+          "dataTraces": 240,
+          "dataTrue": 240,
+          "inserted": 128,
+          "truePartitionRetained": 80,
+          "referenceExcluded": 288,
+          "referenceHypotheses": 112,
+          "trueCommon": 20,
+          "trueCommonRetained": 20,
+          "negative": 60,
+          "priorExcluded": 0,
+          "refExcluded": 38,
+          "refOnlyExclusions": 38,
+          "uniqueReferencePartition": 72,
+          "sharedCandidateExcluded": 72,
+          "necessityIncludesTruth": 16,
+          "unresolvedFamily": 0
+        }
+      ],
+      "drift": {
+        "traces": 400,
+        "detected": 400,
+        "strongConflict": 200,
+        "strongStillAffine": 0,
+        "mildCompatible": 200,
+        "mildTrueScale": 200
+      },
+      "counter": {
+        "equalScaleSeparateClocks": "Observational equivalence: independent equal numeric multipliers satisfy shared and independent hypotheses",
+        "endpoint": {
+          "status": "valid",
+          "interval": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "missing": {
+          "status": "unresolved",
+          "interval": [
+            [
+              9,
+              10
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        },
+        "wrongTag": {
+          "status": "conflict",
+          "interval": null
+        },
+        "outOfContract": {
+          "status": "conflict",
+          "interval": null
+        },
+        "emptyModel": {
+          "status": "unresolved",
+          "possible": [],
+          "necessary": [],
+          "admitted": [],
+          "excluded": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "firstFailure": null
+    }
+  }
+}

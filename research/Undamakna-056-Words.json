@@ -1,0 +1,258 @@
+[
+  [
+    "naskvar",
+    "At least one declared normalized reference-template candidate survives every informative untagged capture in a selected training collection."
+  ],
+  [
+    "naskmek",
+    "Exactly one normalized reference-template candidate survives the selected informative training collection."
+  ],
+  [
+    "naskshun",
+    "At least two normalized reference-template candidates survive the selected informative training collection."
+  ],
+  [
+    "naskkor",
+    "No declared normalized reference-template candidate is compatible with every informative training capture, despite at least one informative observation."
+  ],
+  [
+    "naskfen",
+    "The unique training-derived normalized reference template fits every reserved validation capture with sufficient observed anchors."
+  ],
+  [
+    "naskbir",
+    "An initially ambiguous normalized reference template family becomes a singleton after adding the specified reserved captures."
+  ],
+  [
+    "naskgak",
+    "Every surviving normalized template gives the specified rational value for the selected internal-coordinate or adjacent-gap feature."
+  ],
+  [
+    "naskpaz",
+    "Selected rational shape-feature value is present in at least one but not all surviving normalized template hypotheses."
+  ],
+  [
+    "alnaskin",
+    "Normalized reference shape, increasing anchor coordinates expressed relative to the first coordinate and divided by the full anchor span."
+  ],
+  [
+    "belnaskin",
+    "Reference shape affine equivalence class, all strictly ordered schedules whose normalized coordinate sequences coincide under positive scaling and additive translation."
+  ],
+  [
+    "celnaskin",
+    "Reference endpoint normalization convention, set the first and last nominal coordinates to predefined distinct endpoints without claiming physical units."
+  ],
+  [
+    "delnaskin",
+    "Reference absolute-origin nonidentifiability, shifting all nominal anchors and adjusting record offsets preserves all modeled observed positions."
+  ],
+  [
+    "elnaskin",
+    "Reference absolute-span nonidentifiability, dilating all nominal anchor coordinates and reciprocally adjusting each unconstrained receiver scale preserves observed positions."
+  ],
+  [
+    "felnaskin",
+    "Normalized integer lattice schedule hypothesis, fixed endpoints and strictly increasing internal coordinates restricted to a declared discrete grid."
+  ],
+  [
+    "gelnaskin",
+    "Reference schedule family cardinality, number of distinct normalized grid templates with given anchor count and fixed endpoints."
+  ],
+  [
+    "helnaskin",
+    "Off-grid reference shape specimen, normalized coordinates not all on the template search grid."
+  ],
+  [
+    "alnaskem",
+    "Repeated-reference template invariance premise, several captures share one unknown normalized nominal anchor shape although their offsets and scale factors may differ."
+  ],
+  [
+    "belnaskem",
+    "Capture-specific affine nuisance pair, independent offset and scale parameters fitted separately for each repeat subject to the declared range."
+  ],
+  [
+    "celnaskem",
+    "Single-capture template survivor set, all normalized shapes admitting at least one bounded monotone association to that capture."
+  ],
+  [
+    "delnaskem",
+    "Cross-capture template intersection, retain only normalized shapes in every informative capture's survivor set."
+  ],
+  [
+    "elnaskem",
+    "Template support contraction sequence, ordered candidate set sizes after intersecting successive informative observations."
+  ],
+  [
+    "felnaskem",
+    "Uninformative reference repetition, capture with fewer detected anchors than the stipulated match minimum and no elimination credited."
+  ],
+  [
+    "gelnaskem",
+    "Template-model conflict certificate, finite family exhausted by informative observations, with no claim identifying which underlying assumption failed."
+  ],
+  [
+    "helnaskem",
+    "Template truncation risk, actual shape is outside the declared normalized family so exact finite search cannot recover it."
+  ],
+  [
+    "alnasfin",
+    "Frozen training-template prediction, unique normalized schedule selected using only designated fitting captures before testing reserved captures."
+  ],
+  [
+    "belnasfin",
+    "Reference-template holdout compatibility, existence of a separately fitted bounded alignment between a frozen template and an informative reserved capture."
+  ],
+  [
+    "celnasfin",
+    "Schedule change-point control, training observations from one normalized shape and reserved observations from a different shape."
+  ],
+  [
+    "delnasfin",
+    "Mixed-template training control, deliberately interleave observations from incompatible normalized shapes in the same presumed-repeat fitting set."
+  ],
+  [
+    "elnasfin",
+    "Training singleton validation refusal, a reserved informative capture contradicts a unique training-derived template."
+  ],
+  [
+    "felnasfin",
+    "Training singleton validation uncertainty, a unique training-derived template has no contradictory reserved capture but at least one reserved capture lacks adequate evidence."
+  ],
+  [
+    "gelnasfin",
+    "Ambiguity-triggered abstention, refrain from selecting a unique shape whenever multiple candidate templates satisfy the constraints."
+  ],
+  [
+    "helnasfin",
+    "Ordered-first template guess baseline, force the first surviving normalized candidate by enumeration order regardless of residual ambiguity."
+  ],
+  [
+    "alnasren",
+    "Internal anchor-coordinate feature, normalized fractional position of a specified internal nominal anchor relative to both nominal endpoints."
+  ],
+  [
+    "belnasren",
+    "Adjacent fractional gap feature, difference between two consecutive normalized anchor coordinates, a fraction of full nominal span."
+  ],
+  [
+    "celnasren",
+    "Template-family feature consensus, value of a specified shape feature identical across all presently surviving normalized templates."
+  ],
+  [
+    "delnasren",
+    "Feature recovery without full shape recovery, selected normalized coordinate or gap is fixed even though the complete template is not uniquely identified."
+  ],
+  [
+    "elnasren",
+    "Shape-feature disagreement, surviving templates assign different normalized values to the selected coordinate or fractional gap."
+  ],
+  [
+    "felnasren",
+    "Feature projection image, set of all values of a chosen shape statistic over the currently surviving template family."
+  ],
+  [
+    "gelnasren",
+    "Conditional feature precision, fraction of asserted consensus values equal to the generator's actual shape features in labelled simulation evaluation."
+  ],
+  [
+    "helnasren",
+    "Feature assertion coverage, number of coordinate and gap positions with unanimous values across the admitted template set, out of the specified total positions."
+  ],
+  [
+    "alnasrun",
+    "Persistent-hidden-anchor control, repeat captures in which the same nominal internal coordinate is systematically omitted."
+  ],
+  [
+    "belnasrun",
+    "Permanent observation equivalence under omission, two differing full templates share the same repeatedly observed retained subset even across varying affine rates."
+  ],
+  [
+    "celnasrun",
+    "Repeated-capture diversity requirement, informative deletion patterns must vary enough to distinguish templates differing only at otherwise persistently absent anchors."
+  ],
+  [
+    "delnasrun",
+    "Reference completion alternatives, distinct full nominal templates that include the same observed normalized retained subset under a compatible affine map."
+  ],
+  [
+    "elnasrun",
+    "Independent omission specimen, retained reference index subset freshly randomized for each repeat rather than held fixed across them."
+  ],
+  [
+    "felnasrun",
+    "One-anchor-hidden shape experiment, unknown nominal pattern tested with up to one omitted prescribed anchor per capture."
+  ],
+  [
+    "gelnasrun",
+    "Two-anchor-hidden shape experiment, unknown nominal pattern tested with two nominal deletions per capture, leaving at least three matched reference anchors."
+  ],
+  [
+    "helnasrun",
+    "Persistent-occlusion identifiability failure, increasing repeat count alone cannot resolve a feature concealed by the same omission across all repeats."
+  ],
+  [
+    "alnastal",
+    "Threshold excursion width, count of consecutive sample indices above the detector threshold in a maximal detected run."
+  ],
+  [
+    "belnastal",
+    "Pulse-width eligibility guard, require each detected excursion to have the expected stipulated pulse width before accepting the capture for confidence claims."
+  ],
+  [
+    "celnastal",
+    "Waveform-contract abstention, withhold shape inference claims when a measured pulse-width condition violates the assumed detector model."
+  ],
+  [
+    "delnastal",
+    "Merged-excursion stress signal, broaden injected pulse envelope so overlapping events may appear as one continuous above-threshold run."
+  ],
+  [
+    "elnastal",
+    "Low-contrast noise stress signal, reduce pulse gain and increase additive noise so threshold excursions may split or appear without a genuine pulse."
+  ],
+  [
+    "felnastal",
+    "Stress-induced false template singleton, exactly one supported shape under the assumed model is not the injected shape when signal conditions violate that model."
+  ],
+  [
+    "gelnastal",
+    "Pulse-width guard false-confidence audit, count incorrect uniquely inferred shapes retained after eligibility screening on the stress suite."
+  ],
+  [
+    "helnastal",
+    "Pulse-width screening tradeoff, strict excursion-width gating may discard otherwise informative captures rather than repair corrupted event detection."
+  ],
+  [
+    "alnasvek",
+    "Pairing feasibility polygon, intersection in affine scale-offset coordinates of a bounded scale strip and one residual strip per candidate matched anchor."
+  ],
+  [
+    "belnasvek",
+    "Residual boundary-line vertex, point at intersection of two distinct affine residual-limit boundaries in scale-offset space."
+  ],
+  [
+    "celnasvek",
+    "Scale-boundary vertex, intersection of one fixed scale limit and a residual-limit line used in feasibility checking."
+  ],
+  [
+    "delnasvek",
+    "Direct polygon vertex witness, an enumerated boundary intersection satisfying all affine residual and scale constraints."
+  ],
+  [
+    "elnasvek",
+    "Schedule oracle agreement test, compare exact projected-slope matching existence to recursively enumerated monotone pairings with direct polygon vertex feasibility."
+  ],
+  [
+    "felnasvek",
+    "Candidate-filter work count, total template-versus-capture compatibility calls during successive set contraction."
+  ],
+  [
+    "gelnasvek",
+    "Template recovery selection coverage, proportion of labelled in-family training batches yielding a unique normalized shape before reserved validation."
+  ],
+  [
+    "helnasvek",
+    "Normalized shape holdout-stability rate, proportion of unique training-derived shapes that fit all reserved informative captures."
+  ]
+]

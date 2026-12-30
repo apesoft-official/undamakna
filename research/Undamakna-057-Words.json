@@ -1,0 +1,258 @@
+[
+  [
+    "vrenvak",
+    "Every surviving finite normalized reference-template hypothesis has the same nominal anchor count, even if its precise shape remains uncertain."
+  ],
+  [
+    "vrenmek",
+    "Surviving finite normalized reference-template hypotheses contain at least two different nominal anchor counts."
+  ],
+  [
+    "vrenshun",
+    "A selected informative finite reference search fixes the nominal anchor count but admits more than one full normalized shape."
+  ],
+  [
+    "vrenkor",
+    "Informative observations exhaust the declared union of count-varying normalized grid template families."
+  ],
+  [
+    "vrenfen",
+    "A proposed fully matched normalized shape satisfies every separately intersected coordinate and gap fraction bound in the selected all-pair outer region."
+  ],
+  [
+    "vrenbir",
+    "A proposed full normalized shape satisfies the all-pair outer fraction bounds but violates at least one exact continuous joint inverse-clock constraint."
+  ],
+  [
+    "vrengak",
+    "A specified candidate gap fraction belongs to its intersected marginal interval obtained from the complete ordered captures."
+  ],
+  [
+    "vrenpaz",
+    "A specified marginal gap-fraction interval is a singleton equal to the proposed fraction."
+  ],
+  [
+    "alvrenak",
+    "Nominal anchor-count hypothesis, proposed number of intended reference pulses before deletions or insertions."
+  ],
+  [
+    "belvrenak",
+    "Anchor-count projection set, distinct nominal lengths of all currently surviving finite shape hypotheses."
+  ],
+  [
+    "celvrenak",
+    "Count-conditioned template subfamily, subset of normalized templates with exactly a selected nominal anchor cardinality."
+  ],
+  [
+    "delvrenak",
+    "Mixed-cardinality template union, family constructed from normalized shapes with several permitted nominal anchor counts."
+  ],
+  [
+    "elvrenak",
+    "Anchor-count recovery without template recovery, unique nominal length despite multiple distinct compatible complete coordinate patterns."
+  ],
+  [
+    "felvrenak",
+    "Count-conditioned edit feasibility, allowable matched cardinality range recalculated for each proposed nominal anchor count rather than a fixed count."
+  ],
+  [
+    "gelvrenak",
+    "Count-hypothesis elimination, exclusion of an entire nominal cardinality only when all candidate shapes of that length have been ruled out within the finite family."
+  ],
+  [
+    "helvrenak",
+    "Unknown-count finite family limitation, the true nominal anchor count might lie outside the enumerated cardinality range."
+  ],
+  [
+    "alvretem",
+    "Multi-resolution rational lattice union, normalized anchor schedules drawn from several prescribed rational coordinate grids."
+  ],
+  [
+    "belvretem",
+    "Common-denominator shape representation, express several normalized grids as exact integer ticks on a shared full span."
+  ],
+  [
+    "celvretem",
+    "Cross-resolution shape duplicate, identical normalized coordinate sequence generated from distinct rational grid denominators."
+  ],
+  [
+    "delvretem",
+    "Canonical shape deduplication, merge identical full normalized coordinate sequences while retaining every originating grid identifier."
+  ],
+  [
+    "elvretem",
+    "Original-grid exclusion control, true normalized shape is representable in an added grid but not the inherited grid."
+  ],
+  [
+    "felvretem",
+    "Expanded-grid recovery comparison, compare candidate survival using one prescribed lattice versus the union of multiple lattices on the same captures."
+  ],
+  [
+    "gelvretem",
+    "Finite grid representability test, determine whether every normalized interior anchor coordinate lies in a declared discrete grid."
+  ],
+  [
+    "helvretem",
+    "Grid trueness versus fit distinction, existence of an admissible discrete template does not establish that the underlying physical shape belongs to a discrete lattice."
+  ],
+  [
+    "alvrefin",
+    "Latent true onset interval, set of possible physical event positions within bounded additive timing error around one detected onset."
+  ],
+  [
+    "belvrefin",
+    "Disjoint timing-box premise, consecutive measured onsets are farther apart than twice the stated residual bound, so every allowed latent realization preserves order."
+  ],
+  [
+    "celvrefin",
+    "Full ordinal match premise, each detected onset corresponds in order to exactly one nominal anchor with no missing or inserted observations."
+  ],
+  [
+    "delvrefin",
+    "Continuous normalized gap fraction, difference of two latent true onset coordinates divided by the positive latent full reference span."
+  ],
+  [
+    "elvrefin",
+    "Endpoint-touching gap fraction, selected normalized interval has either first or last reference anchor as one endpoint."
+  ],
+  [
+    "felvrefin",
+    "Strictly interior gap fraction, quotient of a difference between two internal latent anchors by the independent full reference span."
+  ],
+  [
+    "gelvrefin",
+    "Timing-box corner extremum, maximum or minimum normalized gap fraction attained at a permitted extreme choice of latent onset coordinates."
+  ],
+  [
+    "helvrefin",
+    "Marginal fraction interval exactness, for one complete capture with disjoint timing boxes every value between a feature's extrema is attainable by some allowed latent onset realization."
+  ],
+  [
+    "alvreren",
+    "Inverse receiver rate, positive reciprocal of the capture-specific affine scale converting measured time units to normalized reference coordinate units."
+  ],
+  [
+    "belvreren",
+    "Inverse receiver phase, additive constant equal to negative forward offset divided by the positive forward rate."
+  ],
+  [
+    "celvreren",
+    "Inverse-clock linear residual strip, inequalities a*(y_i−J)+c ≤ x_i ≤ a*(y_i+J)+c in unknown normalized anchor and inverse-clock variables."
+  ],
+  [
+    "delvreren",
+    "Inverse phase elimination, require every lower bound on the shared inverse offset to be no larger than every upper bound for the same capture."
+  ],
+  [
+    "elvreren",
+    "Pairwise inverse-rate lower bound, normalized positive anchor difference divided by the measured positive gap plus twice the residual tolerance."
+  ],
+  [
+    "felvreren",
+    "Pairwise inverse-rate upper bound, normalized positive anchor difference divided by the measured positive gap minus twice residual tolerance under disjoint boxes."
+  ],
+  [
+    "gelvreren",
+    "Inverse-rate elimination across gaps, require each pairwise lower rate bound not to exceed any pairwise upper rate bound for the same capture."
+  ],
+  [
+    "helvreren",
+    "Cross-multiplied gap inequality, linear relation (d_q−2J)*g_p ≤ (d_p+2J)*g_q between two unknown nominal gaps and their measured distances."
+  ],
+  [
+    "alvrerun",
+    "Continuous normalized shape polytope, bounded intersection of linear inequalities on interior normalized nominal anchor coordinates with endpoints fixed."
+  ],
+  [
+    "belvrerun",
+    "Capture-specific shape halfspace, linear inequality remaining after eliminating one complete observation's inverse clock and offset."
+  ],
+  [
+    "celvrerun",
+    "Joint continuous shape intersection, common feasible shape polytope formed by meeting the halfspaces of all complete captures."
+  ],
+  [
+    "delvrerun",
+    "Rational shape-polytope membership, exact test of a proposed fractional anchor vector against every resulting normalized coordinate inequality."
+  ],
+  [
+    "elvrerun",
+    "Two-interior-coordinate shape plane, normalized four-anchor family parameterized by its two free interior anchor positions."
+  ],
+  [
+    "felvrerun",
+    "Shape-region boundary vertex, feasible intersection of two independent linear boundary constraints in the two-interior-coordinate plane."
+  ],
+  [
+    "gelvrerun",
+    "Cramer shape-vertex certificate, rational coordinate witness obtained by solving two nonparallel integer shape boundary equations with their determinant."
+  ],
+  [
+    "helvrerun",
+    "Exact joint feature projection, smallest and largest value of a normalized linear gap feature across a nonempty bounded shape polytope."
+  ],
+  [
+    "alvretal",
+    "Independent marginal intersection, intersect each normalized feature's exact individual-capture range separately across complete repeats."
+  ],
+  [
+    "belvretal",
+    "Marginal outer containment, every jointly feasible complete shape satisfies all independently intersected marginal feature bounds."
+  ],
+  [
+    "celvretal",
+    "Cross-feature dependence loss, individual normalized gap choices may each be possible while no common latent shape or clock pair realizes their combination."
+  ],
+  [
+    "delvretal",
+    "Outer-only shape witness, explicit normalized coordinate vector contained in marginal bounds but excluded by exact joint shape inequalities."
+  ],
+  [
+    "elvretal",
+    "All-pair marginal region, intersect bounds for every unordered pair of nominal anchor indices, including nonadjacent internal gaps."
+  ],
+  [
+    "felvretal",
+    "Coordinate-adjacent marginal region, impose only first-anchor-to-index fraction bounds and consecutive-anchor gap bounds."
+  ],
+  [
+    "gelvretal",
+    "Joint projection tightening, exact feasible-region feature extrema strictly contract a corresponding independently intersected marginal interval."
+  ],
+  [
+    "helvretal",
+    "Outer rejection soundness, failure of a necessary marginal condition excludes that candidate under the complete-capture bounded model."
+  ],
+  [
+    "alvrevek",
+    "Quantized off-grid mimic, distinct continuous normalized shape produces exactly the same rounded detected onsets as a discrete template for the tested rates."
+  ],
+  [
+    "belvrevek",
+    "Subsample shape discrepancy, nonzero normalized coordinate variation too small to alter rounded sample indices across the specified recordings."
+  ],
+  [
+    "celvrevek",
+    "Invisible whole-anchor omission, complete disappearance of an intended pulse while surviving detected excursions retain their expected widths."
+  ],
+  [
+    "delvrevek",
+    "Count-underestimate ambiguity control, systematically hide internal anchors so the observed waveform equals a shorter complete template under an erroneous no-deletion premise."
+  ],
+  [
+    "elvrevek",
+    "Pulse-width-equivalent corruption, actual violated emission premise cannot be diagnosed by checking widths of only the observed excursions."
+  ],
+  [
+    "felvrevek",
+    "Holdout-consistent model error, the same systematic mismatch recurs in both fitting and reserved recordings, allowing an incorrect model-conditioned singleton to persist."
+  ],
+  [
+    "gelvrevek",
+    "Unknown-grid point-claim refusal, distinguish a singleton of the finite enumerated family from a uniquely identified continuously valued physical shape."
+  ],
+  [
+    "helvrevek",
+    "Joint-continuous versus edited-family separation, exact continuous shape inequalities apply to complete ordinal matches, whereas current insertion-deletion recovery is finite-grid enumerated."
+  ]
+]

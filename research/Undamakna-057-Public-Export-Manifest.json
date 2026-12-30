@@ -1,0 +1,150 @@
+{
+  "sourceSweep": "057",
+  "baseSweep": "056 verified",
+  "status": "reviewed public-ready incremental export; not published",
+  "scope": "Language research only; no sealed blind materials, answer keys, account details, private Git history, game source or new license.",
+  "files": {
+    "Undamakna-057.md": {
+      "sha256": "610f895be0d028eb2f5292f649cb8c0363b739aafc8a7d5c8524af6835599d27",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Shape.js": {
+      "sha256": "8babacced2a3308439eb4f9b3e65b1afe6b00e71b4f663ef0fe24ea1439764f6",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Continuous.js": {
+      "sha256": "d11525ec083facef556b90bee8eebbb20f0f57f3c69899738d218a7eb81413d5",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Grammar.js": {
+      "sha256": "bb56aaa461e9dcfc84b7d9e8a288ea8f8e16f954f8ff492b8cd587aadc901316",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Lexicon.js": {
+      "sha256": "0b41a34ee6a86f07412a64540e4e01788b8728af61c6e172e593324d9a4d0507",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Words.json": {
+      "sha256": "c24c977d21f4a8a9a9f98d81758ebe960bb364109d29116a8ad6042b37fbf096",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Statements.json": {
+      "sha256": "c5ce9439549e4fffc4569463da4848703c632b4a4528e0f36b3a572be93b421c",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Results.json": {
+      "sha256": "e99dd24008a0fe9420c35a8c7dee420b4a8f232bc3d75d06b2166c4ac8611f03",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Batch-Log.jsonl": {
+      "sha256": "10990a450ec1b8b464a81b2678b46c6666a1873b0bc077b35592cb51c4888697",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Dictionary-Manifest.json": {
+      "sha256": "c1db53687dab174a49ca1e2b03b58307590df7db400c87f7da718b555bddabf5",
+      "encoding": "UTF-8, no terminal LF"
+    },
+    "Undamakna-057-Dictionary.jsonl": {
+      "sha256": "541abecc12b6961913dbe5ea9453502cb61f6ea02b9b8c074bf7409f875793be",
+      "encoding": "UTF-8, no terminal LF"
+    }
+  },
+  "dependencies": {
+    "Undamakna-056-Dictionary.jsonl": "96c7fcc06023ca1a872e63c4ec2043573bbff06699a2b10c75767a84a37d393c"
+  },
+  "batchLogParts": [
+    {
+      "part": 1,
+      "records": 48,
+      "sha256": "c0625b1f5d0d6a7595ba5906b196f2e7400b7abf81bdb3a43212aaf1d0a8bcd1"
+    },
+    {
+      "part": 2,
+      "records": 48,
+      "sha256": "c5ebd698dba3ae7cbe4fdf30162fe3197bea2a77aa2b33b2afcf3f5a07804c8d"
+    },
+    {
+      "part": 3,
+      "records": 48,
+      "sha256": "2d2d814d0dd0697dcf5591503bd1fd7e8e005f8b1beca1f0db07513d847ff434"
+    },
+    {
+      "part": 4,
+      "records": 48,
+      "sha256": "e28546682d176dd2ac457c566aefe6eef57375a69cfbaa198b8355effb5fcc37"
+    },
+    {
+      "part": 5,
+      "records": 48,
+      "sha256": "3563d52687c66268f18a06560374c0cfac82818328aab7aa0d4d8c0437602530"
+    },
+    {
+      "part": 6,
+      "records": 48,
+      "sha256": "114a51a5cb56019ba0b89a687d3060ed58adc4fd0c5ebe18f754dedacbc9aad1"
+    },
+    {
+      "part": 7,
+      "records": 48,
+      "sha256": "f57cf1f04c15376b48f135b7708ecc562288afd1eaa2eef9f518690e4e51b9bd"
+    },
+    {
+      "part": 8,
+      "records": 48,
+      "sha256": "4cb7ac1d5f9c521957fa214c3d9306399e638c42647e51edb34960f3052fe3ba"
+    }
+  ],
+  "resultsParts": [
+    {
+      "part": 1,
+      "sha256": "6143da955e41b1d64ce21ce41111d3eec8e5e893875b07eec3047615a671c11d"
+    },
+    {
+      "part": 2,
+      "sha256": "e3de06dd3829c758d929c13226dec67c1e282fe7c17d9043bf30b16ceb47551a"
+    },
+    {
+      "part": 3,
+      "sha256": "be717ac6669d2ddd3579b6367831ee0ba27e1e55704d1469a975dce8c40cd2f6"
+    },
+    {
+      "part": 4,
+      "sha256": "2d701f3421eecf48c0d68d3461839cdc60cd1e099b7cb4b8beecc529470b0c89"
+    },
+    {
+      "part": 5,
+      "sha256": "0da4b60221fa5b42b0d7edf39c79f14428c7071fcb9a66038584aadc5f4ac968"
+    },
+    {
+      "part": 6,
+      "sha256": "6959571f509b3b3d85eb15d703fafaf90e2cca16cf1998d59402d7efe8df2ef5"
+    },
+    {
+      "part": 7,
+      "sha256": "27202092054d0c152ce8906f5ddefafbafa9b53b14a4c21859f3609e6bf65ab3"
+    },
+    {
+      "part": 8,
+      "sha256": "ca8555eff84453f7c2ee23d5e6b08f1d70235dfcf3b7838fcf68c283da2ead25"
+    }
+  ],
+  "cumulativeDictionary": {
+    "active": 3540,
+    "base": 3412,
+    "lexicalizedCompounds": 128,
+    "new": 64,
+    "retiredThisSweep": 0,
+    "sha256": "541abecc12b6961913dbe5ea9453502cb61f6ea02b9b8c074bf7409f875793be"
+  },
+  "reproduction": [
+    "node Undamakna-057-Shape.js",
+    "node Undamakna-057-Continuous.js",
+    "node Undamakna-057-Grammar.js",
+    "node Undamakna-057-Lexicon.js"
+  ],
+  "limits": "First public cumulative seed still requires previous reviewed exports and historical correction/retirement records and verified target access; no repository write or publication occurred."
+}

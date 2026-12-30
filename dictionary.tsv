@@ -3347,3 +3347,259 @@ vrelmek	Selected well-formed tagged reference observations have no affine offset
 vrelpaz	Selected tagged reference yields a strictly narrower scale interval than its original positive prior bound	054
 vrelshun	Selected tagged reference capture has fewer than two identified anchors and therefore retains its prior scale interval without narrowing it	054
 vrelzak	Selected tagged reference capture yields a nonempty exact affine receiver-scale interval from at least two correctly identified anchors	054
+alzefin	Reference schedule stride ambiguity, alternate match spacings in a regular schedule give different admissible affine rates.	055
+alzekem	Branchwise reference affine fit, feasible positive scale interval conditioned on a particular monotone association.	055
+alzekin	Untagged anchor schedule, prescribed array of distinct nominal pulse coordinates whose individual labels are absent from captured onsets.	055
+alzeren	Untagged reference association conflict, sufficient ordered onsets but no admissible alignment under the stated positive affine scale and edit bounds.	055
+alzetal	Reference tag removal control, compare the same captured anchor times with true index pairs provided versus index pairs withheld.	055
+alzetin	Scale-prior width comparison, compare otherwise specified bounded alignment conditions under narrow and broad positive receiver-rate ranges.	055
+alzurun	Union-valued group calibration, intersection of disconnected reference supports from independently captured labels required to share one affine multiplier.	055
+belzefin	Consecutive-anchor association, matching a detected subsequence to a nominal block with no skipped nominal anchors between its endpoints.	055
+belzekem	Reference assignment witness, the two matched index sequences together with a nonempty conditional scale interval.	055
+belzekin	Monotone anchor association, increasing partial one-to-one pairing of nominal and measured anchor indices.	055
+belzeren	Insufficient-association fallback, observed or prescribed count below the minimum required matches retains the original bounded scale prior without claiming a pairing.	055
+belzetal	True pairing retention metric, proportion of simulated captures retaining the generator's exact matched nominal and detected index lists with its actual affine rate.	055
+belzetin	Order-preservation assumption audit, explicitly identify that matched pulse order may not invert under modeled timing residuals.	055
+belzurun	Group component quotient, interval of candidate nominal periods from dividing one local period component by one positive common-scale component.	055
+celzefin	Interior nominal deletion, an unpaired prescribed anchor strictly between the earliest and latest paired nominal anchors.	055
+celzekem	Association-conditioned offset witness, a common additive phase satisfying bounded residuals for every matched pair at a specified scale.	055
+celzekin	Nominal deletion budget, maximum number of prescribed reference anchors permitted to lack an observed partner.	055
+celzeren	Nonmonotonic onset rejection, refusal of detected coordinate arrays that are not strictly increasing before attempting association.	055
+celzetal	Reference unique-association rate, fraction of valid untagged reference captures yielding precisely one feasible matched-index witness.	055
+celzetin	Anchor correspondence versus schedule identification, reconstructing the partial mapping to a supplied reference is distinct from discovering the reference schedule itself.	055
+celzurun	Group quotient component assembly, union over all local-period and shared-scale interval component pairs before meeting other receiver groups.	055
+delzefin	Exterior nominal deletion, an unpaired prescribed anchor preceding the first or following the last paired nominal anchor.	055
+delzekem	Reference matching feasibility enumeration, examine every pair of equally sized increasing index subsets within both edit budgets.	055
+delzekin	Measured insertion budget, maximum number of detected reference onsets permitted to lack a nominal partner.	055
+delzeren	Association enumeration search size, sum over feasible match cardinalities of binomial nominal-subset counts times binomial observed-subset counts.	055
+delzetal	Reference multi-association rate, fraction of valid untagged reference captures yielding at least two feasible matched-index witnesses.	055
+delzetin	Reference edit-budget identifiability limit, a matching feasible only after increasing permitted unmatched counts does not establish the original budget was correct.	055
+delzurun	Reference-union partition eligibility, a proposed receiver grouping is retained precisely when every equality group's reference support intersection is nonempty.	055
+elzefin	Interior spurious onset, unmatched detected pulse strictly between the first and last paired measured pulses.	055
+elzekem	Reference assignment multiplicity, number of feasible index-pair witnesses regardless of identical projected scale intervals.	055
+elzekin	Association cardinality lower bound, maximum of minimum matches, nominal count minus deletion budget, and detected count minus insertion budget.	055
+elzeren	Association projection completeness conditional on order, every physical assignment meeting the edit and residual assumptions contributes its true scale to the returned union.	055
+elzetal	Reference disconnected-support rate, fraction of valid untagged reference captures yielding more than one merged scale component.	055
+elzetin	Reference onset merge outside-model condition, two physical pulses overlap into one detected event without guaranteeing that the simple deletion/insertion model covers it.	055
+elzurun	Reference union gap propagation, prohibited scale intervals remain excluded until another feasible association or group hypothesis genuinely covers them.	055
+felzefin	Exterior spurious onset, unmatched detected pulse outside the span of paired measured onsets.	055
+felzekem	Equivalent-projection assignments, distinct anchor pairings having exactly the same feasible scale set.	055
+felzekin	Association cardinality upper bound, smaller of the nominal and detected reference counts.	055
+felzeren	Association projection soundness conditional on order, each scale inside the returned union has at least one edit-valid pairing and compatible phase.	055
+felzetal	Tag-withholding negative-control degradation, additional mismatched-period batches not excluded when true anchor correspondences are withheld.	055
+felzetin	Reference gap-bridging numerical error, finite precision or rounding makes truly disjoint association-derived intervals appear to overlap.	055
+felzurun	Conditional payload period membership oracle, test a nominal period by finding a common point in every label's reference union and scaled-back local-period support within each group.	055
+gelzefin	Reference cadence alias pair, two different matched nominal stride lengths yielding the same observed regular onset spacings under different rates.	055
+gelzekem	Reference support component multiplicity, number of maximal connected intervals after merging overlapping association projections.	055
+gelzekin	Unmatched nominal coordinate set, complement of the paired nominal index subset for one candidate association.	055
+gelzeren	Recursive match-skip association oracle, independent feasibility test branching on skipping a nominal coordinate, skipping a detected onset, or pairing both next coordinates.	055
+gelzetal	Paired waveform reference-payload batch, independent reference capture and periodic payload capture for each of several receiver labels under the same respective simulated clock rate.	055
+gelzetin	Model-conditioned reference assignment uniqueness, one admissible index pairing among explicitly enumerated hypotheses does not imply global uniqueness outside them.	055
+gelzurun	Endpoint witness for intersecting interval unions, a nonempty finite closed-interval intersection has a witness among the constituent lower endpoints.	055
+helzefin	Nonuniform reference design comparison, controlled comparison of pairing multiplicity using equal anchor counts but different prescribed spacings.	055
+helzekem	Reference association ambiguity without scale ambiguity, multiple anchor pairings whose union is a single singleton scale.	055
+helzekin	Unmatched observed onset set, complement of the paired detected index subset for one candidate association.	055
+helzeren	Pairing-oracle disagreement count, number of proposed scales for which subset enumeration and recursive association feasibility differ.	055
+helzetal	Reference matching insertion-separation condition, injected unmatched onset is at least six sample indices from each retained real reference anchor in the current simulated channel.	055
+helzetin	Unlabelled reference calibration transfer test, retain the selected association-derived scale union for payload captured under the same assumed affine multiplier.	055
+helzurun	Group-reference hull sensitivity count, number of proposed period memberships false in the exact reference-union family yet true under interval-hull relaxation.	055
+zrelbir	Selected receiver equality partition has an empty intersection of untagged reference scale unions in at least one group.	055
+zrelfen	Selected scale belongs to the hull of this untagged anchor calibration but to none of its actual association components.	055
+zrelgak	Selected common nominal payload period is admitted after replacing every untagged reference support by its hull but excluded using exact unions.	055
+zrelkor	Selected untagged reference calibration has at least two separated components of feasible scale.	055
+zrelmek	Exactly one admissible monotone association of nominal reference positions with detected onsets survives the bounded edit model.	055
+zrelpaz	Selected nominal payload period is feasible for at least one but not every reference-admissible receiver partition under untagged association.	055
+zrelshun	At least two admissible monotone associations of nominal reference positions with detected onsets survive the bounded edit model.	055
+zrelvak	Selected untagged reference admits at least one order-preserving anchor association satisfying the stated affine residual, insertion and deletion limits.	055
+alnasfin	Frozen training-template prediction, unique normalized schedule selected using only designated fitting captures before testing reserved captures.	056
+alnaskem	Repeated-reference template invariance premise, several captures share one unknown normalized nominal anchor shape although their offsets and scale factors may differ.	056
+alnaskin	Normalized reference shape, increasing anchor coordinates expressed relative to the first coordinate and divided by the full anchor span.	056
+alnasren	Internal anchor-coordinate feature, normalized fractional position of a specified internal nominal anchor relative to both nominal endpoints.	056
+alnasrun	Persistent-hidden-anchor control, repeat captures in which the same nominal internal coordinate is systematically omitted.	056
+alnastal	Threshold excursion width, count of consecutive sample indices above the detector threshold in a maximal detected run.	056
+alnasvek	Pairing feasibility polygon, intersection in affine scale-offset coordinates of a bounded scale strip and one residual strip per candidate matched anchor.	056
+belnasfin	Reference-template holdout compatibility, existence of a separately fitted bounded alignment between a frozen template and an informative reserved capture.	056
+belnaskem	Capture-specific affine nuisance pair, independent offset and scale parameters fitted separately for each repeat subject to the declared range.	056
+belnaskin	Reference shape affine equivalence class, all strictly ordered schedules whose normalized coordinate sequences coincide under positive scaling and additive translation.	056
+belnasren	Adjacent fractional gap feature, difference between two consecutive normalized anchor coordinates, a fraction of full nominal span.	056
+belnasrun	Permanent observation equivalence under omission, two differing full templates share the same repeatedly observed retained subset even across varying affine rates.	056
+belnastal	Pulse-width eligibility guard, require each detected excursion to have the expected stipulated pulse width before accepting the capture for confidence claims.	056
+belnasvek	Residual boundary-line vertex, point at intersection of two distinct affine residual-limit boundaries in scale-offset space.	056
+celnasfin	Schedule change-point control, training observations from one normalized shape and reserved observations from a different shape.	056
+celnaskem	Single-capture template survivor set, all normalized shapes admitting at least one bounded monotone association to that capture.	056
+celnaskin	Reference endpoint normalization convention, set the first and last nominal coordinates to predefined distinct endpoints without claiming physical units.	056
+celnasren	Template-family feature consensus, value of a specified shape feature identical across all presently surviving normalized templates.	056
+celnasrun	Repeated-capture diversity requirement, informative deletion patterns must vary enough to distinguish templates differing only at otherwise persistently absent anchors.	056
+celnastal	Waveform-contract abstention, withhold shape inference claims when a measured pulse-width condition violates the assumed detector model.	056
+celnasvek	Scale-boundary vertex, intersection of one fixed scale limit and a residual-limit line used in feasibility checking.	056
+delnasfin	Mixed-template training control, deliberately interleave observations from incompatible normalized shapes in the same presumed-repeat fitting set.	056
+delnaskem	Cross-capture template intersection, retain only normalized shapes in every informative capture's survivor set.	056
+delnaskin	Reference absolute-origin nonidentifiability, shifting all nominal anchors and adjusting record offsets preserves all modeled observed positions.	056
+delnasren	Feature recovery without full shape recovery, selected normalized coordinate or gap is fixed even though the complete template is not uniquely identified.	056
+delnasrun	Reference completion alternatives, distinct full nominal templates that include the same observed normalized retained subset under a compatible affine map.	056
+delnastal	Merged-excursion stress signal, broaden injected pulse envelope so overlapping events may appear as one continuous above-threshold run.	056
+delnasvek	Direct polygon vertex witness, an enumerated boundary intersection satisfying all affine residual and scale constraints.	056
+elnasfin	Training singleton validation refusal, a reserved informative capture contradicts a unique training-derived template.	056
+elnaskem	Template support contraction sequence, ordered candidate set sizes after intersecting successive informative observations.	056
+elnaskin	Reference absolute-span nonidentifiability, dilating all nominal anchor coordinates and reciprocally adjusting each unconstrained receiver scale preserves observed positions.	056
+elnasren	Shape-feature disagreement, surviving templates assign different normalized values to the selected coordinate or fractional gap.	056
+elnasrun	Independent omission specimen, retained reference index subset freshly randomized for each repeat rather than held fixed across them.	056
+elnastal	Low-contrast noise stress signal, reduce pulse gain and increase additive noise so threshold excursions may split or appear without a genuine pulse.	056
+elnasvek	Schedule oracle agreement test, compare exact projected-slope matching existence to recursively enumerated monotone pairings with direct polygon vertex feasibility.	056
+felnasfin	Training singleton validation uncertainty, a unique training-derived template has no contradictory reserved capture but at least one reserved capture lacks adequate evidence.	056
+felnaskem	Uninformative reference repetition, capture with fewer detected anchors than the stipulated match minimum and no elimination credited.	056
+felnaskin	Normalized integer lattice schedule hypothesis, fixed endpoints and strictly increasing internal coordinates restricted to a declared discrete grid.	056
+felnasren	Feature projection image, set of all values of a chosen shape statistic over the currently surviving template family.	056
+felnasrun	One-anchor-hidden shape experiment, unknown nominal pattern tested with up to one omitted prescribed anchor per capture.	056
+felnastal	Stress-induced false template singleton, exactly one supported shape under the assumed model is not the injected shape when signal conditions violate that model.	056
+felnasvek	Candidate-filter work count, total template-versus-capture compatibility calls during successive set contraction.	056
+gelnasfin	Ambiguity-triggered abstention, refrain from selecting a unique shape whenever multiple candidate templates satisfy the constraints.	056
+gelnaskem	Template-model conflict certificate, finite family exhausted by informative observations, with no claim identifying which underlying assumption failed.	056
+gelnaskin	Reference schedule family cardinality, number of distinct normalized grid templates with given anchor count and fixed endpoints.	056
+gelnasren	Conditional feature precision, fraction of asserted consensus values equal to the generator's actual shape features in labelled simulation evaluation.	056
+gelnasrun	Two-anchor-hidden shape experiment, unknown nominal pattern tested with two nominal deletions per capture, leaving at least three matched reference anchors.	056
+gelnastal	Pulse-width guard false-confidence audit, count incorrect uniquely inferred shapes retained after eligibility screening on the stress suite.	056
+gelnasvek	Template recovery selection coverage, proportion of labelled in-family training batches yielding a unique normalized shape before reserved validation.	056
+helnasfin	Ordered-first template guess baseline, force the first surviving normalized candidate by enumeration order regardless of residual ambiguity.	056
+helnaskem	Template truncation risk, actual shape is outside the declared normalized family so exact finite search cannot recover it.	056
+helnaskin	Off-grid reference shape specimen, normalized coordinates not all on the template search grid.	056
+helnasren	Feature assertion coverage, number of coordinate and gap positions with unanimous values across the admitted template set, out of the specified total positions.	056
+helnasrun	Persistent-occlusion identifiability failure, increasing repeat count alone cannot resolve a feature concealed by the same omission across all repeats.	056
+helnastal	Pulse-width screening tradeoff, strict excursion-width gating may discard otherwise informative captures rather than repair corrupted event detection.	056
+helnasvek	Normalized shape holdout-stability rate, proportion of unique training-derived shapes that fit all reserved informative captures.	056
+naskbir	An initially ambiguous normalized reference template family becomes a singleton after adding the specified reserved captures.	056
+naskfen	The unique training-derived normalized reference template fits every reserved validation capture with sufficient observed anchors.	056
+naskgak	Every surviving normalized template gives the specified rational value for the selected internal-coordinate or adjacent-gap feature.	056
+naskkor	No declared normalized reference-template candidate is compatible with every informative training capture, despite at least one informative observation.	056
+naskmek	Exactly one normalized reference-template candidate survives the selected informative training collection.	056
+naskpaz	Selected rational shape-feature value is present in at least one but not all surviving normalized template hypotheses.	056
+naskshun	At least two normalized reference-template candidates survive the selected informative training collection.	056
+naskvar	At least one declared normalized reference-template candidate survives every informative untagged capture in a selected training collection.	056
+alvrefin	Latent true onset interval, set of possible physical event positions within bounded additive timing error around one detected onset.	057
+alvrenak	Nominal anchor-count hypothesis, proposed number of intended reference pulses before deletions or insertions.	057
+alvreren	Inverse receiver rate, positive reciprocal of the capture-specific affine scale converting measured time units to normalized reference coordinate units.	057
+alvrerun	Continuous normalized shape polytope, bounded intersection of linear inequalities on interior normalized nominal anchor coordinates with endpoints fixed.	057
+alvretal	Independent marginal intersection, intersect each normalized feature's exact individual-capture range separately across complete repeats.	057
+alvretem	Multi-resolution rational lattice union, normalized anchor schedules drawn from several prescribed rational coordinate grids.	057
+alvrevek	Quantized off-grid mimic, distinct continuous normalized shape produces exactly the same rounded detected onsets as a discrete template for the tested rates.	057
+belvrefin	Disjoint timing-box premise, consecutive measured onsets are farther apart than twice the stated residual bound, so every allowed latent realization preserves order.	057
+belvrenak	Anchor-count projection set, distinct nominal lengths of all currently surviving finite shape hypotheses.	057
+belvreren	Inverse receiver phase, additive constant equal to negative forward offset divided by the positive forward rate.	057
+belvrerun	Capture-specific shape halfspace, linear inequality remaining after eliminating one complete observation's inverse clock and offset.	057
+belvretal	Marginal outer containment, every jointly feasible complete shape satisfies all independently intersected marginal feature bounds.	057
+belvretem	Common-denominator shape representation, express several normalized grids as exact integer ticks on a shared full span.	057
+belvrevek	Subsample shape discrepancy, nonzero normalized coordinate variation too small to alter rounded sample indices across the specified recordings.	057
+celvrefin	Full ordinal match premise, each detected onset corresponds in order to exactly one nominal anchor with no missing or inserted observations.	057
+celvrenak	Count-conditioned template subfamily, subset of normalized templates with exactly a selected nominal anchor cardinality.	057
+celvreren	Inverse-clock linear residual strip, inequalities a*(y_i−J)+c ≤ x_i ≤ a*(y_i+J)+c in unknown normalized anchor and inverse-clock variables.	057
+celvrerun	Joint continuous shape intersection, common feasible shape polytope formed by meeting the halfspaces of all complete captures.	057
+celvretal	Cross-feature dependence loss, individual normalized gap choices may each be possible while no common latent shape or clock pair realizes their combination.	057
+celvretem	Cross-resolution shape duplicate, identical normalized coordinate sequence generated from distinct rational grid denominators.	057
+celvrevek	Invisible whole-anchor omission, complete disappearance of an intended pulse while surviving detected excursions retain their expected widths.	057
+delvrefin	Continuous normalized gap fraction, difference of two latent true onset coordinates divided by the positive latent full reference span.	057
+delvrenak	Mixed-cardinality template union, family constructed from normalized shapes with several permitted nominal anchor counts.	057
+delvreren	Inverse phase elimination, require every lower bound on the shared inverse offset to be no larger than every upper bound for the same capture.	057
+delvrerun	Rational shape-polytope membership, exact test of a proposed fractional anchor vector against every resulting normalized coordinate inequality.	057
+delvretal	Outer-only shape witness, explicit normalized coordinate vector contained in marginal bounds but excluded by exact joint shape inequalities.	057
+delvretem	Canonical shape deduplication, merge identical full normalized coordinate sequences while retaining every originating grid identifier.	057
+delvrevek	Count-underestimate ambiguity control, systematically hide internal anchors so the observed waveform equals a shorter complete template under an erroneous no-deletion premise.	057
+elvrefin	Endpoint-touching gap fraction, selected normalized interval has either first or last reference anchor as one endpoint.	057
+elvrenak	Anchor-count recovery without template recovery, unique nominal length despite multiple distinct compatible complete coordinate patterns.	057
+elvreren	Pairwise inverse-rate lower bound, normalized positive anchor difference divided by the measured positive gap plus twice the residual tolerance.	057
+elvrerun	Two-interior-coordinate shape plane, normalized four-anchor family parameterized by its two free interior anchor positions.	057
+elvretal	All-pair marginal region, intersect bounds for every unordered pair of nominal anchor indices, including nonadjacent internal gaps.	057
+elvretem	Original-grid exclusion control, true normalized shape is representable in an added grid but not the inherited grid.	057
+elvrevek	Pulse-width-equivalent corruption, actual violated emission premise cannot be diagnosed by checking widths of only the observed excursions.	057
+felvrefin	Strictly interior gap fraction, quotient of a difference between two internal latent anchors by the independent full reference span.	057
+felvrenak	Count-conditioned edit feasibility, allowable matched cardinality range recalculated for each proposed nominal anchor count rather than a fixed count.	057
+felvreren	Pairwise inverse-rate upper bound, normalized positive anchor difference divided by the measured positive gap minus twice residual tolerance under disjoint boxes.	057
+felvrerun	Shape-region boundary vertex, feasible intersection of two independent linear boundary constraints in the two-interior-coordinate plane.	057
+felvretal	Coordinate-adjacent marginal region, impose only first-anchor-to-index fraction bounds and consecutive-anchor gap bounds.	057
+felvretem	Expanded-grid recovery comparison, compare candidate survival using one prescribed lattice versus the union of multiple lattices on the same captures.	057
+felvrevek	Holdout-consistent model error, the same systematic mismatch recurs in both fitting and reserved recordings, allowing an incorrect model-conditioned singleton to persist.	057
+gelvrefin	Timing-box corner extremum, maximum or minimum normalized gap fraction attained at a permitted extreme choice of latent onset coordinates.	057
+gelvrenak	Count-hypothesis elimination, exclusion of an entire nominal cardinality only when all candidate shapes of that length have been ruled out within the finite family.	057
+gelvreren	Inverse-rate elimination across gaps, require each pairwise lower rate bound not to exceed any pairwise upper rate bound for the same capture.	057
+gelvrerun	Cramer shape-vertex certificate, rational coordinate witness obtained by solving two nonparallel integer shape boundary equations with their determinant.	057
+gelvretal	Joint projection tightening, exact feasible-region feature extrema strictly contract a corresponding independently intersected marginal interval.	057
+gelvretem	Finite grid representability test, determine whether every normalized interior anchor coordinate lies in a declared discrete grid.	057
+gelvrevek	Unknown-grid point-claim refusal, distinguish a singleton of the finite enumerated family from a uniquely identified continuously valued physical shape.	057
+helvrefin	Marginal fraction interval exactness, for one complete capture with disjoint timing boxes every value between a feature's extrema is attainable by some allowed latent onset realization.	057
+helvrenak	Unknown-count finite family limitation, the true nominal anchor count might lie outside the enumerated cardinality range.	057
+helvreren	Cross-multiplied gap inequality, linear relation (d_q−2J)*g_p ≤ (d_p+2J)*g_q between two unknown nominal gaps and their measured distances.	057
+helvrerun	Exact joint feature projection, smallest and largest value of a normalized linear gap feature across a nonempty bounded shape polytope.	057
+helvretal	Outer rejection soundness, failure of a necessary marginal condition excludes that candidate under the complete-capture bounded model.	057
+helvretem	Grid trueness versus fit distinction, existence of an admissible discrete template does not establish that the underlying physical shape belongs to a discrete lattice.	057
+helvrevek	Joint-continuous versus edited-family separation, exact continuous shape inequalities apply to complete ordinal matches, whereas current insertion-deletion recovery is finite-grid enumerated.	057
+vrenbir	A proposed full normalized shape satisfies the all-pair outer fraction bounds but violates at least one exact continuous joint inverse-clock constraint.	057
+vrenfen	A proposed fully matched normalized shape satisfies every separately intersected coordinate and gap fraction bound in the selected all-pair outer region.	057
+vrengak	A specified candidate gap fraction belongs to its intersected marginal interval obtained from the complete ordered captures.	057
+vrenkor	Informative observations exhaust the declared union of count-varying normalized grid template families.	057
+vrenmek	Surviving finite normalized reference-template hypotheses contain at least two different nominal anchor counts.	057
+vrenpaz	A specified marginal gap-fraction interval is a singleton equal to the proposed fraction.	057
+vrenshun	A selected informative finite reference search fixes the nominal anchor count but admits more than one full normalized shape.	057
+vrenvak	Every surviving finite normalized reference-template hypothesis has the same nominal anchor count, even if its precise shape remains uncertain.	057
+alqravel	Projected coverage length, sum of the widths of disjoint closed intervals in a normalized gap support, with point intervals contributing zero.	058
+alqraven	Count-conditioned initial simplex, normalized interior-coordinate region satisfying fixed endpoints and the declared minimum adjacent gaps before observations.	058
+alqrefin	Closed segment membership certificate, collinearity with canonical endpoints plus exact coordinate ordering between them.	058
+alqremin	Ordered association region, complete intersection of shape halfspaces contributed by one specific ordered partial anchor correspondence.	058
+alqrevek	Branch clipping attempt count, number of old-region and new-association pairs whose intersection computation was initiated.	058
+alqrikin	Primitive homogeneous shape point, integer coordinate numerators and positive common denominator divided by their collective greatest common divisor.	058
+alqrudom	Cyclic duplicate vertex, a repeated consecutive polygon corner or a repeated first corner appended at the end of traversal.	058
+belqravel	Association-dependent linear feature correlation, two individually supported feature values may require mutually incompatible partial correspondence histories.	058
+belqraven	Minimum-gap simplex dimension, number of free interior anchors remaining after fixing the first and last nominal locations.	058
+belqrefin	Region vertex point-collapse certificate, every vertex in every surviving region of a selected count equals one rational coordinate vector.	058
+belqremin	Per-capture disjunctive constraint, a shape satisfies at least one allowed ordered correspondence for that recording.	058
+belqrevek	Continuous edited membership cross-check, compare rational polygon-union membership with separately enumerated monotone matching and fixed-point forward affine feasibility.	058
+belqrikin	Homogeneous sign normalization, reverse all coordinate signs when a rational point has a negative denominator.	058
+belqrudom	Collinear intermediate corner, a redundant vertex located along a single straight boundary segment between neighboring corners.	058
+celqravel	Continuous shape versus correspondence certainty, uniquely identify a normalized shape even though more than one ordered pairing may explain measurements.	058
+celqraven	Minimum-gap saturation face, boundary where one specified nominal adjacent gap reaches the minimum admissible separation.	058
+celqrefin	Cross-count singleton obstruction, at least two distinct nominal anchor counts remain feasible so no single whole shape can be asserted.	058
+celqremin	Cross-capture branch product, conjunction of one independently chosen association region from each informative recording.	058
+celqrevek	Vertex projection retention audit, require every retained region corner's chosen linear feature to be contained by the reported projected interval union.	058
+celqrikin	Rational vertex lexical order, compare first interior coordinates exactly and then second coordinates by cross multiplication.	058
+celqrudom	Degenerate clipping segment, nonempty clipped region of dimension one despite a higher-dimensional preclip feasible region.	058
+delqravel	First failing observation prefix, shortest sequence of informative captures for which every allowed count's region union becomes empty.	058
+delqraven	Positive-span inverse-clock substitution, convert the receiver rate to its reciprocal so an unknown nominal gap is bounded by measured differences times that reciprocal.	058
+delqrefin	Midpoint denominator product, twice the product of two homogeneous point denominators before reducing the coordinates of their arithmetic midpoint.	058
+delqremin	Distributive region update, intersect each previously retained polygon with each current association region and keep every nonempty result.	058
+delqrevek	Reversed interval upper-end test, mistaken use of value at least the right endpoint instead of at most it in closed interval membership.	058
+delqrikin	Homogeneous oriented area numerator, cross product of two displacement numerators around a reference vertex with denominator factors omitted only for sign.	058
+delqrudom	Degenerate clipping point, nonempty clipped region of dimension zero produced by restricting a region with another halfspace.	058
+elqravel	Uninformative-capture identity update, leave prior shape regions unchanged when a capture contains fewer observed anchors than the minimum required matches.	058
+elqraven	Maximum reciprocal-rate gap ceiling, upper bound on a matched nominal gap obtained using the maximum permissible reciprocal rate.	058
+elqrefin	Convex-union component overcount, distinct retained convex regions may overlap and need not be distinct connected components.	058
+elqremin	Association order invariance, permuting the processing sequence of informative captures leaves the uncapped exact feasible union unchanged.	058
+elqrevek	Nearest-sample quantization allowance, residual timing radius used to enclose rounding error relative to an underlying noninteger onset.	058
+elqrikin	Rational halfspace residual numerator, evaluate a linear shape inequality at a homogeneous point without performing division.	058
+elqrudom	Segment endpoint canonicalization, represent an exactly collinear nonempty region by its lexicographically extreme homogeneous points.	058
+felqravel	Separated-residual-box precondition, adjacent detected onset separation strictly exceeds twice the configured symmetric timing uncertainty.	058
+felqraven	Minimum reciprocal-rate gap floor, lower bound on a matched nominal gap using the minimum permissible reciprocal rate.	058
+felqrefin	Linear-feature interval from clipped vertices, closed interval bounded by minimum and maximum values of a chosen linear gap over one surviving convex branch.	058
+felqremin	Redundant branch identity, two distinct association histories yield exactly the same convex shape region.	058
+felqrevek	Exact-clock quantized false singleton, imposing zero timing uncertainty on rounded onsets selects one incorrect continuous shape.	058
+felqrikin	Strict clipping crossing, an edge whose endpoints have opposite nonzero halfspace residual signs.	058
+felqrudom	Order-free region fingerprint, sorted canonical vertex keys representing one bounded convex region regardless of cyclic start index.	058
+gelqravel	Region-budget sensitivity pair, run the same observations with two distinct region caps and compare whether the smaller run abstains and the larger returns a feasible union.	058
+gelqraven	Edited gap coefficient vector, signed vector selecting the interior coordinates and fixed endpoint contribution of a matched nominal index pair.	058
+gelqrefin	Projected interval touching merge, combine two closed feature intervals whose adjacent endpoints are exactly equal.	058
+gelqremin	Partial-history survival, a nonempty region retained after a proper prefix of the available recordings.	058
+gelqrevek	Quantization-aware singleton withdrawal, widened timing residual bounds admit the latent sub-sample vector but no longer justify an exact point.	058
+gelqrikin	Clipping crossing point, exact rational intersection of a traversed polygon edge with a newly imposed linear halfspace boundary.	058
+gelqrudom	Exact duplicate region suppression, remove a repeated convex region by its canonical vertex fingerprint while retaining distinct overlapping regions.	058
+helqravel	Peak branch-region occupancy, greatest number of distinct nonempty polygons simultaneously retained for any selected count over a run.	058
+helqraven	Cross-gap association inequality, eliminate the positive inverse rate between two matched gap constraints within one partial correspondence.	058
+helqrefin	Projection gap midpoint, rational average of the right endpoint of one support component and the left endpoint of the next.	058
+helqremin	Region-wise conflict, intersection of one previously supported region with one candidate current association is empty without implying global contradiction.	058
+helqrevek	Off-lattice exact edited-shape certificate, recover a rational normalized anchor location outside the integer tick lattice when observed rates yield exact sample positions.	058
+helqrikin	Closed boundary clip retention, a vertex on a new inequality boundary survives that clipping step.	058
+helqrudom	Oriented-edge containment certificate, a proposed point lies on the nonnegative side of each directed edge of a counterclockwise polygon.	058
+qrelbir	A proposed gap fraction lies between the extreme projected values but outside every retained support interval.	058
+qrelfen	The selected linear gap fraction has at least two separated closed support intervals in the exact edited continuous shape union.	058
+qrelgak	All surviving continuous association regions across the allowed counts reduce to one nominal count and one exact shape point.	058
+qrelkor	Two specified feasible shape vectors for the selected count have a midpoint excluded from the exact continuous union.	058
+qrelmek	The selected anchor count retains at least two vertex-distinct convex association regions, not necessarily disconnected.	058
+qrelpaz	The distinct-region budget was exceeded during continuous association propagation, so the receiver abstains.	058
+qrelshun	A specified rational anchor vector belongs to at least one region of the selected count's exact continuous edited-capture union.	058
+qrelvak	The selected nominal anchor count has a nonempty exact continuous shape union after all informative edited captures.	058

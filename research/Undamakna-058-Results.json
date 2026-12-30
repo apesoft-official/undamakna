@@ -1,0 +1,1495 @@
+{
+  "ledger": {
+    "inherited": 3540,
+    "new": 64,
+    "retired": 0,
+    "active": 3604,
+    "base": 3476,
+    "compounds": 128
+  },
+  "initialBug": {
+    "projectionChecks": 16539,
+    "projectionErrors": 10762,
+    "fix": "intervalHas upper comparison <= 0"
+  },
+  "continuousEdited": {
+    "checks": 5760,
+    "errors": 0,
+    "oldChecks": 5760,
+    "oldErr": 0,
+    "truth": 72,
+    "truthMiss": 0,
+    "vertexChecks": 3041,
+    "vertexErr": 0,
+    "projectionChecks": 16539,
+    "projectionErr": 0,
+    "resource": 0,
+    "states": {
+      "valid": 72
+    },
+    "maxRegions": 166,
+    "attempts": 8702,
+    "firstHull": {
+      "obs": [
+        [
+          10,
+          30,
+          50
+        ]
+      ],
+      "points": [
+        [
+          "280",
+          "320",
+          "3"
+        ],
+        [
+          "12",
+          "24",
+          "1"
+        ]
+      ],
+      "mid": [
+        "158",
+        "196",
+        "3"
+      ],
+      "vertices": [
+        [
+          [
+            "12",
+            "24",
+            "1"
+          ],
+          [
+            "40",
+            "80",
+            "3"
+          ]
+        ],
+        [
+          [
+            "280",
+            "320",
+            "3"
+          ],
+          [
+            "96",
+            "108",
+            "1"
+          ]
+        ]
+      ]
+    },
+    "firstGap": {
+      "obs": [
+        [
+          10,
+          30,
+          50
+        ]
+      ],
+      "i": 2,
+      "j": 3,
+      "I": [
+        [
+          "1/10",
+          "1/9"
+        ],
+        [
+          "7/9",
+          "4/5"
+        ]
+      ],
+      "mid": "4/9",
+      "excluded": true
+    },
+    "capTest": {
+      "state": "resource",
+      "maxRegions": 2,
+      "regionCount": 0
+    }
+  },
+  "directExact": {
+    "checks": 1152,
+    "errors": 0,
+    "vertices": 2471,
+    "vertexErrors": 0,
+    "orderChecks": 3623,
+    "orderErr": 0,
+    "seed": 58089
+  },
+  "wave": {
+    "seed": 58037,
+    "summary": {
+      "clean": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 24,
+        "uniqueCount": 24,
+        "singleton": 24,
+        "correctPoint": 24,
+        "wrongPoint": 0,
+        "trainFrozen": 24,
+        "holdoutPass": 24,
+        "exactWrong": 0,
+        "maxRegions": 1
+      },
+      "mild": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 24,
+        "uniqueCount": 23,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "trainFrozen": 0,
+        "holdoutPass": 0,
+        "exactWrong": 0,
+        "maxRegions": 420
+      },
+      "persistent": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 24,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "trainFrozen": 0,
+        "holdoutPass": 0,
+        "exactWrong": 0,
+        "maxRegions": 7
+      },
+      "invisible": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 24,
+        "singleton": 24,
+        "correctPoint": 0,
+        "wrongPoint": 24,
+        "trainFrozen": 24,
+        "holdoutPass": 24,
+        "exactWrong": 0,
+        "maxRegions": 1
+      },
+      "quantized": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 24,
+        "uniqueCount": 24,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "trainFrozen": 0,
+        "holdoutPass": 0,
+        "exactWrong": 24,
+        "maxRegions": 1
+      },
+      "shift": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 0,
+        "conflict": 24,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 0,
+        "uniqueCount": 0,
+        "singleton": 0,
+        "correctPoint": 0,
+        "wrongPoint": 0,
+        "trainFrozen": 24,
+        "holdoutPass": 0,
+        "exactWrong": 0,
+        "maxRegions": 1
+      },
+      "offgrid": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 24,
+        "uniqueCount": 24,
+        "singleton": 24,
+        "correctPoint": 24,
+        "wrongPoint": 0,
+        "trainFrozen": 24,
+        "holdoutPass": 24,
+        "exactWrong": 0,
+        "maxRegions": 1
+      },
+      "insertion": {
+        "batches": 24,
+        "traces": 144,
+        "onset": 144,
+        "width": 144,
+        "valid": 24,
+        "conflict": 0,
+        "invalid": 0,
+        "resource": 0,
+        "unresolved": 0,
+        "truth": 24,
+        "uniqueCount": 24,
+        "singleton": 24,
+        "correctPoint": 24,
+        "wrongPoint": 0,
+        "trainFrozen": 24,
+        "holdoutPass": 24,
+        "exactWrong": 0,
+        "maxRegions": 5
+      }
+    },
+    "batches": 192,
+    "traces": 1152
+  },
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 419520,
+    "errors": 0,
+    "truthProfiles": 61,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor qrelvak qrelkor",
+        1
+      ],
+      [
+        "varkor qrelfen qrelbir",
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "qrelvak",
+      "qrelmek",
+      "qrelshun",
+      "qrelkor",
+      "qrelfen",
+      "qrelbir",
+      "qrelgak",
+      "qrelpaz",
+      "varkor qrelvak qrelvak",
+      "varkal qrelvak qrelvak",
+      "varkor qrelmek qrelvak",
+      "varkal qrelmek qrelvak",
+      "varkor qrelshun qrelvak",
+      "varkal qrelshun qrelvak",
+      "varkor qrelkor qrelvak",
+      "varkal qrelkor qrelvak",
+      "varkor qrelfen qrelvak",
+      "varkal qrelfen qrelvak",
+      "varkor qrelbir qrelvak",
+      "varkal qrelbir qrelvak",
+      "varkor qrelgak qrelvak",
+      "varkal qrelgak qrelvak",
+      "varkor qrelpaz qrelvak",
+      "varkal qrelpaz qrelvak",
+      "varkor varkor qrelvak qrelvak qrelvak",
+      "varkor varkor qrelvak qrelgak qrelgak",
+      "varkal varkal qrelvak qrelfen qrelfen",
+      "varkor varkor qrelmek qrelkor qrelkor",
+      "varkal varkal qrelmek qrelmek qrelmek",
+      "varkor varkor qrelshun qrelvak qrelvak",
+      "varkor varkor qrelshun qrelgak qrelgak",
+      "varkal varkal qrelshun qrelfen qrelfen",
+      "varkor varkor qrelkor qrelkor qrelkor",
+      "varkal varkal qrelkor qrelmek qrelmek",
+      "varkor varkor qrelfen qrelvak qrelvak",
+      "varkor varkor qrelfen qrelgak qrelgak",
+      "varkal varkal qrelfen qrelfen qrelfen",
+      "varkor varkor qrelbir qrelkor qrelkor",
+      "varkal varkal qrelbir qrelmek qrelmek",
+      "varkor varkor qrelgak qrelvak qrelvak",
+      "varkor varkor qrelgak qrelgak qrelgak",
+      "varkal varkal qrelgak qrelfen qrelfen",
+      "varkor varkor qrelpaz qrelkor qrelkor",
+      "varkal varkal qrelpaz qrelmek qrelmek",
+      "varkor varkor varkor qrelvak qrelvak qrelvak qrelvak",
+      "varkor varkor varkor qrelvak qrelgak qrelgak qrelgak",
+      "varkal varkal varkal qrelvak qrelfen qrelfen qrelfen",
+      "varkor varkor varkor qrelmek qrelkor qrelkor qrelkor",
+      "varkal varkal varkal qrelmek qrelmek qrelmek qrelmek",
+      "varkor varkor varkor qrelshun qrelvak qrelvak qrelvak",
+      "varkor varkor varkor qrelshun qrelgak qrelgak qrelgak",
+      "varkal varkal varkal qrelshun qrelfen qrelfen qrelfen",
+      "varkor varkor varkor qrelkor qrelkor qrelkor qrelkor",
+      "varkal varkal varkal qrelkor qrelmek qrelmek qrelmek",
+      "varkor varkor varkor qrelfen qrelvak qrelvak qrelvak",
+      "varkor varkor varkor qrelfen qrelgak qrelgak qrelgak",
+      "varkal varkal varkal qrelfen qrelfen qrelfen qrelfen",
+      "varkor varkor varkor qrelbir qrelkor qrelkor qrelkor",
+      "varkal varkal varkal qrelbir qrelmek qrelmek qrelmek",
+      "varkor varkor varkor qrelgak qrelvak qrelvak qrelvak",
+      "varkor varkor varkor qrelgak qrelgak qrelgak qrelgak",
+      "varkal varkal varkal qrelgak qrelfen qrelfen qrelfen",
+      "varkor varkor varkor qrelpaz qrelkor qrelkor qrelkor",
+      "varkal varkal varkal qrelpaz qrelmek qrelmek qrelmek"
+    ]
+  },
+  "wire": {
+    "old": 3540,
+    "new": 64,
+    "retired": 0,
+    "active": 3604,
+    "base": 3476,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3540,
+    "oldNormalizedGlosses": 3540,
+    "allCodes": 3604,
+    "prefixFree": true,
+    "digits": 29680,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 3604,
+    "opticalWords": 3604,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "qrelvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          9
+        ]
+      ],
+      [
+        "qrelmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          10
+        ]
+      ],
+      [
+        "qrelshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          11
+        ]
+      ],
+      [
+        "qrelkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          12
+        ]
+      ],
+      [
+        "qrelfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          13
+        ]
+      ],
+      [
+        "qrelbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          14
+        ]
+      ],
+      [
+        "qrelgak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          15
+        ]
+      ],
+      [
+        "qrelpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          16
+        ]
+      ],
+      [
+        "alqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          9,
+          17
+        ]
+      ],
+      [
+        "belqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          9
+        ]
+      ],
+      [
+        "celqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          10
+        ]
+      ],
+      [
+        "delqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          11
+        ]
+      ],
+      [
+        "elqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          12
+        ]
+      ],
+      [
+        "felqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          14
+        ]
+      ],
+      [
+        "helqraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          15
+        ]
+      ],
+      [
+        "alqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          16
+        ]
+      ],
+      [
+        "belqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          10,
+          17
+        ]
+      ],
+      [
+        "celqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          9
+        ]
+      ],
+      [
+        "delqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          10
+        ]
+      ],
+      [
+        "elqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          11
+        ]
+      ],
+      [
+        "felqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          12
+        ]
+      ],
+      [
+        "gelqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          13
+        ]
+      ],
+      [
+        "helqremin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          14
+        ]
+      ],
+      [
+        "alqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          15
+        ]
+      ],
+      [
+        "belqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          16
+        ]
+      ],
+      [
+        "celqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          11,
+          17
+        ]
+      ],
+      [
+        "delqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          9
+        ]
+      ],
+      [
+        "elqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          10
+        ]
+      ],
+      [
+        "felqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          11
+        ]
+      ],
+      [
+        "gelqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          12
+        ]
+      ],
+      [
+        "helqrikin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          13
+        ]
+      ],
+      [
+        "alqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          14
+        ]
+      ],
+      [
+        "belqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          15
+        ]
+      ],
+      [
+        "celqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          16
+        ]
+      ],
+      [
+        "delqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          12,
+          17
+        ]
+      ],
+      [
+        "elqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          9
+        ]
+      ],
+      [
+        "felqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          10
+        ]
+      ],
+      [
+        "gelqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          11
+        ]
+      ],
+      [
+        "helqrudom",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          12
+        ]
+      ],
+      [
+        "alqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          13
+        ]
+      ],
+      [
+        "belqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          14
+        ]
+      ],
+      [
+        "celqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          15
+        ]
+      ],
+      [
+        "delqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          16
+        ]
+      ],
+      [
+        "elqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          13,
+          17
+        ]
+      ],
+      [
+        "felqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          9
+        ]
+      ],
+      [
+        "gelqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          10
+        ]
+      ],
+      [
+        "helqrefin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          11
+        ]
+      ],
+      [
+        "alqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          12
+        ]
+      ],
+      [
+        "belqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          13
+        ]
+      ],
+      [
+        "celqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          14
+        ]
+      ],
+      [
+        "delqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          15
+        ]
+      ],
+      [
+        "elqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          16
+        ]
+      ],
+      [
+        "felqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          14,
+          17
+        ]
+      ],
+      [
+        "gelqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          9
+        ]
+      ],
+      [
+        "helqravel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          10
+        ]
+      ],
+      [
+        "alqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          11
+        ]
+      ],
+      [
+        "belqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          12
+        ]
+      ],
+      [
+        "celqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          13
+        ]
+      ],
+      [
+        "delqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          14
+        ]
+      ],
+      [
+        "elqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          15
+        ]
+      ],
+      [
+        "felqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          16
+        ]
+      ],
+      [
+        "gelqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          15,
+          17
+        ]
+      ],
+      [
+        "helqrevek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          16,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression": {
+    "continuous057Identical": true
+  },
+  "milestones": {
+    "engineering": 90,
+    "changePoints": 0,
+    "independentBlind": "not performed"
+  }
+}
