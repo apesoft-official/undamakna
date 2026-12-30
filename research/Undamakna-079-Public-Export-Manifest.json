@@ -1,0 +1,249 @@
+{
+  "sourceSweep": "079",
+  "baseSweep": "078 verified",
+  "status": "Reviewed language-only research; no license change; no sealed blind assets",
+  "files": {
+    "Undamakna-079-Experiment.js": {
+      "sha256": "7ba5169253443bd1c380822fde47cfe57396ee437559aa94ed1a03507ba652f3",
+      "characters": 4982
+    },
+    "Undamakna-079-Grammar.js": {
+      "sha256": "72311e9e19e164e66f4d693bdde23680cc58031e626f6b2d4df64770dd2d6fe3",
+      "characters": 4258
+    },
+    "Undamakna-079-Lexicon.js": {
+      "sha256": "a17b79144ee3af2fbedac66245d36b41374389cacf15ba648e4fea58ad2c82c1",
+      "characters": 4843
+    },
+    "Undamakna-079-Words.json": {
+      "sha256": "91a48bd66f4c7aacdea3d105a838ac2fc792bacd5bb15761b3c0b306ab3ffdf3",
+      "characters": 9310
+    },
+    "Undamakna-079-Statements.json": {
+      "sha256": "39b0f88ec5b3fe2a1270057a241155270e90cc28c2fe444c092a70a0254012f3",
+      "characters": 2807
+    },
+    "Undamakna-079-Dictionary.jsonl": {
+      "sha256": "a66396e7d1abfe3a6f647ffa050532e163a614b557769cedfffc6afd8f29f5ab",
+      "characters": 679238
+    },
+    "Undamakna-079-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-079-Results.json": {
+      "sha256": "ca371274b6fcde916002da4ecf1064cbefb3f5e4392e87e16a103bb8fc8def6f",
+      "characters": 42674
+    },
+    "Undamakna-079-Wave-Log-01.jsonl": {
+      "sha256": "79bd18d6d649571a2d77e1c83e045edb0e079d02cce6f35de07eb22a41112efc",
+      "characters": 34046
+    },
+    "Undamakna-079-Wave-Log-02.jsonl": {
+      "sha256": "92fe2385b5fa1de9039007b7bd9370e009ad98101affe61dd2cf3f458ec76821",
+      "characters": 33954
+    },
+    "Undamakna-079-Wave-Log-03.jsonl": {
+      "sha256": "b4b3e63d02d5de6561075ad3b8865fdfb41ab74c1d1522e938e9dc7e8d907a3a",
+      "characters": 33957
+    },
+    "Undamakna-079-Wave-Log-04.jsonl": {
+      "sha256": "248b4e6783242ed81531626e0e05f621145e97afaae4c8fe5d9618152ed8c8dc",
+      "characters": 33950
+    },
+    "Undamakna-079-Wave-Log-05.jsonl": {
+      "sha256": "6346d1c24e3131d728c7da0522ebed9d59b7407206155f89a5c55b5e818ac8cb",
+      "characters": 34087
+    },
+    "Undamakna-079-Wave-Log-06.jsonl": {
+      "sha256": "dd24e09f100f2b5a95fc4a67bb2ecd51ec371c5ffa60b93f436ded50680b258e",
+      "characters": 34035
+    },
+    "Undamakna-079-Wave-Log-07.jsonl": {
+      "sha256": "e133ab549b20ee0cd22e806299ce08b4622a19af47771f3b79e6e7310ef79dda",
+      "characters": 34022
+    },
+    "Undamakna-079-Wave-Log-08.jsonl": {
+      "sha256": "a875144ca2bc2273e43a15a1247501ed6da9704b66836c333ec5842d55a7f0cf",
+      "characters": 34085
+    },
+    "Undamakna-079-Wave-Log-09.jsonl": {
+      "sha256": "0ff30fbe491c88e2701ba063edc12fcd947b878b2b548d6497bb96f57031f06b",
+      "characters": 33977
+    },
+    "Undamakna-079-Wave-Log-10.jsonl": {
+      "sha256": "e8aea88fc41e1690e6e3377e985c15b28bf7ed6253cf5d7a6190203c1cfe6f87",
+      "characters": 34177
+    },
+    "Undamakna-079-Wave-Log-11.jsonl": {
+      "sha256": "c55fc5088fe661fea628bf376684cc9fa12df01d262de37223e9363a120187ae",
+      "characters": 34010
+    },
+    "Undamakna-079-Wave-Log-12.jsonl": {
+      "sha256": "feaa7e7bd7a68d717313d8ef5ee70a5fff6b76256a30a2122f4fbad3786da57b",
+      "characters": 33988
+    },
+    "Undamakna-079-Wave-Log-13.jsonl": {
+      "sha256": "98263d470ce3f8b35de848ea1f36f3c17db16716b1c2a0639a97dcca72debe1a",
+      "characters": 34091
+    },
+    "Undamakna-079-Wave-Log-14.jsonl": {
+      "sha256": "45a72f965e60533ca370e191e70fe568d4dc7f554b832b947cd821cb723a7ac1",
+      "characters": 34084
+    },
+    "Undamakna-079-Wave-Log-15.jsonl": {
+      "sha256": "3e314e6ebe645f4ab88f728f77884a59496da52fa0b3d2d2157d2352be6645cd",
+      "characters": 34087
+    },
+    "Undamakna-079-Wave-Log-16.jsonl": {
+      "sha256": "56f2122da85c710bf8f94cd0fdb4da0e1140c0441fafc642efa29b340b18d83e",
+      "characters": 33957
+    },
+    "Undamakna-079-Wave-Log-17.jsonl": {
+      "sha256": "837766555a89a158fb9d0ffcfe37bb16dee1a29a34a5516b7be3d48e41265fc3",
+      "characters": 34100
+    },
+    "Undamakna-079-Wave-Log-18.jsonl": {
+      "sha256": "3a9767ecb28ab47c9de3118fd51d7b64f461216136182aa86a1f38c9a158457a",
+      "characters": 34104
+    },
+    "Undamakna-079-Wave-Log-19.jsonl": {
+      "sha256": "e73e356f148c9827b74dcc7057551c661a00e679318c0a261b1419437e594aa6",
+      "characters": 33972
+    },
+    "Undamakna-079-Wave-Log-20.jsonl": {
+      "sha256": "d72ec81462ebe08333f0b9fec1b97c292d43beb7528d24c299abd233285a8cb2",
+      "characters": 34025
+    },
+    "Undamakna-079-Run.js": {
+      "sha256": "b632ef71e00fafffc2de751075a26eef97eb6aff8714aea216da426fdae14e56",
+      "characters": 1319
+    },
+    "Undamakna-079.md": {
+      "sha256": "f2c9304fd50f395a8e9ed6456bc03c1005bc7881a8aed2680c684d41a260cee2",
+      "characters": 17054
+    },
+    "Undamakna-079-Test-Receipt.json": {
+      "sha256": "19a3083c7bd78ead4df21a1427f3412e27f0594a4bd7eb2d4b9baba213e4ce5f",
+      "characters": 7252
+    },
+    "Undamakna-079-Index-Reconciliation.json": {
+      "sha256": "23b1e8bdad775ead3f3d6f1bd63cf5a51b14ca07f0c594082c88447b546755a1",
+      "characters": 3165
+    }
+  },
+  "dependencies": {
+    "Undamakna-078-Dictionary.jsonl": {
+      "sha256": "84f61700c043744fb581d5a57cb162c8e61dbed562087a78da5b28b48c155457",
+      "characters": 670315
+    }
+  },
+  "publicIndexFiles": {
+    "dictionary/sweep-079.md": {
+      "sha256": "1702f97bcafbd6c3ec171ea55559098d77c88664432bf067ab3df58444152c93",
+      "characters": 8864
+    },
+    "dictionary.tsv": {
+      "sha256": "0d568b2dcce6a6383d5b8e8240aa24831796f338faffa1110109e11ce96eb1aa",
+      "characters": 621932
+    },
+    "README.md": {
+      "sha256": "68cecaa660582da1734e4e9b32caea6b08d362f054e18999b385876c3e2b3e11",
+      "characters": 18205
+    },
+    "GRAMMAR.md": {
+      "sha256": "05ed5342259b491eb0e444a6e3e145ce4761e250eb9bc66a52b9e1389ff9ebc8",
+      "characters": 34491
+    },
+    "RESEARCH.md": {
+      "sha256": "40b3efb294f7f660caf5b4f222bbb68818da26e6b4c82343d176e2d7c14e9a44",
+      "characters": 43150
+    },
+    "RECORDS.md": {
+      "sha256": "61ec0f2811004b32f7e7d542485281b33ba654726adf3b95d04866a48e17ba65",
+      "characters": 15235
+    },
+    "check-register-079.cjs": {
+      "sha256": "e686a56c7aee6702d975201e03e2168d033bd0b9614ff840cf37d2c1651a4f98",
+      "characters": 2679
+    },
+    "check-guide-079.cjs": {
+      "sha256": "278a02b91af2e9be70ba34b277db60528ebe915035c2e7820272ec3b1be9f02b",
+      "characters": 3022
+    },
+    "check-vocabulary-079.cjs": {
+      "sha256": "132c4197721f33de42d98f627d1762b38963c5d9ad332737a55e2b897abdef8a",
+      "characters": 1170
+    },
+    "guide-079-results.json": {
+      "sha256": "31a9e155b3877bad7bcfcd8ae98dffb881427117c4eaeb3b8afea55144ff17bf",
+      "characters": 234
+    },
+    "register-079-results.json": {
+      "sha256": "10366da6858f430f1caaf197d549fa8cd7daf042d2db2a6a7227cc9195927268",
+      "characters": 121
+    },
+    "proposals/interval-results.json": {
+      "sha256": "28f4492914d143384d73906b0efc7ae12b01e03e9f76e99835df28cbc21d0717",
+      "characters": 306
+    }
+  },
+  "publicIndexDependencies": {
+    "proposals/timing.tsv": {
+      "sha256": "748df484c2a52e8bf81e3aac198a9ce3b4878671d85a40d5c7b9669e9550c741",
+      "characters": 1139
+    },
+    "proposals/starter.tsv": {
+      "sha256": "418e8af1d0326cc29caecffcfd48d4a7b44c182aad1ddf4f0ddb8b6d28db211d",
+      "characters": 1543
+    },
+    "proposals/order.tsv": {
+      "sha256": "b3900e2684a787609119bab241610f3880c565a4aa4f10425b634b855b03c3f8",
+      "characters": 947
+    },
+    "proposals/direction.tsv": {
+      "sha256": "4d9cfaadb12208e47ecda18716c5af681fc3b995b785701c933f0232661b4972",
+      "characters": 1295
+    },
+    "proposals/reliability.tsv": {
+      "sha256": "ab3725acdfd1fbddd3959c07e56b3686d3eee9c0c1ff1b9053f2403ef0e506e9",
+      "characters": 1325
+    },
+    "proposals/pause.tsv": {
+      "sha256": "60bd3cb07c66b8f0d375c3c5e0f758bc77efaeef5775ae194fa2a55d63fd15d9",
+      "characters": 2303
+    },
+    "proposals/witness.tsv": {
+      "sha256": "26ce7931cff25624009a785f813bd6dd51fdc1da3047ef0ec31b717f485322f5",
+      "characters": 1057
+    },
+    "proposals/gap.tsv": {
+      "sha256": "a9f49c721de213897385635649e291c3985420abee1707f3cc8767b78078ffcd",
+      "characters": 934
+    },
+    "proposals/intervals.tsv": {
+      "sha256": "473498062b3b42abf80e0237aaa7d8484ab4ce07215420c3a08f50485f4422e2",
+      "characters": 703
+    },
+    "proposals/handoff.tsv": {
+      "sha256": "83b2eaa54ce4d7cab8481e0da6570b6e425f5b5d0cbed704d86e88a32fb94b48",
+      "characters": 987
+    },
+    "proposals/duration.tsv": {
+      "sha256": "c9ebd1d965ad81707c523da77510e9db5fa327fb231c870d61c49f05b36b44ba",
+      "characters": 1891
+    },
+    "proposals/silence.tsv": {
+      "sha256": "ae65465c060bc7e15bbfbcc456c531b49e5a26c7322dcbb2e748a7306d0f4544",
+      "characters": 1542
+    },
+    "proposals/joint.tsv": {
+      "sha256": "2974be43beec00c465e1c94d2373c756041bd35db7d30656ba552b004d76fa1d",
+      "characters": 1748
+    },
+    "proposals/returns.tsv": {
+      "sha256": "2643359e6e85e914381d9bb2f562b1dabaebafe5b78ca769d0af05c7ff9e9b68",
+      "characters": 2572
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# Undamakna grammar · 078
+# Undamakna grammar · 079
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [078 export](research/Undamakna-078-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [079 export](research/Undamakna-079-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-078.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-079.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -361,3 +361,9 @@ Use **fenmin** for feasibility with at most one miss among all six modulo-seven 
 ## Redundant coded-probe scope · 078
 
 **Troqaf**, **troqem**, **troqir** and **troqol** assert zero, one, two or at least three observed support misses for a candidate. **Troqun** and **troqash** refer to the first and last acquired position. For the two possible payloads (1,0,0,0) and (0,0,0,1), queried with four ordered coordinate-unit rows and all-zero response supports, both **zulkav troqun** and **zulkav troqash** hold but **zulkav varkor troqun troqash** is false. Neither candidate misses both. **Zulvar troqem** is true. Empty candidate or acquisition context is unknown. A strict fit is not a guarantee of source identity. See the [definitions](dictionary/sweep-078.md), [record](research/Undamakna-078.md) and [grammar test](research/Undamakna-078-Grammar.js).
+
+## Mixed association scope · 079
+
+For correctly declared tags and remaining unordered output values, **vraquf**, **vraqem** assert zero or one labelled mismatch; **vraqir**, **vraqol** assert zero or one unmatched bag occurrence. **Vraqun** says every acquired tag is wrong and **vraqash** that no bag occurrence matches; both require their respective part to be nonempty. **Vraqesh** requires discrepancies in both parts of the same candidate. **Vraqish** requires strictly more than half the acquired bag occurrences to match.
+
+In a diagnostic family of constant polynomials zero and one, tag coordinate zero with value zero and supply an unlabelled value one. The candidates have discrepancy pairs (0,1) and (1,0). **Zulkav vraqem** and **zulkav vraqol** are both true, but **zulkav varkor vraqem vraqol** is false: no single candidate has both. **Zulvar varkal vraqem vraqol** is true. Keep outer scope explicit, and return unknown with no candidates or no observations. See [the experiment](research/Undamakna-079.md) and [64 new definitions](dictionary/sweep-079.md).

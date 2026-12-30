@@ -1,0 +1,53 @@
+{
+  "sourceSweep": "079",
+  "archivedDraftCount": 159,
+  "currentDraftCount": 176,
+  "concurrentStudy": "Return order",
+  "newUnnumberedDrafts": 17,
+  "headwordAndNormalizedDefinitionCollisionsWith079": 0,
+  "tests": [
+    [
+      "verify.cjs",
+      "PASS",
+      [
+        "{\"active\":4948,\"pages\":46,\"proposals\":13,\"orderedPairs\":1296,\"counts\":[126,84,126,84,126,84,36,84,126,84,126,84,126],\"examples\":2592,\"invalidRejected\":9,\"comparisonSignatures\":13,\"ambiguousPairs\":672}"
+      ]
+    ],
+    [
+      "check-publication.cjs",
+      "PASS",
+      [
+        "{\"edition\":\"079\",\"active\":4948,\"pages\":46,\"drafts\":176}"
+      ]
+    ],
+    [
+      "check-guide-079.cjs",
+      "PASS",
+      [
+        "{\"edition\":\"079\",\"pages\":46,\"examples\":48,\"first48\":3028,\"later\":30,\"active\":4948,\"base\":4820,\"compounds\":128,\"archivedDraftCount\":159,\"thirteenStudyDraftCount\":159,\"activeDraftOverlap\":0}"
+      ]
+    ],
+    [
+      "check-register-079.cjs",
+      "PASS",
+      [
+        "{\"edition\":\"079\",\"headwords\":4948,\"compounds\":128,\"normalizedMatches\":4880,\"documentedVariants\":68}"
+      ]
+    ],
+    [
+      "check-vocabulary-079.cjs",
+      "PASS",
+      [
+        "{\"previous\":4884,\"draftsExcluded\":159,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}"
+      ]
+    ],
+    [
+      "returns.cjs",
+      "PASS",
+      [
+        "{\n  \"draftWords\": 17,\n  \"indexedDrafts\": 176,\n  \"pairs\": 441,\n  \"counts\": {\n    \"zokdarkanul\": 35,\n    \"zokdarkanin\": 35,\n    \"zokdarkanar\": 35,\n    \"zokdarvutul\": 11,\n    \"zokdarvutin\": 13,\n    \"zokdarvutar\": 11,\n    \"zokdarsilom\": 35,\n    \"zokpelkanul\": 11,\n    \"zokpelkanin\": 13,\n    \"zokpelkanar\": 11,\n    \"zokpelvutul\": 35,\n    \"zokpelvutin\": 35,\n    \"zokpelvutar\": 35,\n    \"zokpelsilom\": 35,\n    \"zokminkanom\": 35,\n    \"zokminvutom\": 35,\n    \"zokminsilom\": 21\n  },\n  \"originalGrid\": {\n    \"flashFirst\": 20,\n    \"pulseFirst\": 5,\n    \"together\": 10\n  },\n  \"constrained\": {\n    \"flash\": 35,\n    \"tie\": 35,\n    \"pulse\": 35\n  },\n  \"possibleReturns\": {\n    \"tie/tie\": [\n      \"tie\"\n    ],\n    \"tie/flash\": [\n      \"flash\"\n    ],\n    \"flash/tie\": [\n      \"flash\"\n    ],\n    \"flash/flash\": [\n      \"flash\"\n    ],\n    \"tie/pulse\": [\n      \"pulse\"\n    ],\n    \"flash/pulse\": [\n      \"flash\",\n      \"pulse\",\n      \"tie\"\n    ],\n    \"pulse/tie\": [\n      \"pulse\"\n    ],\n    \"pulse/flash\": [\n      \"flash\",\n      \"pulse\",\n      \"tie\"\n    ],\n    \"pulse/pulse\": [\n      \"pulse\"\n    ]\n  },\n  \"lessonExamples\": 17,\n  \"families\": 131071,\n  \"compositionChecks\": 524284,\n  \"trueCases\": {\n    \"kev zokdarkanul zokdarvutul\": 32768,\n    \"roz zokdarsilom zokpelsilom\": 98304,\n    \"kev zokdarkanul nim zokdarsilom\": 32768,\n    \"nim roz zokdarvutul zokdarvutin\": 32767\n  },\n  \"invalidRejected\": 14\n}"
+      ]
+    ]
+  ],
+  "note": "Concurrent unnumbered study preserved; original numbered experiment and lexical ledger unchanged. No visibility or license change."
+}

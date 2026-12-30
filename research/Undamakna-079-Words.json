@@ -1,0 +1,258 @@
+[
+  [
+    "vraquf",
+    "Tagged discrepancy count is zero in a candidate's mixed labelled-and-bag evaluation."
+  ],
+  [
+    "vraqem",
+    "Tagged discrepancy count is exactly one in a candidate's mixed labelled-and-bag evaluation."
+  ],
+  [
+    "vraqir",
+    "Unlabelled bag discrepancy count is zero after excluding all tagged coordinates."
+  ],
+  [
+    "vraqol",
+    "Unlabelled bag discrepancy count is exactly one after excluding all tagged coordinates."
+  ],
+  [
+    "vraqun",
+    "Every acquired tag is wrong for this candidate, provided at least one tag exists."
+  ],
+  [
+    "vraqash",
+    "No acquired bag element can be matched injectively to this candidate's untagged coordinates, provided the bag is nonempty."
+  ],
+  [
+    "vraqesh",
+    "At least one mismatch occurs in each of the tagged and unlabelled parts of the same candidate."
+  ],
+  [
+    "vraqish",
+    "The candidate predicts a strict majority of acquired bag elements injectively, with no guarantee about tags."
+  ],
+  [
+    "alvrazen",
+    "Evaluation bag: multiset of modular polynomial outputs with all coordinate labels withheld."
+  ],
+  [
+    "belvrazen",
+    "Residue multiplicity profile: ordered seven counts of values zero through six in an evaluation bag."
+  ],
+  [
+    "celvrazen",
+    "Residual evaluation bag: multiset of predicted values at coordinates not referenced by acquired tags."
+  ],
+  [
+    "delvrazen",
+    "Mixed observation signature: ordered prefix of correctly indexed responses together with the multiplicity profile of the remaining responses."
+  ],
+  [
+    "elvrazen",
+    "Bag-signature fiber: coefficient vectors producing the same complete evaluation multiplicity profile."
+  ],
+  [
+    "felvrazen",
+    "Anchored signature fiber: coefficient vectors producing specified tagged responses and specified residual multiplicities."
+  ],
+  [
+    "gelvrazen",
+    "Bag-size loss: number of expected but unobserved untagged evaluations, regardless of their residue."
+  ],
+  [
+    "helvrazen",
+    "Bag surplus: number of acquired untagged values beyond the number of available untagged coordinates."
+  ],
+  [
+    "ilvrazen",
+    "Per-residue matching capacity: lesser of observed and predicted residual multiplicities at one residue."
+  ],
+  [
+    "jelvrazen",
+    "Residual capacity sum: total of the seven per-residue matching capacities."
+  ],
+  [
+    "kelvrazen",
+    "Residual excess vector: seven nonnegative observed-minus-predicted multiplicity deficits clipped below at zero."
+  ],
+  [
+    "melvrazen",
+    "Residual shortage vector: seven nonnegative predicted-minus-observed multiplicity deficits clipped below at zero."
+  ],
+  [
+    "nelvrazen",
+    "Bag deficit balance: difference between total residual shortages and total residual excesses."
+  ],
+  [
+    "pelvrazen",
+    "Indexed discrepancy subtotal: number of acquired tagged values differing from the candidate at their declared coordinates."
+  ],
+  [
+    "qelvrazen",
+    "Joint association discrepancy: indexed discrepancy subtotal plus acquired unlabelled values lacking an equal unused predicted coordinate."
+  ],
+  [
+    "relvrazen",
+    "Coordinate exclusion rule: a coordinate reserved by a tag cannot also explain a bag occurrence, even if the tag disagrees."
+  ],
+  [
+    "alvrasen",
+    "Affine evaluation permutation: map t to a*t+b modulo seven for nonzero a."
+  ],
+  [
+    "belvrasen",
+    "Affine pullback polynomial: polynomial obtained by substituting a*t+b into the original polynomial."
+  ],
+  [
+    "celvrasen",
+    "Evaluation permutation invariance: the complete unlabelled profile remains identical under every bijective coordinate permutation."
+  ],
+  [
+    "delvrasen",
+    "Affine coefficient orbit: set of coefficient vectors of all affine pullbacks of a specified cubic."
+  ],
+  [
+    "elvrasen",
+    "Affine orbit representative: smallest encoded coefficient identifier in an affine coefficient orbit under the declared ordering."
+  ],
+  [
+    "felvrasen",
+    "Affine stabilizer: affine coordinate maps whose pullback leaves the whole polynomial unchanged."
+  ],
+  [
+    "gelvrasen",
+    "Orbit cardinality certificate: size of the affine orbit equals 42 divided by its stabilizer size for this field."
+  ],
+  [
+    "helvrasen",
+    "Cross-orbit bag ambiguity: a bag fiber containing coefficient vectors from at least two distinct affine coefficient orbits."
+  ],
+  [
+    "ilvrasen",
+    "Orbit-to-fiber coincidence test: determine whether each full bag fiber is exactly one affine coefficient orbit in a finite census."
+  ],
+  [
+    "jelvrasen",
+    "Tagged fixed-point constraint: an affine coordinate relabelling leaves a nominated coordinate numerically fixed."
+  ],
+  [
+    "kelvrasen",
+    "Two-point affine identity condition: affine relabelling fixes two distinct field coordinates and hence is the identity."
+  ],
+  [
+    "melvrasen",
+    "Value-preserving tag movement: a coordinate relocates under a permutation but its polynomial value remains unchanged."
+  ],
+  [
+    "nelvrasen",
+    "Coefficient-changing relabelling: a coordinate permutation yields an admissible evaluation sequence of a different coefficient vector."
+  ],
+  [
+    "pelvrasen",
+    "Noncode relabelling: a permuted complete evaluation sequence is not generated by any polynomial of degree at most three."
+  ],
+  [
+    "qelvrasen",
+    "Repeated-value transposition: exchanging two coordinate labels carrying identical residue values."
+  ],
+  [
+    "relvrasen",
+    "Distinct-value transposition: exchanging two coordinate labels carrying unequal residue values."
+  ],
+  [
+    "alvraqen",
+    "Zero-anchor fiber census: partition all coefficient vectors by complete untagged multiplicity profile."
+  ],
+  [
+    "belvraqen",
+    "One-anchor fiber census: partition all coefficient vectors by the value at coordinate zero and remaining multiplicities."
+  ],
+  [
+    "celvraqen",
+    "Two-anchor fiber census: partition all coefficient vectors by values at coordinates zero and one and remaining multiplicities."
+  ],
+  [
+    "delvraqen",
+    "Three-anchor fiber census: partition all coefficient vectors by values at coordinates zero through two and remaining multiplicities."
+  ],
+  [
+    "elvraqen",
+    "Four-anchor saturation: correctly indexed values at four distinct field coordinates uniquely determine the cubic coefficients."
+  ],
+  [
+    "felvraqen",
+    "Anchor refinement map: send each finer labelled signature class to its coarser class after forgetting the newest tag."
+  ],
+  [
+    "gelvraqen",
+    "Fiber crowding maximum: maximum number of coefficient vectors sharing one signature under a selected tag schedule."
+  ],
+  [
+    "helvraqen",
+    "Fiber size spectrum: count of nonempty signature classes of each possible cardinality."
+  ],
+  [
+    "ilvraqen",
+    "Singleton payload fraction: number of source coefficient vectors in singleton signature classes divided by the total coefficient count."
+  ],
+  [
+    "jelvraqen",
+    "Signature diversity fraction: number of distinct mixed observation signatures divided by number of enumerated coefficient vectors."
+  ],
+  [
+    "kelvraqen",
+    "Bag-with-erasure compatibility: every acquired untagged value fits a distinct coordinate while unspecified absent occurrences are allowed."
+  ],
+  [
+    "melvraqen",
+    "Substituted bag compatibility: a candidate admits at most one unmatched acquired unlabelled occurrence with tags exact."
+  ],
+  [
+    "nelvraqen",
+    "Association-radius nesting: every candidate satisfying a smaller joint association discrepancy allowance satisfies a larger allowance."
+  ],
+  [
+    "pelvraqen",
+    "Tagged-radius restriction: candidates satisfying a prescribed bound on tag mismatches separately from the bag bound."
+  ],
+  [
+    "qelvraqen",
+    "Bag-radius restriction: candidates satisfying a prescribed bound on residual bag mismatch independently of tag mismatch."
+  ],
+  [
+    "relvraqen",
+    "Mixed discrepancy budget tradeoff: one global discrepancy allowance can be spent on either tagged or untagged mismatches."
+  ],
+  [
+    "alvravem",
+    "Permutation-blind detector control: all seven outputs detected correctly but coordinate assignments are withheld before inference."
+  ],
+  [
+    "belvravem",
+    "Anchor-preserving shuffle control: correctly tagged prefix held fixed while the remaining measured responses are randomly reordered."
+  ],
+  [
+    "celvravem",
+    "Unlabelled deletion control: remove one output before shuffling the rest without revealing the omitted coordinate."
+  ],
+  [
+    "delvravem",
+    "Unlabelled substitution control: replace one value by a different residue before shuffling a full untagged bag."
+  ],
+  [
+    "elvravem",
+    "Coherent affine mislabelling control: assign measured values from affine-transformed coordinates to the original full ordered labels."
+  ],
+  [
+    "felvravem",
+    "Adjacent coordinate swap control: exchange the acquired values at coordinates zero and one before exact ordered inference."
+  ],
+  [
+    "gelvravem",
+    "Histogram-versus-consumption oracle comparison: compare capacity-sum mismatch counts with sequential removal of equal unused predicted values."
+  ],
+  [
+    "helvravem",
+    "Association-premise failure: the true coefficient payload is outside the declared discrepancy family because stated coordinate associations are wrong."
+  ]
+]

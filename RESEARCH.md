@@ -1,6 +1,12 @@
-# Undamakna research · 078
+# Undamakna research · 079
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Association ambiguity · 079
+
+[Record](research/Undamakna-079.md) · [Runner](research/Undamakna-079-Run.js) · [Results](research/Undamakna-079-Results.json) · [Manifest](research/Undamakna-079-Public-Export-Manifest.json)
+
+64 additions, 4,948 active, zero retired. Exhaustive 2,401 cubic payloads: 85 unlabelled signatures; only seven singleton payloads without tags, 2,023 with three correct tags, all with four. In 2,760 simulated captures no extraction errors; coherent affine mislabelling gives 40 false singletons. Engineering 90% unchanged; no physical or blind interpretation test.
 
 ## 30 December 2026 · When the later signal repeats sooner
 
@@ -268,7 +274,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–078
+## Numbered continuation 050–079
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -315,6 +321,7 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 072 — Prime checks and unknown error location](research/Undamakna-072.md) · [Register comparison](register-072-results.json) · [Guide comparison](guide-072-results.json)
 - [Undamakna 073 — Mixed erasure and substitution](research/Undamakna-073.md) · [Register comparison](register-073-results.json) · [Guide comparison](guide-073-results.json)
 - [Undamakna 078 — Redundant modular evaluations](research/Undamakna-078.md) · [Measurements](research/Undamakna-078-Results.json) · [Register comparison](register-078-results.json)
+- [Undamakna 079 — Association ambiguity](research/Undamakna-079.md) · [Measurements](research/Undamakna-079-Results.json) · [Register comparison](register-079-results.json)
 - [Undamakna 077 — Fresh modular probes](research/Undamakna-077.md) · [Measurements](research/Undamakna-077-Results.json) · [Register comparison](register-077-results.json)
 - [Undamakna 076 — Distinct observations and quorum](research/Undamakna-076.md) · [Measurements](research/Undamakna-076-Results.json) · [Register comparison](register-076-results.json)
 - [Undamakna 075 — Scoped contract and abstention](research/Undamakna-075.md) · [Measurements](research/Undamakna-075-Results.json) · [Register comparison](register-075-results.json)
