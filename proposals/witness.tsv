@@ -1,0 +1,13 @@
+proposal	relation	definition
+zuvlaveth	fusveth	In at least one admissible timing, A finishes strictly before B begins.
+zuvlathal	fusthal	In at least one admissible timing, A ends exactly when B begins.
+zuvlakel	fuskel	In at least one admissible timing, A starts first and ends strictly inside B.
+zuvlaner	fusner	In at least one admissible timing, A shares the start but ends first.
+zuvlamir	fusmir	In at least one admissible timing, A lies strictly inside B.
+zuvlaroth	fusroth	In at least one admissible timing, A starts later and shares the end.
+zuvlarith	fusrith	In at least one admissible timing, A starts first and shares the end.
+zuvlamar	fusmar	In at least one admissible timing, A strictly encloses B.
+zuvlanar	fusnar	In at least one admissible timing, A shares the start but ends later.
+zuvlakal	fuskal	In at least one admissible timing, B starts first and ends strictly inside A.
+zuvlathel	fusthel	In at least one admissible timing, A begins exactly when B ends.
+zuvlavath	fusvath	In at least one admissible timing, A starts strictly after B ends.
