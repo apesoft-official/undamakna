@@ -8,6 +8,8 @@ The register contains 4,308 distinct provisional headwords from research records
 
 ## What changed
 
+[Paired comparison for edition 069](RESEARCH.md#paired-comparison-for-edition-069) · Of 216 simulated messages, choosing the fewest changes narrowed the candidate set for 38. It produced 13 additional correct single answers and one incorrect single answer. Run `node check-holdout-069.cjs` to [reproduce the counts](holdout-069-results.json).
+
 - [Edition 069](research/Undamakna-069.md) adds 64 new defined words and tests bounded changes of corruption policy over ordered signals. A two-change cap retained all in-model holdout source identities, without improving unique source recovery over local decoding.
 - [Edition 068](research/Undamakna-068.md) adds 64 defined words and tests rival-world policy uncertainty, sum-bounded edit allowances, and shared-policy batch decoding. Pooling helped in-model but produced false unique answers under policy misspecification.
 - [Edition 067](research/Undamakna-067.md) adds 64 defined words and tests ordered corruption allowances, candidate-specific sensing and profile misspecification. Across 81 profiles, minimum lengths range from one to five under the bounded catalogue model.
