@@ -1,0 +1,38 @@
+{
+  "sourceSweep": "050",
+  "baseSweep": "048",
+  "interimPredecessor": "049 (unregistered 64 proposals; separate checkpoint)",
+  "status": "private public-ready incremental language artifacts; not complete cumulative export, not published",
+  "encoding": "UTF-8 without added trailing LF; exact code-block contents",
+  "files": {
+    "Undamakna-050.md": {
+      "sha256": "50f3a54a164e3ffa073d8ec4a4de97d3899775a2258a585979bce182d9cdc378",
+      "bytes": 10066
+    },
+    "Undamakna-050-Timing.js": {
+      "sha256": "5cfa6d95ef5fc77258d39cf3bab248af03010c3070d8aca9c7ff54d7214da37d",
+      "bytes": 7709
+    },
+    "Undamakna-050-Design.js": {
+      "sha256": "97a2f266cc0b5bda037b0b2a6574e71660a9675a1c4a6fcd821ed665ef7a8dcf",
+      "bytes": 3990
+    },
+    "Undamakna-050-Grammar.js": {
+      "sha256": "d4c575ab4d55a8d65078ef2048006e059e850c19c721837a3e829a84fad8742e",
+      "bytes": 3755
+    },
+    "Undamakna-050-Lexicon.js": {
+      "sha256": "dd2c22e2f290a3bb9ad63b5d2fbbd9bd146063c22b934ac0ef5f66776328f26e",
+      "bytes": 4429
+    },
+    "Undamakna-050-Words.json": {
+      "sha256": "34ed8bdfde5cc399225b9ad595d586b7f8e972034a32579dcaa953aa8020661a",
+      "bytes": 10785
+    },
+    "Undamakna-050-Results.json": {
+      "sha256": "51323272a5bc96d95276bc8f35fcdbc1e02cda9a594cfc46f4e7be18894d7012",
+      "bytes": 21695
+    }
+  },
+  "hashSelfTest": "SHA-256('abc') verified"
+}

@@ -1,15 +1,17 @@
 # Undamakna · Unda
 
-**Public edition 048 · 29 December 2026**
+**Public edition 050 · 29 December 2026**
 
-The register contains 3,028 distinct provisional headwords from research records 001–048. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 3,092 distinct provisional headwords from research records 001–048 and verified record 050. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [Recorded results](results-048.txt)
 
 ## What changed
 
-- [Records 001–048](RECORDS.md) connects the dictionary to the grammar and the experiments behind it.
-- [Comparing two events](proposals/intervals.md) tests 13 draft relations. They have no assigned codes and do not count toward the 3,028 active entries.
+- [Sweep 050](research/Undamakna-050.md) registers 64 new timing and experiment terms; the older register is unchanged. Numbered source archive catch-up is in progress, so earlier raw artifacts and later sweeps are not yet fully mirrored.
+
+- [Records 001–050](RECORDS.md) connects the dictionary to the grammar and the experiments behind it.
+- [Comparing two events](proposals/intervals.md) tests 13 draft relations. They have no assigned codes and do not count toward the 3,092 active entries.
 - Run `node verify.cjs` in the repository root to compare the TSV and all dictionary pages, check the draft vocabulary, and rerun the endpoint experiment.
 
 ## Your first sentence
@@ -53,5 +55,7 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [varnesh – weshtriven](dictionary/varnesh.md) (200)
 - [weshvarken – zeshdrukir](dictionary/weshvarken.md) (200)
 - [zeshkevron – zurnak](dictionary/zeshkevron.md) (28)
+
+- [Sweep 050 additions](dictionary/sweep-050.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

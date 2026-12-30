@@ -1,4 +1,4 @@
-# A guide to records 001–048
+# A guide to records 001–050
 
 [Home](README.md) · [Grammar lessons](GRAMMAR.md) · [Evidence](RESEARCH.md)
 
@@ -54,3 +54,8 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 | 046 | 64 | 2900 | [vexcert](dictionary/varnesh.md) | Describe a teaching set by its row count, fault budget and witness support. Numerical adequacy alone does not establish origin. |
 | 047 | 64 | 2964 | [domseg](dictionary/dasel.md) | Group repeated observations by domain. Check that group indices and declared lengths agree with the actual rows. |
 | 048 | 64 | 3028 | [parcer](dictionary/olvarken.md) | Allow several labels to share an origin. Withhold a unique answer when admissible partitions disagree. |
+
+## Verified continuation
+
+- 049: unregistered proposals; no active words added.
+- [050](research/Undamakna-050.md): 64 additions, 3,092 active; exact deletion-tolerant timing witnesses and three-valued compositional evaluation. Source artifacts and hashes in [manifest](research/Undamakna-050-Public-Export-Manifest.json).

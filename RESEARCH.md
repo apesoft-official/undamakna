@@ -1,4 +1,4 @@
-# Undamakna research · 048
+# Undamakna research · 050
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -27,3 +27,7 @@ For the 121-row design, all 792 placements of five corrupted labels (selected un
 Wave simulations used the inherited two sampled-data representations, alternating bipolar versus unipolar square, ±2 samples onset jitter, bounded baseline noise ±0.04, gain 0.26–0.70 and periods 20,32,64,97. For the former ambiguous ten-label sequence, 12 guided carrier/role replays reproduced the wrong fixed-label inference but refused the ambiguous partition-union inference; 1,188 lesson rows were read. For the new stronger plan, all 48 combinations of role order, medium and period recovered exact mapping despite five deliberately contaminated labels (one latent paired source plus three singleton source faults; the actual pairing was not transmitted). Receiver decoded the contract and labelled group headers: 48 contract-header readings, 576 group-header readings and 5,808 teaching row readings. The contract was supplied; it was not independently discovered or authenticated.
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
+
+## Numbered continuation 050
+
+[Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.

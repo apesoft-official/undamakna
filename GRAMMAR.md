@@ -1,4 +1,4 @@
-# Undamakna grammar · 048
+# Undamakna grammar · 050
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -114,3 +114,7 @@ Read **varkor** as “both.” The certificate must satisfy the numerical test a
 - paropt: numerical sufficiency and row count equals the derived lower bound; applies to reported unrestricted-family conditions, not to unsupported source assumptions.
 - pargap(t): reported minimum label-key support exceeds 2e by at least t.
 - parrul: recursively compose predicates in prefix syntax with inherited varkor AND, varkal OR, krevneg NOT; octal numeral markers gal/gul, volum terminator, parser depth ceiling eight.
+
+## Deletion-tolerant timing and logic (050)
+
+Use the inherited prefix connectives **varkor** for AND, **varkal** for OR, **krevneg** for NOT. For the scoped timing predicates, an unavailable observation yields unknown; negation preserves unknown. [Worked examples and tested grammar](research/Undamakna-050.md). This extension does not establish independent meaning recovery.

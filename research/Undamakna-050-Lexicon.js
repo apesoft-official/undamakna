@@ -1,0 +1,22 @@
+function reconstruct50(records){
+const name=i=>`Undamakna-${String(i).padStart(3,"0")}.md`,d=[["pem","one"],["tov","two"],["kis","three"],["lan","four"],["vum","five"],["nek","six"],["sha","seven"],["dol","eight"],["zan","add"],["ket","subtract"],["mur","multiply"],["es","equals"]].map(x=>[...x,1]);
+const selectors=["onset of the selected {}","temporal midpoint of the selected {}","endpoint of the selected {}","duration of the selected {}","delay from the reference trigger to the selected {} onset","time between the selected {} onset and the next onset of its kind","immediately preceding {} of the same kind","immediately following {} of the same kind"];
+for(let i=2;i<=48;i++){const f=records[name(i)];if(typeof f!=="string")throw Error("missing "+name(i));if(i===3){for(const row of f.split("\n").filter(x=>/^\| [a-z]+ \| [a-z]+/.test(x))){const a=row.split("|").slice(1,-1).map(x=>x.trim());for(let j=1;j<a.length;j++)d.push([a[j],selectors[j-1].replace("{}",a[0]),i])}}else for(const m of f.matchAll(/^- \*\*([a-z]+)\*\* (?:means |[—–-] )(.*)$/gm))d.push([m[1],m[2].replace(/\.$/,""),i])}
+if(d.length!==3028||new Set(d.map(x=>x[0])).size!==3028)throw Error("prior count mismatch");return d;
+}
+
+function codeAudit50(prior,added){
+const assert=(x,m)=>{if(!x)throw Error(m)},norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,"");assert(prior.length===3028&&added.length===64,"count");let oldnames=new Set(prior.map(x=>x[0])),olddefs=new Set(prior.map(x=>norm(x[1])));assert(oldnames.size===3028,"old form count");assert(new Set(added.map(x=>x[0])).size===64&&new Set(added.map(x=>norm(x[1]))).size===64,"new uniqueness");assert(added.every(([w,d])=>!oldnames.has(w)&&!olddefs.has(norm(d))),"collision");
+const pair=i=>[9+Math.floor(i/9),9+i%9],group=(n,i)=>n<=2?[i]:n<=7?[83-n,i]:n<=24?[76,88-n,i]:n<=41?[76,64,105-n,i]:n<=48?[76,64,64,n+22,i]:[76,64,64,71,i];
+let codes={},counters={};for(const [w,d,n] of [...prior,...added.map(([w,d])=>[w,d,50])]){let g=n<=2?1:n;let i=counters[g]??0;counters[g]=i+1;codes[w]=group(n,i).flatMap(pair)}
+let keys=Object.keys(codes),inv=new Map(keys.map(w=>[codes[w].join(","),w]));assert(inv.size===3092,"wire collision");for(const w of keys){let c=codes[w];for(let i=2;i<c.length;i+=2)assert(!inv.has(c.slice(0,i).join(",")),"prefix collision")}
+function decode(ds){let out=[];for(let i=0;i<ds.length;){let v=null;for(let n of [2,4,6,8,10]){let x=inv.get(ds.slice(i,i+n).join(","));if(x){v=x;i+=n;break}}assert(v,"unknown wire");out.push(v)}return out}
+let seed=50031;const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+let shuffled=keys.slice();for(let i=shuffled.length-1;i>0;i--){let k=Math.floor(rand()*(i+1));[shuffled[i],shuffled[k]]=[shuffled[k],shuffled[i]]}let digit=shuffled.flatMap(w=>codes[w]);
+const N=64,sin=[],cos=[];for(let v=9;v<=17;v++){sin.push(Array.from({length:N},(_,i)=>Math.sin(2*Math.PI*v*i/N)));cos.push(Array.from({length:N},(_,i)=>Math.cos(2*Math.PI*v*i/N)))}
+let sound=[],light=[],acousticDigitErrors=0,opticalDigitErrors=0;for(const v of digit){let gain=.3+.6*rand(),phi=2*Math.PI*rand(),p=Math.cos(phi),q=Math.sin(phi);let y=Array.from({length:N},(_,i)=>gain*(sin[v-9][i]*p+cos[v-9][i]*q)+.10*rand()-.05);let a=sin.map((s,j)=>{let u=0,z=0;for(let i=0;i<N;i++){u+=y[i]*s[i];z+=y[i]*cos[j][i]}return u*u+z*z});let r=9+a.indexOf(Math.max(...a));sound.push(r);if(r!==v)acousticDigitErrors++;let levels=Array.from({length:9},(_,i)=>Array.from({length:8},()=> (i===v-9?gain:0)+.10*rand()-.05).reduce((x,z)=>x+z,0)/8);let o=9+levels.indexOf(Math.max(...levels));light.push(o);if(o!==v)opticalDigitErrors++}
+let ns=decode(sound),nl=decode(light);const good=x=>x.reduce((n,w,i)=>n+Number(w===shuffled[i]),0);return {old:prior.length,new:added.length,cumulative:keys.length,base:2964,lexicalizedCompounds:128,oldDefinitionStringCount:olddefs.size,prefixFree:true,allWordCodes:inv.size,digits:digit.length,acousticDigitErrors,opticalDigitErrors,acousticWords:good(ns),opticalWords:good(nl),newWordCodes:added.map(([w])=>[w,codes[w]]),priorWireGroups:counters}
+}
+const fs=require("fs"),path=require("path"),dir=process.argv[2]||".";
+let records={};for(let i=1;i<=48;i++){const n="Undamakna-"+String(i).padStart(3,"0")+".md";records[n]=fs.readFileSync(path.join(dir,n),"utf8")}
+const added=JSON.parse(fs.readFileSync(path.join(dir,"Undamakna-050-Words.json"),"utf8"));console.log(JSON.stringify(codeAudit50(reconstruct50(records),added),null,2));
