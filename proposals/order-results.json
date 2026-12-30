@@ -1,0 +1,15 @@
+{
+  "draftWords": 12,
+  "gridPairs": 441,
+  "sets": 8191,
+  "orderChecks": 98292,
+  "earlierChecks": 98292,
+  "compositionChecks": 24573,
+  "distinct": 24,
+  "oldPatterns": 12,
+  "expandedPatterns": 128,
+  "possibleBoth": 7696,
+  "splitOnly": 3600,
+  "guaranteed": 1,
+  "invalidRejected": 9
+}
