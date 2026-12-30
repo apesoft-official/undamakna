@@ -115,6 +115,15 @@ Read **varkor** as “both.” The certificate must satisfy the numerical test a
 - pargap(t): reported minimum label-key support exceeds 2e by at least t.
 - parrul: recursively compose predicates in prefix syntax with inherited varkor AND, varkal OR, krevneg NOT; octal numeral markers gal/gul, volum terminator, parser depth ceiling eight.
 
+## Reading a design claim · 066
+
+In [record 066](research/Undamakna-066.md), distinguish a question about **which settings** were selected from a question about **how many captures** were made.
+
+- At setting mask 14, `varkor zharnshun zharnmek` reports that the earlier guarantee fails under the doubled budget and at least one pair remains unresolved.
+- At length five, `varkor zharngak krevneg zharnpaz` says a successful design exists and is not unique. The recorded search found 21.
+
+These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) have their own test grammar and are excluded from edition 066.
+
 ## Deletion-tolerant timing and logic (050)
 
 Use the inherited prefix connectives **varkor** for AND, **varkal** for OR, **krevneg** for NOT. For the scoped timing predicates, an unavailable observation yields unknown; negation preserves unknown. [Worked examples and tested grammar](research/Undamakna-050.md). This extension does not establish independent meaning recovery.
