@@ -128,7 +128,11 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 - At setting mask 14, `varkor zharnshun zharnmek` reports that the earlier guarantee fails under the doubled budget and at least one pair remains unresolved.
 - At length five, `varkor zharngak krevneg zharnpaz` says a successful design exists and is not unique. The recorded search found 21.
 
-These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) have their own test grammar and are excluded from edition 066.
+These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
+
+### Scope in the order proposal
+
+Fix the two events before asking a question. In `kev zuvladaf zuvlavok`, each predicate tests possibility separately. The first can be true because of one timing and the second because of another. In `kev zuvmadaf zuvmavok`, both statements must hold for every timing. No new meaning for **kev** is required. See the [two possible sightings](proposals/order.md).
 
 ## Deletion-tolerant timing and logic (050)
 
