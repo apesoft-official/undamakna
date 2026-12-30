@@ -2,6 +2,16 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · One timing, three facts
+
+[Lesson](proposals/joint.md) · [Definitions](proposals/joint.tsv) · [Test](joint.cjs) · [Measurements](proposals/joint-results.json)
+
+Twelve unnumbered written proposals combine the starter, join and relative duration in one possible handoff. One question distinguishes the disjoint sets left unresolved by the starter study. The twelve questions alone gave 4,096 answer sets. Adding the earlier universal coverage question distinguished all 8,191 nonempty subsets of the 13 modeled categories. Removing any one new question left 7,423 answer sets even with all 36 earlier questions and the universal coverage question available.
+
+The runner tested 106,483 individual answers and 24,573 compound answers. The six-tick grid preserves neither exact timestamps nor differences among timings without a necessary handoff. These are guided tests of defined meanings. No listener or blind inference was tested.
+
+The [draft index](proposals/index.md) now covers 135 proposals across eleven studies. The starter runner reads its original ten tables to preserve its archived result. Edition 075 remains at 4,692 active entries. No registered spelling, code or sense changed.
+
 ## 30 December 2026 · Reading the draft counts in edition 075
 
 The [archived guide](guide-075-results.json) covers nine studies through duration. Its 111 drafts exclude the 12 later [starter proposals](proposals/starter.tsv). The [publication check](check-publication.cjs) now rebuilds the current draft index from the study list, checks each definition and link against its table, and compares each saved running count at the stage it describes. All 123 indexed proposals were distinct from the 4,692 registered spellings. These are publication checks with no new language trials.
@@ -12,7 +22,7 @@ The [archived guide](guide-075-results.json) covers nine studies through duratio
 
 Twelve unnumbered written proposals ask whether the identity of the starter and the relative duration hold in the same handoff. The previous two studies gave 616 answer sets across 8,191 sets of timing patterns. Adding the starter comparison produced 1,714. In 1,440 cases B could start and could last longer but never did both together. Two disjoint sets still agree on all 36 questions. These are guided logical comparisons using supplied event labels. Blind comprehension remains untested.
 
-The [draft dictionary](proposals/index.md) contains 123 proposals. The duration test reads its original nine tables to preserve its archived 111-entry result. The new runner checks ten tables for spelling collisions and compares the new definitions against registered and earlier definitions. All 3,028 rows of the [048 register](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) remain unchanged. No active words, codes or numbered releases were added here.
+The [draft dictionary](proposals/index.md) contained 123 proposals at this stage. The duration test reads its original nine tables to preserve its archived 111-entry result. The new runner checks ten tables for spelling collisions and compares the new definitions against registered and earlier definitions. All 3,028 rows of the [048 register](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) remain unchanged. No active words, codes or numbered releases were added here.
 
 ## 30 December 2026 · Duration inside a gap
 

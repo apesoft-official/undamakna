@@ -130,6 +130,12 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### One timing, three facts (draft)
+
+The [joint handoff table](proposals/joint.md) lists twelve complete possibility claims. For example, `zemkanar` requires a single timing in which B starts a necessary handoff, the sounds meet without overlap and B lasts longer inside the gap. Establishing the three facts in different timings is insufficient.
+
+In a gap [0,6), allow B [0,4) and D [4,6), or B [0,6) and D [2,4). The first timing makes `zemkanar` true. In the second, B covers the entire gap alone. Say `kev zemkanar nim zovmaren`. Here **nim** denies that every timing requires both sounds. At least one timing must lack a necessary handoff. Removing the second timing makes the compound false while `zemkanar` remains true.
+
 ### Starter and duration (draft)
 
 The [starter questions](proposals/starter.md) keep the starter and the duration comparison in the same timing. Use the fixed gap and clipping rules below. The proposed `zunlakar` requires at least one necessary handoff in which B starts and covers more time inside the gap than D. The proposed `zunmakar` requires that in every admissible timing.

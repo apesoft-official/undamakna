@@ -64,3 +64,5 @@ The extra questions still lose information. Consider two sets of possibilities.
 In A, a contact always has a longer starter. In B, a contact always has a shorter starter. The sets share no timing pattern. Yet all 36 questions give identical answers. The identity of the starter, the join and the longer sound have to be related within one timing to tell these sets apart.
 
 The guided run checked 294,876 individual answers, 32,764 compound answers, six examples and 15 invalid inputs. The 36 predicates have distinct truth columns. That does not establish that every expression is essential. For example, a universal claim can sometimes be paraphrased by ruling out all competing outcomes. No human listening, blind inference or frequencies in natural speech were tested.
+
+[Next lesson · Which three facts happened together?](joint.md) tests the two sets above with a question that requires one timing to support all three facts.

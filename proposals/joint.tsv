@@ -1,0 +1,13 @@
+proposal	starter	join	longer	definition
+zemkanar	B	meet	B	In at least one admissible timing, B starts a necessary handoff at exact contact and B lasts longer inside the gap.
+zemkanel	B	meet	D	In at least one admissible timing, B starts a necessary handoff at exact contact and D lasts longer inside the gap.
+zemkanin	B	meet	Equal	In at least one admissible timing, B starts a necessary handoff at exact contact and the durations are equal inside the gap.
+zemkavar	B	overlap	B	In at least one admissible timing, B starts a necessary handoff with positive overlap and B lasts longer inside the gap.
+zemkavel	B	overlap	D	In at least one admissible timing, B starts a necessary handoff with positive overlap and D lasts longer inside the gap.
+zemkavin	B	overlap	Equal	In at least one admissible timing, B starts a necessary handoff with positive overlap and the durations are equal inside the gap.
+zemmanar	D	meet	B	In at least one admissible timing, D starts a necessary handoff at exact contact and B lasts longer inside the gap.
+zemmanel	D	meet	D	In at least one admissible timing, D starts a necessary handoff at exact contact and D lasts longer inside the gap.
+zemmanin	D	meet	Equal	In at least one admissible timing, D starts a necessary handoff at exact contact and the durations are equal inside the gap.
+zemmavar	D	overlap	B	In at least one admissible timing, D starts a necessary handoff with positive overlap and B lasts longer inside the gap.
+zemmavel	D	overlap	D	In at least one admissible timing, D starts a necessary handoff with positive overlap and D lasts longer inside the gap.
+zemmavin	D	overlap	Equal	In at least one admissible timing, D starts a necessary handoff with positive overlap and the durations are equal inside the gap.

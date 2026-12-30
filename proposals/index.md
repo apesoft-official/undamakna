@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 123 written proposals across ten studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 135 written proposals across eleven studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -31,6 +31,18 @@
 | zavmamar | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
 | zavmamel | In every admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
 | zavmamin | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
+| zemkanar | In at least one admissible timing, B starts a necessary handoff at exact contact and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemkanel | In at least one admissible timing, B starts a necessary handoff at exact contact and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemkanin | In at least one admissible timing, B starts a necessary handoff at exact contact and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemkavar | In at least one admissible timing, B starts a necessary handoff with positive overlap and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemkavel | In at least one admissible timing, B starts a necessary handoff with positive overlap and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemkavin | In at least one admissible timing, B starts a necessary handoff with positive overlap and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemmanar | In at least one admissible timing, D starts a necessary handoff at exact contact and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemmanel | In at least one admissible timing, D starts a necessary handoff at exact contact and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemmanin | In at least one admissible timing, D starts a necessary handoff at exact contact and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemmavar | In at least one admissible timing, D starts a necessary handoff with positive overlap and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemmavel | In at least one admissible timing, D starts a necessary handoff with positive overlap and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zemmavin | In at least one admissible timing, D starts a necessary handoff with positive overlap and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zethkar | B covers all of A but does not cover all of C. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethkel | B covers all of C but does not cover all of A. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethkum | B covers all of A and all of C. | [gap](gap.md) | [TSV](gap.tsv) |

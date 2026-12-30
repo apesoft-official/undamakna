@@ -1,0 +1,30 @@
+{
+  "draftWords": 12,
+  "indexedDrafts": 135,
+  "clippedPairs": 441,
+  "requiredPairs": 30,
+  "patterns": 13,
+  "families": 8191,
+  "atomicChecks": 106483,
+  "compositionChecks": 24573,
+  "priorProfiles": 1714,
+  "priorPlusJoint": 4228,
+  "jointOnly": 4096,
+  "jointWithCoverage": 8191,
+  "withoutOneJoint": [
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423,
+    7423
+  ],
+  "examples": 7,
+  "invalidRejected": 15
+}
