@@ -1,0 +1,4057 @@
+{
+  "ledger": {
+    "previous": 5012,
+    "additions": 64,
+    "retired": 0,
+    "active": 5076,
+    "base": 4948,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 176
+  },
+  "experiment": {
+    "hard": {
+      "strong": {
+        "pairCount": 126,
+        "distanceHistogram": {
+          "3": 126
+        },
+        "groupInjectivityCounts": [
+          6,
+          6,
+          6
+        ],
+        "singleFault": {
+          "n": 756,
+          "trueRetained": 756,
+          "correctUnique": 756,
+          "falseUnique": 0,
+          "ambiguous": 0,
+          "empty": 0,
+          "readingRadiusCorrect": 144,
+          "readingRadiusFalseUnique": 0,
+          "readingRadiusEmpty": 612,
+          "readingRadiusAmbiguous": 0
+        },
+        "singleFaultErasure": {
+          "n": 1512,
+          "trueRetained": 1512,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "ambiguous": 1512,
+          "empty": 0
+        },
+        "softPair": {
+          "n": 126,
+          "bothRetained": 126
+        },
+        "example": null
+      },
+      "weak": {
+        "pairCount": 126,
+        "distanceHistogram": {
+          "2": 18,
+          "3": 108
+        },
+        "groupInjectivityCounts": [
+          6,
+          6,
+          0
+        ],
+        "singleFault": {
+          "n": 756,
+          "trueRetained": 756,
+          "correctUnique": 684,
+          "falseUnique": 0,
+          "ambiguous": 72,
+          "empty": 0,
+          "readingRadiusCorrect": 324,
+          "readingRadiusFalseUnique": 36,
+          "readingRadiusEmpty": 396,
+          "readingRadiusAmbiguous": 0
+        },
+        "singleFaultErasure": {
+          "n": 1512,
+          "trueRetained": 1512,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "ambiguous": 1512,
+          "empty": 0
+        },
+        "softPair": {
+          "n": 126,
+          "bothRetained": 126
+        },
+        "example": {
+          "truth": {
+            "id": 1,
+            "a": 1,
+            "b": 1
+          },
+          "alternate": {
+            "id": 6,
+            "a": 1,
+            "b": 6
+          },
+          "badGroup": 0,
+          "admitted": [
+            1,
+            6
+          ],
+          "groups": [
+            [
+              {
+                "kind": "linear",
+                "t": 0,
+                "mask": 64
+              },
+              {
+                "kind": "linear",
+                "t": 1,
+                "mask": 1
+              }
+            ],
+            [
+              {
+                "kind": "square",
+                "t": 0,
+                "mask": 2
+              },
+              {
+                "kind": "shift-square",
+                "t": 0,
+                "mask": 1
+              }
+            ],
+            [
+              {
+                "kind": "square",
+                "t": 0,
+                "mask": 2
+              }
+            ]
+          ]
+        }
+      }
+    },
+    "captures": 8560,
+    "softCaptures": 693,
+    "detectionErrors": 0,
+    "oracleChecks": 18480,
+    "oracleFailures": 0,
+    "summary": [
+      {
+        "mode": "clean",
+        "n": 40,
+        "strict": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "reading": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        }
+      },
+      {
+        "mode": "oneGroup",
+        "n": 40,
+        "strict": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 0
+        },
+        "reading": {
+          "mapRetained": 9,
+          "sourceRetained": 9,
+          "correctUnique": 9,
+          "falseUnique": 0,
+          "empty": 31,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        }
+      },
+      {
+        "mode": "twoGroups",
+        "n": 40,
+        "strict": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 0
+        },
+        "reading": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 11,
+          "empty": 29,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        }
+      },
+      {
+        "mode": "allGroups",
+        "n": 40,
+        "strict": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "reading": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        }
+      },
+      {
+        "mode": "faultErasure",
+        "n": 40,
+        "strict": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 0
+        },
+        "reading": {
+          "mapRetained": 9,
+          "sourceRetained": 9,
+          "correctUnique": 5,
+          "falseUnique": 7,
+          "empty": 24,
+          "ambiguous": 4,
+          "minMaps": 0,
+          "maxMaps": 2
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "minMaps": 2,
+          "maxMaps": 2
+        }
+      },
+      {
+        "mode": "cleanSoft",
+        "n": 40,
+        "strict": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "reading": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 39,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 1,
+          "minMaps": 1,
+          "maxMaps": 2
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 36,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 4,
+          "minMaps": 1,
+          "maxMaps": 2
+        }
+      },
+      {
+        "mode": "faultSoft",
+        "n": 40,
+        "strict": {
+          "mapRetained": 1,
+          "sourceRetained": 1,
+          "correctUnique": 1,
+          "falseUnique": 0,
+          "empty": 39,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 1
+        },
+        "reading": {
+          "mapRetained": 16,
+          "sourceRetained": 16,
+          "correctUnique": 14,
+          "falseUnique": 0,
+          "empty": 24,
+          "ambiguous": 2,
+          "minMaps": 0,
+          "maxMaps": 2
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 37,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 3,
+          "minMaps": 1,
+          "maxMaps": 2
+        }
+      },
+      {
+        "mode": "weakOne",
+        "n": 40,
+        "strict": {
+          "mapRetained": 0,
+          "sourceRetained": 0,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 0
+        },
+        "reading": {
+          "mapRetained": 3,
+          "sourceRetained": 3,
+          "correctUnique": 3,
+          "falseUnique": 6,
+          "empty": 31,
+          "ambiguous": 0,
+          "minMaps": 0,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 33,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 7,
+          "minMaps": 1,
+          "maxMaps": 2
+        }
+      },
+      {
+        "mode": "weakClean",
+        "n": 40,
+        "strict": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "reading": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        }
+      },
+      {
+        "mode": "erasure",
+        "n": 40,
+        "strict": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "reading": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 40,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "minMaps": 1,
+          "maxMaps": 1
+        }
+      },
+      {
+        "mode": "pairedSoft",
+        "n": 40,
+        "strict": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "minMaps": 2,
+          "maxMaps": 2
+        },
+        "reading": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "minMaps": 2,
+          "maxMaps": 2
+        },
+        "group": {
+          "mapRetained": 40,
+          "sourceRetained": 40,
+          "correctUnique": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "minMaps": 2,
+          "maxMaps": 2
+        }
+      }
+    ]
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "divergent witnesses",
+        "F": [
+          0,
+          1
+        ],
+        "q1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          0
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          null,
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "mixed group",
+        "F": [
+          0,
+          1
+        ],
+        "q1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          0
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 1
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 4
+            }
+          ],
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          null
+        ]
+      },
+      {
+        "label": "empty family",
+        "F": [],
+        "q1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          0
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          null,
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "absent references",
+        "F": [
+          0
+        ],
+        "q1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "q2": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          0
+        ],
+        "groups": [
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "label": "clean group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 64
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "clean actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 64
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "oneGroup group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "oneGroup actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "twoGroups group radius1",
+        "F": [
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 16
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 2
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "twoGroups actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 16
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 2
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "allGroups group radius1",
+        "F": [
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 16
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 2
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 16
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 1
+            }
+          ]
+        ]
+      },
+      {
+        "label": "allGroups actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 16
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 2
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 16
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 1
+            }
+          ]
+        ]
+      },
+      {
+        "label": "faultErasure group radius1",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          null,
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "faultErasure actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          null,
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "cleanSoft group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 34
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 68
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 18
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 33
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 66
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 3
+            }
+          ]
+        ]
+      },
+      {
+        "label": "cleanSoft actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 34
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 68
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 18
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 33
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 66
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 3
+            }
+          ]
+        ]
+      },
+      {
+        "label": "faultSoft group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 36
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 17
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 66
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 33
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 34
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 66
+            }
+          ]
+        ]
+      },
+      {
+        "label": "faultSoft actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 36
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 17
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 66
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 33
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 34
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 66
+            }
+          ]
+        ]
+      },
+      {
+        "label": "weakOne group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "weakOne actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 4
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "weakClean group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 64
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "weakClean actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 64
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 1
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "erasure group radius1",
+        "F": [
+          29
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 64
+            }
+          ],
+          null,
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "erasure actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 64
+            }
+          ],
+          null,
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 2
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 2
+            }
+          ]
+        ]
+      },
+      {
+        "label": "pairedSoft group radius1",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 6
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 65
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 18
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 3
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 18
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 3
+            }
+          ]
+        ]
+      },
+      {
+        "label": "pairedSoft actual and alternate",
+        "F": [
+          29,
+          30
+        ],
+        "q1": [
+          1,
+          6,
+          2,
+          6,
+          0,
+          1,
+          5
+        ],
+        "q2": [
+          6,
+          0,
+          1,
+          5,
+          1,
+          6,
+          2
+        ],
+        "groups": [
+          [
+            {
+              "kind": "linear",
+              "t": 0,
+              "mask": 6
+            },
+            {
+              "kind": "linear",
+              "t": 1,
+              "mask": 65
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 18
+            },
+            {
+              "kind": "shift-square",
+              "t": 0,
+              "mask": 3
+            }
+          ],
+          [
+            {
+              "kind": "square",
+              "t": 0,
+              "mask": 18
+            },
+            {
+              "kind": "square",
+              "t": 1,
+              "mask": 3
+            }
+          ]
+        ]
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 114816,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 144,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulkav varkor brankol brankun",
+        0,
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav brankol",
+        1,
+        0,
+        2,
+        2,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav brankun",
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulvar brankem",
+        1,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulvar brankish",
+        1,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "zulkav brankash",
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav brankir",
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "zulvar brankuv",
+        0,
+        0,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "zulkav varkor brankol brankun",
+      "zulkav brankol",
+      "zulkav brankun",
+      "zulvar brankem",
+      "zulvar brankish",
+      "zulkav brankash",
+      "zulkav brankir",
+      "zulvar brankuv",
+      "zulkav varkal brankem brankun",
+      "zulvar varkor brankun brankem",
+      "zulkav varkor brankesh brankash",
+      "zulvar varkal varkor brankuv brankuv brankir",
+      "zulkav varkal varkor brankuv brankir brankesh",
+      "zulvar varkor varkor brankuv brankash brankol",
+      "zulkav varkor varkor brankuv brankish brankish",
+      "zulvar varkal varkal brankuv brankem brankun",
+      "zulkav varkor varkal brankuv brankun brankuv",
+      "zulvar varkor varkal brankuv brankesh brankash",
+      "zulkav varkal varkor brankem brankuv brankem",
+      "zulvar varkal varkor brankem brankir brankesh",
+      "zulkav varkor varkor brankem brankash brankir",
+      "zulvar varkor varkor brankem brankish brankish",
+      "zulkav varkal varkal brankem brankem brankol",
+      "zulvar varkor varkal brankem brankun brankuv",
+      "zulkav varkor varkal brankem brankesh brankun",
+      "zulvar varkal varkor brankir brankuv brankem",
+      "zulkav varkal varkor brankir brankir brankash",
+      "zulvar varkor varkor brankir brankash brankir",
+      "zulkav varkor varkor brankir brankish brankesh",
+      "zulvar varkal varkal brankir brankem brankol",
+      "zulkav varkal varkal brankir brankol brankish",
+      "zulvar varkor varkal brankir brankesh brankun",
+      "zulkav varkal varkor brankol brankuv brankuv",
+      "zulvar varkal varkor brankol brankir brankash",
+      "zulkav varkor varkor brankol brankash brankem",
+      "zulvar varkor varkor brankol brankish brankesh",
+      "zulkav varkal varkal brankol brankem brankir",
+      "zulvar varkal varkal brankol brankol brankish",
+      "zulkav varkor varkal brankol brankesh brankol",
+      "zulvar varkal varkor brankun brankuv brankuv",
+      "zulkav varkal varkor brankun brankir brankun",
+      "zulvar varkor varkor brankun brankash brankem",
+      "zulkav varkor varkor brankun brankish brankash",
+      "zulvar varkal varkal brankun brankem brankir",
+      "zulkav varkal varkal brankun brankol brankesh",
+      "zulvar varkor varkal brankun brankesh brankol",
+      "zulkav varkor varkor brankash brankuv brankish",
+      "zulvar varkal varkor brankash brankir brankun",
+      "zulkav varkor varkor brankash brankash brankuv",
+      "zulvar varkor varkor brankash brankish brankash",
+      "zulkav varkal varkal brankash brankem brankem",
+      "zulvar varkal varkal brankash brankol brankesh",
+      "zulkav varkor varkal brankash brankesh brankir",
+      "zulvar varkor varkor brankesh brankuv brankish",
+      "zulkav varkal varkor brankesh brankir brankol",
+      "zulvar varkor varkor brankesh brankash brankuv",
+      "zulkav varkor varkor brankesh brankish brankun",
+      "zulvar varkal varkal brankesh brankem brankem",
+      "zulkav varkal varkal brankesh brankol brankash",
+      "zulvar varkor varkal brankesh brankesh brankir",
+      "zulkav varkor varkor brankish brankuv brankesh",
+      "zulvar varkal varkor brankish brankir brankol",
+      "zulkav varkal varkor brankish brankun brankish",
+      "zulvar varkor varkor brankish brankish brankun"
+    ]
+  },
+  "wire": {
+    "old": 5012,
+    "new": 64,
+    "retired": 0,
+    "active": 5076,
+    "base": 4948,
+    "lexicalizedCompounds": 128,
+    "oldForms": 5012,
+    "oldNormalizedGlosses": 5012,
+    "allCodes": 5076,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 51884,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 5076,
+    "opticalWords": 5076,
+    "grammarStatements": 64,
+    "grammarWordTokens": 348,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "brankuv",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "brankem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "brankir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "brankol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "brankun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "brankash",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "brankesh",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "brankish",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "albraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "belbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "celbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "delbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "elbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "felbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "helbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "melbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "nelbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "pelbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "qelbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "relbraven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "albraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "belbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "celbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "delbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "elbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "felbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "gelbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "helbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "ilbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "jelbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "kelbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "melbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "nelbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "pelbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "qelbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "relbraken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "albravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "belbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "celbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "delbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "elbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "felbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "gelbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "helbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "ilbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "jelbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "kelbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "melbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "nelbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "pelbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "qelbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "relbravem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "albravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "belbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "celbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "delbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "elbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "felbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "gelbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "helbravun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  }
+}

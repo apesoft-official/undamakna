@@ -1,14 +1,16 @@
 # Undamakna · Unda
 
-**Public edition 080 · 30 December 2026**
+**Public edition 081 · 30 December 2026**
 
-The register contains 5,012 distinct provisional headwords from research records 001–048 and verified records 050–080. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 5,076 distinct provisional headwords from research records 001–048 and verified records 050–081. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
 
-- [How much of each signal is shared?](proposals/shares.md) gives 16 draft words for comparing two durations. All sixteen meanings occur on ticks 0–6. [Try the grammar examples](GRAMMAR.md#comparing-shared-time-draft) or [inspect the counts](proposals/shares-results.json). The active dictionary stays at 5,012 headwords.
+- [Edition 081](research/Undamakna-081.md) adds 64 words and corrects one bounded correlated reference-group fault in all 756 exhaustive hard cases and 40 simulated source cases; two faulty groups give false singleton recovery.
+
+- [How much of each signal is shared?](proposals/shares.md) gives 16 draft words for comparing two durations. All sixteen meanings occur on ticks 0–6. [Try the grammar examples](GRAMMAR.md#comparing-shared-time-draft) or [inspect the counts](proposals/shares-results.json). This draft study added no active headwords.
 
 - [Which signal lasted beyond the other?](GRAMMAR.md#which-signal-lasted-beyond-the-other) joins two comparisons using existing words. On the seven-tick grid, 140 overlapping pairs had two strict orders and 161 had at least one tie. [See the guided check](overlap-results.json).
 
@@ -94,9 +96,11 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 080 guide check](guide-080-results.json) · All 48 early examples, 31 later record totals and 5,012 definitions on 47 pages agree with the register. The edition archived 176 drafts through [return order](proposals/returns.md). All [192 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-080.cjs` from the repository root.
+[Edition 081 guide check](guide-081-results.json) · All 48 early examples, 32 later record totals and 5,076 definitions on 48 pages agree with the register. The edition archived 176 drafts through [return order](proposals/returns.md). All [192 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-081.cjs` from the repository root.
 
-[Register comparison](register-080-results.json) · All 5,012 headwords match the [080 research export](research/Undamakna-080-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-080.cjs` to reproduce the comparison.
+[Register comparison](register-081-results.json) · All 5,076 headwords match the [081 research export](research/Undamakna-081-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-081.cjs` to reproduce the comparison.
+
+The [081 experiment](research/Undamakna-081.md) tested 756 one-group hard faults per design, 8,560 simulated captures and 4,416 scoped structures. The guaranteed correction holds only within the hard fault bound.
 
 The [080 experiment](research/Undamakna-080.md) evaluated 307,328 subset/payload signatures, 100,842 source/map cases, 5,840 simulated captures and 4,416 scoped structures. Shared shifts and exact pilots resolve association under stated premises, not authenticity.
 
@@ -185,5 +189,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 078 additions](dictionary/sweep-078.md) (64)
 - [Sweep 079 additions](dictionary/sweep-079.md) (64)
 - [Sweep 080 additions](dictionary/sweep-080.md) (64)
+- [Sweep 081 additions](dictionary/sweep-081.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

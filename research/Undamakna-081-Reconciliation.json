@@ -1,0 +1,40 @@
+{
+  "sourceSweep": "081",
+  "archivedDraftCount": 176,
+  "currentDraftCount": 192,
+  "newConcurrentDrafts": 16,
+  "addedWordCollisions": 0,
+  "note": "Preserve the separate concurrent shared-time study and its historical ledger; the 16 proposals remain outside the active register. Root navigation merges both contributions. No numbered experiment was changed.",
+  "tests": [
+    {
+      "command": "node check-publication.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"081\",\"active\":5076,\"pages\":48,\"drafts\":192}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-guide-081.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"081\",\"pages\":48,\"examples\":48,\"first48\":3028,\"later\":32,\"active\":5076,\"base\":4948,\"compounds\":128,\"archivedDraftCount\":176,\"fourteenStudyDraftCount\":176,\"activeDraftOverlap\":0}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-register-081.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"081\",\"headwords\":5076,\"compounds\":128,\"normalizedMatches\":5008,\"documentedVariants\":68}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node shares.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"draftWords\": 16,\n  \"indexedDrafts\": 192,\n  \"pairs\": 876,\n  \"excluded\": 420,\n  \"byLimit\": [\n    1,\n    3,\n    8,\n    11,\n    14,\n    16,\n    16,\n    16\n  ],\n  \"counts\": {\n    \"zefralral\": 36,\n    \"zefralmir\": 84,\n    \"zefralvos\": 46,\n    \"zefralkun\": 164,\n    \"zefmirral\": 84,\n    \"zefmirmir\": 64,\n    \"zefmirvos\": 14,\n    \"zefmirkun\": 14,\n    \"zefvosral\": 46,\n    \"zefvosmir\": 14,\n    \"zefvosvos\": 18,\n    \"zefvoskun\": 36,\n    \"zefkunral\": 164,\n    \"zefkunmir\": 14,\n    \"zefkunvos\": 36,\n    \"zefkunkun\": 42\n  },\n  \"examples\": 16,\n  \"nonemptySets\": 65535,\n  \"scopeChecks\": 262140,\n  \"splitWitness\": 8192,\n  \"rejected\": 14\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node verify.cjs",
+      "exit": 0,
+      "stdout": "{\"active\":5076,\"pages\":48,\"proposals\":13,\"orderedPairs\":1296,\"counts\":[126,84,126,84,126,84,36,84,126,84,126,84,126],\"examples\":2592,\"invalidRejected\":9,\"comparisonSignatures\":13,\"ambiguousPairs\":672}\n",
+      "stderr": ""
+    }
+  ]
+}

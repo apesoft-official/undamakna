@@ -1,4 +1,4 @@
-# Undamakna grammar · 080
+# Undamakna grammar · 081
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [080 export](research/Undamakna-080-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [081 export](research/Undamakna-081-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-080.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-081.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -420,3 +420,13 @@ In a diagnostic family of constant polynomials zero and one, tag coordinate zero
 **Srekuv** asserts exact companion shift compatibility with a present companion. **Srekem** requires a nonempty pilot set and zero pilot misses; **srekir** asserts exactly one pilot miss. **Srekol** identifies a matching first reference and **srekun** a mismatching last reference. **Srekash** is the identity coordinate map; **srekesh** is a nonidentity pure translation; **srekish** is nonunit slope.
 
 Suppose q1(t)=t and q2(t)=t+1 in F7, the first linear coordinate witness at receiver coordinate zero is zero, and the diagnostic candidate family contains the identity and translation by one. Both map candidates explain the shift; only the identity matches the witness. **Zulkav srekem** and **zulkav srekesh** are true, but **zulkav varkor srekem srekesh** is false because neither candidate has both properties. **Zulvar srekuv** is true. A diagnostic family need not equal the strict fit family. For this association grammar, an empty candidate family or absence of both companion and references produces unknown outer scope; the primary vector alone is not association evidence. See [record 080](research/Undamakna-080.md) and [definitions](dictionary/sweep-080.md).
+
+## Grouped reference scope · 081
+
+Eight group-evidence atoms (brankuv, brankem, brankir, brankol, brankun, brankash, brankesh, brankish) use existing prefix operators varkor (AND), varkal (OR), krevneg (NOT) and outer scope zulvar (all candidates), zulkav (some candidate). Absent group evidence or empty family returns unknown at outer scope. Erased groups are omitted when identifying first and last acquired groups. Scope requires one shared map for conjunction, rather than combining incompatible witnesses.
+
+Take q1(t)=t and q2(t)=t+1, with diagnostic candidate offsets 0 and 1 at unit slope. Let group 1 contain a linear t=0 observation of 0, group 2 erased, group 3 a linear t=0 observation of 1. **Zulkav brankol** (some map fits first acquired group) and **zulkav brankun** (some map fits last acquired group) are individually true; **zulkav varkor brankol brankun** is false. **Zulvar brankem** is true because each map misses one group, and **zulvar brankish** is true because one group is erased. These contrast distinct witnesses with a joint witness.
+
+Eight atoms, two binary connectives and eight right operands give 16-fold left-branching growth at each depth, 8, 128, 2,048 expressions at depths 0–2. Add eight unary and sixteen complement controls, then two outer scopes: 4,416 different syntactic structures, 26 evidence contexts, 114,816 direct vs bitset evaluations, zero mismatches and zero parse round-trip failures, eight malformed inputs rejected. 144 distinct finite-suite truth profiles, not 4,416 independent meanings. Generated phrases are not vocabulary entries.
+
+See [record 081](research/Undamakna-081.md) and [definitions](dictionary/sweep-081.md).

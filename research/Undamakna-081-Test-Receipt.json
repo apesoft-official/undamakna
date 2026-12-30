@@ -1,0 +1,113 @@
+{
+  "initialIssue": "During source authoring, a JavaScript syntax error in family enumeration was corrected before running the experiment; not a numerical regression.",
+  "tests": [
+    {
+      "command": "node research/Undamakna-081-Run.js",
+      "exit": 0,
+      "stdout": "{\"active\":5076,\"freshCaptures\":8560,\"pairedCases\":440,\"candidateTrials\":18480,\"grammar\":4416,\"evaluations\":114816,\"wireDigits\":51884,\"allResultsAndLogsMatch\":true}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node research/Undamakna-080-Run.js",
+      "exit": 0,
+      "stdout": "{\"active\":5012,\"freshCaptures\":5840,\"pairedCases\":400,\"candidateTrials\":16800,\"grammar\":4416,\"evaluations\":105984,\"wireDigits\":50128,\"allResultsAndLogsMatch\":true}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-register-081.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"081\",\"headwords\":5076,\"compounds\":128,\"normalizedMatches\":5008,\"documentedVariants\":68}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-guide-081.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"081\",\"pages\":48,\"examples\":48,\"first48\":3028,\"later\":32,\"active\":5076,\"base\":4948,\"compounds\":128,\"archivedDraftCount\":176,\"fourteenStudyDraftCount\":176,\"activeDraftOverlap\":0}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-vocabulary-081.cjs",
+      "exit": 0,
+      "stdout": "{\"previous\":5012,\"draftsExcluded\":176,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node verify.cjs",
+      "exit": 0,
+      "stdout": "{\"active\":5076,\"pages\":48,\"proposals\":13,\"orderedPairs\":1296,\"counts\":[126,84,126,84,126,84,36,84,126,84,126,84,126],\"examples\":2592,\"invalidRejected\":9,\"comparisonSignatures\":13,\"ambiguousPairs\":672}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-publication.cjs",
+      "exit": 1,
+      "stdout": "",
+      "stderr": "check-publication.cjs:5\nconst check=(ok,msg)=>{if(!ok)throw Error('Publication mismatch in '+msg)}\n                              ^\n\nError: Publication mismatch in research navigation\n    at check (check-publication.cjs:5:37)\n    at Object.<anonymous> (check-publication.cjs:45:1)\n    at Module._compile (node:internal/modules/cjs/loader:1941:14)\n    at Object..js (node:internal/modules/cjs/loader:2072:10)\n    at Module.load (node:internal/modules/cjs/loader:1663:32)\n    at Module._load (node:internal/modules/cjs/loader:1453:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47\n\nNode.js v24.24.0\n"
+    },
+    {
+      "command": "node check-register-080.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"080\",\"headwords\":5012,\"compounds\":128,\"normalizedMatches\":4944,\"documentedVariants\":68}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-guide-080.cjs",
+      "exit": 0,
+      "stdout": "{\"edition\":\"080\",\"pages\":47,\"examples\":48,\"first48\":3028,\"later\":31,\"active\":5012,\"base\":4884,\"compounds\":128,\"archivedDraftCount\":176,\"fourteenStudyDraftCount\":176,\"activeDraftOverlap\":0}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-vocabulary-080.cjs",
+      "exit": 0,
+      "stdout": "{\"previous\":4948,\"draftsExcluded\":176,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node returns.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"draftWords\": 17,\n  \"indexedDrafts\": 176,\n  \"pairs\": 441,\n  \"counts\": {\n    \"zokdarkanul\": 35,\n    \"zokdarkanin\": 35,\n    \"zokdarkanar\": 35,\n    \"zokdarvutul\": 11,\n    \"zokdarvutin\": 13,\n    \"zokdarvutar\": 11,\n    \"zokdarsilom\": 35,\n    \"zokpelkanul\": 11,\n    \"zokpelkanin\": 13,\n    \"zokpelkanar\": 11,\n    \"zokpelvutul\": 35,\n    \"zokpelvutin\": 35,\n    \"zokpelvutar\": 35,\n    \"zokpelsilom\": 35,\n    \"zokminkanom\": 35,\n    \"zokminvutom\": 35,\n    \"zokminsilom\": 21\n  },\n  \"originalGrid\": {\n    \"flashFirst\": 20,\n    \"pulseFirst\": 5,\n    \"together\": 10\n  },\n  \"constrained\": {\n    \"flash\": 35,\n    \"tie\": 35,\n    \"pulse\": 35\n  },\n  \"possibleReturns\": {\n    \"tie/tie\": [\n      \"tie\"\n    ],\n    \"tie/flash\": [\n      \"flash\"\n    ],\n    \"flash/tie\": [\n      \"flash\"\n    ],\n    \"flash/flash\": [\n      \"flash\"\n    ],\n    \"tie/pulse\": [\n      \"pulse\"\n    ],\n    \"flash/pulse\": [\n      \"flash\",\n      \"pulse\",\n      \"tie\"\n    ],\n    \"pulse/tie\": [\n      \"pulse\"\n    ],\n    \"pulse/flash\": [\n      \"flash\",\n      \"pulse\",\n      \"tie\"\n    ],\n    \"pulse/pulse\": [\n      \"pulse\"\n    ]\n  },\n  \"lessonExamples\": 17,\n  \"families\": 131071,\n  \"compositionChecks\": 524284,\n  \"trueCases\": {\n    \"kev zokdarkanul zokdarvutul\": 32768,\n    \"roz zokdarsilom zokpelsilom\": 98304,\n    \"kev zokdarkanul nim zokdarsilom\": 32768,\n    \"nim roz zokdarvutul zokdarvutin\": 32767\n  },\n  \"invalidRejected\": 14\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node pause.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"draftWords\": 12,\n  \"indexedDrafts\": 159,\n  \"orderedPairs\": 7571,\n  \"separated\": 1542,\n  \"grid\": [\n    {\n      \"ticks\": 6,\n      \"pairs\": 441,\n      \"eligible\": 70,\n      \"distinct\": 11,\n      \"absent\": [\n        \"zefvosar\"\n      ]\n    },\n    {\n      \"ticks\": 7,\n      \"pairs\": 784,\n      \"eligible\": 140,\n      \"distinct\": 11,\n      \"absent\": [\n        \"zefrimin\"\n      ]\n    },\n    {\n      \"ticks\": 8,\n      \"pairs\": 1296,\n      \"eligible\": 252,\n      \"distinct\": 12,\n      \"absent\": []\n    },\n    {\n      \"ticks\": 9,\n      \"pairs\": 2025,\n      \"eligible\": 420,\n      \"distinct\": 11,\n      \"absent\": [\n        \"zefrimin\"\n      ]\n    },\n    {\n      \"ticks\": 10,\n      \"pairs\": 3025,\n      \"eligible\": 660,\n      \"distinct\": 12,\n      \"absent\": []\n    }\n  ],\n  \"counts\": {\n    \"zefrimul\": 164,\n    \"zefrimin\": 18,\n    \"zefrimar\": 38,\n    \"zefverul\": 312,\n    \"zefverin\": 38,\n    \"zefverar\": 60,\n    \"zefrasul\": 312,\n    \"zefrasin\": 38,\n    \"zefrasar\": 60,\n    \"zefvosul\": 386,\n    \"zefvosin\": 60,\n    \"zefvosar\": 56\n  },\n  \"moves\": 912,\n  \"changed\": 312,\n  \"reversed\": 98,\n  \"earlierProfiles\": 15,\n  \"profiles\": 4095,\n  \"withoutOne\": [\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559\n  ],\n  \"compositionChecks\": 16380,\n  \"trueCases\": {\n    \"kev zefrimul zefrimar\": 1024,\n    \"kev zesrim nim zefrimar\": 1536,\n    \"roz zefverin zefrasin\": 3072,\n    \"nim roz zefvosul zefvosar\": 1023\n  },\n  \"lessonExamples\": 12,\n  \"invalidRejected\": 15\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node silence.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"draftWords\": 12,\n  \"indexedDrafts\": 147,\n  \"clippedPairs\": 441,\n  \"histogram\": {\n    \"R/overlap\": 85,\n    \"D/solo\": 20,\n    \"R/meet\": 20,\n    \"B/meet/D\": 2,\n    \"MR/apart\": 20,\n    \"M/apart\": 20,\n    \"B/overlap/D\": 4,\n    \"B/meet/Equal\": 1,\n    \"B/overlap/Equal\": 2,\n    \"B/overlap/B\": 4,\n    \"B/meet/B\": 2,\n    \"B/solo\": 20,\n    \"both\": 1,\n    \"LR/overlap\": 70,\n    \"L/overlap\": 85,\n    \"LR/meet\": 20,\n    \"L/meet\": 20,\n    \"LMR/apart\": 10,\n    \"LM/apart\": 20,\n    \"D/meet/B\": 2,\n    \"D/overlap/B\": 4,\n    \"D/overlap/Equal\": 2,\n    \"D/overlap/D\": 4,\n    \"D/meet/Equal\": 1,\n    \"D/meet/D\": 2\n  },\n  \"lessonExamples\": 12,\n  \"residualPatterns\": 13,\n  \"families\": 8191,\n  \"coverageProfiles\": 12,\n  \"extendedProfiles\": 8191,\n  \"withoutOne\": {\n    \"zeslakar\": 6145,\n    \"zeslakel\": 6145,\n    \"zesvenin\": 4103,\n    \"zesvenas\": 4103,\n    \"zessanin\": 4103,\n    \"zessanas\": 4103,\n    \"zesvasin\": 4103,\n    \"zesvasas\": 4103,\n    \"zesrim\": 4103,\n    \"zesver\": 4103,\n    \"zesris\": 4103,\n    \"zesvos\": 4103\n  },\n  \"compositionChecks\": 32764,\n  \"trueFamilies\": {\n    \"kev zovlakum zeslakar\": 2048,\n    \"kev zesvenin zesvenas\": 2048,\n    \"nim roz zeslakar zeslakel\": 2047,\n    \"kev zovlakar nim zovlakel\": 1024\n  },\n  \"invalidRejected\": 15\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node joint.cjs",
+      "exit": 0,
+      "stdout": "{\"draftWords\":12,\"indexedDrafts\":135,\"clippedPairs\":441,\"requiredPairs\":30,\"patterns\":13,\"families\":8191,\"atomicChecks\":106483,\"compositionChecks\":24573,\"priorProfiles\":1714,\"priorPlusJoint\":4228,\"jointOnly\":4096,\"jointWithCoverage\":8191,\"withoutOneJoint\":[7423,7423,7423,7423,7423,7423,7423,7423,7423,7423,7423,7423],\"examples\":7,\"invalidRejected\":15}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-onsets.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"definitions\": 11,\n  \"pairs\": 36,\n  \"checks\": 216,\n  \"schedules\": 225,\n  \"nestedForms\": 16,\n  \"nestedChecks\": 3600,\n  \"returnOrder\": {\n    \"flashFirst\": 20,\n    \"pulseFirst\": 5,\n    \"together\": 10\n  },\n  \"scopedEvaluations\": 5760,\n  \"orientedInputs\": 576,\n  \"unknownRejected\": 4,\n  \"trueCases\": {\n    \"dapdin ven pavdin\": 15,\n    \"pavdin torf dapdin\": 15,\n    \"pavdin ven dapdin\": 15,\n    \"kev dap nel pav nel\": 36,\n    \"nim dapdin ven pavdin\": 21,\n    \"kev nim dapdin ven pavdin nim pavdin ven dapdin\": 6\n  },\n  \"outsideFragment\": 11\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-endpoints.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"overlap\": 301,\n  \"flash\": 105,\n  \"pulse\": 105,\n  \"tied\": 91,\n  \"sameStart\": 91,\n  \"forms\": 12,\n  \"checks\": 3612,\n  \"rejected\": 5\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-overlap.cjs",
+      "exit": 0,
+      "stdout": "{\n  \"pairs\": 301,\n  \"counts\": {\n    \"FF\": 35,\n    \"FP\": 35,\n    \"PF\": 35,\n    \"PP\": 35,\n    \"ties\": 161\n  },\n  \"forms\": 32,\n  \"checks\": 9632,\n  \"unknown\": 128,\n  \"examples\": 4\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": "node check-publication.cjs (retry after adding missing numbered navigation)",
+      "exit": 0,
+      "stdout": "{\"edition\":\"081\",\"active\":5076,\"pages\":48,\"drafts\":176}\n",
+      "stderr": ""
+    }
+  ]
+}
