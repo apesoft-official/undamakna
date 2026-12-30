@@ -1,6 +1,22 @@
-# Undamakna research · 068
+# Undamakna research · 069
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## Paired comparison for edition 069
+
+**30 December 2026.** The [register check](register-069-results.json) confirms 4,308 distinct active headwords, including the 64 additions from [record 069](research/Undamakna-069.md). The 36 dictionary pages match the TSV. Records 001–048 still account for 3,028 entries. This review changes no spellings, codes or active senses.
+
+The [cross-check](check-holdout-069.cjs) pairs the public observation and inference logs by regime, phase and batch number. It compares the recorded candidate sets with the published summaries for all ten groups across 120 batches, 720 messages and 1,800 simulated captures.
+
+| Decision rule | Correct single answer | Incorrect single answer | Multiple candidates | True source retained |
+| --- | ---: | ---: | ---: | ---: |
+| At most two changes | 134 | 0 | 82 | 216 |
+| Fewest changes | 147 | 1 | 68 | 213 |
+| Each message alone | 134 | 0 | 82 | 216 |
+
+These results cover the 216 held-out messages generated with zero, one or two changes. The [paired counts](holdout-069-results.json) show what changed for the same messages. Choosing the fewest changes left 178 candidate sets unchanged and narrowed 38. Fourteen became single answers, of which 13 were correct. Three narrowed sets excluded the true source. Two of these still contained multiple candidates.
+
+The comparison checks the published logs and uses known simulated identities for scoring. It does not regenerate the signals, establish blind comprehension or cover the two out-of-model regimes in the table.
 
 ## 30 December 2026 · Register 068 and single-timing evidence
 
