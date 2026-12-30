@@ -18,7 +18,7 @@ For these examples **sela** selects the first event and **daro** the second, as 
 
 ## Proposed grammar
 
-A clause has a channel reference, a relation, and the other channel reference. Use two distinct channels with one observed event each. Prefix **nim** to negate one complete clause. Prefix **kev** to join two clauses. The example parser limits nesting to eight. It rejects absent, infinite, reversed and zero-length measurements. With uncertain endpoints, withhold the answer unless the same relation holds across all admissible measurements. That last rule is a research question for the next test.
+A clause has a channel reference, a relation, and the other channel reference. Use two distinct channels with one observed event each. Prefix **nim** to negate one complete clause. Prefix **kev** to join two clauses. The example parser limits nesting to eight. It rejects absent, infinite, reversed and zero-length measurements. With uncertain endpoints, withhold the answer unless the same relation holds across all admissible measurements. The [follow-up experiment](timing.md) tests which weaker claims remain valid when the exact relation is uncertain.
 
 For A = [a,b) and B = [c,d), require a < b and c < d. Adjacent endpoints share no positive duration. In the table the first event is A.
 
