@@ -40,3 +40,5 @@ Run `node witness.cjs` from the repository root. The test checks the printed con
 The 24 earlier timing and order questions yielded 128 distinct answer patterns. Asking one membership question per relation distinguishes all 8,191 sets by construction. Removing any one new question while keeping the earlier questions and the other eleven leaves 4,404 to 6,367 patterns. This demonstrates a contribution from each new question within this vocabulary. Other possible vocabularies were not tested.
 
 The questions recover relation sets only. They cannot recover exact timestamps, relative likelihoods or how often listeners will infer the intended meaning. This is a guided symbolic test with supplied definitions. No blind inference or acoustic trial was conducted.
+
+[Next lesson](gap.md) adds a third measured event and asks whether it fills the gap between two others.
