@@ -1,0 +1,14 @@
+proposal	left	right	definition
+zethmarik	inside	inside	B starts strictly inside A and ends strictly inside C.
+zethmalum	inside	touch	B starts strictly inside A and ends as C starts.
+zethmasan	inside	gap	B starts strictly inside A and ends before C starts.
+zethnerik	touch	inside	B starts as A ends and ends strictly inside C.
+zethnelum	touch	touch	B starts as A ends and ends as C starts.
+zethnesan	touch	gap	B starts as A ends and ends before C starts.
+zethvorik	gap	inside	B starts after A ends and ends strictly inside C.
+zethvolum	gap	touch	B starts after A ends and ends as C starts.
+zethvosan	gap	gap	B starts after A ends and ends before C starts.
+zethkar	total	notTotal	B covers all of A but does not cover all of C.
+zethkel	notTotal	total	B covers all of C but does not cover all of A.
+zethkum	total	total	B covers all of A and all of C.
+zethvak	coverage	coverage	B covers the entire gap from the end of A to the start of C.
