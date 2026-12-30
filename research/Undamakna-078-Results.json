@@ -1,0 +1,3327 @@
+{
+  "ledger": {
+    "old": 4820,
+    "new": 64,
+    "retired": 0,
+    "active": 4884,
+    "base": 4756,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 159,
+    "normalizedHeadwordCollisions": 0,
+    "normalizedDefinitionCollisions": 0
+  },
+  "experiment": {
+    "seed": 78031,
+    "audit": {
+      "freshCaptures": 2000,
+      "absentSlots": 80,
+      "thresholdErrors": 0,
+      "candidateTrials": 864360,
+      "oracleChecks": 720,
+      "oracleErrors": 0,
+      "premiseChecks": 720,
+      "premiseErrors": 0,
+      "inPremiseWrong": 0,
+      "rankChecks": 320,
+      "rankErrors": 0,
+      "adaptiveRejected": 9,
+      "adaptiveRankErrors": 0,
+      "nestingChecks": 360,
+      "nestingErrors": 0
+    },
+    "hardDistance": {
+      "weights6": {
+        "3": 120,
+        "4": 360,
+        "5": 972,
+        "6": 948
+      },
+      "weights7": {
+        "4": 210,
+        "5": 378,
+        "6": 1008,
+        "7": 804
+      },
+      "fourSubsetChecks": 35,
+      "rankFailures": 0
+    },
+    "hardCounterexamples": [
+      {
+        "erase": 1,
+        "rep": [
+          2,
+          5
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          null,
+          32,
+          1,
+          1,
+          4,
+          1
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 1,
+        "rep": [
+          2,
+          6
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          null,
+          32,
+          1,
+          1,
+          1,
+          8
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 1,
+        "rep": [
+          5,
+          6
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          null,
+          1,
+          1,
+          1,
+          4,
+          8
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 2,
+        "rep": [
+          1,
+          5
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          16,
+          null,
+          1,
+          1,
+          4,
+          1
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 2,
+        "rep": [
+          1,
+          6
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          16,
+          null,
+          1,
+          1,
+          1,
+          8
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 2,
+        "rep": [
+          5,
+          6
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          1,
+          null,
+          1,
+          1,
+          4,
+          8
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 5,
+        "rep": [
+          1,
+          2
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          16,
+          32,
+          1,
+          1,
+          null,
+          1
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 5,
+        "rep": [
+          1,
+          6
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          16,
+          1,
+          1,
+          1,
+          null,
+          8
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 5,
+        "rep": [
+          2,
+          6
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          1,
+          32,
+          1,
+          1,
+          null,
+          8
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 6,
+        "rep": [
+          1,
+          2
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          16,
+          32,
+          1,
+          1,
+          1,
+          null
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 6,
+        "rep": [
+          1,
+          5
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          16,
+          1,
+          1,
+          1,
+          4,
+          null
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      },
+      {
+        "erase": 6,
+        "rep": [
+          2,
+          5
+        ],
+        "alternate": 52,
+        "supports": [
+          1,
+          1,
+          32,
+          1,
+          1,
+          4,
+          null
+        ],
+        "radius1": [
+          52
+        ],
+        "truthMisses": 2
+      }
+    ],
+    "summaries": {
+      "random4": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          6,
+          34
+        ],
+        "exact": {
+          "correct": 34,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 6,
+          "retained": 40
+        },
+        "radius1": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "retained": 40
+        }
+      },
+      "adaptive4": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 40,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 40
+        },
+        "radius1": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "retained": 40
+        }
+      },
+      "adaptive4bad": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 0,
+          "wrong": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 0
+        },
+        "radius1": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "retained": 40
+        }
+      },
+      "coded6clean": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 40,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 40
+        },
+        "radius1": {
+          "correct": 40,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 40
+        }
+      },
+      "coded6single": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "retained": 0
+        },
+        "radius1": {
+          "correct": 40,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 40
+        }
+      },
+      "coded7singleErase": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "retained": 0
+        },
+        "radius1": {
+          "correct": 40,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 40
+        }
+      },
+      "coded7doubleErase": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 40,
+          "ambiguous": 0,
+          "retained": 0
+        },
+        "radius1": {
+          "correct": 0,
+          "wrong": 27,
+          "empty": 13,
+          "ambiguous": 0,
+          "retained": 0
+        }
+      },
+      "coded7substituted": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 0,
+          "wrong": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 0
+        },
+        "radius1": {
+          "correct": 0,
+          "wrong": 40,
+          "empty": 0,
+          "ambiguous": 0,
+          "retained": 0
+        }
+      },
+      "coded7soft": {
+        "cases": 40,
+        "rankHist": [
+          0,
+          0,
+          0,
+          0,
+          40
+        ],
+        "exact": {
+          "correct": 28,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 12,
+          "retained": 40
+        },
+        "radius1": {
+          "correct": 0,
+          "wrong": 0,
+          "empty": 0,
+          "ambiguous": 40,
+          "retained": 40
+        }
+      }
+    }
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "divergent misses",
+        "F": [
+          343,
+          1
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "true and two misses",
+        "F": [
+          0,
+          344
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "empty candidate family",
+        "F": [],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "all observations absent",
+        "F": [
+          0
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "supports": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      {
+        "label": "random4 radius1",
+        "F": [
+          173,
+          292,
+          326,
+          335,
+          491,
+          575,
+          649,
+          669,
+          746,
+          935,
+          1003,
+          1021,
+          1337,
+          1403,
+          1592,
+          1678,
+          1709,
+          1812,
+          1847,
+          2012,
+          2032,
+          2095,
+          2165,
+          2355,
+          2395
+        ],
+        "rows": [
+          [
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            5
+          ]
+        ],
+        "supports": [
+          16,
+          32,
+          4,
+          2
+        ]
+      },
+      {
+        "label": "random4 diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            5
+          ]
+        ],
+        "supports": [
+          16,
+          32,
+          4,
+          2
+        ]
+      },
+      {
+        "label": "adaptive4 radius1",
+        "F": [
+          173,
+          292,
+          326,
+          335,
+          491,
+          575,
+          649,
+          669,
+          746,
+          935,
+          1003,
+          1021,
+          1337,
+          1403,
+          1592,
+          1678,
+          1709,
+          1812,
+          1847,
+          2012,
+          2032,
+          2095,
+          2165,
+          2355,
+          2395
+        ],
+        "rows": [
+          [
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            5
+          ]
+        ],
+        "supports": [
+          16,
+          32,
+          4,
+          2
+        ]
+      },
+      {
+        "label": "adaptive4 diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            5
+          ]
+        ],
+        "supports": [
+          16,
+          32,
+          4,
+          2
+        ]
+      },
+      {
+        "label": "adaptive4bad radius1",
+        "F": [
+          292,
+          491,
+          615,
+          626,
+          645,
+          711,
+          746,
+          931,
+          960,
+          1113,
+          1301,
+          1303,
+          1337,
+          1473,
+          1592,
+          1626,
+          1635,
+          1847,
+          1882,
+          1969,
+          1998,
+          2095,
+          2284,
+          2303,
+          2321
+        ],
+        "rows": [
+          [
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            5
+          ]
+        ],
+        "supports": [
+          8,
+          32,
+          4,
+          2
+        ]
+      },
+      {
+        "label": "adaptive4bad diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            0,
+            2,
+            3,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            4,
+            2,
+            5
+          ]
+        ],
+        "supports": [
+          8,
+          32,
+          4,
+          2
+        ]
+      },
+      {
+        "label": "coded6clean radius1",
+        "F": [
+          1337
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ]
+        ],
+        "supports": [
+          8,
+          16,
+          4,
+          16,
+          8,
+          64
+        ]
+      },
+      {
+        "label": "coded6clean diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ]
+        ],
+        "supports": [
+          8,
+          16,
+          4,
+          16,
+          8,
+          64
+        ]
+      },
+      {
+        "label": "coded6single radius1",
+        "F": [
+          1337
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ]
+        ],
+        "supports": [
+          8,
+          16,
+          2,
+          16,
+          8,
+          64
+        ]
+      },
+      {
+        "label": "coded6single diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ]
+        ],
+        "supports": [
+          8,
+          16,
+          2,
+          16,
+          8,
+          64
+        ]
+      },
+      {
+        "label": "coded7singleErase radius1",
+        "F": [
+          1337
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          8,
+          16,
+          4,
+          16,
+          8,
+          2,
+          null
+        ]
+      },
+      {
+        "label": "coded7singleErase diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          8,
+          16,
+          4,
+          16,
+          8,
+          2,
+          null
+        ]
+      },
+      {
+        "label": "coded7doubleErase radius1",
+        "F": [
+          2209
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          64,
+          64,
+          4,
+          16,
+          8,
+          null,
+          64
+        ]
+      },
+      {
+        "label": "coded7doubleErase diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          64,
+          64,
+          4,
+          16,
+          8,
+          null,
+          64
+        ]
+      },
+      {
+        "label": "coded7substituted radius1",
+        "F": [
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          4,
+          64,
+          32,
+          1,
+          64,
+          8,
+          64
+        ]
+      },
+      {
+        "label": "coded7substituted diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          4,
+          64,
+          32,
+          1,
+          64,
+          8,
+          64
+        ]
+      },
+      {
+        "label": "coded7soft radius1",
+        "F": [
+          888,
+          991,
+          1073,
+          1200,
+          1337,
+          1369
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          12,
+          48,
+          6,
+          18,
+          24,
+          80,
+          65
+        ]
+      },
+      {
+        "label": "coded7soft diagnostic pair",
+        "F": [
+          1337,
+          769
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            4,
+            1
+          ],
+          [
+            1,
+            3,
+            2,
+            6
+          ],
+          [
+            1,
+            4,
+            2,
+            1
+          ],
+          [
+            1,
+            5,
+            4,
+            6
+          ],
+          [
+            1,
+            6,
+            1,
+            6
+          ]
+        ],
+        "supports": [
+          12,
+          48,
+          6,
+          18,
+          24,
+          80,
+          65
+        ]
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 97152,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 147,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulkav varkor troqun troqash",
+        0,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav troqun",
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "zulkav troqash",
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulvar troqem",
+        1,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav troqir",
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav troqaf",
+        0,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav troqesh",
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        "zulvar troqish",
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "grammarScenes": [
+      "zulkav varkor troqun troqash",
+      "zulkav troqun",
+      "zulkav troqash",
+      "zulvar troqem",
+      "zulkav troqir",
+      "zulkav troqaf",
+      "zulkav troqesh",
+      "zulvar troqish",
+      "zulvar troqaf",
+      "zulkav varkal troqem troqun",
+      "zulvar varkor troqun troqem",
+      "zulkav varkor troqesh troqash",
+      "zulvar varkal varkor troqaf troqaf troqir",
+      "zulkav varkal varkor troqaf troqir troqesh",
+      "zulvar varkor varkor troqaf troqash troqol",
+      "zulkav varkor varkor troqaf troqish troqish",
+      "zulvar varkal varkal troqaf troqem troqun",
+      "zulkav varkor varkal troqaf troqun troqaf",
+      "zulvar varkor varkal troqaf troqesh troqash",
+      "zulkav varkal varkor troqem troqaf troqem",
+      "zulvar varkal varkor troqem troqir troqesh",
+      "zulkav varkor varkor troqem troqash troqir",
+      "zulvar varkor varkor troqem troqish troqish",
+      "zulkav varkal varkal troqem troqem troqol",
+      "zulvar varkor varkal troqem troqun troqaf",
+      "zulkav varkor varkal troqem troqesh troqun",
+      "zulvar varkal varkor troqir troqaf troqem",
+      "zulkav varkal varkor troqir troqir troqash",
+      "zulvar varkor varkor troqir troqash troqir",
+      "zulkav varkor varkor troqir troqish troqesh",
+      "zulvar varkal varkal troqir troqem troqol",
+      "zulkav varkal varkal troqir troqol troqish",
+      "zulvar varkor varkal troqir troqesh troqun",
+      "zulkav varkal varkor troqol troqaf troqaf",
+      "zulvar varkal varkor troqol troqir troqash",
+      "zulkav varkor varkor troqol troqash troqem",
+      "zulvar varkor varkor troqol troqish troqesh",
+      "zulkav varkal varkal troqol troqem troqir",
+      "zulvar varkal varkal troqol troqol troqish",
+      "zulkav varkor varkal troqol troqesh troqol",
+      "zulvar varkal varkor troqun troqaf troqaf",
+      "zulkav varkal varkor troqun troqir troqun",
+      "zulvar varkor varkor troqun troqash troqem",
+      "zulkav varkor varkor troqun troqish troqash",
+      "zulvar varkal varkal troqun troqem troqir",
+      "zulkav varkal varkal troqun troqol troqesh",
+      "zulvar varkor varkal troqun troqesh troqol",
+      "zulkav varkor varkor troqash troqaf troqish",
+      "zulvar varkal varkor troqash troqir troqun",
+      "zulkav varkor varkor troqash troqash troqaf",
+      "zulvar varkor varkor troqash troqish troqash",
+      "zulkav varkal varkal troqash troqem troqem",
+      "zulvar varkal varkal troqash troqol troqesh",
+      "zulkav varkor varkal troqash troqesh troqir",
+      "zulvar varkor varkor troqesh troqaf troqish",
+      "zulkav varkal varkor troqesh troqir troqol",
+      "zulvar varkor varkor troqesh troqash troqaf",
+      "zulkav varkor varkor troqesh troqish troqun",
+      "zulvar varkal varkal troqesh troqem troqem",
+      "zulkav varkal varkal troqesh troqol troqash",
+      "zulvar varkor varkal troqesh troqesh troqir",
+      "zulkav varkor varkor troqish troqaf troqesh",
+      "zulvar varkal varkor troqish troqir troqol",
+      "zulkav varkal varkor troqish troqun troqish"
+    ]
+  },
+  "wire": {
+    "old": 4820,
+    "new": 64,
+    "retired": 0,
+    "active": 4884,
+    "base": 4756,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4820,
+    "oldNormalizedGlosses": 4820,
+    "allCodes": 4884,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 46952,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4884,
+    "opticalWords": 4884,
+    "grammarStatements": 64,
+    "grammarWordTokens": 344,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "troqaf",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "troqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "troqir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "troqol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "troqun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "troqash",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "troqesh",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "troqish",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "atroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "btroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "ctroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "dtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "etroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "ftroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "gtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "htroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "itroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "jtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "ktroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "ltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "mtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "ntroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "otroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "ptroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "qtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "rtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "stroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "ttroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "utroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "vtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "wtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "xtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "ytroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "ztroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "altroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "bltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "cltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "dltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "eltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "fltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "gltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "hltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "iltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "jltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "kltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "lltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "mltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "nltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "oltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "pltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "qltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "rltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "sltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "tltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "ultroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "vltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "wltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "xltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "yltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "zltroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "artroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "brtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "crtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "drtroqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "engineering": {
+    "complete": 9,
+    "total": 10,
+    "percent": 90,
+    "delta": 0,
+    "independentBlind": "untested"
+  }
+}

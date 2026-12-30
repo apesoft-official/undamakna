@@ -1,6 +1,12 @@
-# Undamakna research · 077
+# Undamakna research · 078
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Redundant modular evaluations · 078
+
+[Record](research/Undamakna-078.md) · [Runner](research/Undamakna-078-Run.js) · [Results](research/Undamakna-078-Results.json) · [Manifest](research/Undamakna-078-Public-Export-Manifest.json)
+
+64 additions, 4,884 active, zero retired. Six- and seven-point cubic evaluation codes have exact minimum distances three and four. In paired guided simulations, six points correct one error and seven points correct one error plus one erasure in all 40 cases each. Two errors plus erasure give 27 wrong unique decisions and 13 empty families. Coherent alternate responses give 40 wrong unique decisions. 2,000 new simulated captures; no physical or independent blind tests. Engineering 90% unchanged.
 
 ## 30 December 2026 · Comparing the middle pause
 
@@ -244,7 +250,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–077
+## Numbered continuation 050–078
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -290,6 +296,7 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 071 — Modular relational checks](research/Undamakna-071.md) · [Register comparison](register-071-results.json)
 - [Undamakna 072 — Prime checks and unknown error location](research/Undamakna-072.md) · [Register comparison](register-072-results.json) · [Guide comparison](guide-072-results.json)
 - [Undamakna 073 — Mixed erasure and substitution](research/Undamakna-073.md) · [Register comparison](register-073-results.json) · [Guide comparison](guide-073-results.json)
+- [Undamakna 078 — Redundant modular evaluations](research/Undamakna-078.md) · [Measurements](research/Undamakna-078-Results.json) · [Register comparison](register-078-results.json)
 - [Undamakna 077 — Fresh modular probes](research/Undamakna-077.md) · [Measurements](research/Undamakna-077-Results.json) · [Register comparison](register-077-results.json)
 - [Undamakna 076 — Distinct observations and quorum](research/Undamakna-076.md) · [Measurements](research/Undamakna-076-Results.json) · [Register comparison](register-076-results.json)
 - [Undamakna 075 — Scoped contract and abstention](research/Undamakna-075.md) · [Measurements](research/Undamakna-075-Results.json) · [Register comparison](register-075-results.json)

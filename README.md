@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 077 · 30 December 2026**
+**Public edition 078 · 30 December 2026**
 
-The register contains 4,820 distinct provisional headwords from research records 001–048 and verified records 050–077. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,884 distinct provisional headwords from research records 001–048 and verified records 050–078. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 078](research/Undamakna-078.md) adds 64 defined words and tests redundant modular evaluations. Six correctable probes recover from one substituted response; seven recover from one substitution plus one erasure in all 40 simulated cases. Coherent alternate responses defeat the consistency filter.
 
 - [How long was the pause?](proposals/pause.md) adds twelve written proposals for comparing a pause with the sounds around it. In 98 of 912 eligible one-tick changes, a longer pause became a shorter one without an equal step. [Examples and measured results](proposals/pause-results.json).
 
@@ -78,9 +80,11 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 077 guide check](guide-077-results.json) · All 48 early examples, 28 later record totals and 4,820 definitions on 44 pages agree with the register. The edition archived 147 drafts through [silence across alternatives](proposals/silence.md). All [159 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-077.cjs` from the repository root.
+[Edition 078 guide check](guide-078-results.json) · All 48 early examples, 29 later record totals and 4,884 definitions on 45 pages agree with the register. The edition archived 159 drafts through [pause length](proposals/pause.md). All [159 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-078.cjs` from the repository root.
 
-[Register comparison](register-077-results.json) · All 4,820 headwords match the [077 research export](research/Undamakna-077-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-077.cjs` to reproduce the comparison.
+[Register comparison](register-078-results.json) · All 4,884 headwords match the [078 research export](research/Undamakna-078-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-078.cjs` to reproduce the comparison.
+
+The [078 experiment](research/Undamakna-078.md) tested 2,000 new simulated captures, 864,360 candidate trials and 4,416 scoped clauses. Redundant probes correct one hard error plus an erasure under the seven-point bound, but 27 wrong singletons occurred beyond that bound. No independent blind meaning recovery.
 
 The [077 experiment](research/Undamakna-077.md) tested 5,762,400 modular dot products and 1,360 newly simulated captures, with 4,416 scoped clauses. Fresh probes help resolve ambiguity but common-mode response substitution defeats the consistency filter. Independent blind meaning recovery remains untested.
 
@@ -160,5 +164,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 075 additions](dictionary/sweep-075.md) (64)
 - [Sweep 076 additions](dictionary/sweep-076.md) (64)
 - [Sweep 077 additions](dictionary/sweep-077.md) (64)
+- [Sweep 078 additions](dictionary/sweep-078.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

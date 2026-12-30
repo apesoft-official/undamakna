@@ -1,0 +1,163 @@
+{
+  "runtime": "JavaScript V8 with an in-memory Node-compatible module loader; native filesystem execution unavailable",
+  "initial": [
+    {
+      "path": "research/Undamakna-078-Run.js",
+      "status": "PASS",
+      "stdout": [
+        "{\"active\":4884,\"freshCaptures\":2000,\"pairedCases\":360,\"hardCounterexamples\":12,\"candidateTrials\":864360,\"grammar\":4416,\"evaluations\":97152,\"wireDigits\":46952,\"allResultsAndLogsMatch\":true}"
+      ]
+    },
+    {
+      "path": "research/Undamakna-077-Run.js",
+      "status": "PASS",
+      "stdout": [
+        "{\"active\":4820,\"hardDotPairs\":5762400,\"baseCaptures\":400,\"responseCaptures\":960,\"pairedCases\":320,\"grammar\":4416,\"evaluations\":88320,\"wireDigits\":45584,\"allResultsAndLogsMatch\":true}"
+      ]
+    },
+    {
+      "path": "check-register-078.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"edition\":\"078\",\"headwords\":4884,\"compounds\":128,\"normalizedMatches\":4816,\"documentedVariants\":68}"
+      ]
+    },
+    {
+      "path": "check-guide-078.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"edition\":\"078\",\"pages\":45,\"examples\":48,\"first48\":3028,\"later\":29,\"active\":4884,\"base\":4756,\"compounds\":128,\"archivedDraftCount\":159,\"thirteenStudyDraftCount\":159,\"activeDraftOverlap\":0}"
+      ]
+    },
+    {
+      "path": "check-vocabulary-078.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"previous\":4820,\"draftsExcluded\":159,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}"
+      ]
+    },
+    {
+      "path": "verify.cjs",
+      "status": "FAIL",
+      "stdout": "Error: missing proposals/gap-results.json"
+    },
+    {
+      "path": "check-publication.cjs",
+      "status": "FAIL",
+      "stdout": "Error: missing proposals/gap-results.json"
+    },
+    {
+      "path": "check-register-077.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"edition\":\"077\",\"headwords\":4820,\"compounds\":128,\"normalizedMatches\":4752,\"documentedVariants\":68}"
+      ]
+    },
+    {
+      "path": "check-guide-077.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"edition\":\"077\",\"pages\":44,\"examples\":48,\"first48\":3028,\"later\":28,\"active\":4820,\"base\":4692,\"compounds\":128,\"archivedDraftCount\":147,\"twelveStudyDraftCount\":147,\"activeDraftOverlap\":0}"
+      ]
+    },
+    {
+      "path": "check-vocabulary-077.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"previous\":4756,\"draftsExcluded\":147,\"additions\":64,\"headwordCollisions\":0,\"exactNormalizedDefinitionCollisions\":0}"
+      ]
+    },
+    {
+      "path": "pause.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\n  \"draftWords\": 12,\n  \"indexedDrafts\": 159,\n  \"orderedPairs\": 7571,\n  \"separated\": 1542,\n  \"grid\": [\n    {\n      \"ticks\": 6,\n      \"pairs\": 441,\n      \"eligible\": 70,\n      \"distinct\": 11,\n      \"absent\": [\n        \"zefvosar\"\n      ]\n    },\n    {\n      \"ticks\": 7,\n      \"pairs\": 784,\n      \"eligible\": 140,\n      \"distinct\": 11,\n      \"absent\": [\n        \"zefrimin\"\n      ]\n    },\n    {\n      \"ticks\": 8,\n      \"pairs\": 1296,\n      \"eligible\": 252,\n      \"distinct\": 12,\n      \"absent\": []\n    },\n    {\n      \"ticks\": 9,\n      \"pairs\": 2025,\n      \"eligible\": 420,\n      \"distinct\": 11,\n      \"absent\": [\n        \"zefrimin\"\n      ]\n    },\n    {\n      \"ticks\": 10,\n      \"pairs\": 3025,\n      \"eligible\": 660,\n      \"distinct\": 12,\n      \"absent\": []\n    }\n  ],\n  \"counts\": {\n    \"zefrimul\": 164,\n    \"zefrimin\": 18,\n    \"zefrimar\": 38,\n    \"zefverul\": 312,\n    \"zefverin\": 38,\n    \"zefverar\": 60,\n    \"zefrasul\": 312,\n    \"zefrasin\": 38,\n    \"zefrasar\": 60,\n    \"zefvosul\": 386,\n    \"zefvosin\": 60,\n    \"zefvosar\": 56\n  },\n  \"moves\": 912,\n  \"changed\": 312,\n  \"reversed\": 98,\n  \"earlierProfiles\": 15,\n  \"profiles\": 4095,\n  \"withoutOne\": [\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559,\n    2559\n  ],\n  \"compositionChecks\": 16380,\n  \"trueCases\": {\n    \"kev zefrimul zefrimar\": 1024,\n    \"kev zesrim nim zefrimar\": 1536,\n    \"roz zefverin zefrasin\": 3072,\n    \"nim roz zefvosul zefvosar\": 1023\n  },\n  \"lessonExamples\": 12,\n  \"invalidRejected\": 15\n}"
+      ]
+    },
+    {
+      "path": "silence.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\n  \"draftWords\": 12,\n  \"indexedDrafts\": 147,\n  \"clippedPairs\": 441,\n  \"histogram\": {\n    \"R/overlap\": 85,\n    \"D/solo\": 20,\n    \"R/meet\": 20,\n    \"B/meet/D\": 2,\n    \"MR/apart\": 20,\n    \"M/apart\": 20,\n    \"B/overlap/D\": 4,\n    \"B/meet/Equal\": 1,\n    \"B/overlap/Equal\": 2,\n    \"B/overlap/B\": 4,\n    \"B/meet/B\": 2,\n    \"B/solo\": 20,\n    \"both\": 1,\n    \"LR/overlap\": 70,\n    \"L/overlap\": 85,\n    \"LR/meet\": 20,\n    \"L/meet\": 20,\n    \"LMR/apart\": 10,\n    \"LM/apart\": 20,\n    \"D/meet/B\": 2,\n    \"D/overlap/B\": 4,\n    \"D/overlap/Equal\": 2,\n    \"D/overlap/D\": 4,\n    \"D/meet/Equal\": 1,\n    \"D/meet/D\": 2\n  },\n  \"lessonExamples\": 12,\n  \"residualPatterns\": 13,\n  \"families\": 8191,\n  \"coverageProfiles\": 12,\n  \"extendedProfiles\": 8191,\n  \"withoutOne\": {\n    \"zeslakar\": 6145,\n    \"zeslakel\": 6145,\n    \"zesvenin\": 4103,\n    \"zesvenas\": 4103,\n    \"zessanin\": 4103,\n    \"zessanas\": 4103,\n    \"zesvasin\": 4103,\n    \"zesvasas\": 4103,\n    \"zesrim\": 4103,\n    \"zesver\": 4103,\n    \"zesris\": 4103,\n    \"zesvos\": 4103\n  },\n  \"compositionChecks\": 32764,\n  \"trueFamilies\": {\n    \"kev zovlakum zeslakar\": 2048,\n    \"kev zesvenin zesvenas\": 2048,\n    \"nim roz zeslakar zeslakel\": 2047,\n    \"kev zovlakar nim zovlakel\": 1024\n  },\n  \"invalidRejected\": 15\n}"
+      ]
+    },
+    {
+      "path": "joint.cjs",
+      "status": "PASS",
+      "stdout": [
+        "{\"draftWords\":12,\"indexedDrafts\":135,\"clippedPairs\":441,\"requiredPairs\":30,\"patterns\":13,\"families\":8191,\"atomicChecks\":106483,\"compositionChecks\":24573,\"priorProfiles\":1714,\"priorPlusJoint\":4228,\"jointOnly\":4096,\"jointWithCoverage\":8191,\"withoutOneJoint\":[7423,7423,7423,7423,7423,7423,7423,7423,7423,7423,7423,7423],\"examples\":7,\"invalidRejected\":15}"
+      ]
+    }
+  ],
+  "retest": [
+    [
+      "verify.cjs",
+      "PASS",
+      [
+        "{\"active\":4884,\"pages\":45,\"proposals\":13,\"orderedPairs\":1296,\"counts\":[126,84,126,84,126,84,36,84,126,84,126,84,126],\"examples\":2592,\"invalidRejected\":9,\"comparisonSignatures\":13,\"ambiguousPairs\":672}"
+      ]
+    ],
+    [
+      "check-publication.cjs",
+      "PASS",
+      [
+        "{\"edition\":\"078\",\"active\":4884,\"pages\":45,\"drafts\":159}"
+      ]
+    ]
+  ],
+  "finalStatus": [
+    [
+      "research/Undamakna-078-Run.js",
+      "PASS"
+    ],
+    [
+      "research/Undamakna-077-Run.js",
+      "PASS"
+    ],
+    [
+      "check-register-078.cjs",
+      "PASS"
+    ],
+    [
+      "check-guide-078.cjs",
+      "PASS"
+    ],
+    [
+      "check-vocabulary-078.cjs",
+      "PASS"
+    ],
+    [
+      "verify.cjs",
+      "PASS"
+    ],
+    [
+      "check-publication.cjs",
+      "PASS"
+    ],
+    [
+      "check-register-077.cjs",
+      "PASS"
+    ],
+    [
+      "check-guide-077.cjs",
+      "PASS"
+    ],
+    [
+      "check-vocabulary-077.cjs",
+      "PASS"
+    ],
+    [
+      "pause.cjs",
+      "PASS"
+    ],
+    [
+      "silence.cjs",
+      "PASS"
+    ],
+    [
+      "joint.cjs",
+      "PASS"
+    ]
+  ],
+  "note": "Two initial publication checks lacked a fetched historical gap report; re-fetching the unchanged file at the pinned commit resolved both. No changes to historical language data. Guided simulation and publication regression, not independent meaning recovery."
+}
