@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## Checking the record guide
+
+30 December 2026 · [Reproduce with Node](check-guide-071.cjs) · [Results](guide-071-results.json)
+
+Run `node check-guide-071.cjs` from the repository root. All 48 examples in the [record guide](RECORDS.md) matched their source records and dictionary pages. Their cumulative total was 3,028. The next 22 registered records, 050 through 071, brought the total to 4,436, including 128 lexicalized compounds. Record 049 remains unregistered.
+
+The [archived 071 summary](research/Undamakna-071-Results.json) reports 62 excluded drafts. That matches the first five timing studies. The [six-study index](proposals/index.md) includes another 13 from the handoff study, giving 75 distinct proposals. None shares a spelling with the active register. The original experiment file is preserved. This is a publication check and adds no experimental trials.
+
 ## 30 December 2026 · When two sounds fill one gap
 
 [Lesson and definitions](proposals/handoff.md) · [Test](handoff.cjs) · [Measurements](proposals/handoff-results.json) · [All drafts](proposals/index.md)
@@ -106,7 +114,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–066
+## Numbered continuation 050–071
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -147,3 +155,6 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 068 — Unknown corruption policy and shared-world inference](research/Undamakna-068.md) — exact records, 64 definitions, reproducible source, raw simulations and model violations.
 
 - [Undamakna 069 — Bounded piecewise policy inference and cautious decisions](research/Undamakna-069.md) — 64 definitions, exact dynamic program and oracle, fresh simulated pulse data, calibration/holdout results, failure cases and limitations.
+
+- [Undamakna 070 — Erasure-aware inference](research/Undamakna-070.md) · [Recount of logged decisions](erasure-070-results.json)
+- [Undamakna 071 — Modular relational checks](research/Undamakna-071.md) · [Register comparison](register-071-results.json)

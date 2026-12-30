@@ -102,6 +102,8 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 - [071](research/Undamakna-071.md): 64 additions, 4,436 active, zero retired; [artifact manifest](research/Undamakna-071-Public-Export-Manifest.json).
 
+[Record counts and example check](guide-071-results.json) · Run `node check-guide-071.cjs` to compare this guide through 071 with the register.
+
 ## Unnumbered studies
 
 The [draft dictionary](proposals/index.md) indexes 75 written proposals. They are excluded from the active register.
