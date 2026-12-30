@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [067 export](research/Undamakna-067-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [069 export](research/Undamakna-069-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-067.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-069.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -185,3 +185,5 @@ Eight new typed predicates distinguish same-policy, independent rival-world poli
 ## Piecewise policy and change scope (069)
 
 Eight new predicates describe ordered compatible policy paths under bounded changes. **varkor prazmin prazrel** asserts that a path exists with at most two changes and that at least one change is needed; **krevneg praztor** remains unknown for an absent path set or observation context. The inherited prefix connectives keep their three-valued occurrence semantics. [Grammar and worked examples](research/Undamakna-069.md).
+
+For example, suppose a complete path is possible with one change, and none is possible with zero changes. Both conditions in **varkor prazmin prazrel** hold. If a zero-change path also fits, the second condition fails. Neither result alone tells you which source sent a message. See the [paired comparison](RESEARCH.md#paired-comparison-for-edition-069).
