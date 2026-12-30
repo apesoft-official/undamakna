@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [069 export](research/Undamakna-069-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [070 export](research/Undamakna-070-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-069.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-070.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
