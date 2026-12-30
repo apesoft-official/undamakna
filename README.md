@@ -6,6 +6,12 @@ The register contains 3,028 distinct provisional headwords from research records
 
 [Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [Recorded results](results-048.txt)
 
+## What changed
+
+- [Records 001–048](RECORDS.md) connects the dictionary to the grammar and the experiments behind it.
+- [Comparing two events](proposals/intervals.md) tests 13 draft relations. They have no assigned codes and do not count toward the 3,028 active entries.
+- Run `node verify.cjs` in the repository root to compare the TSV and all dictionary pages, check the draft vocabulary, and rerun the endpoint experiment.
+
 ## Your first sentence
 
 **Nek div tov es kis.** Six divided by two equals three.
