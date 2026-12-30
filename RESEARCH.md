@@ -2,6 +2,16 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · When the later signal repeats sooner
+
+[Lesson](proposals/returns.md) · [Written definitions](proposals/returns.tsv) · [Grammar](GRAMMAR.md#comparing-returns-draft) · [Check](returns.cjs) · [Results](proposals/returns-results.json)
+
+Run `node returns.cjs`. On the earlier five-tick grid the check reproduced the 20 flash leads, five pulse leads and ten ties on return after a flash lead. Extending the grid to seven ticks gave 441 pairs of schedules with both returns present. In 105 the flash started first and the pulse had the shorter interval. Each return order occurred 35 times. The size of the initial lead relative to the difference between intervals settles the result.
+
+The 17 new written proposals separate changes of leader from changes in the gap. Each has a distinct spelling and a worked example. Four expressions using **kev**, **roz** and **nim** agreed with direct tests on all 131,071 nonempty sets of outcomes, for 524,284 evaluations. Fourteen invalid inputs were rejected. These guided checks use supplied meanings and timings. They provide no blind inference or pronunciation evidence.
+
+The [draft index](proposals/index.md) now lists 176 proposals across fourteen studies. Edition 078 archived 159. Its 4,884 registered headwords and their codes are unchanged. All 3,028 entries from [edition 048](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) still match in spelling, definition and record number.
+
 ## 30 December 2026 · Two repetitions after ordered starts
 
 [Lesson](GRAMMAR.md#which-signal-returned-first) · [Check](check-onsets.cjs) · [Results](onset-results.json)

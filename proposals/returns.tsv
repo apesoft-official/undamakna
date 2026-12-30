@@ -1,0 +1,18 @@
+proposal	first	return	separation	definition
+zokdarkanul	flash	flash	narrower	In at least one admissible timing, the flash starts first and the flash returns first with a narrower separation than at the start.
+zokdarkanin	flash	flash	equal	In at least one admissible timing, the flash starts first and the flash returns first with the same separation as at the start.
+zokdarkanar	flash	flash	wider	In at least one admissible timing, the flash starts first and the flash returns first with a wider separation than at the start.
+zokdarvutul	flash	pulse	narrower	In at least one admissible timing, the flash starts first and the pulse returns first with a narrower separation than at the start.
+zokdarvutin	flash	pulse	equal	In at least one admissible timing, the flash starts first and the pulse returns first with the same separation as at the start.
+zokdarvutar	flash	pulse	wider	In at least one admissible timing, the flash starts first and the pulse returns first with a wider separation than at the start.
+zokdarsilom	flash	tie	fixed	In at least one admissible timing, the flash starts first and both return together.
+zokpelkanul	pulse	flash	narrower	In at least one admissible timing, the pulse starts first and the flash returns first with a narrower separation than at the start.
+zokpelkanin	pulse	flash	equal	In at least one admissible timing, the pulse starts first and the flash returns first with the same separation as at the start.
+zokpelkanar	pulse	flash	wider	In at least one admissible timing, the pulse starts first and the flash returns first with a wider separation than at the start.
+zokpelvutul	pulse	pulse	narrower	In at least one admissible timing, the pulse starts first and the pulse returns first with a narrower separation than at the start.
+zokpelvutin	pulse	pulse	equal	In at least one admissible timing, the pulse starts first and the pulse returns first with the same separation as at the start.
+zokpelvutar	pulse	pulse	wider	In at least one admissible timing, the pulse starts first and the pulse returns first with a wider separation than at the start.
+zokpelsilom	pulse	tie	fixed	In at least one admissible timing, the pulse starts first and both return together.
+zokminkanom	tie	flash	fixed	In at least one admissible timing, the flash and pulse start together and the flash returns first.
+zokminvutom	tie	pulse	fixed	In at least one admissible timing, the flash and pulse start together and the pulse returns first.
+zokminsilom	tie	tie	fixed	In at least one admissible timing, the flash and pulse start together and both return together.

@@ -1,0 +1,77 @@
+{
+  "draftWords": 17,
+  "indexedDrafts": 176,
+  "pairs": 441,
+  "counts": {
+    "zokdarkanul": 35,
+    "zokdarkanin": 35,
+    "zokdarkanar": 35,
+    "zokdarvutul": 11,
+    "zokdarvutin": 13,
+    "zokdarvutar": 11,
+    "zokdarsilom": 35,
+    "zokpelkanul": 11,
+    "zokpelkanin": 13,
+    "zokpelkanar": 11,
+    "zokpelvutul": 35,
+    "zokpelvutin": 35,
+    "zokpelvutar": 35,
+    "zokpelsilom": 35,
+    "zokminkanom": 35,
+    "zokminvutom": 35,
+    "zokminsilom": 21
+  },
+  "originalGrid": {
+    "flashFirst": 20,
+    "pulseFirst": 5,
+    "together": 10
+  },
+  "constrained": {
+    "flash": 35,
+    "tie": 35,
+    "pulse": 35
+  },
+  "possibleReturns": {
+    "tie/tie": [
+      "tie"
+    ],
+    "tie/flash": [
+      "flash"
+    ],
+    "flash/tie": [
+      "flash"
+    ],
+    "flash/flash": [
+      "flash"
+    ],
+    "tie/pulse": [
+      "pulse"
+    ],
+    "flash/pulse": [
+      "flash",
+      "pulse",
+      "tie"
+    ],
+    "pulse/tie": [
+      "pulse"
+    ],
+    "pulse/flash": [
+      "flash",
+      "pulse",
+      "tie"
+    ],
+    "pulse/pulse": [
+      "pulse"
+    ]
+  },
+  "lessonExamples": 17,
+  "families": 131071,
+  "compositionChecks": 524284,
+  "trueCases": {
+    "kev zokdarkanul zokdarvutul": 32768,
+    "roz zokdarsilom zokpelsilom": 98304,
+    "kev zokdarkanul nim zokdarsilom": 32768,
+    "nim roz zokdarvutul zokdarvutin": 32767
+  },
+  "invalidRejected": 14
+}

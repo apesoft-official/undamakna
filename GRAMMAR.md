@@ -95,7 +95,7 @@ Suppose a flash starts at tick 0 and a pulse starts at tick 1. Both repeat. You 
 
 The outer **kev** joins the comparison to a pair of observations. The inner **kev** takes the two repetition clauses. Both sentences hold if the pulse returns at tick 2 and the flash at tick 4. Swap those two returns or put both at tick 3. The sentences remain true. To decide which signal returned first, you need another observation.
 
-[Check the examples](check-onsets.cjs) · [Results](onset-results.json)
+[Check the examples](check-onsets.cjs) · [Results](onset-results.json) · [Compare the returns in a draft extension](#comparing-returns-draft)
 
 ## Order changes the answer · 005
 
@@ -170,6 +170,29 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 - At length five, `varkor zharngak krevneg zharnpaz` says a successful design exists and is not unique. The recorded search found 21.
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
+
+### Comparing returns (draft)
+
+A flash starts at tick 0. A pulse starts at tick 2 and returns at tick 4. Suppose the flash takes longer to repeat than the pulse. That still leaves three answers.
+
+| Next flash | First to return | Proposed word for this possibility |
+| --- | --- | --- |
+| Tick 3 | Flash, by one tick | `zokdarkanul` |
+| Tick 4 | Both together | `zokdarsilom` |
+| Tick 5 | Pulse, by one tick | `zokdarvutul` |
+
+In each row the flash starts first and its interval exceeds the two ticks between pulses. See **dapdin**, **pavdin**, **dapzel** and **pavzel** in [record 003](dictionary.tsv). The new words compare the separation between starts with the separation between returns, using the same clock for both signals.
+
+Each word asserts that at least one allowed timing fits its description. With all three rows allowed, the first two sentences below hold and the last two fail.
+
+| Written proposal | Reading |
+| --- | --- |
+| `kev zokdarkanul zokdarvutul` | A narrower flash lead and a narrower reversal are both possible. They require separate timings. |
+| `roz zokdarsilom zokpelsilom` | A return tie is possible after a flash lead or a pulse lead, or both alternatives are possible. |
+| `kev zokdarkanul nim zokdarsilom` | A narrower flash lead is possible, and no flash-first start can end in a tie. |
+| `nim roz zokdarvutul zokdarvutin` | A flash lead cannot reverse with a narrower or equal gap. A wider reversal remains an open question. |
+
+These are written proposals only. [See all 17 examples and the conditions for using them](proposals/returns.md).
 
 ### Comparing the middle pause (draft)
 

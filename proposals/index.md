@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 159 written proposals across thirteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 176 written proposals across fourteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -92,6 +92,23 @@
 | zivmakel | In every admissible timing, D starts a necessary handoff to B. | [direction](direction.md) | [TSV](direction.tsv) |
 | zivmakem | In every admissible timing, D hands off to B with positive overlap, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
 | zivmaken | In every admissible timing, D hands off to B by exact contact, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zokdarkanar | In at least one admissible timing, the flash starts first and the flash returns first with a wider separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokdarkanin | In at least one admissible timing, the flash starts first and the flash returns first with the same separation as at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokdarkanul | In at least one admissible timing, the flash starts first and the flash returns first with a narrower separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokdarsilom | In at least one admissible timing, the flash starts first and both return together. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokdarvutar | In at least one admissible timing, the flash starts first and the pulse returns first with a wider separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokdarvutin | In at least one admissible timing, the flash starts first and the pulse returns first with the same separation as at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokdarvutul | In at least one admissible timing, the flash starts first and the pulse returns first with a narrower separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokminkanom | In at least one admissible timing, the flash and pulse start together and the flash returns first. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokminsilom | In at least one admissible timing, the flash and pulse start together and both return together. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokminvutom | In at least one admissible timing, the flash and pulse start together and the pulse returns first. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelkanar | In at least one admissible timing, the pulse starts first and the flash returns first with a wider separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelkanin | In at least one admissible timing, the pulse starts first and the flash returns first with the same separation as at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelkanul | In at least one admissible timing, the pulse starts first and the flash returns first with a narrower separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelsilom | In at least one admissible timing, the pulse starts first and both return together. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelvutar | In at least one admissible timing, the pulse starts first and the pulse returns first with a wider separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelvutin | In at least one admissible timing, the pulse starts first and the pulse returns first with the same separation as at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zokpelvutul | In at least one admissible timing, the pulse starts first and the pulse returns first with a narrower separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
 | zothkar | B covers the whole gap and D covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothkel | D covers the whole gap and B covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothkum | B and D each cover the whole gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
