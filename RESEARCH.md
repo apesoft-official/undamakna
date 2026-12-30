@@ -2,6 +2,12 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Separate possibilities and joint evidence
+
+The [order extension](proposals/order.md) proposes 12 written labels. No active spelling, sense or code changed. Records 001–048 still account for 3,028 entries. The full 067 register contains 4,180.
+
+The [guided test](order.cjs) compared 98,292 new predicate evaluations and 98,292 earlier ones against endpoint witnesses. It checked 24,573 compositions across all 8,191 nonempty relation sets and rejected nine invalid inputs. The [results](proposals/order-results.json) distinguish 128 answer patterns. In 3,600 sets the two possibilities held separately with no single supporting timing. No acoustic, learner or blind inference result follows from this enumeration.
+
 ## 30 December 2026 · Register comparison
 
 The [comparison](check-register-067.cjs) matched every spelling and record number across the 067 export and the cumulative register. [Results](register-067-results.json) show 4,112 glosses matched after lowercasing and removing non-alphanumeric characters. The other 68 passed exact wording checks for four entries in 001 and eight stems with eight selectors each in 003. The arithmetic example and selector scope appear in the [grammar](GRAMMAR.md#reading-the-register).
