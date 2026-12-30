@@ -30,6 +30,12 @@ Replace one term with **kai**. In the bounded arithmetic lesson, test zero throu
 
 Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** marks its onset, **pavnuv** measures its duration, and **pavzel** measures the interval to the next pulse onset. A missing next pulse leaves the interval undefined. In a sampled pulse window, **pavnavum** counts samples and **pavzarem** sums their signed values.
 
+## Reading the register
+
+The concise [dictionary](dictionary.tsv) and the [067 export](research/Undamakna-067-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-067.cjs) lists both wordings for all eight selectors.
+
 ## Listening for a change · 002–003
 
 Say `pav tas` when a pulse repeats. Keep the second word and change the first to `dap`. Now `dap tas` reports a repeating flash. Keep the flash and change the second word to `vor`. The flash ends.
