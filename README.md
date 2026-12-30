@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 075 · 30 December 2026**
+**Public edition 076 · 30 December 2026**
 
-The register contains 4,692 distinct provisional headwords from research records 001–048 and verified records 050–075. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,756 distinct provisional headwords from research records 001–048 and verified records 050–076. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 076](research/Undamakna-076.md) adds 64 defined words and tests agreement across three reports. One coherent substitute is rejected by a majority of original reports, but repeated common-mode corruption can yield wrong agreement.
 
 - [Which three facts happened together?](proposals/joint.md) adds twelve written proposals for the starter, join and relative duration in one timing. Together with one earlier coverage question they distinguished all 8,191 sets of modeled patterns. Exact timestamps remained ambiguous. [See the guided results](proposals/joint-results.json).
 
@@ -66,9 +68,11 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 075 guide check](guide-075-results.json) · All 48 early examples, 26 later record totals and 4,692 definitions on 42 pages agree with the register. The edition archived 111 drafts through [duration](proposals/duration.md). The [starter](proposals/starter.md) and [joint handoff](proposals/joint.md) studies add 12 each. All [135 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-075.cjs` and `node check-publication.cjs` from the repository root.
+[Edition 076 guide check](guide-076-results.json) · All 48 early examples, 27 later record totals and 4,756 definitions on 43 pages agree with the register. The edition archived 135 drafts through [joint handoff](proposals/joint.md). All [135 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-076.cjs` and `node check-publication.cjs` from the repository root.
 
-[Register comparison](register-075-results.json) · All 4,692 headwords match the [075 research export](research/Undamakna-075-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-075.cjs` to reproduce the comparison.
+[Register comparison](register-076-results.json) · All 4,756 headwords match the [076 research export](research/Undamakna-076-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-076.cjs` to reproduce the comparison.
+
+The [076 experiment](research/Undamakna-076.md) tested 3,450 new simulated captures, 180 hard controls (55 distinct hard input configurations), and 4,416 scoped clauses. Correlated corruption and copied reports can defeat agreement. No independent blind recovery.
 
 The [075 experiment](research/Undamakna-075.md) tested 3,600 new simulated captures, 160 replayed batches, and 4,416 scoped grammatical structures; coherent replacement defeated the frozen selective policy. No independent blind recovery.
 
@@ -142,5 +146,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 073 additions](dictionary/sweep-073.md) (64)
 - [Sweep 074 additions](dictionary/sweep-074.md) (64)
 - [Sweep 075 additions](dictionary/sweep-075.md) (64)
+- [Sweep 076 additions](dictionary/sweep-076.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

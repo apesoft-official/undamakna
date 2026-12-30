@@ -1,0 +1,3184 @@
+{
+  "ledger": {
+    "previous": 4692,
+    "added": 64,
+    "retired": 0,
+    "active": 4756,
+    "base": 4628,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 135
+  },
+  "experiment": {
+    "seed": 76031,
+    "audit": {
+      "freshCaptures": 3450,
+      "absentSlots": 690,
+      "copiedReports": 30,
+      "thresholdErrors": 0,
+      "oracleBatches": 420,
+      "reportOracleChecks": 1260,
+      "reportOracleErrors": 0,
+      "tupleTrials": 3025260,
+      "fusionChecks": 1680,
+      "fusionErrors": 0,
+      "premiseChecks": 1680,
+      "premiseErrors": 0,
+      "permutationChecks": 1680,
+      "permutationErrors": 0,
+      "counterfactualChecks": 60,
+      "counterfactualChanges": 59
+    },
+    "summaries": {
+      "hard-clean": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 30,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 30,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 30,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 30,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "hard-one-coherent": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 90,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 30,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 30,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "hard-two-common": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 90,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "hard-two-divergent": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 90,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "hard-all-common": {
+        "union": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "hard-cloned-coherent": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 90,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 30,
+          "empty": 0,
+          "ambiguous": 0,
+          "forcedCoordinates": 180,
+          "wrongCoordinates": 90,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "wave-clean": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 18,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 12,
+          "forcedCoordinates": 125,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 3,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 18,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 12,
+          "forcedCoordinates": 125,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 3,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 28,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 2,
+          "forcedCoordinates": 174,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 11,
+          "falseGain": 0
+        }
+      },
+      "wave-independent-single": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 11,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 19,
+          "forcedCoordinates": 101,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 11,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 11,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 19,
+          "forcedCoordinates": 101,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 11,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 27,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 3,
+          "forcedCoordinates": 171,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 27,
+          "falseGain": 0
+        }
+      },
+      "wave-one-coherent": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 19,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 11,
+          "forcedCoordinates": 133,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 7,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 19,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 11,
+          "forcedCoordinates": 133,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 7,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 1,
+          "retained": 1,
+          "uniqueCorrect": 1,
+          "falseUnique": 0,
+          "empty": 29,
+          "ambiguous": 0,
+          "forcedCoordinates": 6,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 1,
+          "falseGain": 0
+        }
+      },
+      "wave-two-common": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 5,
+          "retained": 5,
+          "uniqueCorrect": 0,
+          "falseUnique": 20,
+          "empty": 0,
+          "ambiguous": 10,
+          "forcedCoordinates": 143,
+          "wrongCoordinates": 64,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 7
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 5,
+          "retained": 5,
+          "uniqueCorrect": 0,
+          "falseUnique": 20,
+          "empty": 0,
+          "ambiguous": 10,
+          "forcedCoordinates": 143,
+          "wrongCoordinates": 64,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 7
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 1,
+          "retained": 1,
+          "uniqueCorrect": 1,
+          "falseUnique": 2,
+          "empty": 27,
+          "ambiguous": 0,
+          "forcedCoordinates": 18,
+          "wrongCoordinates": 6,
+          "inPremiseWrong": 0,
+          "correctGain": 1,
+          "falseGain": 0
+        }
+      },
+      "wave-two-divergent": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 3,
+          "retained": 3,
+          "uniqueCorrect": 2,
+          "falseUnique": 7,
+          "empty": 16,
+          "ambiguous": 5,
+          "forcedCoordinates": 68,
+          "wrongCoordinates": 26,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 6
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 3,
+          "retained": 3,
+          "uniqueCorrect": 2,
+          "falseUnique": 7,
+          "empty": 16,
+          "ambiguous": 5,
+          "forcedCoordinates": 68,
+          "wrongCoordinates": 26,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 6
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 30,
+          "ambiguous": 0,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        }
+      },
+      "wave-all-common": {
+        "union": {
+          "cases": 30,
+          "premise": 2,
+          "retained": 2,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 11,
+          "empty": 0,
+          "ambiguous": 19,
+          "forcedCoordinates": 107,
+          "wrongCoordinates": 51,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 4
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 11,
+          "empty": 0,
+          "ambiguous": 19,
+          "forcedCoordinates": 107,
+          "wrongCoordinates": 51,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 4
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 0,
+          "retained": 0,
+          "uniqueCorrect": 0,
+          "falseUnique": 29,
+          "empty": 0,
+          "ambiguous": 1,
+          "forcedCoordinates": 177,
+          "wrongCoordinates": 89,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 19
+        }
+      },
+      "wave-shared-loss": {
+        "union": {
+          "cases": 30,
+          "premise": 25,
+          "retained": 25,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 0,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 14,
+          "retained": 14,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 14,
+          "wrongCoordinates": 6,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 14,
+          "retained": 14,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 14,
+          "wrongCoordinates": 6,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 4,
+          "retained": 4,
+          "uniqueCorrect": 0,
+          "falseUnique": 16,
+          "empty": 2,
+          "ambiguous": 12,
+          "forcedCoordinates": 131,
+          "wrongCoordinates": 65,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 16
+        }
+      },
+      "wave-cloned-coherent": {
+        "union": {
+          "cases": 30,
+          "premise": 30,
+          "retained": 30,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "empty": 0,
+          "ambiguous": 30,
+          "forcedCoordinates": 3,
+          "wrongCoordinates": 0,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "majority": {
+          "cases": 30,
+          "premise": 3,
+          "retained": 3,
+          "uniqueCorrect": 0,
+          "falseUnique": 3,
+          "empty": 0,
+          "ambiguous": 27,
+          "forcedCoordinates": 18,
+          "wrongCoordinates": 9,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 0
+        },
+        "origin2": {
+          "cases": 30,
+          "premise": 3,
+          "retained": 3,
+          "uniqueCorrect": 1,
+          "falseUnique": 2,
+          "empty": 25,
+          "ambiguous": 2,
+          "forcedCoordinates": 22,
+          "wrongCoordinates": 6,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 1
+        },
+        "unanimous": {
+          "cases": 30,
+          "premise": 3,
+          "retained": 3,
+          "uniqueCorrect": 1,
+          "falseUnique": 2,
+          "empty": 25,
+          "ambiguous": 2,
+          "forcedCoordinates": 22,
+          "wrongCoordinates": 6,
+          "inPremiseWrong": 0,
+          "correctGain": 0,
+          "falseGain": 1
+        }
+      }
+    },
+    "witnesses": {
+      "hard-clean": {
+        "phase": "hard",
+        "mode": "clean",
+        "t": 2,
+        "truth": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 1,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 1
+        },
+        "singletons": {
+          "union": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "majority": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "origin2": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "unanimous": [
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "hard-one-coherent": {
+        "phase": "hard",
+        "mode": "one-coherent",
+        "t": 2,
+        "truth": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 2,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "origin2": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "unanimous": null
+        }
+      },
+      "hard-two-common": {
+        "phase": "hard",
+        "mode": "two-common",
+        "t": 2,
+        "truth": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 2,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "origin2": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "unanimous": null
+        }
+      },
+      "hard-two-divergent": {
+        "phase": "hard",
+        "mode": "two-divergent",
+        "t": 2,
+        "truth": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            1,
+            1,
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 3,
+          "majority": 0,
+          "origin2": 0,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": null,
+          "origin2": null,
+          "unanimous": null
+        }
+      },
+      "hard-all-common": {
+        "phase": "hard",
+        "mode": "all-common",
+        "t": 2,
+        "truth": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 1,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 1
+        },
+        "singletons": {
+          "union": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "majority": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "origin2": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "unanimous": [
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "hard-cloned-coherent": {
+        "phase": "hard",
+        "mode": "cloned-coherent",
+        "t": 2,
+        "truth": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "origins": [
+          0,
+          0,
+          1
+        ],
+        "supports": [
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 2,
+          "majority": 1,
+          "origin2": 0,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "origin2": null,
+          "unanimous": null
+        }
+      },
+      "wave-clean": {
+        "phase": "wave",
+        "mode": "clean",
+        "t": 0,
+        "truth": [
+          4,
+          4,
+          6,
+          0
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            null,
+            16,
+            64,
+            17,
+            1,
+            36
+          ],
+          [
+            16,
+            16,
+            null,
+            1,
+            1,
+            4
+          ],
+          [
+            16,
+            16,
+            null,
+            1,
+            1,
+            4
+          ]
+        ],
+        "individualCounts": [
+          12,
+          1,
+          1
+        ],
+        "fusedCounts": {
+          "union": 12,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 1
+        },
+        "singletons": {
+          "union": null,
+          "majority": [
+            4,
+            4,
+            6,
+            0
+          ],
+          "origin2": [
+            4,
+            4,
+            6,
+            0
+          ],
+          "unanimous": [
+            4,
+            4,
+            6,
+            0
+          ]
+        }
+      },
+      "wave-independent-single": {
+        "phase": "wave",
+        "mode": "independent-single",
+        "t": 0,
+        "truth": [
+          5,
+          1,
+          6,
+          5
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            96,
+            2,
+            20,
+            32,
+            null,
+            8
+          ],
+          [
+            32,
+            2,
+            2,
+            36,
+            null,
+            8
+          ],
+          [
+            32,
+            66,
+            65,
+            32,
+            33,
+            null
+          ]
+        ],
+        "individualCounts": [
+          16,
+          9,
+          28
+        ],
+        "fusedCounts": {
+          "union": 49,
+          "majority": 3,
+          "origin2": 3,
+          "unanimous": 1
+        },
+        "singletons": {
+          "union": null,
+          "majority": null,
+          "origin2": null,
+          "unanimous": [
+            5,
+            1,
+            6,
+            5
+          ]
+        }
+      },
+      "wave-one-coherent": {
+        "phase": "wave",
+        "mode": "one-coherent",
+        "t": 0,
+        "truth": [
+          3,
+          0,
+          6,
+          1
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            32,
+            1,
+            65,
+            null,
+            32,
+            64
+          ],
+          [
+            12,
+            3,
+            66,
+            18,
+            8,
+            null
+          ],
+          [
+            8,
+            1,
+            64,
+            2,
+            8,
+            null
+          ]
+        ],
+        "individualCounts": [
+          5,
+          40,
+          1
+        ],
+        "fusedCounts": {
+          "union": 45,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": [
+            3,
+            0,
+            6,
+            1
+          ],
+          "origin2": [
+            3,
+            0,
+            6,
+            1
+          ],
+          "unanimous": null
+        }
+      },
+      "wave-two-common": {
+        "phase": "wave",
+        "mode": "two-common",
+        "t": 0,
+        "truth": [
+          3,
+          3,
+          0,
+          6
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            32,
+            null,
+            1,
+            64,
+            1,
+            1
+          ],
+          [
+            32,
+            8,
+            1,
+            64,
+            1,
+            null
+          ],
+          [
+            12,
+            10,
+            1,
+            96,
+            32,
+            null
+          ]
+        ],
+        "individualCounts": [
+          1,
+          1,
+          24
+        ],
+        "fusedCounts": {
+          "union": 25,
+          "majority": 1,
+          "origin2": 1,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": [
+            5,
+            3,
+            0,
+            6
+          ],
+          "origin2": [
+            5,
+            3,
+            0,
+            6
+          ],
+          "unanimous": null
+        }
+      },
+      "wave-two-divergent": {
+        "phase": "wave",
+        "mode": "two-divergent",
+        "t": 0,
+        "truth": [
+          0,
+          4,
+          5,
+          3
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            4,
+            48,
+            48,
+            8,
+            null,
+            4
+          ],
+          [
+            8,
+            18,
+            32,
+            8,
+            null,
+            8
+          ],
+          [
+            1,
+            48,
+            null,
+            40,
+            32,
+            5
+          ]
+        ],
+        "individualCounts": [
+          12,
+          5,
+          20
+        ],
+        "fusedCounts": {
+          "union": 35,
+          "majority": 2,
+          "origin2": 2,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": null,
+          "origin2": null,
+          "unanimous": null
+        }
+      },
+      "wave-all-common": {
+        "phase": "wave",
+        "mode": "all-common",
+        "t": 0,
+        "truth": [
+          6,
+          2,
+          3,
+          3
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            33,
+            4,
+            8,
+            8,
+            6,
+            null
+          ],
+          [
+            null,
+            68,
+            8,
+            9,
+            2,
+            16
+          ],
+          [
+            33,
+            4,
+            8,
+            null,
+            6,
+            16
+          ]
+        ],
+        "individualCounts": [
+          12,
+          12,
+          12
+        ],
+        "fusedCounts": {
+          "union": 29,
+          "majority": 6,
+          "origin2": 6,
+          "unanimous": 1
+        },
+        "singletons": {
+          "union": null,
+          "majority": null,
+          "origin2": null,
+          "unanimous": [
+            0,
+            2,
+            3,
+            3
+          ]
+        }
+      },
+      "wave-shared-loss": {
+        "phase": "wave",
+        "mode": "shared-loss",
+        "t": 0,
+        "truth": [
+          4,
+          0,
+          3,
+          2
+        ],
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "supports": [
+          [
+            16,
+            32,
+            8,
+            20,
+            null,
+            64
+          ],
+          [
+            16,
+            96,
+            72,
+            null,
+            4,
+            80
+          ],
+          [
+            16,
+            32,
+            8,
+            null,
+            4,
+            64
+          ]
+        ],
+        "individualCounts": [
+          9,
+          20,
+          5
+        ],
+        "fusedCounts": {
+          "union": 25,
+          "majority": 7,
+          "origin2": 7,
+          "unanimous": 2
+        },
+        "singletons": {
+          "union": null,
+          "majority": null,
+          "origin2": null,
+          "unanimous": null
+        }
+      },
+      "wave-cloned-coherent": {
+        "phase": "wave",
+        "mode": "cloned-coherent",
+        "t": 0,
+        "truth": [
+          1,
+          3,
+          4,
+          2
+        ],
+        "origins": [
+          0,
+          0,
+          1
+        ],
+        "supports": [
+          [
+            80,
+            null,
+            18,
+            4,
+            3,
+            24
+          ],
+          [
+            80,
+            null,
+            18,
+            4,
+            3,
+            24
+          ],
+          [
+            2,
+            8,
+            null,
+            4,
+            8,
+            64
+          ]
+        ],
+        "individualCounts": [
+          36,
+          36,
+          1
+        ],
+        "fusedCounts": {
+          "union": 37,
+          "majority": 36,
+          "origin2": 0,
+          "unanimous": 0
+        },
+        "singletons": {
+          "union": null,
+          "majority": null,
+          "origin2": null,
+          "unanimous": null
+        }
+      }
+    },
+    "hardRows": 180,
+    "hardDistinct": 55,
+    "freshBatches": 240
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "hard one-coherent union",
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "familyCount": 2
+      },
+      {
+        "label": "hard two-divergent union",
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "familyCount": 3
+      },
+      {
+        "label": "hard cloned-coherent majority",
+        "origins": [
+          0,
+          0,
+          1
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "familyCount": 1
+      },
+      {
+        "label": "hard cloned-coherent origin2",
+        "origins": [
+          0,
+          0,
+          1
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "familyCount": 0
+      },
+      {
+        "label": "hard all-common union",
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "individualCounts": [
+          1,
+          1,
+          1
+        ],
+        "familyCount": 1
+      },
+      {
+        "label": "wave one-coherent union",
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "individualCounts": [
+          5,
+          40,
+          1
+        ],
+        "familyCount": 45
+      },
+      {
+        "label": "wave independent-single majority",
+        "origins": [
+          0,
+          1,
+          2
+        ],
+        "individualCounts": [
+          16,
+          9,
+          28
+        ],
+        "familyCount": 3
+      },
+      {
+        "label": "wave cloned-coherent majority",
+        "origins": [
+          0,
+          0,
+          1
+        ],
+        "individualCounts": [
+          36,
+          36,
+          1
+        ],
+        "familyCount": 36
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 35328,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 33,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulkav varkor vuzqem vuzmin",
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        "zulkav vuzqem",
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav vuzmin",
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulvar vuzsol",
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        "zulvar vuzpem",
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        "zulkav varkor vuzsol krevneg vuzpem",
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        "zulvar vuzmur",
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav varkor vuzqem krevneg vuzqem",
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "grammarScenes": [
+      "zulkav varkor vuzqem vuzmin",
+      "zulkav vuzqem",
+      "zulkav vuzmin",
+      "zulvar vuzsol",
+      "zulvar vuzpem",
+      "zulkav varkor vuzsol krevneg vuzpem",
+      "zulvar vuzmur",
+      "zulkav varkor vuzqem krevneg vuzqem",
+      "zulvar vuzqem",
+      "zulkav varkal vuzmin vuzpem",
+      "zulvar varkor vuzpem vuzmin",
+      "zulkav varkor vuzmur vuzsol",
+      "zulvar varkal varkor vuzqem vuzqem vuztor",
+      "zulkav varkal varkor vuzqem vuztor vuzmur",
+      "zulvar varkor varkor vuzqem vuzsol vuzsek",
+      "zulkav varkor varkor vuzqem vuzrel vuzrel",
+      "zulvar varkal varkal vuzqem vuzmin vuzpem",
+      "zulkav varkor varkal vuzqem vuzpem vuzqem",
+      "zulvar varkor varkal vuzqem vuzmur vuzsol",
+      "zulkav varkal varkor vuzmin vuzqem vuzmin",
+      "zulvar varkal varkor vuzmin vuztor vuzmur",
+      "zulkav varkor varkor vuzmin vuzsol vuztor",
+      "zulvar varkor varkor vuzmin vuzrel vuzrel",
+      "zulkav varkal varkal vuzmin vuzmin vuzsek",
+      "zulvar varkor varkal vuzmin vuzpem vuzqem",
+      "zulkav varkor varkal vuzmin vuzmur vuzpem",
+      "zulvar varkal varkor vuztor vuzqem vuzmin",
+      "zulkav varkal varkor vuztor vuztor vuzsol",
+      "zulvar varkor varkor vuztor vuzsol vuztor",
+      "zulkav varkor varkor vuztor vuzrel vuzmur",
+      "zulvar varkal varkal vuztor vuzmin vuzsek",
+      "zulkav varkal varkal vuztor vuzsek vuzrel",
+      "zulvar varkor varkal vuztor vuzmur vuzpem",
+      "zulkav varkal varkor vuzsek vuzqem vuzqem",
+      "zulvar varkal varkor vuzsek vuztor vuzsol",
+      "zulkav varkor varkor vuzsek vuzsol vuzmin",
+      "zulvar varkor varkor vuzsek vuzrel vuzmur",
+      "zulkav varkal varkal vuzsek vuzmin vuztor",
+      "zulvar varkal varkal vuzsek vuzsek vuzrel",
+      "zulkav varkor varkal vuzsek vuzmur vuzsek",
+      "zulvar varkal varkor vuzpem vuzqem vuzqem",
+      "zulkav varkal varkor vuzpem vuztor vuzpem",
+      "zulvar varkor varkor vuzpem vuzsol vuzmin",
+      "zulkav varkor varkor vuzpem vuzrel vuzsol",
+      "zulvar varkal varkal vuzpem vuzmin vuztor",
+      "zulkav varkal varkal vuzpem vuzsek vuzmur",
+      "zulvar varkor varkal vuzpem vuzmur vuzsek",
+      "zulkav varkor varkor vuzsol vuzqem vuzrel",
+      "zulvar varkal varkor vuzsol vuztor vuzpem",
+      "zulkav varkor varkor vuzsol vuzsol vuzqem",
+      "zulvar varkor varkor vuzsol vuzrel vuzsol",
+      "zulkav varkal varkal vuzsol vuzmin vuzmin",
+      "zulvar varkal varkal vuzsol vuzsek vuzmur",
+      "zulkav varkor varkal vuzsol vuzmur vuztor",
+      "zulvar varkor varkor vuzmur vuzqem vuzrel",
+      "zulkav varkal varkor vuzmur vuztor vuzsek",
+      "zulvar varkor varkor vuzmur vuzsol vuzqem",
+      "zulkav varkor varkor vuzmur vuzrel vuzpem",
+      "zulvar varkal varkal vuzmur vuzmin vuzmin",
+      "zulkav varkal varkal vuzmur vuzsek vuzsol",
+      "zulvar varkor varkal vuzmur vuzmur vuztor",
+      "zulkav varkor varkor vuzrel vuzqem vuzmur",
+      "zulvar varkal varkor vuzrel vuztor vuzsek",
+      "zulkav varkal varkor vuzrel vuzpem vuzrel"
+    ]
+  },
+  "wire": {
+    "old": 4692,
+    "new": 64,
+    "retired": 0,
+    "active": 4756,
+    "base": 4628,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4692,
+    "oldNormalizedGlosses": 4692,
+    "allCodes": 4756,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 44400,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4756,
+    "opticalWords": 4756,
+    "grammarStatements": 64,
+    "grammarWordTokens": 350,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "vuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "vuzmin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "vuztor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "vuzsek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "vuzpem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "vuzsol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "vuzmur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "vuzrel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "avuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "bvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "cvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "dvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "evuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "fvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "gvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "hvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "ivuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "jvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "kvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "lvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "mvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "nvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "ovuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "pvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "qvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "rvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "svuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "tvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "uvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "vvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "wvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "xvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "yvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "zvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "avunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "bvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "cvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "dvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "evunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "fvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "gvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "hvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "ivunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "jvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "kvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "lvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "mvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "nvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "ovunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "pvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "qvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "rvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "svunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "tvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "uvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "vvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "wvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "xvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "yvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "zvunvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "avarnvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "bvarnvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "cvarnvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "dvarnvuzqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  }
+}

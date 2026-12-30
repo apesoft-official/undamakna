@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),read=n=>fs.readFileSync(path.join(__dirname,n),'utf8'),parse=n=>JSON.parse(read(n)),rows=n=>read(n).trimEnd().split('\n').map(JSON.parse),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),check=(x,m)=>{if(!x)throw Error(m)},p='Undamakna-076-',pad=n=>String(n).padStart(2,'0');
+const e=require('./'+p+'Experiment.js')(),g=require('./'+p+'Grammar.js')(e),w=parse(p+'Words.json'),prior=rows('Undamakna-075-Dictionary.jsonl'),v=require('./'+p+'Lexicon.js')(prior,w,g.grammarScenes),r=parse(p+'Results.json');
+const {fresh,hard,logs,...summary}=e;let hardDistinct=new Set(hard.map(b=>JSON.stringify([b.origins,b.reports.map(r=>r.supports)]))).size;
+check(eq({...summary,hardRows:hard.length,hardDistinct,freshBatches:fresh.length},r.experiment),'experiment');check(eq(g,r.grammar),'grammar');check(eq(v,r.wire),'wire');
+const compact=fresh.map(b=>({...b,reports:b.reports.map((r,j)=>{let i=b.origins.indexOf(b.origins[j]);return i<j?{copyOf:i}:r})}));
+for(let i=0;i<fresh.length;i+=24)check(eq(compact.slice(i,i+24),rows(p+'Wave-Log-'+pad(i/24+1)+'.jsonl')),'wave log');
+for(let i=0;i<logs.length;i+=30)check(eq(logs.slice(i,i+30),rows(p+'Inference-Log-'+pad(i/30+1)+'.jsonl')),'inference log');
+check(eq(rows(p+'Dictionary.jsonl'),[...prior,...w.map(([n,d])=>[n,d,76,'base'])]),'dictionary');check(eq(g.grammarScenes,parse(p+'Statements.json')),'statements');
+console.log(JSON.stringify({active:v.active,hardRows:hard.length,hardDistinct,freshBatches:fresh.length,freshCaptures:e.audit.freshCaptures,reportOracleChecks:e.audit.reportOracleChecks,tupleTrials:e.audit.tupleTrials,grammar:g.structures,wireDigits:v.digits,allResultsAndLogsMatch:true}));

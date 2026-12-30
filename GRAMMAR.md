@@ -1,4 +1,4 @@
-# Undamakna grammar · 075
+# Undamakna grammar · 076
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [075 export](research/Undamakna-075-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [076 export](research/Undamakna-076-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-075.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-076.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -255,3 +255,7 @@ Use **fenmin** for feasibility with at most one miss among all six modulo-seven 
 ## Candidate-scoped uncertainty · 075
 
 **Zulvar** means every candidate satisfies the following complete proposition; **zulkav** means at least one candidate satisfies it. Evaluate the proposition on the same payload before applying the scope, returning unknown for an empty family. **Zulqem** means its first residue equals zero, **zulmin** means its first residue equals one. In a family with just (0,0,0,0) and (1,0,0,0), **zulvar varkal zulqem zulmin** is true although neither individual universal claim is true. Both individual existential claims hold, but **zulkav varkor zulqem zulmin** is false. See the [definitions](dictionary/sweep-075.md), [record](research/Undamakna-075.md), and [grammar test](research/Undamakna-075-Grammar.js).
+
+## Joint report support and provenance · 076
+
+**Vuzqem**, **vuzmin**, and **vuztor** mean a candidate belongs to report A, B, or C respectively. **Vuzpem** requires two distinct supporting origins; **vuzsol** detects a supporting pair with the same origin. In the union of two divergent singleton report families, **zulkav vuzqem** and **zulkav vuzmin** may both be true while **zulkav varkor vuzqem vuzmin** is false: no same candidate is supported by both. In a majority formed by duplicating one coherent report, **zulvar vuzsol** may be true and **zulvar vuzpem** false. Origin tags are supplied, not proof of independence. See the [definitions](dictionary/sweep-076.md), [record](research/Undamakna-076.md), and [grammar test](research/Undamakna-076-Grammar.js).

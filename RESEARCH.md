@@ -1,4 +1,4 @@
-# Undamakna research · 075
+# Undamakna research · 076
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -33,6 +33,12 @@ Twelve unnumbered proposals ask which sound covers more of a gap during a necess
 On a common six-tick grid, 30 of 441 interval pairs needed both sounds. Across 8,191 nonempty sets of patterns, the number of distinct answer sets rose from 22 to 616. In 1,440 sets, exact contact and a longer B were each possible but never occurred together. These are guided comparisons with known meanings. They give no evidence of blind comprehension or real-world frequency.
 
 The [index](proposals/index.md) now lists 111 drafts. The direction test retains its original eight tables and 99-entry result. The duration test checks all nine. All 3,028 rows from [edition 048](https://github.com/apesoft-official/undamakna/commit/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) still match the active register exactly. No active spelling, meaning, code or release number changed.
+
+## 30 December 2026 · Distinct observations and quorum · 076
+
+[Record](research/Undamakna-076.md) · [Runner](research/Undamakna-076-Run.js) · [Results](research/Undamakna-076-Results.json) · [Manifest](research/Undamakna-076-Public-Export-Manifest.json)
+
+64 additions, 4,756 active, zero retired. In 240 fresh batches (3,450 simulated captures), labelled majority selects 50 correct and 41 wrong singletons, origin quorum 51 correct and 40 wrong. Majority recovered 19 of 30 one-coherent cases uniquely with no errors, but yielded 20 wrong singletons in the two-common regime. All in-premise asserted coordinates correct. No independent blind evaluation; 90% engineering completion unchanged.
 
 ## 30 December 2026 · Scoped contract and abstention · 075
 
@@ -198,7 +204,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–075
+## Numbered continuation 050–076
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -244,5 +250,6 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 071 — Modular relational checks](research/Undamakna-071.md) · [Register comparison](register-071-results.json)
 - [Undamakna 072 — Prime checks and unknown error location](research/Undamakna-072.md) · [Register comparison](register-072-results.json) · [Guide comparison](guide-072-results.json)
 - [Undamakna 073 — Mixed erasure and substitution](research/Undamakna-073.md) · [Register comparison](register-073-results.json) · [Guide comparison](guide-073-results.json)
+- [Undamakna 076 — Distinct observations and quorum](research/Undamakna-076.md) · [Measurements](research/Undamakna-076-Results.json) · [Register comparison](register-076-results.json)
 - [Undamakna 075 — Scoped contract and abstention](research/Undamakna-075.md) · [Measurements](research/Undamakna-075-Results.json) · [Register comparison](register-075-results.json)
 - [Undamakna 074 — Reliability ranking](research/Undamakna-074.md) · [Measurements](research/Undamakna-074-Results.json) · [Register comparison](register-074-results.json)
