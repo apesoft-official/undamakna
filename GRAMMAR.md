@@ -130,6 +130,12 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Handoff direction (draft)
+
+Use the [direction questions](proposals/direction.md) with the same gap and sound identities across all possible timings. A handoff requires both sounds together to fill the gap and neither to fill it alone. In a valid timing without a handoff, neither sound qualifies as its starter.
+
+Suppose B always starts the handoff but sometimes overlaps D and sometimes ends just as D begins. The claim `zivmakar` holds. The expression `roz zivmakan zivmakam` fails because it asks for either guaranteed contact or guaranteed overlap. To say that only the direction is certain, use `kev zivmakar nim roz zivmakan zivmakam`. Each quantifier belongs to its own predicate. **Nim** negates the full disjunction.
+
 ### Uncertain coverage (draft)
 
 Fix a nonempty set of timings for the same two sounds B and D inside the same reference gap. The [twelve coverage predicates](proposals/reliability.md) each ask about some or all of those timings. Each predicate is a complete claim. Use **kev** for conjunction, **roz** for inclusive or and **nim** for negation.

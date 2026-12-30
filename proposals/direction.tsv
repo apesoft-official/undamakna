@@ -1,0 +1,13 @@
+proposal	mode	condition	definition
+zivlakar	some	B	In at least one admissible timing, B starts a necessary handoff to D.
+zivmakar	every	B	In every admissible timing, B starts a necessary handoff to D.
+zivlakel	some	D	In at least one admissible timing, D starts a necessary handoff to B.
+zivmakel	every	D	In every admissible timing, D starts a necessary handoff to B.
+zivlakan	some	Bmeet	In at least one admissible timing, B hands off to D by exact contact, with both sounds needed.
+zivmakan	every	Bmeet	In every admissible timing, B hands off to D by exact contact, with both sounds needed.
+zivlaken	some	Dmeet	In at least one admissible timing, D hands off to B by exact contact, with both sounds needed.
+zivmaken	every	Dmeet	In every admissible timing, D hands off to B by exact contact, with both sounds needed.
+zivlakam	some	Boverlap	In at least one admissible timing, B hands off to D with positive overlap, with both sounds needed.
+zivmakam	every	Boverlap	In every admissible timing, B hands off to D with positive overlap, with both sounds needed.
+zivlakem	some	Doverlap	In at least one admissible timing, D hands off to B with positive overlap, with both sounds needed.
+zivmakem	every	Doverlap	In every admissible timing, D hands off to B with positive overlap, with both sounds needed.

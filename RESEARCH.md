@@ -8,13 +8,21 @@
 
 64 new words, 4,500 active, zero retirements. Exact minimum distance is three for the modulo-seven systematic code and two for modulo eight. All 86,436 q7 one-error cases uniquely decode; q8 has 36,864 ambiguous of 172,032. Across 100 paired simulated batches and 2,000 pulse captures, the total-one soft family restores eight of twenty changed coordinates uniquely for both codes. Out-of-model substitutions and coherent check replacements still produce false unique answers. No physical or independent blind experiment occurred. Nine of ten fixed milestones remain credited.
 
+## 30 December 2026 · Handoff direction
+
+[Lesson](proposals/direction.md) · [Definitions](proposals/direction.tsv) · [Test](direction.cjs) · [Results](proposals/direction-results.json)
+
+Twelve new draft predicates distinguish the starter of a necessary handoff and whether the two sounds overlap or meet at a boundary. With directions distinguished, the earlier 15 timing patterns become 17. Of 131,071 nonempty sets, 15 require a handoff in every timing. Nine of those leave its direction open. Adding the new questions increases the number of distinguishable answer patterns from 22 to 162 on the same sets.
+
+The [index](proposals/index.md) contains 99 drafts. The earlier reliability check remains scoped to its seven original studies, preserving its 87-entry result. The new test compares all eight studies. This was a guided enumeration with known meanings. No active definition, code, numbered edition or pronunciation changed.
+
 ## 30 December 2026 · Uncertain coverage
 
 [Lesson](proposals/reliability.md) · [Definitions](proposals/reliability.tsv) · [Test](reliability.cjs) · [Results](proposals/reliability-results.json)
 
 This unnumbered study adds twelve proposed questions about two sounds in a gap. It tests 32,767 nonempty sets of the 15 observed timing patterns. In seven sets at least one sound always suffices alone. In two of those seven, which sound suffices depends on the timing. The twelve questions distinguish 22 answer patterns, compared with three for possible and certain full coverage alone. This is a guided finite test. It measures neither real-world frequency nor unaided understanding.
 
-The [draft index](proposals/index.md) now covers 87 proposals. The earlier handoff check reads its original six tables from that index so its 75-entry result remains reproducible. The new check covers all seven tables. No active headword, definition, code or numbered edition changed.
+The [draft index](proposals/index.md) covered 87 proposals at this stage. The earlier handoff check reads its original six tables from that index so its 75-entry result remains reproducible. The new check covers all seven tables. No active headword, definition, code or numbered edition changed.
 
 ## 30 December 2026 · Edition 072 publication check
 

@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 87 written proposals across seven studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 99 written proposals across eight studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -32,6 +32,18 @@
 | zethvolum | B starts after A ends and ends as C starts. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethvorik | B starts after A ends and ends strictly inside C. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethvosan | B starts after A ends and ends before C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zivlakam | In at least one admissible timing, B hands off to D with positive overlap, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivlakan | In at least one admissible timing, B hands off to D by exact contact, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivlakar | In at least one admissible timing, B starts a necessary handoff to D. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivlakel | In at least one admissible timing, D starts a necessary handoff to B. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivlakem | In at least one admissible timing, D hands off to B with positive overlap, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivlaken | In at least one admissible timing, D hands off to B by exact contact, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivmakam | In every admissible timing, B hands off to D with positive overlap, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivmakan | In every admissible timing, B hands off to D by exact contact, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivmakar | In every admissible timing, B starts a necessary handoff to D. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivmakel | In every admissible timing, D starts a necessary handoff to B. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivmakem | In every admissible timing, D hands off to B with positive overlap, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zivmaken | In every admissible timing, D hands off to B by exact contact, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
 | zothkar | B covers the whole gap and D covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothkel | D covers the whole gap and B covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothkum | B and D each cover the whole gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |

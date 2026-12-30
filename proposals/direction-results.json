@@ -1,0 +1,20 @@
+{
+  "draftWords": 12,
+  "indexedDrafts": 99,
+  "clippedPairs": 225,
+  "directedPairs": 20,
+  "priorPatterns": 15,
+  "patterns": 17,
+  "families": 131071,
+  "atomicChecks": 1572852,
+  "compositionChecks": 524284,
+  "distinctPredicates": 12,
+  "priorProfiles": 22,
+  "combinedProfiles": 162,
+  "certain": 15,
+  "reversible": 9,
+  "firstFixedContactVaries": 1,
+  "split": 16384,
+  "examples": 3,
+  "invalidRejected": 11
+}
