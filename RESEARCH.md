@@ -1,6 +1,12 @@
-# Undamakna research · 071
+# Undamakna research · 072
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Prime checks and unknown error location · 072
+
+[Record](research/Undamakna-072.md) · [Runner](research/Undamakna-072-Run.js) · [Results](research/Undamakna-072-Results.json) · [Manifest](research/Undamakna-072-Public-Export-Manifest.json)
+
+64 new words, 4,500 active, zero retirements. Exact minimum distance is three for the modulo-seven systematic code and two for modulo eight. All 86,436 q7 one-error cases uniquely decode; q8 has 36,864 ambiguous of 172,032. Across 100 paired simulated batches and 2,000 pulse captures, the total-one soft family restores eight of twenty changed coordinates uniquely for both codes. Out-of-model substitutions and coherent check replacements still produce false unique answers. No physical or independent blind experiment occurred. Nine of ten fixed milestones remain credited.
 
 ## 30 December 2026 · Uncertain coverage
 

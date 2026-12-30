@@ -1,4 +1,4 @@
-# Undamakna grammar · 071
+# Undamakna grammar · 072
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [071 export](research/Undamakna-071-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [072 export](research/Undamakna-072-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-071.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-072.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -215,3 +215,7 @@ Eight batch predicates extend the inherited prefix three-valued grammar. **varko
 ## Modular check scope (071)
 
 Eight typed predicates describe joint residue-check support under declared data and check budgets. **varkor rymmin rymtor** means one data miss suffices, and zero data misses do not. True on one-data batch 5, false on clean batch 0, unknown without observations. The prefix connectives retain three-valued occurrence semantics. [Full grammar and examples](research/Undamakna-071.md).
+
+## Prime-field support and unknown error location · 072
+
+Use **fenmin** for feasibility with at most one miss among all six modulo-seven coordinates, not only the four data coordinates. Use **fentor** for recovery of feasibility from an empty strict family. In the guided one-data example, **varkor fenmin fentor** is true; in clean batch zero it is false. An absent context is unknown, and **krevneg fentor** remains unknown. **fensek** asserts singleton complete-payload feasibility; it is unknown when there is no candidate. **fenpem** detects an empty data-only radius-one family with a nonempty total-one family. **fensol** compares coordinate-projection advantage with the modulo-eight branch. **fenmur** tests strict expansion upon increasing the allowance; **fenrel** tests candidates added when a check miss is allowed. See the precise [definitions](dictionary/sweep-072.md), [worked proof and limitations](research/Undamakna-072.md) and [grammar test](research/Undamakna-072-Grammar.js).
