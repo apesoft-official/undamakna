@@ -21,7 +21,8 @@ for(const key of studies){
   lines.push('| '+w+' | '+gloss+' | ['+key+']('+key+'.md) | [TSV]('+key+'.tsv) |')
  }
 }
-const index=read('proposals/index.md').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s))
+// Compare only the eleven studies archived here. check-publication.cjs checks the current index.
+const index=read('proposals/index.md').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s)&&studies.some(k=>s.endsWith('[TSV]('+k+'.tsv) |')))
 check(lines.sort().join('\n')===index.join('\n'),'draft index')
 const inventory=rows('proposals/joint.tsv')
 const old=['direction','duration','starter'].flatMap(k=>rows('proposals/'+k+'.tsv'))

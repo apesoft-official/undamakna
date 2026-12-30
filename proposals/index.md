@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 135 written proposals across eleven studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 147 written proposals across twelve studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -43,6 +43,18 @@
 | zemmavar | In at least one admissible timing, D starts a necessary handoff with positive overlap and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zemmavel | In at least one admissible timing, D starts a necessary handoff with positive overlap and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zemmavin | In at least one admissible timing, D starts a necessary handoff with positive overlap and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
+| zeslakar | In at least one admissible timing, B covers the entire gap and D covers only part of it. | [silence](silence.md) | [TSV](silence.tsv) |
+| zeslakel | In at least one admissible timing, D covers the entire gap and B covers only part of it. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesrim | In at least one admissible timing, silence remains only between the sounds. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesris | In at least one admissible timing, silence remains only between the sounds and after the last. | [silence](silence.md) | [TSV](silence.tsv) |
+| zessanas | In at least one admissible timing, silence remains only after the last sound and the sounds overlap for a positive duration. | [silence](silence.md) | [TSV](silence.tsv) |
+| zessanin | In at least one admissible timing, silence remains only after the last sound and the sounds meet without overlap. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesvasas | In at least one admissible timing, silence remains only before the first sound and after the last and the sounds overlap for a positive duration. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesvasin | In at least one admissible timing, silence remains only before the first sound and after the last and the sounds meet without overlap. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesvenas | In at least one admissible timing, silence remains only before the first sound and the sounds overlap for a positive duration. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesvenin | In at least one admissible timing, silence remains only before the first sound and the sounds meet without overlap. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesver | In at least one admissible timing, silence remains only before the first sound and between the sounds. | [silence](silence.md) | [TSV](silence.tsv) |
+| zesvos | In at least one admissible timing, silence remains only before, between and after the sounds. | [silence](silence.md) | [TSV](silence.tsv) |
 | zethkar | B covers all of A but does not cover all of C. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethkel | B covers all of C but does not cover all of A. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethkum | B covers all of A and all of C. | [gap](gap.md) | [TSV](gap.tsv) |

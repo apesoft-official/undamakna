@@ -2,6 +2,16 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Where silence remains
+
+[Lesson](proposals/silence.md) · [Definitions](proposals/silence.tsv) · [Grammar](GRAMMAR.md#silence-across-alternatives-draft) · [Test](silence.cjs) · [Results](proposals/silence-results.json)
+
+The joint handoff study grouped together every timing where a handoff was unnecessary or incomplete. Twelve new written proposals distinguish ten ways silence remains and two cases in which only one instrument suffices. The existing `zovlakum` covers the case where each instrument suffices. The [draft dictionary](proposals/index.md) now has 147 proposals across twelve studies. Edition 076 retains 4,756 active headwords and its original snapshot of 135 excluded drafts. No spelling, sense, code or numbered release changed.
+
+Two classifiers agreed on all 441 ordered pairs of intervals. Excluding necessary handoffs left 13 categories. Over all 8,191 nonempty subsets of those categories the twelve earlier coverage questions produced 12 answer patterns. Adding the new questions distinguished all subsets. Removing either sole-sufficiency question left 6,145 patterns. Removing any one silence question left 4,103. Four compound expressions passed 32,764 checks. These are guided results on categories chosen for this test. They do not measure blind inference or speech.
+
+The earlier joint test now reads only its eleven studies when checking the index. Its saved results are unchanged. The publication check covers the full current index.
+
 ## 30 December 2026 · Comparing two known starts
 
 [Grammar lesson](GRAMMAR.md#did-the-flash-start-first) · [Run the check](check-onsets.cjs) · [Results](onset-results.json)

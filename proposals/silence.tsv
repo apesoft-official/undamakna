@@ -1,0 +1,13 @@
+proposal	case	join	definition
+zeslakar	B	solo	In at least one admissible timing, B covers the entire gap and D covers only part of it.
+zeslakel	D	solo	In at least one admissible timing, D covers the entire gap and B covers only part of it.
+zesvenin	L	meet	In at least one admissible timing, silence remains only before the first sound and the sounds meet without overlap.
+zesvenas	L	overlap	In at least one admissible timing, silence remains only before the first sound and the sounds overlap for a positive duration.
+zessanin	R	meet	In at least one admissible timing, silence remains only after the last sound and the sounds meet without overlap.
+zessanas	R	overlap	In at least one admissible timing, silence remains only after the last sound and the sounds overlap for a positive duration.
+zesvasin	LR	meet	In at least one admissible timing, silence remains only before the first sound and after the last and the sounds meet without overlap.
+zesvasas	LR	overlap	In at least one admissible timing, silence remains only before the first sound and after the last and the sounds overlap for a positive duration.
+zesrim	M	apart	In at least one admissible timing, silence remains only between the sounds.
+zesver	LM	apart	In at least one admissible timing, silence remains only before the first sound and between the sounds.
+zesris	MR	apart	In at least one admissible timing, silence remains only between the sounds and after the last.
+zesvos	LMR	apart	In at least one admissible timing, silence remains only before, between and after the sounds.

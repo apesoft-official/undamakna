@@ -147,6 +147,21 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Silence across alternatives (draft)
+
+The [silence lesson](proposals/silence.md) asks what might happen in a fixed gap between two sounds. Each of two other sounds, B and D, must occupy a positive part of the gap. Keep their identities fixed. An unknown recording is insufficient evidence for silence.
+
+Use `zeslakar` when one possible timing has B covering the entire gap and D covering only part of it. In a different possible timing D might cover the whole gap as well. Compare these readings of the proposed forms with the operators from record 002.
+
+| Expression | What has to be possible? |
+| --- | --- |
+| `kev zovlakum zeslakar` | In one timing both suffice individually. In another, only B suffices. |
+| `kev zovlakar nim zovlakel` | B suffices in some timing. D never suffices. |
+| `kev zesvenin zesvenas` | Silence remains only at the start in two readings. The sounds meet in one and overlap in another. |
+| `nim roz zeslakar zeslakel` | Neither instrument can be the only one to cover the gap. They might both cover it, need each other or leave silence. |
+
+Each possibility claim has its own scope. With B [1,3) and D [3,6) in a gap [0,6), the first tick is silent and the sounds meet. Extend B to tick 4 and they overlap. If both alternatives are admissible, the third row holds. If only the first is possible, it fails.
+
 ### One timing, three facts (draft)
 
 The [joint handoff table](proposals/joint.md) lists twelve complete possibility claims. For example, `zemkanar` requires a single timing in which B starts a necessary handoff, the sounds meet without overlap and B lasts longer inside the gap. Establishing the three facts in different timings is insufficient.
