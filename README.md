@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 073 · 30 December 2026**
+**Public edition 074 · 30 December 2026**
 
-The register contains 4,564 distinct provisional headwords from research records 001–048 and verified records 050–073. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,628 distinct provisional headwords from research records 001–048 and verified records 050–074. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 074](research/Undamakna-074.md) adds 64 defined words and tests calibrated reliability ranking. In 180 aligned hard boundary cases ranking selects truth, but in all 720 reversed-location cases it selects a wrong singleton.
 
 - [Which sound lasts longer inside the gap?](proposals/duration.md) adds 12 written proposals. In 1,440 of 8,191 sets of alternatives, contact was possible and B could last longer, but never together. [See the measurements](proposals/duration-results.json).
 
@@ -60,7 +62,9 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 073 guide check](guide-073-results.json) · All 48 early examples, 24 later record totals and 4,564 definitions on 40 pages agree with the register. The edition archived 99 drafts. All [111 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-073.cjs` and `node check-publication.cjs` from the repository root.
 
-[Register comparison](register-073-results.json) · All 4,564 headwords match the [073 research export](research/Undamakna-073-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-073.cjs` to reproduce the comparison.
+[Register comparison](register-074-results.json) · All 4,628 headwords match the [074 research export](research/Undamakna-074-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-074.cjs` to reproduce the comparison.
+
+The [074 experiment](research/Undamakna-074.md) processed 2,000 simulated pulse captures. Calibration-based preference improved some recovery and introduced false certainty after reversal; no blind recovery.
 
 The [073 experiment](research/Undamakna-073.md) processed 2,530 simulated captures; absent slots were not counted as captures. Exact hard-code and soft-support results remain distinct.
 
@@ -128,5 +132,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 071 additions](dictionary/sweep-071.md) (64)
 - [Sweep 072 additions](dictionary/sweep-072.md) (64)
 - [Sweep 073 additions](dictionary/sweep-073.md) (64)
+- [Sweep 074 additions](dictionary/sweep-074.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

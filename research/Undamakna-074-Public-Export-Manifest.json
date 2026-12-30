@@ -1,0 +1,129 @@
+{
+  "sourceSweep": "074",
+  "baseSweep": "073 verified",
+  "status": "Reviewed language-only research; no license change; no sealed blind assets",
+  "files": {
+    "Undamakna-074-Signal.js": {
+      "sha256": "5ff4bbff632439ac9d273e6b45e7e069030e3e6b540b188c53f32a72ec13da5e",
+      "characters": 6169
+    },
+    "Undamakna-074-Inference.js": {
+      "sha256": "0af9c3abc87e4ea0f572612fa805cc950cb4ccfe0de0700ded2844260e9140c3",
+      "characters": 7859
+    },
+    "Undamakna-074-Grammar.js": {
+      "sha256": "aad3575fd8d6737ee3e939c5fae569db222ddcc8039f7eab1c1ad963e023b7d2",
+      "characters": 2460
+    },
+    "Undamakna-074-Lexicon.js": {
+      "sha256": "f758673bf3b4e5ffb65e35dded75e99dd57b1262d9c228275f7eb5919ed8aeec",
+      "characters": 4547
+    },
+    "Undamakna-074-Words.json": {
+      "sha256": "8da74a1ee42bf54e7bcb69c54e6b4ceaf2051a9651f33d4befaa1252a5b34874",
+      "characters": 12295
+    },
+    "Undamakna-074-Statements.json": {
+      "sha256": "a84116520c3fa2bb820322d56290e49fc66dd2512cb34112804d32962b03d501",
+      "characters": 2395
+    },
+    "Undamakna-074-Dictionary.jsonl": {
+      "sha256": "9063d67f7dfde3fe1f118e4a1fd1e3653e59583c17d6a40fbeb4eb2c02e96750",
+      "characters": 628691
+    },
+    "Undamakna-074-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-074-Results.json": {
+      "sha256": "dd0d8d4c5a4a5b0f29e0b9421e08706801036829b7f721f43584b447ff108d06",
+      "characters": 92337
+    },
+    "Undamakna-074-Wave-Log-01.jsonl": {
+      "sha256": "8543a399fbf58d2953861389d944c888324f2dc29bb073e5c29663f96126f968",
+      "characters": 77219
+    },
+    "Undamakna-074-Inference-Log-01.jsonl": {
+      "sha256": "e75a151b70b673773ee7ecdeb9026f6c83dc51189059ad5048fa33cbeee9d3a5",
+      "characters": 60886
+    },
+    "Undamakna-074-Wave-Log-02.jsonl": {
+      "sha256": "135f328a95e15570c45035cc825180b82a3e8cc47e2d36c26d2ef08366740b9c",
+      "characters": 76999
+    },
+    "Undamakna-074-Inference-Log-02.jsonl": {
+      "sha256": "a197dbc9b88eaef24c18e29e577a2444c523267a1978a1ceeaceeecb6b2a6c40",
+      "characters": 40833
+    },
+    "Undamakna-074-Wave-Log-03.jsonl": {
+      "sha256": "44f570fed5e9bd25f8a5da6418df87d6c9306d8ee498eea3154b75ee7912fd6e",
+      "characters": 92014
+    },
+    "Undamakna-074-Inference-Log-03.jsonl": {
+      "sha256": "5b0792f66de4b0b5f129c760e55fe9dcd7013babd63baf6d9579e936c487beeb",
+      "characters": 56196
+    },
+    "Undamakna-074-Wave-Log-04.jsonl": {
+      "sha256": "ef73cb0cf571b2479356738f14f83543eab6104b39bcfce81e27325953160090",
+      "characters": 92757
+    },
+    "Undamakna-074-Inference-Log-04.jsonl": {
+      "sha256": "675ed5c47bbaa7099de7e92f2fd4989d59d83d485a068996c6ecec831c4e313e",
+      "characters": 47126
+    },
+    "Undamakna-074-Wave-Log-05.jsonl": {
+      "sha256": "980c0b0304f8cb233895b1d69c7a7aad131d9efa0bb0af1d85d0747834acd9ba",
+      "characters": 92623
+    },
+    "Undamakna-074-Inference-Log-05.jsonl": {
+      "sha256": "3e3a48822b830b156982ff988226d1a4bbb1203c7da2f5187813898b52f0b6cd",
+      "characters": 49242
+    },
+    "Undamakna-074-Wave-Log-06.jsonl": {
+      "sha256": "3f0438d06d003cab77be238513cf93ebf28b1b8fc7e998c3be9825124b209941",
+      "characters": 91644
+    },
+    "Undamakna-074-Inference-Log-06.jsonl": {
+      "sha256": "11a2b6eee2d9b27a89692d8ce97e3e6a18d188954d7c8d7b2501c03ea56fac12",
+      "characters": 45695
+    },
+    "Undamakna-074-Wave-Log-07.jsonl": {
+      "sha256": "d09cf338f5c5d1e51db900de53b90d8607d2e24d99ab444b6b050ea272bdde83",
+      "characters": 92079
+    },
+    "Undamakna-074-Inference-Log-07.jsonl": {
+      "sha256": "9d49befc70e3fdc569dd1a34af6382e9ecd768d16192af9f7308a1fa2b018b58",
+      "characters": 51591
+    },
+    "Undamakna-074-Run.js": {
+      "sha256": "98edf5939503748b28a49f7f3fffcdc7e17714214ce2e8707dfb781d4e32a23d",
+      "characters": 1684
+    },
+    "Undamakna-074.md": {
+      "sha256": "1a8909486481a99fb1b25885f88b4b31e72fbfff147e4f728e572877aed8ba94",
+      "characters": 22862
+    }
+  },
+  "dependencies": {
+    "Undamakna-063-Calibration.js": {
+      "sha256": "3b3e096cd75fef324a5b829b06d479c82784b44733620b6d51550e1e58e4f53c",
+      "characters": 5123
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65",
+      "characters": 7288
+    },
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551",
+      "characters": 8112
+    },
+    "Undamakna-068-Results.json": {
+      "sha256": "2bee39ff1055602df417e0d52546ef81c3be3353a8d0fe4aeaba51b27b9d6ed1",
+      "characters": 358520
+    },
+    "Undamakna-073-Dictionary.jsonl": {
+      "sha256": "ae882af2ec3e379761463d385f1d2d545e118dd96c65ea4b9b74a5938f5f759f",
+      "characters": 616783
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# Undamakna research · 073
+# Undamakna research · 074
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -11,6 +11,12 @@ Twelve unnumbered proposals ask which sound covers more of a gap during a necess
 On a common six-tick grid, 30 of 441 interval pairs needed both sounds. Across 8,191 nonempty sets of patterns, the number of distinct answer sets rose from 22 to 616. In 1,440 sets, exact contact and a longer B were each possible but never occurred together. These are guided comparisons with known meanings. They give no evidence of blind comprehension or real-world frequency.
 
 The [index](proposals/index.md) now lists 111 drafts. The direction test retains its original eight tables and 99-entry result. The duration test checks all nine. All 3,028 rows from [edition 048](https://github.com/apesoft-official/undamakna/commit/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) still match the active register exactly. No active spelling, meaning, code or release number changed.
+
+## 30 December 2026 · Reliability ranking · 074
+
+[Record](research/Undamakna-074.md) · [Runner](research/Undamakna-074-Run.js) · [Results](research/Undamakna-074-Results.json) · [Manifest](research/Undamakna-074-Public-Export-Manifest.json)
+
+64 additions, 4,628 active, no retirements. With exact hard observations at the mixed erasure/error boundary, every one of 180 aligned tags allows a weighted correct singleton, whereas all 720 wrong-location tags yield a wrong singleton. The 40-batch calibration and 120-batch held-out simulations use 2,000 pulse captures. Reversal adds seven wrong unique answers beyond unweighted ranking; uniform location adds nine. The full radius-one family retains every original in the three one-error holdout regimes. Neither ranking nor guided decoding proves independent meaning recovery. Nine milestones remain credited.
 
 ## 30 December 2026 · Mixed erasure and substitution · 073
 

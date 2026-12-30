@@ -1,4 +1,4 @@
-# Undamakna grammar · 073
+# Undamakna grammar · 074
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [073 export](research/Undamakna-073-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [074 export](research/Undamakna-074-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-073.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-074.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -235,3 +235,7 @@ Use **fenmin** for feasibility with at most one miss among all six modulo-seven 
 ## Declared erasures and observed-invalid supports · 073
 
 **Zelqem** reports a declared missing coordinate; **zelmin** reports zero-mismatch feasibility after excluding those coordinates. **Zeltor** reports a singleton erased-data projection; **zelsek** reports singleton strict reconstruction of every erased coordinate, unknown without an erasure or candidate. **Zelpem** permits at most one observed mismatch; **zelsol** detects an observed empty support (not an erasure); **zelmur** detects radius-one rescue after such a contradiction; **zelrel** detects candidate-set expansion if empty support is incorrectly treated as missing. **Varkor zelqem zelsek** is true when a data position is absent but the two known checks and three observed residues determine it uniquely, such as batch erase1data 1. In a clean context the first predicate is false; in an absent context both are unknown. See the [worked examples and tests](research/Undamakna-073.md) and [definitions](dictionary/sweep-073.md).
+
+## Reliability preference is not certainty · 074
+
+**Relqem** detects distinct weighted score levels; **relmin** detects contraction relative to the minimum-count family; **reltor** reports a weighted singleton; **relsek** reports disagreement between opposite weights; **relpem** detects enlargement when both orientations are admitted; **relsol** detects singleton erased-symbol recovery under chosen weights, while **relmur** requires a singleton across both orientations; **relrel** detects contraction from minimum-count preference itself. Empty candidate families make these predicates unknown. **Varkor relmin reltor** expresses that weighting narrows the unweighted minimum family and gives a singleton. True on both aligned and reversed batch 3; only the aligned singleton is original. Thus this is a statement about the evidence-conditioned candidate sets, not a fact about the hidden original. See [definitions](dictionary/sweep-074.md) and [worked examples](research/Undamakna-074.md).
