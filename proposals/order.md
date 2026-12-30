@@ -15,7 +15,7 @@ A tone B lasts from tick 1 to tick 3. A flash A lasted two ticks. The observer h
 
 Here `kev zuvladaf zuvlavok` is true. A could start before B, and A could end after B. Each half can rely on a different record. Neither flash encloses the tone.
 
-Change the evidence to one flash [0,4) with the same tone. Now `kev zuvmadaf zuvmavok` is true. Every admissible timing satisfies both conditions. To ask whether **any one** timing supports both, look for [strict enclosure](intervals.tsv) in the admissible set. This proposal assigns no word to that operation.
+Change the evidence to one flash [0,4) with the same tone. Now `kev zuvmadaf zuvmavok` is true. Every admissible timing satisfies both conditions. To ask whether **any one** timing supports both, look for [strict enclosure](intervals.tsv) in the admissible set. The [follow-up study](witness.md) proposes a separate word for that question.
 
 ## Reading the terms
 
