@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Grammar lessons](GRAMMAR.md) · [Evidence](RESEARCH.md)
 
-Use the three-digit record in the last column of the [dictionary](dictionary.tsv) to trace a definition. Each row links one headword to its dictionary page. Counts are cumulative through the indicated record. These are summaries of the language rules and selected historical experiments. Earlier tests were guided or simulated unless explicitly documented otherwise. Their figures are recorded results, not new replications.
+Use the three-digit record in the last column of the [dictionary](dictionary.tsv) to trace a definition. Rows through 048 link one example headword to its dictionary page. Later entries link to research records and artifact manifests. Counts are cumulative through the indicated record. These are summaries of the language rules and selected historical experiments. Earlier tests were guided or simulated unless explicitly documented otherwise. Their figures are recorded results, not new replications.
 
 | Record | Added | Total | Example | Rule or observation |
 |---|---:|---:|---|---|
@@ -91,3 +91,7 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 - [065](research/Undamakna-065.md): 64 additions, 4,052 active; [artifact manifest](research/Undamakna-065-Public-Export-Manifest.json).
 
 - [066](research/Undamakna-066.md): 64 additions, 4,116 active; [artifact manifest](research/Undamakna-066-Public-Export-Manifest.json).
+
+## Unnumbered studies
+
+The [interval study](proposals/intervals.md) and [uncertainty extension](proposals/timing.md) contain 25 draft labels. Neither changes the cumulative count.
