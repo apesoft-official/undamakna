@@ -130,6 +130,14 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Two signals in one gap (draft)
+
+Use the [four-event lesson](proposals/handoff.md) when B and D each occupy part or all of the positive gap between reference events A and C. Keep those roles fixed even if D sounds first. Each placement word states a complete claim. **Zothpel** says that B and D sound together for a positive duration inside the gap.
+
+With A at [0,2) and C at [6,8), let B run from 2 to 4 and D from 4 to 6. Say `kev zothnel nim zothpel` for an uninterrupted handoff without overlap. Extend B to 5 and the claim becomes `kev zothmar zothpel`. In both cases `roz zothnel zothmar` holds. **Roz** takes two complete claims and allows either or both. Here the two placements exclude each other.
+
+A missing measurement puts the whole example outside the draft grammar. Negating a claim cannot supply that measurement. See the [draft index](proposals/index.md) for the complete list of proposed spellings.
+
 ### Three measured events (draft)
 
 In the [gap lesson](proposals/gap.md), fix two separated flashes A and C and a tone B that occupies some of the gap. The placement predicate **zethkar** says B covers all of A without covering all of C. The separate predicate **zethvak** asks whether B covers the entire gap.

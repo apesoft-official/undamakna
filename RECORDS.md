@@ -102,4 +102,13 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 ## Unnumbered studies
 
-The [interval study](proposals/intervals.md), [uncertainty extension](proposals/timing.md), [order extension](proposals/order.md), [single-timing questions](proposals/witness.md) and [three-event comparison](proposals/gap.md) contain 13, 12, 12, 12 and 13 draft labels respectively. All 62 are excluded from the cumulative count.
+The [draft dictionary](proposals/index.md) indexes 75 written proposals. They are excluded from the active register.
+
+| Study | Proposals | Results |
+| --- | ---: | --- |
+| [Two intervals](proposals/intervals.md) | 13 | [Pairwise comparison](proposals/interval-results.json) |
+| [Uncertain timing](proposals/timing.md) | 12 | [Timing](proposals/timing-results.json) |
+| [Event order](proposals/order.md) | 12 | [Order](proposals/order-results.json) |
+| [Single-timing questions](proposals/witness.md) | 12 | [Witness](proposals/witness-results.json) |
+| [One signal in a gap](proposals/gap.md) | 13 | [Placement](proposals/gap-results.json) |
+| [Two signals in a gap](proposals/handoff.md) | 13 | [Joint coverage](proposals/handoff-results.json) |

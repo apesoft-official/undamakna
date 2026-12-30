@@ -4,9 +4,11 @@
 
 The register contains 4,372 distinct provisional headwords from research records 001–048 and verified records 050–070. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
-[Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
+[Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Can two sounds fill one silence?](proposals/handoff.md) introduces 13 written proposals. Of 63,726 valid cases, 3,960 needed both sounds to fill the gap. Asking whether the sounds were separated, touching or overlapping resolved every ambiguity left by describing each sound separately on this grid.
 
 - [Edition 070](research/Undamakna-070.md) adds 64 words and tests erasure-aware inference. One-width rescue retained all 100 clean identities; minimum-discard inference incorrectly asserted 13 original identities among 20 valid substitutions. All-mask inference avoided those errors by abstaining on every slot in the replacement regime.
 
@@ -20,8 +22,8 @@ The register contains 4,372 distinct provisional headwords from research records
 - [Can one flash do both?](proposals/order.md) adds 12 proposed order predicates. The combined questions distinguish 128 answer patterns, up from 12.
 - [Can a single timing support the claim?](proposals/witness.md) adds 12 proposed questions that distinguish all 8,191 possible nonempty relation sets together with the existing equality question.
 
-- [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. All 62 timing proposals remain outside the active count.
-- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations and `node gap.cjs` for the three-event comparison.
+- [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. The [draft dictionary](proposals/index.md) lists all 75 timing proposals across six studies. All are excluded from the active count.
+- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations and `node gap.cjs` for the three-event comparison. Run `node handoff.cjs` to test joint coverage and check the draft index.
 
 ## Your first sentence
 
@@ -79,46 +81,28 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [weshvarken – zeshdrukir](dictionary/weshvarken.md) (200)
 - [zeshkevron – zurnak](dictionary/zeshkevron.md) (28)
 
+### Later additions by record
+
 - [Sweep 050 additions](dictionary/sweep-050.md) (64)
-
 - [Sweep 051 additions](dictionary/sweep-051.md) (64)
-
 - [Sweep 052 additions](dictionary/sweep-052.md) (64)
-
 - [Sweep 053 additions](dictionary/sweep-053.md) (64)
-
 - [Sweep 054 additions](dictionary/sweep-054.md) (64)
-
 - [Sweep 055 additions](dictionary/sweep-055.md) (64)
-
 - [Sweep 056 additions](dictionary/sweep-056.md) (64)
-
 - [Sweep 057 additions](dictionary/sweep-057.md) (64)
-
 - [Sweep 058 additions](dictionary/sweep-058.md) (64)
-
 - [Sweep 059 additions](dictionary/sweep-059.md) (64)
-
 - [Sweep 060 additions](dictionary/sweep-060.md) (64)
-
 - [Sweep 061 additions](dictionary/sweep-061.md) (64)
-
 - [Sweep 062 additions](dictionary/sweep-062.md) (64)
-
 - [Sweep 063 additions](dictionary/sweep-063.md) (64)
-
 - [Sweep 064 additions](dictionary/sweep-064.md) (64)
-
 - [Sweep 065 additions](dictionary/sweep-065.md) (64)
-
 - [Sweep 066 additions](dictionary/sweep-066.md) (64)
-
 - [Sweep 067 additions](dictionary/sweep-067.md) (64)
-
 - [Sweep 068 additions](dictionary/sweep-068.md) (64)
-
 - [Sweep 069 additions](dictionary/sweep-069.md) (64)
-
 - [Sweep 070 additions](dictionary/sweep-070.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

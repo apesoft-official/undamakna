@@ -1,0 +1,14 @@
+proposal	case	definition
+zothkar	B	B covers the whole gap and D covers only part of it.
+zothkel	D	D covers the whole gap and B covers only part of it.
+zothkum	both	B and D each cover the whole gap.
+zothnel	meet	Together B and D cover the gap by meeting at one boundary, with neither spanning it alone.
+zothmar	overlap	Together B and D cover the gap with a positive overlap, with neither spanning it alone.
+zothven	L	Silence remains only before the first signal in the gap.
+zothrim	M	Silence remains only between the two signals in the gap.
+zothsan	R	Silence remains only after the last signal in the gap.
+zothver	LM	Silence remains before and between the signals, but not after them.
+zothvas	LR	Silence remains before and after the signals, but not between them.
+zothris	MR	Silence remains between and after the signals, but not before them.
+zothvos	LMR	Silence remains before, between and after the signals.
+zothpel	shared	B and D sound together for a positive duration inside the gap.

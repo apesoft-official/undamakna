@@ -1,0 +1,96 @@
+{
+  "indexedDrafts": 75,
+  "draftWords": 13,
+  "exclusiveLabels": 12,
+  "grid": 1679616,
+  "accepted": 63726,
+  "rejected": 1615890,
+  "relays": 3960,
+  "patterns": 15,
+  "qualifiedChecks": 1529424,
+  "disjunctionChecks": 127452,
+  "earlier": {
+    "signatures": 196,
+    "ambiguous": 31,
+    "affected": 8634
+  },
+  "binary": [
+    {
+      "signatures": 227,
+      "ambiguous": 31,
+      "affected": 6936
+    },
+    {
+      "signatures": 227,
+      "ambiguous": 31,
+      "affected": 4962
+    },
+    {
+      "signatures": 227,
+      "ambiguous": 31,
+      "affected": 5370
+    }
+  ],
+  "threeWay": {
+    "signatures": 258,
+    "ambiguous": 0,
+    "affected": 0
+  },
+  "withPair": {
+    "signatures": 472,
+    "ambiguous": 0,
+    "affected": 0
+  },
+  "examples": 7,
+  "invalidRejected": 19,
+  "stats": {
+    "zothkar": {
+      "shared": 9900,
+      "separate": 0
+    },
+    "zothkel": {
+      "shared": 9900,
+      "separate": 0
+    },
+    "zothkum": {
+      "shared": 29172,
+      "separate": 0
+    },
+    "zothnel": {
+      "shared": 0,
+      "separate": 2640
+    },
+    "zothmar": {
+      "shared": 1320,
+      "separate": 0
+    },
+    "zothven": {
+      "shared": 3900,
+      "separate": 480
+    },
+    "zothrim": {
+      "shared": 0,
+      "separate": 1320
+    },
+    "zothsan": {
+      "shared": 3900,
+      "separate": 480
+    },
+    "zothver": {
+      "shared": 0,
+      "separate": 180
+    },
+    "zothvas": {
+      "shared": 264,
+      "separate": 72
+    },
+    "zothris": {
+      "shared": 0,
+      "separate": 180
+    },
+    "zothvos": {
+      "shared": 0,
+      "separate": 18
+    }
+  }
+}

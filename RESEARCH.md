@@ -2,6 +2,16 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · When two sounds fill one gap
+
+[Lesson and definitions](proposals/handoff.md) · [Test](handoff.cjs) · [Measurements](proposals/handoff-results.json) · [All drafts](proposals/index.md)
+
+The new unnumbered study adds 12 proposed placement words and one proposed shared-duration predicate. All 75 draft terms remain outside the register. The numbered edition stays at 070 with 4,372 headwords. Comparing with [048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) again found all 3,028 earlier rows, the same results file and every nonempty line of the earlier grammar and research log apart from the edition headings. No registered spelling, sense or code changed.
+
+The new test evaluated 63,726 valid assignments of four measured intervals. Describing each sound separately left 31 of 196 groups ambiguous, affecting 8,634 assignments. Comparing the sounds as separated, touching or overlapping resolved all 31 on this grid. Each of the three yes/no questions in isolation still left 31 ambiguous groups. In 3,960 assignments the two sounds filled the gap together while neither could do so alone.
+
+The test checked 1,529,424 qualified claims, 127,452 disjunctions, seven examples and 19 invalid inputs. It compared endpoint and tick-by-tick measurements, swapped signal roles and changed the origin and scale of the clock. This guided study used known timings. It supplies no blind inference or pronunciation evidence.
+
 ## Erasure-aware inference (070)
 
 [Record 070](research/Undamakna-070.md) · [Register check](register-070-results.json) · [Raw summary](research/Undamakna-070-Results.json). 100 batches, 600 messages, 1,500 simulated support captures. Mask-first and path-first inference agree on all 2,200 mask cases; valid substitutions undermine original-identity assertions even with physically compatible observations. All-mask abstention preserves uncertainty at considerable coverage cost. No blind semantic recovery or physical recording.

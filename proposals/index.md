@@ -1,0 +1,83 @@
+# Draft timing dictionary
+
+[Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
+
+**30 December 2026 · 75 written proposals across six studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+
+| Draft | Definition | Study | Data |
+| --- | --- | --- | --- |
+| fuskal | B starts first and ends strictly inside A | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fuskel | A starts first and ends strictly inside B | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusmar | A strictly encloses B | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusmir | A lies strictly inside B | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusnar | A shares the start but ends later | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusner | A shares the start but ends first | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusrith | A starts first and shares the end | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusroth | A starts later and shares the end | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusthal | A ends exactly when B begins | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusthel | A begins exactly when B ends | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusvath | A starts strictly after B ends | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fusveth | A finishes strictly before B begins | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| fuszun | A and B have identical endpoints | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| zethkar | B covers all of A but does not cover all of C. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethkel | B covers all of C but does not cover all of A. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethkum | B covers all of A and all of C. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethmalum | B starts strictly inside A and ends as C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethmarik | B starts strictly inside A and ends strictly inside C. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethmasan | B starts strictly inside A and ends before C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethnelum | B starts as A ends and ends as C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethnerik | B starts as A ends and ends strictly inside C. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethnesan | B starts as A ends and ends before C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethvak | B covers the entire gap from the end of A to the start of C. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethvolum | B starts after A ends and ends as C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethvorik | B starts after A ends and ends strictly inside C. | [gap](gap.md) | [TSV](gap.tsv) |
+| zethvosan | B starts after A ends and ends before C starts. | [gap](gap.md) | [TSV](gap.tsv) |
+| zothkar | B covers the whole gap and D covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothkel | D covers the whole gap and B covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothkum | B and D each cover the whole gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothmar | Together B and D cover the gap with a positive overlap, with neither spanning it alone. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothnel | Together B and D cover the gap by meeting at one boundary, with neither spanning it alone. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothpel | B and D sound together for a positive duration inside the gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothrim | Silence remains only between the two signals in the gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothris | Silence remains between and after the signals, but not before them. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothsan | Silence remains only after the last signal in the gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothvas | Silence remains before and after the signals, but not between them. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothven | Silence remains only before the first signal in the gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothver | Silence remains before and between the signals, but not after them. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zothvos | Silence remains before, between and after the signals. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zuvladaf | A starts before B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvladov | A starts after B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvlakal | In at least one admissible timing, B starts first and ends strictly inside A. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlakel | In at least one admissible timing, A starts first and ends strictly inside B. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlamar | In at least one admissible timing, A strictly encloses B. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlamir | In at least one admissible timing, A lies strictly inside B. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlanar | In at least one admissible timing, A shares the start but ends later. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlaner | In at least one admissible timing, A shares the start but ends first. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlarith | In at least one admissible timing, A starts first and shares the end. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlaroth | In at least one admissible timing, A starts later and shares the end. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlas | In at least one admissible timing, the events share a positive duration. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvlathal | In at least one admissible timing, A ends exactly when B begins. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlathel | In at least one admissible timing, A begins exactly when B ends. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlavaf | A ends before B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvlavath | In at least one admissible timing, A starts strictly after B ends. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlaveth | In at least one admissible timing, A finishes strictly before B begins. | [witness](witness.md) | [TSV](witness.tsv) |
+| zuvlavok | A ends after B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvlek | In at least one admissible timing, both events have identical endpoints. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvlen | In at least one admissible timing, a positive gap separates the events. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvlin | In at least one admissible timing, one event ends exactly as the other begins. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvmadaf | A starts before B in every admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvmadov | A starts after B in every admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvmas | In every admissible timing, the events share a positive duration. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvmavaf | A ends before B in every admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvmavok | A ends after B in every admissible timing. | [order](order.md) | [TSV](order.tsv) |
+| zuvmek | In every admissible timing, both events have identical endpoints. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvmer | In every admissible timing, a positive gap separates the events. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvmin | In every admissible timing, one event ends exactly as the other begins. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvradaf | A starts before B in some but not all admissible timings. | [order](order.md) | [TSV](order.tsv) |
+| zuvradov | A starts after B in some but not all admissible timings. | [order](order.md) | [TSV](order.tsv) |
+| zuvras | In some but not all admissible timings, the events share a positive duration. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvravaf | A ends before B in some but not all admissible timings. | [order](order.md) | [TSV](order.tsv) |
+| zuvravok | A ends after B in some but not all admissible timings. | [order](order.md) | [TSV](order.tsv) |
+| zuvrek | In some but not all admissible timings, a positive gap separates the events. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvrim | In some but not all admissible timings, both events have identical endpoints. | [timing](timing.md) | [TSV](timing.tsv) |
+| zuvrin | In some but not all admissible timings, one event ends exactly as the other begins. | [timing](timing.md) | [TSV](timing.tsv) |
