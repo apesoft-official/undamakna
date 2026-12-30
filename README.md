@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 069 · 30 December 2026**
+**Public edition 070 · 30 December 2026**
 
-The register contains 4,308 distinct provisional headwords from research records 001–048 and verified records 050–069. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,372 distinct provisional headwords from research records 001–048 and verified records 050–070. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 070](research/Undamakna-070.md) adds 64 words and tests erasure-aware inference. One-width rescue retained all 100 clean identities; minimum-discard inference incorrectly asserted 13 original identities among 20 valid substitutions. All-mask inference avoided those errors by abstaining on every slot in the replacement regime.
 
 [Paired comparison for edition 069](RESEARCH.md#paired-comparison-for-edition-069) · Of 216 simulated messages, choosing the fewest changes narrowed the candidate set for 38. It produced 13 additional correct single answers and one incorrect single answer. Run `node check-holdout-069.cjs` to [reproduce the counts](holdout-069-results.json).
 
@@ -17,6 +19,7 @@ The register contains 4,308 distinct provisional headwords from research records
 - [Uncertain timing](proposals/timing.md) adds 12 experimental predicates to the [13 proposed interval relations](proposals/intervals.md).
 - [Can one flash do both?](proposals/order.md) adds 12 proposed order predicates. The combined questions distinguish 128 answer patterns, up from 12.
 - [Can a single timing support the claim?](proposals/witness.md) adds 12 proposed questions that distinguish all 8,191 possible nonempty relation sets together with the existing equality question.
+
 - [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. All 62 timing proposals remain outside the active count.
 - Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations and `node gap.cjs` for the three-event comparison.
 
@@ -39,7 +42,9 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 ## Evidence and limits
 
-[Register comparison](register-069-results.json) · All 4,308 headwords match the [069 research export](research/Undamakna-069-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-069.cjs` to reproduce the comparison.
+[Register comparison](register-070-results.json) · All 4,372 headwords match the [070 research export](research/Undamakna-070-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-070.cjs` to reproduce the comparison.
+
+The [070 experiment](research/Undamakna-070.md) recovered 1,500 simulated support captures and distinguishes an erased observation from a recovered source. No independent blind recovery.
 
 The [069 experiment](research/Undamakna-069.md) generated 1,800 simulated pulse captures. On 216 in-model holdout messages, a two-change cap retained all identities (134 unique correct, zero false unique); minimum-change inference made one false unique decision. Independent blind semantic recovery remains untested.
 
@@ -111,5 +116,7 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 068 additions](dictionary/sweep-068.md) (64)
 
 - [Sweep 069 additions](dictionary/sweep-069.md) (64)
+
+- [Sweep 070 additions](dictionary/sweep-070.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

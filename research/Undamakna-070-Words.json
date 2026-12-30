@@ -1,0 +1,258 @@
+[
+  [
+    "svaldren",
+    "Zero-erasure feasibility predicate: under the two-transition cap at least one path fits every original message position without discarding an observation."
+  ],
+  [
+    "svalmin",
+    "Single-erasure feasibility predicate: under the two-transition cap at least one path fits the ordered batch after discarding at most one observation."
+  ],
+  [
+    "svaltor",
+    "Single-erasure forced-discard predicate: among nonempty feasible explanations with at most one erasure, at least one position is erased in every explanation; unknown for an empty set."
+  ],
+  [
+    "svalsek",
+    "Single-erasure optional-discard predicate: at least one position is erased in some but retained in other feasible explanations under the single-erasure and two-transition caps; unknown for an empty set."
+  ],
+  [
+    "svalpem",
+    "All-position discard possibility predicate: every message position separately can be erased under some feasible single-erasure explanation; unknown when none is feasible."
+  ],
+  [
+    "svalsol",
+    "One-erasure minimum predicate: the least feasible erasure count among explanations respecting the two-transition and one-erasure caps equals one; unknown when no such explanation exists."
+  ],
+  [
+    "svalmur",
+    "Second-erasure rescue predicate: the batch has a two-erasure-cap explanation but no single-erasure-cap explanation under the same two-transition restriction."
+  ],
+  [
+    "svalrel",
+    "Unconditional singleton predicate: in a nonempty single-erasure-cap explanation set, some position is necessarily retained and its supported source set contains exactly one identity; unknown for no feasible explanation."
+  ],
+  [
+    "arvsvalnen",
+    "Observation erasure mask: bitset over ordered message positions marking observations whose source constraints are not applied in a hypothetical explanation."
+  ],
+  [
+    "bervsvalnen",
+    "Erasure budget: integer upper bound on the number of observation positions discarded by an explanation."
+  ],
+  [
+    "cirvsvalnen",
+    "Joint change-erasure feasible explanation: ordered policy path paired with an erasure mask such that retained source sets are nonempty and both independent budget limits are satisfied."
+  ],
+  [
+    "dorvsvalnen",
+    "Erased-slot temporal continuity: an erased observation leaves its policy-path position and the adjacent-transition charges on both sides intact."
+  ],
+  [
+    "ervsvalnen",
+    "Mask-conditioned path count: number of distinct complete allowance-policy paths admissible when the erased positions are fixed to a specified mask."
+  ],
+  [
+    "forvsvalnen",
+    "Path-mask explanation multiplicity: cardinality of admissible ordered policy-path and erasure-mask pairs, counting repeated paths under different masks separately."
+  ],
+  [
+    "gervsvalnen",
+    "Equally sized mask class: collection of all erasure masks having a designated Hamming weight over message positions."
+  ],
+  [
+    "horvsvalnen",
+    "Minimum erasure weight: least number of erased observations among feasible explanations at a fixed transition cap."
+  ],
+  [
+    "irvsvalnen",
+    "Minimum-weight mask family: erasure masks of least feasible Hamming weight that admit at least one compatible complete path."
+  ],
+  [
+    "jorvsvalnen",
+    "Erasure-cap mask family: each distinct mask within the designated discard budget that has a nonzero compatible path count."
+  ],
+  [
+    "kervsvalnen",
+    "Retention-possible set: complement of the forced-erasure intersection for a nonempty explanation family."
+  ],
+  [
+    "lorvsvalnen",
+    "Possible erasure union: bitwise union of masks of all admitted explanations, indicating each individually discardable position."
+  ],
+  [
+    "mervsvalnen",
+    "Forced erasure intersection: bitwise intersection of all admitted masks in a nonempty explanation family, identifying positions discarded in every one."
+  ],
+  [
+    "norvsvalnen",
+    "Necessary retention set: positions outside the possible-erasure union of a nonempty explanation family."
+  ],
+  [
+    "orvsvalnen",
+    "Optional erasure difference: positions in the possible-erasure union but not the forced-erasure intersection."
+  ],
+  [
+    "porvsvalnen",
+    "Mask family ambiguity: number of distinct admitted discard masks exceeds one, even when a unique source is supported conditional on retention."
+  ],
+  [
+    "qervsvalnen",
+    "Path-specific incompatible-slot mask: positions where a particular complete policy path supports no candidate source for the observed message."
+  ],
+  [
+    "rorvsvalnen",
+    "Superset erasure condition: for a given policy path, a discard mask is valid exactly when it contains every incompatible slot and respects the erasure cap."
+  ],
+  [
+    "servsvalnen",
+    "Mask inclusion closure: if a fixed policy path is feasible under one erasure mask, any superset mask within budget still fits that path."
+  ],
+  [
+    "torvsvalnen",
+    "Erasure expansion capacity: the combinatorial number of masks within a declared cap containing a specified required-discard mask."
+  ],
+  [
+    "urvsvalnen",
+    "Mask-specific policy marginal: at one ordered slot the set of policy indices occurring in complete compatible paths constrained by one erasure mask."
+  ],
+  [
+    "vorvsvalnen",
+    "Retained-source projection: union of source candidates supported at one slot by feasible explanations that do not erase that slot."
+  ],
+  [
+    "wervsvalnen",
+    "Erasure-conditioned singleton: retained-source projection contains exactly one identity, without asserting that any explanation must retain the slot."
+  ],
+  [
+    "xorvsvalnen",
+    "Erasure-safe single assertion: complete explanation family nonempty, slot retained in every explanation, and retained-source projection singleton."
+  ],
+  [
+    "yervsvalnen",
+    "Conditional assertion hazard: a retained-source singleton cannot justify an unconditional assertion when an admissible explanation erases that position."
+  ],
+  [
+    "zorvsvalnen",
+    "Erasure-induced global recovery: a strict zero-erasure decoder has no compatible path but a positive erasure cap restores nonempty complete explanations."
+  ],
+  [
+    "avsvalnen",
+    "Erasure-bound exhaustion: all feasible explanations require exactly the maximum permitted discards."
+  ],
+  [
+    "bevsvalnen",
+    "Over-erasure-budget conflict: no explanation exists at the current erasure cap but a larger cap admits at least one under the same transition limit."
+  ],
+  [
+    "cavsvalnen",
+    "Mask-first inference: enumerate budget-eligible erasure masks and compute compatible policy paths separately for each mask."
+  ],
+  [
+    "devsvalnen",
+    "Path-first erasure enumeration: enumerate bounded-switch policy paths and admit each discard mask containing that path's incompatible positions."
+  ],
+  [
+    "evsvalnen",
+    "Mask-specific unrestricted state: at an erased slot every policy index is locally admissible, independent of the discarded observation."
+  ],
+  [
+    "fevsvalnen",
+    "Erasure-tagged source absence: a source identity is deliberately unspecified at a discarded observation, not proven absent in the underlying world."
+  ],
+  [
+    "gavsvalnen",
+    "Erasure abstention overload: optional discards cover all positions, so a strict assertion rule withholds every source despite nonempty retained projections."
+  ],
+  [
+    "hevsvalnen",
+    "Minimum-discard decoder: restrict feasible explanations to masks of the smallest compatible erasure weight before evaluating source projections."
+  ],
+  [
+    "ivsvalnen",
+    "All-mask robust decoder: use every compatible mask within the allowed erasure cap, even if a lower-weight mask already explains the data."
+  ],
+  [
+    "jevsvalnen",
+    "Minimum-discard miss: a genuinely contaminated position is not discarded by any minimum-weight explanation because its waveform remains compatible."
+  ],
+  [
+    "kevsvalnen",
+    "Valid waveform replacement: substitute an observation emitted by a different source identity while preserving the declared physical channel model."
+  ],
+  [
+    "levsvalnen",
+    "Replacement identity divergence: the intended pre-substitution source identity differs from the identity actually emitting the replacement waveform."
+  ],
+  [
+    "mevsvalnen",
+    "In-model substitution indistinguishability: a foreign valid observation can be equally explained by an uncorrupted transmission of its emitting identity."
+  ],
+  [
+    "nevsvalnen",
+    "Observation validity versus intent: physical compatibility of the received signal establishes neither the intended source nor whether it was substituted."
+  ],
+  [
+    "ovsvalnen",
+    "Contaminated-slot label: evaluation-only marker identifying an intentionally width-altered or replaced observation, withheld from the inference algorithm."
+  ],
+  [
+    "pevsvalnen",
+    "Clean-slot label: evaluation-only marker for a message whose observation was generated without deliberate contamination."
+  ],
+  [
+    "qevsvalnen",
+    "Forced false erasure: a clean observation is discarded under every feasible explanation in a nonempty family."
+  ],
+  [
+    "revsvalnen",
+    "Possible false erasure: at least one admissible explanation discards a clean observation."
+  ],
+  [
+    "sevsvalnen",
+    "Forced contamination detection: a labeled contaminated slot is erased in all feasible explanations, conditional on nonempty inference."
+  ],
+  [
+    "tevsvalnen",
+    "Possible contamination detection: a labeled contaminated slot is discarded by at least one feasible explanation."
+  ],
+  [
+    "uvsvalnen",
+    "Clean-source retention: the true clean identity appears in the retained-source projection, regardless of whether erasure remains possible."
+  ],
+  [
+    "vevsvalnen",
+    "Clean assertion loss: no unconditional unique assertion is made for a labeled clean observation."
+  ],
+  [
+    "wevsvalnen",
+    "Contamination assertion error: a contaminated slot receives an unconditional unique assertion differing from the original intended identity."
+  ],
+  [
+    "xevsvalnen",
+    "Erasure-world retention: the declared budgets admit the actual generating policy path paired with exactly the actual contamination mask and all retained true identities."
+  ],
+  [
+    "yevsvalnen",
+    "Empty-family refusal: abstain on the whole batch when no path-mask explanation satisfies both declared caps, rather than treating every position as certainly erased."
+  ],
+  [
+    "zevsvalnen",
+    "Mixed-cap failure isolation: assess whether increasing only the erasure budget, rather than the transition budget, restores complete explanations."
+  ],
+  [
+    "avunsvalnen",
+    "Erasure-gap endpoint transition lower bound: between retained endpoints with only erased slots between them, unequal endpoint policies require at least one transition; equal endpoints require zero as a lower bound, not as proof of no transitions."
+  ],
+  [
+    "bevunsvalnen",
+    "Mask-source monotonicity test: verify that raising the erasure cap cannot remove sources from any retained-source projection when using the all-mask family."
+  ],
+  [
+    "cevunsvalnen",
+    "Conditional-output coverage: count positions with singleton retained-source projections before filtering out optional erasure."
+  ],
+  [
+    "devunsvalnen",
+    "Unconditional-output coverage: count positions where a unique source is supported and all admitted explanations retain the observation."
+  ]
+]

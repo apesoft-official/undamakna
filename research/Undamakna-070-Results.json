@@ -1,0 +1,3899 @@
+{
+  "ledger": {
+    "prior": 4308,
+    "additions": 64,
+    "retired": 0,
+    "active": 4372,
+    "base": 4244,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 49
+  },
+  "signal": {
+    "seed": 70031,
+    "policies": [
+      {
+        "name": "alternating-clean-double",
+        "budgets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "alternating-clean-double-reverse",
+        "budgets": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "alternating-deletion-insertion",
+        "budgets": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "alternating-deletion-insertion-reverse",
+        "budgets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "ramp",
+        "budgets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ramp-reverse",
+        "budgets": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "batches": 100,
+    "messages": 600
+  },
+  "inference": {
+    "tiny": {
+      "inputs": 512,
+      "capCases": 1536,
+      "maskCases": 10752,
+      "paths": 20160,
+      "assignments": 54720,
+      "errors": 0
+    },
+    "audit": {
+      "batches": 100,
+      "maskCases": 2200,
+      "paths": 84816,
+      "assignments": 507539,
+      "oracleErrors": 0,
+      "incidenceChecks": 28800,
+      "incidenceErrors": 0,
+      "monotoneChecks": 1200,
+      "monotoneErrors": 0,
+      "trace": 1500,
+      "exact": 1500
+    },
+    "summaries": {
+      "clean": {
+        "local": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 77,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 43,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 77,
+          "worldRetained": 0,
+          "explanations": 20
+        },
+        "strict": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 77,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 43,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 77,
+          "worldRetained": 20,
+          "explanations": 2960
+        },
+        "min1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 77,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 43,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 77,
+          "worldRetained": 20,
+          "explanations": 2960
+        },
+        "cap1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 120,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 120,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 77,
+          "worldRetained": 20,
+          "explanations": 27181
+        },
+        "min2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 77,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 43,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 77,
+          "worldRetained": 20,
+          "explanations": 2960
+        },
+        "cap2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 120,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 120,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 77,
+          "worldRetained": 20,
+          "explanations": 111870
+        }
+      },
+      "one-width": {
+        "local": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 65,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 35,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 2,
+          "contaminatedOriginalCorrect": 2,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 67,
+          "worldRetained": 0,
+          "explanations": 20
+        },
+        "strict": {
+          "batches": 20,
+          "emptyBatches": 15,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 25,
+          "cleanCorrect": 8,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 92,
+          "cleanConflict": 75,
+          "contaminatedAsserted": 2,
+          "contaminatedOriginalCorrect": 2,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 10,
+          "worldRetained": 0,
+          "explanations": 796
+        },
+        "min1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 65,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 35,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 2,
+          "contaminatedOriginalCorrect": 2,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 15,
+          "possibleClean": 0,
+          "possibleBad": 15,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 67,
+          "worldRetained": 15,
+          "explanations": 5425
+        },
+        "cap1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 57,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 43,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 15,
+          "possibleClean": 25,
+          "possibleBad": 20,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 67,
+          "worldRetained": 20,
+          "explanations": 12367
+        },
+        "min2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 65,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 35,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 2,
+          "contaminatedOriginalCorrect": 2,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 15,
+          "possibleClean": 0,
+          "possibleBad": 15,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 67,
+          "worldRetained": 15,
+          "explanations": 5425
+        },
+        "cap2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 100,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 15,
+          "possibleClean": 100,
+          "possibleBad": 20,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 67,
+          "worldRetained": 20,
+          "explanations": 66982
+        }
+      },
+      "two-width": {
+        "local": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 80,
+          "contaminated": 40,
+          "cleanSupported": 80,
+          "cleanCorrect": 47,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 33,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 8,
+          "contaminatedOriginalCorrect": 7,
+          "contaminatedFalseUnique": 1,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 1,
+          "conditionalCorrect": 54,
+          "worldRetained": 0,
+          "explanations": 20
+        },
+        "strict": {
+          "batches": 20,
+          "emptyBatches": 14,
+          "messages": 120,
+          "clean": 80,
+          "contaminated": 40,
+          "cleanSupported": 24,
+          "cleanCorrect": 7,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 73,
+          "cleanConflict": 56,
+          "contaminatedAsserted": 6,
+          "contaminatedOriginalCorrect": 6,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 13,
+          "worldRetained": 0,
+          "explanations": 1075
+        },
+        "min1": {
+          "batches": 20,
+          "emptyBatches": 10,
+          "messages": 120,
+          "clean": 80,
+          "contaminated": 40,
+          "cleanSupported": 40,
+          "cleanCorrect": 12,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 68,
+          "cleanConflict": 40,
+          "contaminatedAsserted": 8,
+          "contaminatedOriginalCorrect": 7,
+          "contaminatedFalseUnique": 1,
+          "forcedClean": 0,
+          "forcedBad": 4,
+          "possibleClean": 0,
+          "possibleBad": 4,
+          "conditionalFalseUnique": 1,
+          "conditionalCorrect": 19,
+          "worldRetained": 0,
+          "explanations": 1966
+        },
+        "cap1": {
+          "batches": 20,
+          "emptyBatches": 10,
+          "messages": 120,
+          "clean": 80,
+          "contaminated": 40,
+          "cleanSupported": 40,
+          "cleanCorrect": 5,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 75,
+          "cleanConflict": 40,
+          "contaminatedAsserted": 2,
+          "contaminatedOriginalCorrect": 1,
+          "contaminatedFalseUnique": 1,
+          "forcedClean": 0,
+          "forcedBad": 4,
+          "possibleClean": 24,
+          "possibleBad": 16,
+          "conditionalFalseUnique": 1,
+          "conditionalCorrect": 19,
+          "worldRetained": 0,
+          "explanations": 10990
+        },
+        "min2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 80,
+          "contaminated": 40,
+          "cleanSupported": 80,
+          "cleanCorrect": 48,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 32,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 8,
+          "contaminatedOriginalCorrect": 7,
+          "contaminatedFalseUnique": 1,
+          "forcedClean": 0,
+          "forcedBad": 24,
+          "possibleClean": 0,
+          "possibleBad": 24,
+          "conditionalFalseUnique": 1,
+          "conditionalCorrect": 55,
+          "worldRetained": 10,
+          "explanations": 3528
+        },
+        "cap2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 80,
+          "contaminated": 40,
+          "cleanSupported": 80,
+          "cleanCorrect": 36,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 44,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 24,
+          "possibleClean": 40,
+          "possibleBad": 40,
+          "conditionalFalseUnique": 1,
+          "conditionalCorrect": 55,
+          "worldRetained": 20,
+          "explanations": 51045
+        }
+      },
+      "substitution": {
+        "local": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 62,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 38,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 13,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 13,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 13,
+          "conditionalCorrect": 62,
+          "worldRetained": 0,
+          "explanations": 20
+        },
+        "strict": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 62,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 38,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 13,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 13,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 13,
+          "conditionalCorrect": 62,
+          "worldRetained": 0,
+          "explanations": 4082
+        },
+        "min1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 62,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 38,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 13,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 13,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 13,
+          "conditionalCorrect": 62,
+          "worldRetained": 0,
+          "explanations": 4082
+        },
+        "cap1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 100,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 100,
+          "possibleBad": 20,
+          "conditionalFalseUnique": 13,
+          "conditionalCorrect": 62,
+          "worldRetained": 20,
+          "explanations": 36820
+        },
+        "min2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 62,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 38,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 13,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 13,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 13,
+          "conditionalCorrect": 62,
+          "worldRetained": 0,
+          "explanations": 4082
+        },
+        "cap2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 100,
+          "contaminated": 20,
+          "cleanSupported": 100,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 100,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 100,
+          "possibleBad": 20,
+          "conditionalFalseUnique": 13,
+          "conditionalCorrect": 62,
+          "worldRetained": 20,
+          "explanations": 147035
+        }
+      },
+      "three-change": {
+        "local": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 73,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 47,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 73,
+          "worldRetained": 0,
+          "explanations": 20
+        },
+        "strict": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 74,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 46,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 74,
+          "worldRetained": 0,
+          "explanations": 3485
+        },
+        "min1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 74,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 46,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 74,
+          "worldRetained": 0,
+          "explanations": 3485
+        },
+        "cap1": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 120,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 120,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 73,
+          "worldRetained": 0,
+          "explanations": 31901
+        },
+        "min2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 74,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 46,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 0,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 74,
+          "worldRetained": 0,
+          "explanations": 3485
+        },
+        "cap2": {
+          "batches": 20,
+          "emptyBatches": 0,
+          "messages": 120,
+          "clean": 120,
+          "contaminated": 0,
+          "cleanSupported": 120,
+          "cleanCorrect": 0,
+          "cleanFalseUnique": 0,
+          "cleanAbstained": 120,
+          "cleanConflict": 0,
+          "contaminatedAsserted": 0,
+          "contaminatedOriginalCorrect": 0,
+          "contaminatedFalseUnique": 0,
+          "forcedClean": 0,
+          "forcedBad": 0,
+          "possibleClean": 120,
+          "possibleBad": 0,
+          "conditionalFalseUnique": 0,
+          "conditionalCorrect": 73,
+          "worldRetained": 0,
+          "explanations": 130607
+        }
+      }
+    },
+    "counterexamples": {
+      "vacuity": {
+        "mode": "clean",
+        "t": 0,
+        "bad": [],
+        "cuts": [],
+        "truth": [
+          4,
+          1,
+          7,
+          5,
+          0,
+          4
+        ],
+        "emitted": [
+          4,
+          1,
+          7,
+          5,
+          0,
+          4
+        ],
+        "strict": {
+          "count": 382,
+          "min": 0,
+          "masks": [
+            0
+          ],
+          "possible": 0,
+          "forced": 0,
+          "sources": [
+            24,
+            95,
+            129,
+            32,
+            151,
+            24
+          ],
+          "policies": [
+            59,
+            63,
+            59,
+            17,
+            63,
+            59
+          ]
+        },
+        "cap1": {
+          "count": 3437,
+          "min": 0,
+          "masks": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "possible": 63,
+          "forced": 0,
+          "sources": [
+            24,
+            95,
+            129,
+            32,
+            151,
+            24
+          ],
+          "policies": [
+            63,
+            63,
+            63,
+            63,
+            63,
+            63
+          ]
+        }
+      },
+      "rescue": {
+        "mode": "one-width",
+        "t": 0,
+        "bad": [
+          3
+        ],
+        "cuts": [],
+        "truth": [
+          0,
+          2,
+          6,
+          6,
+          1,
+          1
+        ],
+        "emitted": [
+          0,
+          2,
+          6,
+          6,
+          1,
+          1
+        ],
+        "min1": {
+          "count": 186,
+          "min": 1,
+          "masks": [
+            8
+          ],
+          "possible": 8,
+          "forced": 8,
+          "sources": [
+            133,
+            239,
+            64,
+            0,
+            95,
+            2
+          ],
+          "policies": [
+            43,
+            63,
+            26,
+            63,
+            63,
+            9
+          ]
+        }
+      },
+      "overcap": {
+        "mode": "two-width",
+        "t": 1,
+        "bad": [
+          0,
+          5
+        ],
+        "cuts": [
+          3
+        ],
+        "truth": [
+          1,
+          3,
+          2,
+          4,
+          1,
+          2
+        ],
+        "emitted": [
+          1,
+          3,
+          2,
+          4,
+          1,
+          2
+        ],
+        "min2": {
+          "count": 104,
+          "min": 2,
+          "masks": [
+            33
+          ],
+          "possible": 33,
+          "forced": 33,
+          "sources": [
+            0,
+            8,
+            4,
+            16,
+            2,
+            0
+          ],
+          "policies": [
+            63,
+            53,
+            54,
+            63,
+            1,
+            63
+          ]
+        }
+      },
+      "hidden": {
+        "mode": "substitution",
+        "t": 1,
+        "bad": [
+          5
+        ],
+        "cuts": [
+          1
+        ],
+        "truth": [
+          5,
+          5,
+          3,
+          7,
+          3,
+          1
+        ],
+        "emitted": [
+          5,
+          5,
+          3,
+          7,
+          3,
+          4
+        ],
+        "min1": {
+          "count": 90,
+          "min": 0,
+          "masks": [
+            0
+          ],
+          "possible": 0,
+          "forced": 0,
+          "sources": [
+            32,
+            32,
+            8,
+            128,
+            8,
+            16
+          ],
+          "policies": [
+            5,
+            63,
+            63,
+            63,
+            63,
+            2
+          ]
+        },
+        "cap1": {
+          "count": 1278,
+          "min": 0,
+          "masks": [
+            0,
+            1,
+            2,
+            4,
+            8,
+            16,
+            32
+          ],
+          "possible": 63,
+          "forced": 0,
+          "sources": [
+            32,
+            32,
+            8,
+            128,
+            8,
+            16
+          ],
+          "policies": [
+            63,
+            63,
+            63,
+            63,
+            63,
+            63
+          ]
+        }
+      }
+    },
+    "contexts": [
+      {
+        "mode": "clean",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 0,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 1,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 2,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 3,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 5,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 7,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 8,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 9,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 10,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 11,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 13,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 15,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 17,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 18,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "one-width",
+        "t": 19,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 1,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 2,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 3,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 4,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 5,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 6,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 7,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 9,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 11,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 13,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 14,
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 15,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 17,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "two-width",
+        "t": 19,
+        "context": [
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "substitution",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "three-change",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 174800,
+    "errors": 0,
+    "truthProfiles": 19,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor svalmin svalsol",
+        1
+      ],
+      [
+        "krevneg svaltor",
+        2
+      ]
+    ],
+    "grammarScenes": [
+      "svaldren",
+      "svalmin",
+      "svaltor",
+      "svalsek",
+      "svalpem",
+      "svalsol",
+      "svalmur",
+      "svalrel",
+      "varkor svaldren svaldren",
+      "varkal svaldren svaldren",
+      "varkor svalmin svaldren",
+      "varkal svalmin svaldren",
+      "varkor svaltor svaldren",
+      "varkal svaltor svaldren",
+      "varkor svalsek svaldren",
+      "varkal svalsek svaldren",
+      "varkor svalpem svaldren",
+      "varkal svalpem svaldren",
+      "varkor svalsol svaldren",
+      "varkal svalsol svaldren",
+      "varkor svalmur svaldren",
+      "varkal svalmur svaldren",
+      "varkor svalrel svaldren",
+      "varkal svalrel svaldren",
+      "varkor varkor svaldren svaldren svaldren",
+      "varkor varkor svaldren svalmur svalmur",
+      "varkal varkal svaldren svalpem svalpem",
+      "varkor varkor svalmin svalsek svalsek",
+      "varkal varkal svalmin svalmin svalmin",
+      "varkor varkor svaltor svaldren svaldren",
+      "varkor varkor svaltor svalmur svalmur",
+      "varkal varkal svaltor svalpem svalpem",
+      "varkor varkor svalsek svalsek svalsek",
+      "varkal varkal svalsek svalmin svalmin",
+      "varkor varkor svalpem svaldren svaldren",
+      "varkor varkor svalpem svalmur svalmur",
+      "varkal varkal svalpem svalpem svalpem",
+      "varkor varkor svalsol svalsek svalsek",
+      "varkal varkal svalsol svalmin svalmin",
+      "varkor varkor svalmur svaldren svaldren",
+      "varkor varkor svalmur svalmur svalmur",
+      "varkal varkal svalmur svalpem svalpem",
+      "varkor varkor svalrel svalsek svalsek",
+      "varkal varkal svalrel svalmin svalmin",
+      "varkor varkor varkor svaldren svaldren svaldren svaldren",
+      "varkor varkor varkor svaldren svalmur svalmur svalmur",
+      "varkal varkal varkal svaldren svalpem svalpem svalpem",
+      "varkor varkor varkor svalmin svalsek svalsek svalsek",
+      "varkal varkal varkal svalmin svalmin svalmin svalmin",
+      "varkor varkor varkor svaltor svaldren svaldren svaldren",
+      "varkor varkor varkor svaltor svalmur svalmur svalmur",
+      "varkal varkal varkal svaltor svalpem svalpem svalpem",
+      "varkor varkor varkor svalsek svalsek svalsek svalsek",
+      "varkal varkal varkal svalsek svalmin svalmin svalmin",
+      "varkor varkor varkor svalpem svaldren svaldren svaldren",
+      "varkor varkor varkor svalpem svalmur svalmur svalmur",
+      "varkal varkal varkal svalpem svalpem svalpem svalpem",
+      "varkor varkor varkor svalsol svalsek svalsek svalsek",
+      "varkal varkal varkal svalsol svalmin svalmin svalmin",
+      "varkor varkor varkor svalmur svaldren svaldren svaldren",
+      "varkor varkor varkor svalmur svalmur svalmur svalmur",
+      "varkal varkal varkal svalmur svalpem svalpem svalpem",
+      "varkor varkor varkor svalrel svalsek svalsek svalsek",
+      "varkal varkal varkal svalrel svalmin svalmin svalmin"
+    ]
+  },
+  "wire": {
+    "old": 4308,
+    "new": 64,
+    "retired": 0,
+    "active": 4372,
+    "base": 4244,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4308,
+    "oldNormalizedGlosses": 4308,
+    "allCodes": 4372,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 39128,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4372,
+    "opticalWords": 4372,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "svaldren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          9
+        ]
+      ],
+      [
+        "svalmin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          10
+        ]
+      ],
+      [
+        "svaltor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          11
+        ]
+      ],
+      [
+        "svalsek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          12
+        ]
+      ],
+      [
+        "svalpem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          13
+        ]
+      ],
+      [
+        "svalsol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          14
+        ]
+      ],
+      [
+        "svalmur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          15
+        ]
+      ],
+      [
+        "svalrel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          16
+        ]
+      ],
+      [
+        "arvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          9,
+          17
+        ]
+      ],
+      [
+        "bervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          9
+        ]
+      ],
+      [
+        "cirvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          10
+        ]
+      ],
+      [
+        "dorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          11
+        ]
+      ],
+      [
+        "ervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          12
+        ]
+      ],
+      [
+        "forvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          13
+        ]
+      ],
+      [
+        "gervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          14
+        ]
+      ],
+      [
+        "horvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          15
+        ]
+      ],
+      [
+        "irvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          16
+        ]
+      ],
+      [
+        "jorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          10,
+          17
+        ]
+      ],
+      [
+        "kervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          9
+        ]
+      ],
+      [
+        "lorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          10
+        ]
+      ],
+      [
+        "mervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          11
+        ]
+      ],
+      [
+        "norvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          12
+        ]
+      ],
+      [
+        "orvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          13
+        ]
+      ],
+      [
+        "porvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          14
+        ]
+      ],
+      [
+        "qervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          15
+        ]
+      ],
+      [
+        "rorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          16
+        ]
+      ],
+      [
+        "servsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          11,
+          17
+        ]
+      ],
+      [
+        "torvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          9
+        ]
+      ],
+      [
+        "urvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          10
+        ]
+      ],
+      [
+        "vorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          11
+        ]
+      ],
+      [
+        "wervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          12
+        ]
+      ],
+      [
+        "xorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          13
+        ]
+      ],
+      [
+        "yervsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          14
+        ]
+      ],
+      [
+        "zorvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          15
+        ]
+      ],
+      [
+        "avsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          16
+        ]
+      ],
+      [
+        "bevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          12,
+          17
+        ]
+      ],
+      [
+        "cavsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          9
+        ]
+      ],
+      [
+        "devsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          10
+        ]
+      ],
+      [
+        "evsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          11
+        ]
+      ],
+      [
+        "fevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          12
+        ]
+      ],
+      [
+        "gavsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          13
+        ]
+      ],
+      [
+        "hevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          14
+        ]
+      ],
+      [
+        "ivsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          15
+        ]
+      ],
+      [
+        "jevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          16
+        ]
+      ],
+      [
+        "kevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          13,
+          17
+        ]
+      ],
+      [
+        "levsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          9
+        ]
+      ],
+      [
+        "mevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          10
+        ]
+      ],
+      [
+        "nevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          11
+        ]
+      ],
+      [
+        "ovsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          12
+        ]
+      ],
+      [
+        "pevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          13
+        ]
+      ],
+      [
+        "qevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          14
+        ]
+      ],
+      [
+        "revsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          15
+        ]
+      ],
+      [
+        "sevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          16
+        ]
+      ],
+      [
+        "tevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          14,
+          17
+        ]
+      ],
+      [
+        "uvsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          9
+        ]
+      ],
+      [
+        "vevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          10
+        ]
+      ],
+      [
+        "wevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          11
+        ]
+      ],
+      [
+        "xevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          12
+        ]
+      ],
+      [
+        "yevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          13
+        ]
+      ],
+      [
+        "zevsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          14
+        ]
+      ],
+      [
+        "avunsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          15
+        ]
+      ],
+      [
+        "bevunsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          16
+        ]
+      ],
+      [
+        "cevunsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          15,
+          17
+        ]
+      ],
+      [
+        "devunsvalnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          11,
+          16,
+          9
+        ]
+      ]
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-# Undamakna grammar · 069
+# Undamakna grammar · 070
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -193,3 +193,7 @@ Eight new typed predicates distinguish same-policy, independent rival-world poli
 Eight new predicates describe ordered compatible policy paths under bounded changes. **varkor prazmin prazrel** asserts that a path exists with at most two changes and that at least one change is needed; **krevneg praztor** remains unknown for an absent path set or observation context. The inherited prefix connectives keep their three-valued occurrence semantics. [Grammar and worked examples](research/Undamakna-069.md).
 
 For example, suppose a complete path is possible with one change, and none is possible with zero changes. Both conditions in **varkor prazmin prazrel** hold. If a zero-change path also fits, the second condition fails. Neither result alone tells you which source sent a message. See the [paired comparison](RESEARCH.md#paired-comparison-for-edition-069).
+
+## Erasure and retention scope (070)
+
+Eight batch predicates extend the inherited prefix three-valued grammar. **varkor svalmin svalsol**: a path fits with at most one erasure, and minimum erasure count is one. True in a one-width rescue; false in a compatible unerased batch; unknown in absent context. **krevneg svaltor** remains unknown if no constraint family is available. An optional erasure is not a necessarily retained observation. [Full grammar and examples](research/Undamakna-070.md).

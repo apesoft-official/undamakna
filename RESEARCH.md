@@ -1,12 +1,16 @@
-# Undamakna research · 069
+# Undamakna research · 070
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## Erasure-aware inference (070)
+
+[Record 070](research/Undamakna-070.md) · [Register check](register-070-results.json) · [Raw summary](research/Undamakna-070-Results.json). 100 batches, 600 messages, 1,500 simulated support captures. Mask-first and path-first inference agree on all 2,200 mask cases; valid substitutions undermine original-identity assertions even with physically compatible observations. All-mask abstention preserves uncertainty at considerable coverage cost. No blind semantic recovery or physical recording.
 
 ## 30 December 2026 · A signal between two flashes
 
 The [three-event study](proposals/gap.md) adds 12 proposed placement labels and a separate coverage predicate. Of 46,656 ordered interval triples, 2,772 were in scope. For two placements, the same label applied whether or not the middle event filled the gap. The additional predicate distinguished those cases. The [test](gap.cjs) checked 66,528 qualified expressions against endpoint comparisons and earlier pairwise constraints. [Recorded results](proposals/gap-results.json) describe a finite guided simulation. There was no blind inference or acoustic test.
 
-The grammar heading now matches edition 069. A comparison with [edition 048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) found all 3,028 earlier dictionary rows unchanged, the same results file and every nonempty grammar and research line preserved apart from the edition headings. No active entry, spelling or code changed. All 62 timing proposals remain excluded from the 4,308 registered headwords.
+The grammar heading now matches edition 069. A comparison with [edition 048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) found all 3,028 earlier dictionary rows unchanged, the same results file and every nonempty grammar and research line preserved apart from the edition headings. No active entry, spelling or code changed. At the time of the 069 review, all 62 timing proposals were excluded from the 4,308 registered headwords; all remain excluded in edition 070.
 
 ## Paired comparison for edition 069
 
