@@ -1,0 +1,13 @@
+proposal	mode	condition	definition
+zuvlen	some	gap	In at least one admissible timing, a positive gap separates the events.
+zuvmer	every	gap	In every admissible timing, a positive gap separates the events.
+zuvrek	mixed	gap	In some but not all admissible timings, a positive gap separates the events.
+zuvlin	some	touch	In at least one admissible timing, one event ends exactly as the other begins.
+zuvmin	every	touch	In every admissible timing, one event ends exactly as the other begins.
+zuvrin	mixed	touch	In some but not all admissible timings, one event ends exactly as the other begins.
+zuvlas	some	shared	In at least one admissible timing, the events share a positive duration.
+zuvmas	every	shared	In every admissible timing, the events share a positive duration.
+zuvras	mixed	shared	In some but not all admissible timings, the events share a positive duration.
+zuvlek	some	equal	In at least one admissible timing, both events have identical endpoints.
+zuvmek	every	equal	In every admissible timing, both events have identical endpoints.
+zuvrim	mixed	equal	In some but not all admissible timings, both events have identical endpoints.
