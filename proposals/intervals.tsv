@@ -1,0 +1,14 @@
+proposal	definition	constraint
+fusveth	A finishes strictly before B begins	b < c
+fusthal	A ends exactly when B begins	b = c
+fuskel	A starts first and ends strictly inside B	a < c < b < d
+fusner	A shares the start but ends first	a = c < b < d
+fusmir	A lies strictly inside B	c < a < b < d
+fusroth	A starts later and shares the end	c < a < b = d
+fuszun	A and B have identical endpoints	a = c < b = d
+fusrith	A starts first and shares the end	a < c < b = d
+fusmar	A strictly encloses B	a < c < d < b
+fusnar	A shares the start but ends later	a = c < d < b
+fuskal	B starts first and ends strictly inside A	c < a < d < b
+fusthel	A begins exactly when B ends	a = d
+fusvath	A starts strictly after B ends	a > d
