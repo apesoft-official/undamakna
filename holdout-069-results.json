@@ -1,0 +1,41 @@
+{
+  "edition": "069",
+  "batches": 120,
+  "messages": 720,
+  "captures": 1800,
+  "groups": 10,
+  "cap": 2,
+  "holdout": {
+    "calibrated": {
+      "messages": 216,
+      "truth": 216,
+      "uniqueCorrect": 134,
+      "falseUnique": 0,
+      "ambiguous": 82,
+      "conflict": 0
+    },
+    "parsimony": {
+      "messages": 216,
+      "truth": 213,
+      "uniqueCorrect": 147,
+      "falseUnique": 1,
+      "ambiguous": 68,
+      "conflict": 0
+    },
+    "local": {
+      "messages": 216,
+      "truth": 216,
+      "uniqueCorrect": 134,
+      "falseUnique": 0,
+      "ambiguous": 82,
+      "conflict": 0
+    }
+  },
+  "paired": {
+    "unchanged": 178,
+    "narrowed": 38,
+    "resolvedCorrect": 13,
+    "resolvedWrong": 1,
+    "lostTruth": 3
+  }
+}
