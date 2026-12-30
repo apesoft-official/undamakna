@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Comparing both boundaries
+
+[Lesson](GRAMMAR.md#which-signal-lasted-beyond-the-other) · [Test](check-overlap.cjs) · [Results](overlap-results.json)
+
+Run `node check-overlap.cjs`. On the same 301 overlapping pairs as the [endpoint check](endpoints-results.json), 35 pairs supported each strict start and end ordering. In the results, F means the flash came first and P means the pulse came first. Read start then end. The 91 tied starts and 91 tied ends overlap on 21 identical intervals, giving 161 pairs with at least one tie.
+
+All 32 expressions agreed with their supplied truth conditions on 9,632 evaluations. Removing one timestamp left 128 comparisons unresolved. These guided tests check two comparisons joined by **kev**. They do not establish blind comprehension, pronunciation or the frequency of real events. The expressions reuse existing words and leave edition 080 at 5,012 headwords and 176 excluded proposals.
+
 ## 30 December 2026 · Shared coordinate recovery · 080
 
 [Record](research/Undamakna-080.md) · [Runner](research/Undamakna-080-Run.js) · [Results](research/Undamakna-080-Results.json) · [Manifest](research/Undamakna-080-Public-Export-Manifest.json)

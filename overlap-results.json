@@ -1,0 +1,14 @@
+{
+  "pairs": 301,
+  "counts": {
+    "FF": 35,
+    "FP": 35,
+    "PF": 35,
+    "PP": 35,
+    "ties": 161
+  },
+  "forms": 32,
+  "checks": 9632,
+  "unknown": 128,
+  "examples": 4
+}

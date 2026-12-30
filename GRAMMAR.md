@@ -86,6 +86,21 @@ The last two expressions emphasize that the later event also ended. Compare the 
 
 [Check the examples](check-endpoints.cjs) · [Results](endpoints-results.json)
 
+### Which signal lasted beyond the other?
+
+A flash starts at tick 1 and a pulse at tick 2. Both are present at tick 3. The start order alone leaves the end order open. Use **kev** to join a comparison of starts to a comparison of ends. Either comparison can come first.
+
+| Flash ends | Pulse ends | Description |
+| --- | --- | --- |
+| 5 | 4 | `kev dapdin ven pavdin pavyafn ven dapyafn` |
+| 5 | 4 | `kev dapyafn torf pavyafn pavdin torf dapdin` |
+| 4 | 5 | `kev dapdin ven pavdin dapyafn ven pavyafn` |
+| 4 | 5 | `kev pavyafn torf dapyafn pavdin torf dapdin` |
+
+In the first two rows the flash surrounds the pulse. In the last two the flash starts and ends first. Swapping the clauses preserves each reading. Neither statement alone asserts overlap. Establish that separately. A tie rules out strict order at that boundary. Leave an unobserved boundary unresolved.
+
+[Check the four examples](check-overlap.cjs) · [Results](overlap-results.json)
+
 ### What repeats, and what ends?
 
 Suppose the flash begins at tick 1, the pulse begins at tick 3 and a second pulse arrives at tick 5. At tick 1 you can observe that the flash has begun and has yet to end. At tick 5 you can report which signal began first and which repeated.

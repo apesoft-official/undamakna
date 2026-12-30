@@ -8,6 +8,8 @@ The register contains 5,012 distinct provisional headwords from research records
 
 ## What changed
 
+- [Which signal lasted beyond the other?](GRAMMAR.md#which-signal-lasted-beyond-the-other) joins two comparisons using existing words. On the seven-tick grid, 140 overlapping pairs had two strict orders and 161 had at least one tie. [See the guided check](overlap-results.json).
+
 - [Edition 080](research/Undamakna-080.md) adds 64 defined words and tests shared affine association. A shifted companion fixes slope for all nonconstant finite-field cases; an exact linear coordinate reference fixes offset. Coherently displaced references still produce 40 false singletons.
 
 - [Which signal ended first?](GRAMMAR.md#which-signal-ended-first) uses words from records 002 and 003. In [301 overlapping pairs](endpoints-results.json), the flash ended first in 105, the pulse in 105 and both ended together in 91. This lesson leaves the headword count unchanged.
