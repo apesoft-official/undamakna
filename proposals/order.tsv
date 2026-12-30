@@ -1,0 +1,13 @@
+proposal	mode	condition	definition
+zuvladaf	some	startBefore	A starts before B in at least one admissible timing.
+zuvmadaf	every	startBefore	A starts before B in every admissible timing.
+zuvradaf	mixed	startBefore	A starts before B in some but not all admissible timings.
+zuvladov	some	startAfter	A starts after B in at least one admissible timing.
+zuvmadov	every	startAfter	A starts after B in every admissible timing.
+zuvradov	mixed	startAfter	A starts after B in some but not all admissible timings.
+zuvlavaf	some	endBefore	A ends before B in at least one admissible timing.
+zuvmavaf	every	endBefore	A ends before B in every admissible timing.
+zuvravaf	mixed	endBefore	A ends before B in some but not all admissible timings.
+zuvlavok	some	endAfter	A ends after B in at least one admissible timing.
+zuvmavok	every	endAfter	A ends after B in every admissible timing.
+zuvravok	mixed	endAfter	A ends after B in some but not all admissible timings.
