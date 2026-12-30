@@ -1,4 +1,4 @@
-# Undamakna grammar · 067
+# Undamakna grammar · 069
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -129,6 +129,12 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 - At length five, `varkor zharngak krevneg zharnpaz` says a successful design exists and is not unique. The recorded search found 21.
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
+
+### Three measured events (draft)
+
+In the [gap lesson](proposals/gap.md), fix two separated flashes A and C and a tone B that occupies some of the gap. The placement predicate **zethkar** says B covers all of A without covering all of C. The separate predicate **zethvak** asks whether B covers the entire gap.
+
+With A at [0,2) and C at [6,8), a tone at [0,4) satisfies `kev zethkar nim zethvak`. Extend it to [0,6) and `kev zethkar zethvak` holds instead. The negation applies only to the second predicate. If the two flashes touch or the tone never enters the gap, this draft does not apply.
 
 ### A single supporting timing (draft)
 
