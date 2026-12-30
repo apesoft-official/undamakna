@@ -1,0 +1,295 @@
+{
+  "edition": "070",
+  "batches": 100,
+  "messages": 600,
+  "captures": 1500,
+  "rows": 2200,
+  "checks": 225,
+  "tally": {
+    "clean": {
+      "strict": {
+        "messages": 120,
+        "cleanCorrect": 77,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 43,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "min1": {
+        "messages": 120,
+        "cleanCorrect": 77,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 43,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "cap1": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 120,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 120,
+        "possibleBad": 0
+      },
+      "min2": {
+        "messages": 120,
+        "cleanCorrect": 77,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 43,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "cap2": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 120,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 120,
+        "possibleBad": 0
+      }
+    },
+    "one-width": {
+      "strict": {
+        "messages": 120,
+        "cleanCorrect": 8,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 92,
+        "contaminatedAsserted": 2,
+        "contaminatedOriginalCorrect": 2,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "min1": {
+        "messages": 120,
+        "cleanCorrect": 65,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 35,
+        "contaminatedAsserted": 2,
+        "contaminatedOriginalCorrect": 2,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 15
+      },
+      "cap1": {
+        "messages": 120,
+        "cleanCorrect": 57,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 43,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 25,
+        "possibleBad": 20
+      },
+      "min2": {
+        "messages": 120,
+        "cleanCorrect": 65,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 35,
+        "contaminatedAsserted": 2,
+        "contaminatedOriginalCorrect": 2,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 15
+      },
+      "cap2": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 100,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 100,
+        "possibleBad": 20
+      }
+    },
+    "two-width": {
+      "strict": {
+        "messages": 120,
+        "cleanCorrect": 7,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 73,
+        "contaminatedAsserted": 6,
+        "contaminatedOriginalCorrect": 6,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "min1": {
+        "messages": 120,
+        "cleanCorrect": 12,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 68,
+        "contaminatedAsserted": 8,
+        "contaminatedOriginalCorrect": 7,
+        "contaminatedFalseUnique": 1,
+        "possibleClean": 0,
+        "possibleBad": 4
+      },
+      "cap1": {
+        "messages": 120,
+        "cleanCorrect": 5,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 75,
+        "contaminatedAsserted": 2,
+        "contaminatedOriginalCorrect": 1,
+        "contaminatedFalseUnique": 1,
+        "possibleClean": 24,
+        "possibleBad": 16
+      },
+      "min2": {
+        "messages": 120,
+        "cleanCorrect": 48,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 32,
+        "contaminatedAsserted": 8,
+        "contaminatedOriginalCorrect": 7,
+        "contaminatedFalseUnique": 1,
+        "possibleClean": 0,
+        "possibleBad": 24
+      },
+      "cap2": {
+        "messages": 120,
+        "cleanCorrect": 36,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 44,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 40,
+        "possibleBad": 40
+      }
+    },
+    "substitution": {
+      "strict": {
+        "messages": 120,
+        "cleanCorrect": 62,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 38,
+        "contaminatedAsserted": 13,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 13,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "min1": {
+        "messages": 120,
+        "cleanCorrect": 62,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 38,
+        "contaminatedAsserted": 13,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 13,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "cap1": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 100,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 100,
+        "possibleBad": 20
+      },
+      "min2": {
+        "messages": 120,
+        "cleanCorrect": 62,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 38,
+        "contaminatedAsserted": 13,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 13,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "cap2": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 100,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 100,
+        "possibleBad": 20
+      }
+    },
+    "three-change": {
+      "strict": {
+        "messages": 120,
+        "cleanCorrect": 74,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 46,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "min1": {
+        "messages": 120,
+        "cleanCorrect": 74,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 46,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "cap1": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 120,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 120,
+        "possibleBad": 0
+      },
+      "min2": {
+        "messages": 120,
+        "cleanCorrect": 74,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 46,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 0,
+        "possibleBad": 0
+      },
+      "cap2": {
+        "messages": 120,
+        "cleanCorrect": 0,
+        "cleanFalseUnique": 0,
+        "cleanAbstained": 120,
+        "contaminatedAsserted": 0,
+        "contaminatedOriginalCorrect": 0,
+        "contaminatedFalseUnique": 0,
+        "possibleClean": 120,
+        "possibleBad": 0
+      }
+    }
+  }
+}
