@@ -8,6 +8,8 @@ The register contains 5,140 distinct provisional headwords from research records
 
 ## What changed
 
+- [Which signal came back?](GRAMMAR.md#which-signal-came-back-after-the-endings) compares two endpoints and reports a repetition. All 16 expressions passed the [guided check](check-recurrence.cjs) across [1,204 contexts](recurrence-results.json). This lesson uses existing words and leaves the register unchanged.
+
 - [Edition 082](research/Undamakna-082.md) adds 64 defined words. Four scalar references suffice for three injective groups in the tested six-law catalogue; uncertain group placement makes 40 otherwise false unique simulated interpretations ambiguous under union.
 
 - [What did you see at each tone?](proposals/probes.md) introduces 16 draft words for two observations. All 16 transitions occur. Only 49 of 64 three-reading patterns fit two continuous signals. [Grammar](GRAMMAR.md#two-tone-onsets-draft) · [Measured counts](proposals/probes-results.json). The active register is unchanged.

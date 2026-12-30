@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · End order and recurrence
+
+[Examples](GRAMMAR.md#which-signal-came-back-after-the-endings) · [Checker](check-recurrence.cjs) · [Results](recurrence-results.json)
+
+The [endpoint study](endpoints-results.json) gives 301 overlapping pairs on ticks 0–6. For each pair we stipulated four subsequent observations after a gap. Neither signal, the flash alone, the pulse alone or both could recur. A parser for 16 conjunctions agreed with the stipulated facts in all 19,264 evaluations, including 3,360 true readings. None of the 91 tied pairs licensed a strict comparison. When both signals repeated and the endpoints differed, both individual recurrence reports were true. A single positive report leaves the other signal open.
+
+Run `node check-recurrence.cjs` at the repository root. This is a guided semantic check using records 002 and 003. It does not measure blind interpretation or prove that a listener would infer the gap. No words, codes or numbered records changed.
+
 ## 30 December 2026 · Minimum-cost group allocation · 082
 
 [Record](research/Undamakna-082.md) · [Runner](research/Undamakna-082-Run.js) · [Results](research/Undamakna-082-Results.json) · [Manifest](research/Undamakna-082-Public-Export-Manifest.json)

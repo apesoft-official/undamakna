@@ -114,6 +114,17 @@ In the first two rows the flash surrounds the pulse. In the last two the flash s
 
 [Check the four examples](check-overlap.cjs) · [Results](overlap-results.json)
 
+### Which signal came back after the endings?
+
+A flash ends at tick 2 and a pulse ends at tick 4. Neither is present at tick 5. A second pulse begins at tick 6. Keep the endpoints of the first two events as the reference.
+
+- `kev dapyafn ven pavyafn pav tas` — The flash ended before the pulse, and the pulse repeats.
+- `kev pav tas pavyafn torf dapyafn` — The pulse repeats, and the pulse ended later than the flash.
+
+**Kev** joins two observations. It does not encode the quiet interval or the order of the clauses. Those facts about the timeline require separate evidence. **Pav tas** allows a flash to repeat too. A tie at the first endings rules out either strict comparison, even when the repetition is clear.
+
+[Guided check](check-recurrence.cjs) · [Results](recurrence-results.json)
+
 ### What repeats, and what ends?
 
 Suppose the flash begins at tick 1, the pulse begins at tick 3 and a second pulse arrives at tick 5. At tick 1 you can observe that the flash has begun and has yet to end. At tick 5 you can report which signal began first and which repeated.
