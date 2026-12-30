@@ -18,7 +18,7 @@ for(const [i,key] of studies.entries()){
   lines.push('| '+w+' | '+gloss+' | ['+key+']('+key+'.md) | [TSV]('+key+'.tsv) |')
  }
 }
-const index=read('proposals/index.md').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s))
+const index=read('proposals/index.md').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s)&&studies.some(k=>s.endsWith('[TSV]('+k+'.tsv) |')))
 check(lines.sort().join('\n')===index.join('\n'),'draft index')
 const inventory=rows('proposals/duration.tsv')
 const direction=rows('proposals/direction.tsv')

@@ -130,6 +130,12 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Starter and duration (draft)
+
+The [starter questions](proposals/starter.md) keep the starter and the duration comparison in the same timing. Use the fixed gap and clipping rules below. The proposed `zunlakar` requires at least one necessary handoff in which B starts and covers more time inside the gap than D. The proposed `zunmakar` requires that in every admissible timing.
+
+Suppose the first sound always lasts two ticks and the second lasts four, but either B or D may start. Then `kev kev zivlakar roz zavlakar zavlamar nim zunlakar` holds. B can start, and B can last longer, but each happens in a different timing. **Kev** joins complete statements. It does not bind the two possibilities to a common timing. **Nim** here denies that a joint example exists.
+
 ### Duration inside a gap (draft)
 
 For the [duration questions](proposals/duration.md), first clip both sounds to the gap. Count shared time for both. The registered word `sen` compares durations. The twelve draft predicates also require a handoff, a particular join and a quantifier over admissible timings. They are complete claims within this exercise. Neither sound may fill the gap alone for a handoff to occur.

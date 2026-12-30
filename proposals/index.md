@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 111 written proposals across nine studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 123 written proposals across ten studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -81,6 +81,18 @@
 | zovmaren | In every admissible timing, B and D together cover the entire gap and neither covers it alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zovmasol | In every admissible timing, at least one of B and D covers the entire gap alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zovmavak | In every admissible timing, B and D together cover the entire gap, even if one is sufficient. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zunlakar | In at least one admissible timing, B starts a necessary handoff and B covers more time than D inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunlakel | In at least one admissible timing, B starts a necessary handoff and D covers more time than B inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunlakin | In at least one admissible timing, B starts a necessary handoff and both cover equal durations inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunlamar | In at least one admissible timing, D starts a necessary handoff and B covers more time than D inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunlamel | In at least one admissible timing, D starts a necessary handoff and D covers more time than B inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunlamin | In at least one admissible timing, D starts a necessary handoff and both cover equal durations inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunmakar | In every admissible timing, B starts a necessary handoff and B covers more time than D inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunmakel | In every admissible timing, B starts a necessary handoff and D covers more time than B inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunmakin | In every admissible timing, B starts a necessary handoff and both cover equal durations inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunmamar | In every admissible timing, D starts a necessary handoff and B covers more time than D inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunmamel | In every admissible timing, D starts a necessary handoff and D covers more time than B inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
+| zunmamin | In every admissible timing, D starts a necessary handoff and both cover equal durations inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
 | zuvladaf | A starts before B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
 | zuvladov | A starts after B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
 | zuvlakal | In at least one admissible timing, B starts first and ends strictly inside A. | [witness](witness.md) | [TSV](witness.tsv) |

@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Starter and duration
+
+[Lesson](proposals/starter.md) · [Definitions](proposals/starter.tsv) · [Runner](starter.cjs) · [Results](proposals/starter-results.json)
+
+Twelve unnumbered written proposals ask whether the identity of the starter and the relative duration hold in the same handoff. The previous two studies gave 616 answer sets across 8,191 sets of timing patterns. Adding the starter comparison produced 1,714. In 1,440 cases B could start and could last longer but never did both together. Two disjoint sets still agree on all 36 questions. These are guided logical comparisons using supplied event labels. Blind comprehension remains untested.
+
+The [draft dictionary](proposals/index.md) contains 123 proposals. The duration test reads its original nine tables to preserve its archived 111-entry result. The new runner checks ten tables for spelling collisions and compares the new definitions against registered and earlier definitions. All 3,028 rows of the [048 register](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) remain unchanged. No active words, codes or numbered releases were added here.
+
 ## 30 December 2026 · Duration inside a gap
 
 [Lesson](proposals/duration.md) · [Definitions](proposals/duration.tsv) · [Test](duration.cjs) · [Results](proposals/duration-results.json)
@@ -10,7 +18,7 @@ Twelve unnumbered proposals ask which sound covers more of a gap during a necess
 
 On a common six-tick grid, 30 of 441 interval pairs needed both sounds. Across 8,191 nonempty sets of patterns, the number of distinct answer sets rose from 22 to 616. In 1,440 sets, exact contact and a longer B were each possible but never occurred together. These are guided comparisons with known meanings. They give no evidence of blind comprehension or real-world frequency.
 
-The [index](proposals/index.md) now lists 111 drafts. The direction test retains its original eight tables and 99-entry result. The duration test checks all nine. All 3,028 rows from [edition 048](https://github.com/apesoft-official/undamakna/commit/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) still match the active register exactly. No active spelling, meaning, code or release number changed.
+The [index](proposals/index.md) listed 111 drafts at that stage. The direction test retains its original eight tables and 99-entry result. The duration test checks all nine. All 3,028 rows from [edition 048](https://github.com/apesoft-official/undamakna/commit/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) still match the active register exactly. No active spelling, meaning, code or release number changed.
 
 ## 30 December 2026 · Reliability ranking · 074
 
@@ -20,7 +28,7 @@ The [index](proposals/index.md) now lists 111 drafts. The direction test retains
 
 ### Publication check for 074
 
-The [guide](guide-074-results.json) covers 41 dictionary pages. The [register comparison](register-074-results.json) accounts for 4,560 normalized matches and 68 documented wording variants. All 111 timing drafts remain outside the 4,628 active headwords. Updating the [interval report](proposals/interval-results.json) left the 1,296 ordered pairs and 2,592 example checks unchanged. The publication check now verifies the number of later records, archived draft count and current guide command alongside the totals. This reconciliation adds no trials or entries.
+The [guide](guide-074-results.json) covers 41 dictionary pages. The [register comparison](register-074-results.json) accounts for 4,560 normalized matches and 68 documented wording variants. The 111 timing drafts at publication remained outside the 4,628 active headwords. Updating the [interval report](proposals/interval-results.json) left the 1,296 ordered pairs and 2,592 example checks unchanged. The publication check now verifies the number of later records, archived draft count and current guide command alongside the totals. This reconciliation adds no trials or entries.
 
 ## 30 December 2026 · Mixed erasure and substitution · 073
 

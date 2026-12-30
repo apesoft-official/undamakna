@@ -1,0 +1,13 @@
+proposal	mode	condition	definition
+zunlakar	some	BB	In at least one admissible timing, B starts a necessary handoff and B covers more time than D inside the gap.
+zunmakar	every	BB	In every admissible timing, B starts a necessary handoff and B covers more time than D inside the gap.
+zunlakel	some	BD	In at least one admissible timing, B starts a necessary handoff and D covers more time than B inside the gap.
+zunmakel	every	BD	In every admissible timing, B starts a necessary handoff and D covers more time than B inside the gap.
+zunlakin	some	BEqual	In at least one admissible timing, B starts a necessary handoff and both cover equal durations inside the gap.
+zunmakin	every	BEqual	In every admissible timing, B starts a necessary handoff and both cover equal durations inside the gap.
+zunlamar	some	DB	In at least one admissible timing, D starts a necessary handoff and B covers more time than D inside the gap.
+zunmamar	every	DB	In every admissible timing, D starts a necessary handoff and B covers more time than D inside the gap.
+zunlamel	some	DD	In at least one admissible timing, D starts a necessary handoff and D covers more time than B inside the gap.
+zunmamel	every	DD	In every admissible timing, D starts a necessary handoff and D covers more time than B inside the gap.
+zunlamin	some	DEqual	In at least one admissible timing, D starts a necessary handoff and both cover equal durations inside the gap.
+zunmamin	every	DEqual	In every admissible timing, D starts a necessary handoff and both cover equal durations inside the gap.
