@@ -2,6 +2,10 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Reading the draft counts in edition 075
+
+The [archived guide](guide-075-results.json) covers nine studies through duration. Its 111 drafts exclude the 12 later [starter proposals](proposals/starter.tsv). The [publication check](check-publication.cjs) now rebuilds the current draft index from the study list, checks each definition and link against its table, and compares each saved running count at the stage it describes. All 123 indexed proposals were distinct from the 4,692 registered spellings. These are publication checks with no new language trials.
+
 ## 30 December 2026 · Starter and duration
 
 [Lesson](proposals/starter.md) · [Definitions](proposals/starter.tsv) · [Runner](starter.cjs) · [Results](proposals/starter-results.json)
