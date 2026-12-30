@@ -1,0 +1,2481 @@
+{
+  "ledger": {
+    "old": 4756,
+    "new": 64,
+    "retired": 0,
+    "active": 4820,
+    "base": 4692,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 147,
+    "normalizedHeadwordCollisions": 0,
+    "normalizedDefinitionCollisions": 0
+  },
+  "experiment": {
+    "seed": 77031,
+    "audit": {
+      "hardDotPairs": 5762400,
+      "hardOrthogonalityErrors": 0,
+      "hardNonzeroDifferences": 2400,
+      "baseCaptures": 400,
+      "responseCaptures": 960,
+      "absentBaseSlots": 80,
+      "thresholdErrors": 0,
+      "baseCandidateTrials": 192080,
+      "baseOracleChecks": 80,
+      "baseOracleErrors": 0,
+      "filterChecks": 320,
+      "filterErrors": 0,
+      "retentionChecks": 320,
+      "retentionErrors": 0,
+      "rankChecks": 280,
+      "rankErrors": 0,
+      "inPremiseWrong": 0
+    },
+    "hist": {
+      "343": 2400
+    },
+    "summaries": {
+      "fresh": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 40,
+        "retained": 40,
+        "altSurvives": 0,
+        "correct": 39,
+        "wrong": 0,
+        "empty": 0,
+        "ambiguous": 1,
+        "rankHist": [
+          0,
+          0,
+          1,
+          39
+        ],
+        "fullSizeMin": 7,
+        "fullSizeMax": 49
+      },
+      "reused": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 40,
+        "retained": 40,
+        "altSurvives": 7,
+        "correct": 12,
+        "wrong": 0,
+        "empty": 0,
+        "ambiguous": 28,
+        "rankHist": [
+          0,
+          40,
+          0,
+          0
+        ],
+        "fullSizeMin": 343,
+        "fullSizeMax": 343
+      },
+      "scaled": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 40,
+        "retained": 40,
+        "altSurvives": 7,
+        "correct": 12,
+        "wrong": 0,
+        "empty": 0,
+        "ambiguous": 28,
+        "rankHist": [
+          0,
+          40,
+          0,
+          0
+        ],
+        "fullSizeMin": 343,
+        "fullSizeMax": 343
+      },
+      "orthogonal": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 40,
+        "retained": 40,
+        "altSurvives": 40,
+        "correct": 0,
+        "wrong": 0,
+        "empty": 0,
+        "ambiguous": 40,
+        "rankHist": [
+          0,
+          0,
+          8,
+          32
+        ],
+        "fullSizeMin": 7,
+        "fullSizeMax": 49
+      },
+      "substituted": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 0,
+        "retained": 0,
+        "altSurvives": 40,
+        "correct": 0,
+        "wrong": 40,
+        "empty": 0,
+        "ambiguous": 0,
+        "rankHist": [
+          0,
+          0,
+          1,
+          39
+        ],
+        "fullSizeMin": 7,
+        "fullSizeMax": 49
+      },
+      "corrupted": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 0,
+        "retained": 0,
+        "altSurvives": 1,
+        "correct": 0,
+        "wrong": 3,
+        "empty": 37,
+        "ambiguous": 0,
+        "rankHist": [
+          0,
+          0,
+          1,
+          39
+        ],
+        "fullSizeMin": 0,
+        "fullSizeMax": 7
+      },
+      "soft": {
+        "cases": 40,
+        "baseRetains": 40,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 0,
+        "responseRetains": 40,
+        "retained": 40,
+        "altSurvives": 1,
+        "correct": 28,
+        "wrong": 0,
+        "empty": 0,
+        "ambiguous": 12,
+        "rankHist": [
+          0,
+          0,
+          1,
+          39
+        ],
+        "fullSizeMin": 49,
+        "fullSizeMax": 56
+      },
+      "excluded": {
+        "cases": 40,
+        "baseRetains": 1,
+        "baseUniqueCorrect": 0,
+        "baseFalseUnique": 11,
+        "responseRetains": 40,
+        "retained": 1,
+        "altSurvives": 0,
+        "correct": 1,
+        "wrong": 0,
+        "empty": 39,
+        "ambiguous": 0,
+        "rankHist": [
+          0,
+          0,
+          1,
+          39
+        ],
+        "fullSizeMin": 7,
+        "fullSizeMax": 49
+      }
+    },
+    "paired": {
+      "softSuperset": 40,
+      "reusedScaledEqual": 40,
+      "freshSubsetReused": 40,
+      "orthogonalBoth": 40,
+      "zeroRowFull": 40,
+      "emptySupportEmpty": 40,
+      "fullSupportNeutral": 40
+    },
+    "hardTheory": {
+      "vectors": 2401,
+      "nonzeroDifferences": 2400,
+      "orthogonalRows": 343,
+      "oneRowSurvival": "1/7",
+      "twoFreshRows": "1/49",
+      "threeFreshRows": "1/343",
+      "threeReusedRows": "1/7",
+      "assumption": "independent uniform rows, fixed nonzero difference chosen before rows; exact trusted responses"
+    }
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "divergent pair",
+        "F": [
+          343,
+          49
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "true plus alternate",
+        "F": [
+          0,
+          343
+        ],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "empty family",
+        "F": [],
+        "rows": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "zero probes",
+        "F": [
+          0,
+          343
+        ],
+        "rows": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "supports": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "label": "fresh base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          64,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "fresh filtered",
+        "F": [
+          77
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          64,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "reused base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0
+          ]
+        ],
+        "supports": [
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "label": "reused filtered",
+        "F": [
+          49,
+          65,
+          77
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0
+          ]
+        ],
+        "supports": [
+          64,
+          64,
+          64
+        ]
+      },
+      {
+        "label": "scaled base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            5,
+            0,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            0
+          ]
+        ],
+        "supports": [
+          64,
+          32,
+          16
+        ]
+      },
+      {
+        "label": "scaled filtered",
+        "F": [
+          49,
+          65,
+          77
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            2,
+            5,
+            0,
+            0
+          ],
+          [
+            3,
+            4,
+            0,
+            0
+          ]
+        ],
+        "supports": [
+          64,
+          32,
+          16
+        ]
+      },
+      {
+        "label": "orthogonal base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            5,
+            6,
+            0,
+            0
+          ],
+          [
+            4,
+            4,
+            5,
+            3
+          ],
+          [
+            5,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          64,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "orthogonal filtered",
+        "F": [
+          77,
+          2231
+        ],
+        "rows": [
+          [
+            5,
+            6,
+            0,
+            0
+          ],
+          [
+            4,
+            4,
+            5,
+            3
+          ],
+          [
+            5,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          64,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "substituted base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          8,
+          2,
+          4
+        ]
+      },
+      {
+        "label": "substituted filtered",
+        "F": [
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          8,
+          2,
+          4
+        ]
+      },
+      {
+        "label": "corrupted base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          8,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "corrupted filtered",
+        "F": [],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          8,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "soft base",
+        "F": [
+          49,
+          65,
+          77,
+          149,
+          154,
+          161,
+          182,
+          186,
+          336,
+          1201,
+          1890,
+          2142,
+          2179,
+          2215,
+          2226,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          66,
+          40,
+          24
+        ]
+      },
+      {
+        "label": "soft filtered",
+        "F": [
+          77
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          66,
+          40,
+          24
+        ]
+      },
+      {
+        "label": "excluded base",
+        "F": [
+          1201,
+          2179,
+          2215,
+          2227,
+          2231
+        ],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          64,
+          8,
+          16
+        ]
+      },
+      {
+        "label": "excluded filtered",
+        "F": [],
+        "rows": [
+          [
+            1,
+            6,
+            0,
+            0
+          ],
+          [
+            6,
+            4,
+            5,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "supports": [
+          64,
+          8,
+          16
+        ]
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 88320,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 38,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulkav varkor qezvaf qezvem",
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        "zulkav qezvaf",
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        "zulkav qezvem",
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        "zulvar qezvash",
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        "zulkav qezvash",
+        0,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        "zulkav qezvish",
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        "zulkav qezvun",
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        "zulvar qezvir",
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2
+      ]
+    ],
+    "grammarScenes": [
+      "zulkav varkor qezvaf qezvem",
+      "zulkav qezvaf",
+      "zulkav qezvem",
+      "zulvar qezvash",
+      "zulkav qezvash",
+      "zulkav qezvish",
+      "zulkav qezvun",
+      "zulvar qezvir",
+      "zulvar qezvaf",
+      "zulkav varkal qezvem qezvun",
+      "zulvar varkor qezvun qezvem",
+      "zulkav varkor qezvesh qezvash",
+      "zulvar varkal varkor qezvaf qezvaf qezvir",
+      "zulkav varkal varkor qezvaf qezvir qezvesh",
+      "zulvar varkor varkor qezvaf qezvash qezvol",
+      "zulkav varkor varkor qezvaf qezvish qezvish",
+      "zulvar varkal varkal qezvaf qezvem qezvun",
+      "zulkav varkor varkal qezvaf qezvun qezvaf",
+      "zulvar varkor varkal qezvaf qezvesh qezvash",
+      "zulkav varkal varkor qezvem qezvaf qezvem",
+      "zulvar varkal varkor qezvem qezvir qezvesh",
+      "zulkav varkor varkor qezvem qezvash qezvir",
+      "zulvar varkor varkor qezvem qezvish qezvish",
+      "zulkav varkal varkal qezvem qezvem qezvol",
+      "zulvar varkor varkal qezvem qezvun qezvaf",
+      "zulkav varkor varkal qezvem qezvesh qezvun",
+      "zulvar varkal varkor qezvir qezvaf qezvem",
+      "zulkav varkal varkor qezvir qezvir qezvash",
+      "zulvar varkor varkor qezvir qezvash qezvir",
+      "zulkav varkor varkor qezvir qezvish qezvesh",
+      "zulvar varkal varkal qezvir qezvem qezvol",
+      "zulkav varkal varkal qezvir qezvol qezvish",
+      "zulvar varkor varkal qezvir qezvesh qezvun",
+      "zulkav varkal varkor qezvol qezvaf qezvaf",
+      "zulvar varkal varkor qezvol qezvir qezvash",
+      "zulkav varkor varkor qezvol qezvash qezvem",
+      "zulvar varkor varkor qezvol qezvish qezvesh",
+      "zulkav varkal varkal qezvol qezvem qezvir",
+      "zulvar varkal varkal qezvol qezvol qezvish",
+      "zulkav varkor varkal qezvol qezvesh qezvol",
+      "zulvar varkal varkor qezvun qezvaf qezvaf",
+      "zulkav varkal varkor qezvun qezvir qezvun",
+      "zulvar varkor varkor qezvun qezvash qezvem",
+      "zulkav varkor varkor qezvun qezvish qezvash",
+      "zulvar varkal varkal qezvun qezvem qezvir",
+      "zulkav varkal varkal qezvun qezvol qezvesh",
+      "zulvar varkor varkal qezvun qezvesh qezvol",
+      "zulkav varkor varkor qezvash qezvaf qezvish",
+      "zulvar varkal varkor qezvash qezvir qezvun",
+      "zulkav varkor varkor qezvash qezvash qezvaf",
+      "zulvar varkor varkor qezvash qezvish qezvash",
+      "zulkav varkal varkal qezvash qezvem qezvem",
+      "zulvar varkal varkal qezvash qezvol qezvesh",
+      "zulkav varkor varkal qezvash qezvesh qezvir",
+      "zulvar varkor varkor qezvesh qezvaf qezvish",
+      "zulkav varkal varkor qezvesh qezvir qezvol",
+      "zulvar varkor varkor qezvesh qezvash qezvaf",
+      "zulkav varkor varkor qezvesh qezvish qezvun",
+      "zulvar varkal varkal qezvesh qezvem qezvem",
+      "zulkav varkal varkal qezvesh qezvol qezvash",
+      "zulvar varkor varkal qezvesh qezvesh qezvir",
+      "zulkav varkor varkor qezvish qezvaf qezvesh",
+      "zulvar varkal varkor qezvish qezvir qezvol",
+      "zulkav varkal varkor qezvish qezvun qezvish"
+    ]
+  },
+  "wire": {
+    "old": 4756,
+    "new": 64,
+    "retired": 0,
+    "active": 4820,
+    "base": 4692,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4756,
+    "oldNormalizedGlosses": 4756,
+    "allCodes": 4820,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 45584,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4820,
+    "opticalWords": 4820,
+    "grammarStatements": 64,
+    "grammarWordTokens": 344,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "qezvaf",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "qezvem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "qezvir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "qezvol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "qezvun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "qezvash",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "qezvesh",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "qezvish",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "aqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "bqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "cqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "dqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "eqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "fqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "gqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "hqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "iqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "jqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "kqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "lqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "mqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "nqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "oqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "pqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "qqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "rqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "sqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "tqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "uqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "vqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "wqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "xqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "yqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "zqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "alqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "blqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "clqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "dlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "elqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "flqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "glqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "hlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "ilqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "jlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "klqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "llqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "mlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "nlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "olqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "plqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "qlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "rlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "slqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "tlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "ulqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "vlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "wlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "xlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "ylqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "zlqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "arqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "brqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "crqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "drqezvok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "engineering": {
+    "complete": 9,
+    "total": 10,
+    "percent": 90,
+    "delta": 0,
+    "independentBlind": "untested"
+  }
+}

@@ -1,4 +1,4 @@
-# Undamakna grammar · 076
+# Undamakna grammar · 077
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [076 export](research/Undamakna-076-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [077 export](research/Undamakna-077-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-076.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-077.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -291,3 +291,7 @@ Use **fenmin** for feasibility with at most one miss among all six modulo-seven 
 ## Joint report support and provenance · 076
 
 **Vuzqem**, **vuzmin**, and **vuztor** mean a candidate belongs to report A, B, or C respectively. **Vuzpem** requires two distinct supporting origins; **vuzsol** detects a supporting pair with the same origin. In the union of two divergent singleton report families, **zulkav vuzqem** and **zulkav vuzmin** may both be true while **zulkav varkor vuzqem vuzmin** is false: no same candidate is supported by both. In a majority formed by duplicating one coherent report, **zulvar vuzsol** may be true and **zulvar vuzpem** false. Origin tags are supplied, not proof of independence. See the [definitions](dictionary/sweep-076.md), [record](research/Undamakna-076.md), and [grammar test](research/Undamakna-076-Grammar.js).
+
+## Fresh modular probe scope · 077
+
+**Qezvaf**, **qezvem** and **qezvir** indicate a candidate fits the first, second and third modular response support. **Qezvash** means it fits all three. Suppose the possible payloads are (1,0,0,0) and (0,1,0,0), and the first three coordinates are queried with response zero. Then **zulkav qezvaf** and **zulkav qezvem** are each true but **zulkav varkor qezvaf qezvem** is false: no same candidate fits both. An empty family makes outer-scoped claims unknown. Fit to a response does not establish who supplied it. See the [definitions](dictionary/sweep-077.md), [record](research/Undamakna-077.md) and [grammar test](research/Undamakna-077-Grammar.js).
