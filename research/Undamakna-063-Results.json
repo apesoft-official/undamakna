@@ -1,0 +1,4203 @@
+{
+  "ledger": {
+    "inherited": 3860,
+    "new": 64,
+    "retired": 0,
+    "active": 3924,
+    "base": 3796,
+    "lexicalizedCompounds": 128
+  },
+  "audit": {
+    "widths": 3,
+    "sourceSets": 256,
+    "clusterGroups": {
+      "2": 114,
+      "3": 72,
+      "4": 52
+    },
+    "formulaCases": 60928,
+    "formulaErrors": 0,
+    "witnessChecks": 30653,
+    "witnessErrors": 0,
+    "dominationChecks": 124437,
+    "dominationErrors": 0,
+    "invalidCases": 15,
+    "invalidErrors": 0,
+    "unionIdentityCases": 4064,
+    "unionIdentityErrors": 0
+  },
+  "calibration": {
+    "shapes": [
+      [
+        0,
+        750,
+        775,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        800,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        775,
+        800,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        800,
+        825,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        825,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        775,
+        800,
+        825,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        800,
+        2250,
+        2275,
+        3000
+      ],
+      [
+        0,
+        750,
+        775,
+        2250,
+        2275,
+        3000
+      ]
+    ],
+    "settings": [
+      {
+        "a": 2,
+        "p": 15,
+        "name": "2@15/20"
+      },
+      {
+        "a": 3,
+        "p": 7,
+        "name": "3@7/20"
+      },
+      {
+        "a": 4,
+        "p": 7,
+        "name": "4@7/20"
+      },
+      {
+        "a": 5,
+        "p": 7,
+        "name": "5@7/20"
+      }
+    ],
+    "frameVariants": [
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ]
+    ],
+    "sharedVariants": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "calibrationAudit": {
+    "frameChecks": 32,
+    "frameErrors": 0,
+    "sharedChecks": 8,
+    "sharedErrors": 0,
+    "witnessChecks": 72,
+    "witnessErrors": 0,
+    "strictLists": 56,
+    "nonStrictLists": 0
+  },
+  "wave": {
+    "clean-shared": {
+      "batches": 160,
+      "traces": 640,
+      "unionPass": 640,
+      "mergedTraces": 253,
+      "nearInsert": 0,
+      "decoders": {
+        "sharedShared": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "sharedIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "independentShared": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "independentIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "suppliedWidth": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "naiveStarts": {
+          "truth": 57,
+          "uniqueCorrect": 57,
+          "ambiguous": 0,
+          "conflict": 90,
+          "falseUnique": 13,
+          "excluded": 103
+        }
+      }
+    },
+    "edited-shared": {
+      "batches": 160,
+      "traces": 640,
+      "unionPass": 640,
+      "mergedTraces": 334,
+      "nearInsert": 160,
+      "decoders": {
+        "sharedShared": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "sharedIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "independentShared": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "independentIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "suppliedWidth": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "naiveStarts": {
+          "truth": 18,
+          "uniqueCorrect": 18,
+          "ambiguous": 0,
+          "conflict": 137,
+          "falseUnique": 5,
+          "excluded": 142
+        }
+      }
+    },
+    "independent-width": {
+      "batches": 160,
+      "traces": 640,
+      "unionPass": 640,
+      "mergedTraces": 332,
+      "nearInsert": 160,
+      "decoders": {
+        "sharedShared": {
+          "truth": 4,
+          "uniqueCorrect": 4,
+          "ambiguous": 0,
+          "conflict": 156,
+          "falseUnique": 0,
+          "excluded": 156
+        },
+        "sharedIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "independentShared": {
+          "truth": 4,
+          "uniqueCorrect": 4,
+          "ambiguous": 0,
+          "conflict": 156,
+          "falseUnique": 0,
+          "excluded": 156
+        },
+        "independentIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "suppliedWidth": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "naiveStarts": {
+          "truth": 20,
+          "uniqueCorrect": 20,
+          "ambiguous": 0,
+          "conflict": 137,
+          "falseUnique": 3,
+          "excluded": 140
+        }
+      }
+    },
+    "independent-clock": {
+      "batches": 160,
+      "traces": 640,
+      "unionPass": 640,
+      "mergedTraces": 345,
+      "nearInsert": 160,
+      "decoders": {
+        "sharedShared": {
+          "truth": 156,
+          "uniqueCorrect": 156,
+          "ambiguous": 0,
+          "conflict": 4,
+          "falseUnique": 0,
+          "excluded": 4
+        },
+        "sharedIndependent": {
+          "truth": 156,
+          "uniqueCorrect": 156,
+          "ambiguous": 0,
+          "conflict": 4,
+          "falseUnique": 0,
+          "excluded": 4
+        },
+        "independentShared": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "independentIndependent": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "suppliedWidth": {
+          "truth": 160,
+          "uniqueCorrect": 160,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "naiveStarts": {
+          "truth": 16,
+          "uniqueCorrect": 16,
+          "ambiguous": 0,
+          "conflict": 142,
+          "falseUnique": 2,
+          "excluded": 144
+        }
+      }
+    },
+    "mixed-within-capture": {
+      "batches": 160,
+      "traces": 640,
+      "unionPass": 640,
+      "mergedTraces": 354,
+      "nearInsert": 160,
+      "decoders": {
+        "sharedShared": {
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 160,
+          "falseUnique": 0,
+          "excluded": 160
+        },
+        "sharedIndependent": {
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 160,
+          "falseUnique": 0,
+          "excluded": 160
+        },
+        "independentShared": {
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 160,
+          "falseUnique": 0,
+          "excluded": 160
+        },
+        "independentIndependent": {
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 160,
+          "falseUnique": 0,
+          "excluded": 160
+        },
+        "suppliedWidth": {
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0,
+          "excluded": 0
+        },
+        "naiveStarts": {
+          "truth": 23,
+          "uniqueCorrect": 23,
+          "ambiguous": 0,
+          "conflict": 133,
+          "falseUnique": 4,
+          "excluded": 137
+        }
+      }
+    }
+  },
+  "adversarial": {
+    "pair": [
+      1,
+      2
+    ],
+    "rows": [
+      {
+        "setting": "2@15/20",
+        "A": [
+          21,
+          81,
+          85,
+          201,
+          261
+        ],
+        "B": [
+          21,
+          81,
+          83,
+          85,
+          201,
+          261
+        ],
+        "ca": [
+          [
+            21,
+            4
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            201,
+            4
+          ],
+          [
+            261,
+            4
+          ]
+        ],
+        "cb": [
+          [
+            21,
+            4
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            201,
+            4
+          ],
+          [
+            261,
+            4
+          ]
+        ],
+        "o1": [
+          [
+            21,
+            4
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            201,
+            4
+          ],
+          [
+            261,
+            4
+          ]
+        ],
+        "o2": [
+          [
+            21,
+            4
+          ],
+          [
+            81,
+            8
+          ],
+          [
+            201,
+            4
+          ],
+          [
+            261,
+            4
+          ]
+        ],
+        "equal": true,
+        "outA": [
+          1,
+          2
+        ],
+        "outB": [
+          1,
+          2
+        ]
+      },
+      {
+        "setting": "5@7/20",
+        "A": [
+          20,
+          170,
+          180,
+          470,
+          620
+        ],
+        "B": [
+          20,
+          170,
+          175,
+          180,
+          470,
+          620
+        ],
+        "ca": [
+          [
+            20,
+            4
+          ],
+          [
+            170,
+            4
+          ],
+          [
+            180,
+            4
+          ],
+          [
+            470,
+            4
+          ],
+          [
+            620,
+            4
+          ]
+        ],
+        "cb": [
+          [
+            20,
+            4
+          ],
+          [
+            170,
+            4
+          ],
+          [
+            175,
+            4
+          ],
+          [
+            180,
+            4
+          ],
+          [
+            470,
+            4
+          ],
+          [
+            620,
+            4
+          ]
+        ],
+        "o1": [
+          [
+            20,
+            4
+          ],
+          [
+            170,
+            4
+          ],
+          [
+            180,
+            4
+          ],
+          [
+            470,
+            4
+          ],
+          [
+            620,
+            4
+          ]
+        ],
+        "o2": [
+          [
+            20,
+            4
+          ],
+          [
+            170,
+            4
+          ],
+          [
+            175,
+            4
+          ],
+          [
+            180,
+            4
+          ],
+          [
+            470,
+            4
+          ],
+          [
+            620,
+            4
+          ]
+        ],
+        "equal": false,
+        "outA": [
+          1
+        ],
+        "outB": [
+          2
+        ]
+      }
+    ]
+  },
+  "stressRows": [
+    {
+      "A": [
+        10,
+        14,
+        18
+      ],
+      "C": [
+        [
+          10,
+          11
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 0,
+        "e": 2,
+        "endpoint": 0,
+        "bridge": 2,
+        "matched": 3,
+        "witness": [
+          10,
+          13,
+          14,
+          17,
+          18
+        ]
+      },
+      "options": [
+        4
+      ],
+      "valid": true
+    },
+    {
+      "A": [
+        10,
+        18
+      ],
+      "C": [
+        [
+          10,
+          11
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 0,
+        "e": 2,
+        "endpoint": 0,
+        "bridge": 2,
+        "matched": 2,
+        "witness": [
+          10,
+          13,
+          16,
+          18
+        ]
+      },
+      "options": [],
+      "valid": true
+    },
+    {
+      "A": [
+        12,
+        15
+      ],
+      "C": [
+        [
+          10,
+          8
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 0,
+        "e": 1,
+        "endpoint": 1,
+        "bridge": 0,
+        "matched": 2,
+        "witness": [
+          10,
+          12,
+          15
+        ]
+      },
+      "options": [
+        3
+      ],
+      "valid": true
+    },
+    {
+      "A": [
+        10,
+        12
+      ],
+      "C": [
+        [
+          10,
+          4
+        ]
+      ],
+      "W": 3,
+      "f": null,
+      "options": [
+        2
+      ],
+      "valid": true
+    },
+    {
+      "A": [
+        10,
+        13,
+        16
+      ],
+      "C": [
+        [
+          10,
+          3
+        ],
+        [
+          13,
+          3
+        ]
+      ],
+      "W": 3,
+      "f": null,
+      "options": [],
+      "valid": false
+    },
+    {
+      "A": [
+        10,
+        13,
+        16
+      ],
+      "C": [
+        [
+          10,
+          2
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "W": 3,
+      "f": null,
+      "options": [
+        2
+      ],
+      "valid": false
+    },
+    {
+      "A": [
+        10,
+        12,
+        16
+      ],
+      "C": [
+        [
+          10,
+          8
+        ],
+        [
+          20,
+          3
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 1,
+        "e": 2,
+        "endpoint": 2,
+        "bridge": 0,
+        "matched": 2,
+        "witness": [
+          10,
+          12,
+          15,
+          20
+        ]
+      },
+      "options": [],
+      "valid": true
+    },
+    {
+      "A": [
+        10,
+        12,
+        15
+      ],
+      "C": [
+        [
+          10,
+          9
+        ]
+      ],
+      "W": 4,
+      "f": {
+        "d": 0,
+        "e": 0,
+        "endpoint": 0,
+        "bridge": 0,
+        "matched": 3,
+        "witness": [
+          10,
+          12,
+          15
+        ]
+      },
+      "options": [
+        3,
+        4
+      ],
+      "valid": true
+    }
+  ],
+  "scopeRows": [
+    {
+      "A": [
+        10,
+        14,
+        18
+      ],
+      "C": [
+        [
+          10,
+          11
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 0,
+        "e": 2,
+        "endpoint": 0,
+        "bridge": 2,
+        "matched": 3,
+        "witness": [
+          10,
+          13,
+          14,
+          17,
+          18
+        ]
+      },
+      "options": [
+        4
+      ],
+      "valid": true,
+      "mode": "clean-shared",
+      "i": 0,
+      "t": 0,
+      "outputs": {
+        "sharedShared": [
+          0
+        ],
+        "sharedIndependent": [
+          0
+        ],
+        "independentShared": [
+          0
+        ],
+        "independentIndependent": [
+          0
+        ],
+        "suppliedWidth": [
+          0
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        18
+      ],
+      "C": [
+        [
+          10,
+          11
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 0,
+        "e": 2,
+        "endpoint": 0,
+        "bridge": 2,
+        "matched": 2,
+        "witness": [
+          10,
+          13,
+          16,
+          18
+        ]
+      },
+      "options": [],
+      "valid": true,
+      "mode": "edited-shared",
+      "i": 1,
+      "t": 1,
+      "outputs": {
+        "sharedShared": [
+          1
+        ],
+        "sharedIndependent": [
+          1
+        ],
+        "independentShared": [
+          1
+        ],
+        "independentIndependent": [
+          1
+        ],
+        "suppliedWidth": [
+          1
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "A": [
+        12,
+        15
+      ],
+      "C": [
+        [
+          10,
+          8
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 0,
+        "e": 1,
+        "endpoint": 1,
+        "bridge": 0,
+        "matched": 2,
+        "witness": [
+          10,
+          12,
+          15
+        ]
+      },
+      "options": [
+        3
+      ],
+      "valid": true,
+      "mode": "independent-width",
+      "i": 2,
+      "t": 2,
+      "outputs": {
+        "sharedShared": [],
+        "sharedIndependent": [
+          2
+        ],
+        "independentShared": [],
+        "independentIndependent": [
+          2
+        ],
+        "suppliedWidth": [
+          2
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        12
+      ],
+      "C": [
+        [
+          10,
+          4
+        ]
+      ],
+      "W": 3,
+      "f": null,
+      "options": [
+        2
+      ],
+      "valid": true,
+      "mode": "independent-clock",
+      "i": 3,
+      "t": 3,
+      "outputs": {
+        "sharedShared": [
+          3
+        ],
+        "sharedIndependent": [
+          3
+        ],
+        "independentShared": [
+          3
+        ],
+        "independentIndependent": [
+          3
+        ],
+        "suppliedWidth": [
+          3
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        13,
+        16
+      ],
+      "C": [
+        [
+          10,
+          3
+        ],
+        [
+          13,
+          3
+        ]
+      ],
+      "W": 3,
+      "f": null,
+      "options": [],
+      "valid": false,
+      "mode": "mixed-within-capture",
+      "i": 4,
+      "t": 4,
+      "outputs": {
+        "sharedShared": [],
+        "sharedIndependent": [],
+        "independentShared": [],
+        "independentIndependent": [],
+        "suppliedWidth": null,
+        "naiveStarts": [
+          4
+        ]
+      },
+      "context": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "A": [
+        10,
+        13,
+        16
+      ],
+      "C": [
+        [
+          10,
+          2
+        ],
+        [
+          16,
+          2
+        ]
+      ],
+      "W": 3,
+      "f": null,
+      "options": [
+        2
+      ],
+      "valid": false,
+      "mode": "clean-shared",
+      "i": 5,
+      "t": 5,
+      "outputs": {
+        "sharedShared": [
+          5
+        ],
+        "sharedIndependent": [
+          5
+        ],
+        "independentShared": [
+          5
+        ],
+        "independentIndependent": [
+          5
+        ],
+        "suppliedWidth": [
+          5
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "A": [
+        10,
+        12,
+        16
+      ],
+      "C": [
+        [
+          10,
+          8
+        ],
+        [
+          20,
+          3
+        ]
+      ],
+      "W": 3,
+      "f": {
+        "d": 1,
+        "e": 2,
+        "endpoint": 2,
+        "bridge": 0,
+        "matched": 2,
+        "witness": [
+          10,
+          12,
+          15,
+          20
+        ]
+      },
+      "options": [],
+      "valid": true,
+      "mode": "edited-shared",
+      "i": 6,
+      "t": 6,
+      "outputs": {
+        "sharedShared": [
+          6
+        ],
+        "sharedIndependent": [
+          6
+        ],
+        "independentShared": [
+          6
+        ],
+        "independentIndependent": [
+          6
+        ],
+        "suppliedWidth": [
+          6
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        12,
+        15
+      ],
+      "C": [
+        [
+          10,
+          9
+        ]
+      ],
+      "W": 4,
+      "f": {
+        "d": 0,
+        "e": 0,
+        "endpoint": 0,
+        "bridge": 0,
+        "matched": 3,
+        "witness": [
+          10,
+          12,
+          15
+        ]
+      },
+      "options": [
+        3,
+        4
+      ],
+      "valid": true,
+      "mode": "independent-width",
+      "i": 7,
+      "t": 7,
+      "outputs": {
+        "sharedShared": [],
+        "sharedIndependent": [
+          7
+        ],
+        "independentShared": [],
+        "independentIndependent": [
+          7
+        ],
+        "suppliedWidth": [
+          7
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "label": "naive miss",
+      "mode": "clean-shared",
+      "i": 0,
+      "t": 0,
+      "A": [
+        21,
+        81,
+        83,
+        201,
+        261
+      ],
+      "C": [
+        [
+          21,
+          4
+        ],
+        [
+          81,
+          6
+        ],
+        [
+          201,
+          4
+        ],
+        [
+          261,
+          4
+        ]
+      ],
+      "W": 4,
+      "f": {
+        "d": 0,
+        "e": 0,
+        "endpoint": 0,
+        "bridge": 0,
+        "matched": 5,
+        "witness": [
+          21,
+          81,
+          83,
+          201,
+          261
+        ]
+      },
+      "options": [
+        4
+      ],
+      "outputs": {
+        "sharedShared": [
+          0
+        ],
+        "sharedIndependent": [
+          0
+        ],
+        "independentShared": [
+          0
+        ],
+        "independentIndependent": [
+          0
+        ],
+        "suppliedWidth": [
+          0
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "label": "width scope miss",
+      "mode": "independent-width",
+      "i": 0,
+      "t": 0,
+      "A": [
+        21,
+        81,
+        201,
+        261
+      ],
+      "C": [
+        [
+          21,
+          2
+        ],
+        [
+          81,
+          2
+        ],
+        [
+          201,
+          2
+        ],
+        [
+          261,
+          2
+        ]
+      ],
+      "W": 2,
+      "f": {
+        "d": 0,
+        "e": 0,
+        "endpoint": 0,
+        "bridge": 0,
+        "matched": 4,
+        "witness": [
+          21,
+          81,
+          201,
+          261
+        ]
+      },
+      "options": [
+        2
+      ],
+      "outputs": {
+        "sharedShared": [],
+        "sharedIndependent": [
+          0
+        ],
+        "independentShared": [],
+        "independentIndependent": [
+          0
+        ],
+        "suppliedWidth": [
+          0
+        ],
+        "naiveStarts": []
+      },
+      "context": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "label": "all correct",
+      "mode": "clean-shared",
+      "i": 0,
+      "t": 8,
+      "A": [
+        21,
+        81,
+        83,
+        201,
+        261
+      ],
+      "C": [
+        [
+          21,
+          2
+        ],
+        [
+          81,
+          4
+        ],
+        [
+          201,
+          2
+        ],
+        [
+          261,
+          2
+        ]
+      ],
+      "W": 2,
+      "f": {
+        "d": 0,
+        "e": 0,
+        "endpoint": 0,
+        "bridge": 0,
+        "matched": 5,
+        "witness": [
+          21,
+          81,
+          83,
+          201,
+          261
+        ]
+      },
+      "options": [
+        2
+      ],
+      "outputs": {
+        "sharedShared": [
+          0
+        ],
+        "sharedIndependent": [
+          0
+        ],
+        "independentShared": [
+          0
+        ],
+        "independentIndependent": [
+          0
+        ],
+        "suppliedWidth": [
+          0
+        ],
+        "naiveStarts": [
+          0
+        ]
+      },
+      "context": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "label": "unavailable",
+      "context": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "design": {
+    "audit": {
+      "sourceWidthMaps": 168,
+      "emissionPaths": 22191,
+      "distinctOutputKeys": 20350,
+      "retainedCostRows": 20350,
+      "pairwiseLocalIntersections": 3276,
+      "commonWitnessChecks": 7216,
+      "commonWitnessErrors": 0
+    },
+    "designs": [
+      {
+        "name": "shared-shared",
+        "separable": 28,
+        "unseparable": [],
+        "best": [
+          2,
+          3
+        ],
+        "bestNames": [
+          "4@7/20",
+          "5@7/20"
+        ],
+        "optima": [
+          [
+            2,
+            3
+          ]
+        ],
+        "levels": [
+          {
+            "d": 0,
+            "n": 1,
+            "passing": 0
+          },
+          {
+            "d": 1,
+            "n": 4,
+            "passing": 0
+          },
+          {
+            "d": 2,
+            "n": 6,
+            "passing": 1
+          }
+        ],
+        "lowPairWitness": {
+          "pair": [
+            1,
+            2
+          ],
+          "settings": [
+            "2@15/20"
+          ],
+          "cost": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "rows": [
+            {
+              "v": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "c": [
+                [
+                  21,
+                  2
+                ],
+                [
+                  81,
+                  2
+                ],
+                [
+                  85,
+                  2
+                ],
+                [
+                  201,
+                  2
+                ],
+                [
+                  261,
+                  2
+                ]
+              ],
+              "a": {
+                "v": [
+                  0,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": null,
+                "inserted": null
+              },
+              "b": {
+                "v": [
+                  1,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": 83,
+                "inserted": null
+              },
+              "W": 2,
+              "V": 2,
+              "A": [
+                21,
+                81,
+                85,
+                201,
+                261
+              ],
+              "B": [
+                21,
+                81,
+                83,
+                85,
+                201,
+                261
+              ]
+            }
+          ],
+          "sharedClock": true,
+          "sharedWidth": true
+        },
+        "allSettingWitnesses": []
+      },
+      {
+        "name": "shared-independent",
+        "separable": 28,
+        "unseparable": [],
+        "best": [
+          2,
+          3
+        ],
+        "bestNames": [
+          "4@7/20",
+          "5@7/20"
+        ],
+        "optima": [
+          [
+            2,
+            3
+          ]
+        ],
+        "levels": [
+          {
+            "d": 0,
+            "n": 1,
+            "passing": 0
+          },
+          {
+            "d": 1,
+            "n": 4,
+            "passing": 0
+          },
+          {
+            "d": 2,
+            "n": 6,
+            "passing": 1
+          }
+        ],
+        "lowPairWitness": {
+          "pair": [
+            1,
+            2
+          ],
+          "settings": [
+            "2@15/20"
+          ],
+          "cost": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "rows": [
+            {
+              "v": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "c": [
+                [
+                  21,
+                  4
+                ],
+                [
+                  81,
+                  8
+                ],
+                [
+                  201,
+                  4
+                ],
+                [
+                  261,
+                  4
+                ]
+              ],
+              "a": {
+                "v": [
+                  0,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": null,
+                "inserted": null
+              },
+              "b": {
+                "v": [
+                  0,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  83,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": null,
+                "inserted": null
+              },
+              "W": 4,
+              "V": 4,
+              "A": [
+                21,
+                81,
+                85,
+                201,
+                261
+              ],
+              "B": [
+                21,
+                81,
+                83,
+                85,
+                201,
+                261
+              ]
+            }
+          ],
+          "sharedClock": true,
+          "sharedWidth": false
+        },
+        "allSettingWitnesses": []
+      },
+      {
+        "name": "independent-shared",
+        "separable": 28,
+        "unseparable": [],
+        "best": [
+          2,
+          3
+        ],
+        "bestNames": [
+          "4@7/20",
+          "5@7/20"
+        ],
+        "optima": [
+          [
+            2,
+            3
+          ]
+        ],
+        "levels": [
+          {
+            "d": 0,
+            "n": 1,
+            "passing": 0
+          },
+          {
+            "d": 1,
+            "n": 4,
+            "passing": 0
+          },
+          {
+            "d": 2,
+            "n": 6,
+            "passing": 1
+          }
+        ],
+        "lowPairWitness": {
+          "pair": [
+            1,
+            2
+          ],
+          "settings": [
+            "2@15/20"
+          ],
+          "cost": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "rows": [
+            {
+              "v": [
+                0,
+                0,
+                1,
+                0
+              ],
+              "c": [
+                [
+                  21,
+                  2
+                ],
+                [
+                  81,
+                  2
+                ],
+                [
+                  85,
+                  2
+                ],
+                [
+                  201,
+                  2
+                ],
+                [
+                  261,
+                  2
+                ]
+              ],
+              "a": {
+                "v": [
+                  0,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": null,
+                "inserted": null
+              },
+              "b": {
+                "v": [
+                  1,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": 83,
+                "inserted": null
+              },
+              "W": 2,
+              "V": 2,
+              "A": [
+                21,
+                81,
+                85,
+                201,
+                261
+              ],
+              "B": [
+                21,
+                81,
+                83,
+                85,
+                201,
+                261
+              ]
+            }
+          ],
+          "sharedClock": false,
+          "sharedWidth": true
+        },
+        "allSettingWitnesses": []
+      },
+      {
+        "name": "independent-independent",
+        "separable": 28,
+        "unseparable": [],
+        "best": [
+          2,
+          3
+        ],
+        "bestNames": [
+          "4@7/20",
+          "5@7/20"
+        ],
+        "optima": [
+          [
+            2,
+            3
+          ]
+        ],
+        "levels": [
+          {
+            "d": 0,
+            "n": 1,
+            "passing": 0
+          },
+          {
+            "d": 1,
+            "n": 4,
+            "passing": 0
+          },
+          {
+            "d": 2,
+            "n": 6,
+            "passing": 1
+          }
+        ],
+        "lowPairWitness": {
+          "pair": [
+            1,
+            2
+          ],
+          "settings": [
+            "2@15/20"
+          ],
+          "cost": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "rows": [
+            {
+              "v": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "c": [
+                [
+                  21,
+                  4
+                ],
+                [
+                  81,
+                  8
+                ],
+                [
+                  201,
+                  4
+                ],
+                [
+                  261,
+                  4
+                ]
+              ],
+              "a": {
+                "v": [
+                  0,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": null,
+                "inserted": null
+              },
+              "b": {
+                "v": [
+                  0,
+                  0
+                ],
+                "y": [
+                  21,
+                  81,
+                  83,
+                  85,
+                  201,
+                  261
+                ],
+                "deleted": null,
+                "inserted": null
+              },
+              "W": 4,
+              "V": 4,
+              "A": [
+                21,
+                81,
+                85,
+                201,
+                261
+              ],
+              "B": [
+                21,
+                81,
+                83,
+                85,
+                201,
+                261
+              ]
+            }
+          ],
+          "sharedClock": false,
+          "sharedWidth": false
+        },
+        "allSettingWitnesses": []
+      }
+    ],
+    "restricted": {
+      "batches": 192,
+      "trueAccepted": 192,
+      "uniqueCorrect": 192,
+      "ambiguous": 0,
+      "conflict": 0,
+      "falseUnique": 0
+    },
+    "assumptions": "zero or one deletion and zero or one insertion globally for each rival, insertion at an unoccupied integer index >=1 and distance 1 or 2 from a surviving onset; constant width per capture in {2,3,4}; exact continuous calibration signature families from 063. Scope covers only this restricted local-insertion model, not unrestricted insertion."
+  },
+  "two": {
+    "batches": 192,
+    "traces": 384,
+    "unionPass": 384,
+    "truth": 192,
+    "uniqueCorrect": 189,
+    "ambiguous": 3,
+    "conflict": 0,
+    "falseUnique": 0
+  },
+  "twoCounterexamples": [
+    {
+      "row": {
+        "i": 3,
+        "t": 8,
+        "params": [
+          [
+            [
+              "15",
+              "100"
+            ],
+            [
+              "2778",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-21",
+              "100"
+            ],
+            [
+              "413",
+              "100"
+            ]
+          ]
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            148,
+            149,
+            152,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            185,
+            470,
+            620
+          ]
+        ],
+        "widthLog": [
+          4,
+          2
+        ],
+        "obs": [
+          [
+            [
+              20,
+              4
+            ],
+            [
+              140,
+              4
+            ],
+            [
+              148,
+              8
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              4
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              2
+            ],
+            [
+              185,
+              2
+            ],
+            [
+              470,
+              2
+            ],
+            [
+              620,
+              2
+            ]
+          ]
+        ],
+        "out": [
+          3,
+          4
+        ]
+      },
+      "rivals": [
+        {
+          "i": 4,
+          "choice": [
+            {
+              "A": [
+                20,
+                140,
+                152,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "W": 4,
+              "f": {
+                "d": 0,
+                "e": 1,
+                "endpoint": 1,
+                "bridge": 0,
+                "matched": 5,
+                "witness": [
+                  20,
+                  140,
+                  148,
+                  152,
+                  380,
+                  500
+                ]
+              },
+              "insertionDistances": [
+                4
+              ],
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  140,
+                  4
+                ],
+                [
+                  148,
+                  8
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "A": [
+                20,
+                170,
+                185,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "W": 2,
+              "f": {
+                "d": 0,
+                "e": 0,
+                "endpoint": 0,
+                "bridge": 0,
+                "matched": 5,
+                "witness": [
+                  20,
+                  170,
+                  185,
+                  470,
+                  620
+                ]
+              },
+              "insertionDistances": [],
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  185,
+                  2
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  2
+                ]
+              ]
+            }
+          ],
+          "outsideNearScope": true,
+          "cost": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "i": 5,
+        "t": 11,
+        "params": [
+          [
+            [
+              "1",
+              "100"
+            ],
+            [
+              "-428",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-22",
+              "100"
+            ],
+            [
+              "4367",
+              "100"
+            ]
+          ]
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            147,
+            148,
+            152,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            180,
+            470,
+            620
+          ]
+        ],
+        "widthLog": [
+          4,
+          4
+        ],
+        "obs": [
+          [
+            [
+              20,
+              4
+            ],
+            [
+              140,
+              16
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              4
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              170,
+              4
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              180,
+              4
+            ],
+            [
+              470,
+              4
+            ],
+            [
+              620,
+              4
+            ]
+          ]
+        ],
+        "out": [
+          2,
+          5
+        ]
+      },
+      "rivals": [
+        {
+          "i": 2,
+          "choice": [
+            {
+              "A": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "W": 4,
+              "f": {
+                "d": 0,
+                "e": 1,
+                "endpoint": 1,
+                "bridge": 0,
+                "matched": 6,
+                "witness": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  152,
+                  380,
+                  500
+                ]
+              },
+              "insertionDistances": [
+                4
+              ],
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  140,
+                  16
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "A": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "W": 4,
+              "f": {
+                "d": 0,
+                "e": 0,
+                "endpoint": 0,
+                "bridge": 0,
+                "matched": 6,
+                "witness": [
+                  20,
+                  170,
+                  175,
+                  180,
+                  470,
+                  620
+                ]
+              },
+              "insertionDistances": [],
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  4
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  180,
+                  4
+                ],
+                [
+                  470,
+                  4
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ],
+          "outsideNearScope": true,
+          "cost": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "i": 7,
+        "t": 9,
+        "params": [
+          [
+            [
+              "14",
+              "100"
+            ],
+            [
+              "-1290",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-50",
+              "100"
+            ],
+            [
+              "-245",
+              "100"
+            ]
+          ]
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            141,
+            144,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            470,
+            475,
+            620
+          ]
+        ],
+        "widthLog": [
+          4,
+          4
+        ],
+        "obs": [
+          [
+            [
+              20,
+              4
+            ],
+            [
+              140,
+              8
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              4
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              170,
+              4
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              470,
+              4
+            ],
+            [
+              475,
+              4
+            ],
+            [
+              620,
+              4
+            ]
+          ]
+        ],
+        "out": [
+          0,
+          7
+        ]
+      },
+      "rivals": [
+        {
+          "i": 0,
+          "choice": [
+            {
+              "A": [
+                20,
+                140,
+                144,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "W": 4,
+              "f": {
+                "d": 0,
+                "e": 0,
+                "endpoint": 0,
+                "bridge": 0,
+                "matched": 5,
+                "witness": [
+                  20,
+                  140,
+                  144,
+                  380,
+                  500
+                ]
+              },
+              "insertionDistances": [],
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  140,
+                  8
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "A": [
+                20,
+                170,
+                175,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "W": 4,
+              "f": {
+                "d": 0,
+                "e": 1,
+                "endpoint": 1,
+                "bridge": 0,
+                "matched": 5,
+                "witness": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  475,
+                  620
+                ]
+              },
+              "insertionDistances": [
+                5
+              ],
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  4
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  470,
+                  4
+                ],
+                [
+                  475,
+                  4
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ],
+          "outsideNearScope": true,
+          "cost": [
+            0,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "contexts": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 419520,
+    "errors": 0,
+    "truthProfiles": 75,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor klevvak klevshun",
+        1
+      ],
+      [
+        "varkor klevkor klevfen",
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "klevvak",
+      "klevmek",
+      "klevshun",
+      "klevkor",
+      "klevfen",
+      "klevbir",
+      "klevgak",
+      "klevpaz",
+      "varkor klevvak klevvak",
+      "varkal klevvak klevvak",
+      "varkor klevmek klevvak",
+      "varkal klevmek klevvak",
+      "varkor klevshun klevvak",
+      "varkal klevshun klevvak",
+      "varkor klevkor klevvak",
+      "varkal klevkor klevvak",
+      "varkor klevfen klevvak",
+      "varkal klevfen klevvak",
+      "varkor klevbir klevvak",
+      "varkal klevbir klevvak",
+      "varkor klevgak klevvak",
+      "varkal klevgak klevvak",
+      "varkor klevpaz klevvak",
+      "varkal klevpaz klevvak",
+      "varkor varkor klevvak klevvak klevvak",
+      "varkor varkor klevvak klevgak klevgak",
+      "varkal varkal klevvak klevfen klevfen",
+      "varkor varkor klevmek klevkor klevkor",
+      "varkal varkal klevmek klevmek klevmek",
+      "varkor varkor klevshun klevvak klevvak",
+      "varkor varkor klevshun klevgak klevgak",
+      "varkal varkal klevshun klevfen klevfen",
+      "varkor varkor klevkor klevkor klevkor",
+      "varkal varkal klevkor klevmek klevmek",
+      "varkor varkor klevfen klevvak klevvak",
+      "varkor varkor klevfen klevgak klevgak",
+      "varkal varkal klevfen klevfen klevfen",
+      "varkor varkor klevbir klevkor klevkor",
+      "varkal varkal klevbir klevmek klevmek",
+      "varkor varkor klevgak klevvak klevvak",
+      "varkor varkor klevgak klevgak klevgak",
+      "varkal varkal klevgak klevfen klevfen",
+      "varkor varkor klevpaz klevkor klevkor",
+      "varkal varkal klevpaz klevmek klevmek",
+      "varkor varkor varkor klevvak klevvak klevvak klevvak",
+      "varkor varkor varkor klevvak klevgak klevgak klevgak",
+      "varkal varkal varkal klevvak klevfen klevfen klevfen",
+      "varkor varkor varkor klevmek klevkor klevkor klevkor",
+      "varkal varkal varkal klevmek klevmek klevmek klevmek",
+      "varkor varkor varkor klevshun klevvak klevvak klevvak",
+      "varkor varkor varkor klevshun klevgak klevgak klevgak",
+      "varkal varkal varkal klevshun klevfen klevfen klevfen",
+      "varkor varkor varkor klevkor klevkor klevkor klevkor",
+      "varkal varkal varkal klevkor klevmek klevmek klevmek",
+      "varkor varkor varkor klevfen klevvak klevvak klevvak",
+      "varkor varkor varkor klevfen klevgak klevgak klevgak",
+      "varkal varkal varkal klevfen klevfen klevfen klevfen",
+      "varkor varkor varkor klevbir klevkor klevkor klevkor",
+      "varkal varkal varkal klevbir klevmek klevmek klevmek",
+      "varkor varkor varkor klevgak klevvak klevvak klevvak",
+      "varkor varkor varkor klevgak klevgak klevgak klevgak",
+      "varkal varkal varkal klevgak klevfen klevfen klevfen",
+      "varkor varkor varkor klevpaz klevkor klevkor klevkor",
+      "varkal varkal varkal klevpaz klevmek klevmek klevmek"
+    ]
+  },
+  "wire": {
+    "old": 3860,
+    "new": 64,
+    "retired": 0,
+    "active": 3924,
+    "base": 3796,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3860,
+    "oldNormalizedGlosses": 3860,
+    "allCodes": 3924,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 33752,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 3924,
+    "opticalWords": 3924,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "klevvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          9
+        ]
+      ],
+      [
+        "klevmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          10
+        ]
+      ],
+      [
+        "klevshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          11
+        ]
+      ],
+      [
+        "klevkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          12
+        ]
+      ],
+      [
+        "klevfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          13
+        ]
+      ],
+      [
+        "klevbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          14
+        ]
+      ],
+      [
+        "klevgak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          15
+        ]
+      ],
+      [
+        "klevpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          16
+        ]
+      ],
+      [
+        "alkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          9,
+          17
+        ]
+      ],
+      [
+        "belkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          9
+        ]
+      ],
+      [
+        "celkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          10
+        ]
+      ],
+      [
+        "delkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          11
+        ]
+      ],
+      [
+        "elkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          12
+        ]
+      ],
+      [
+        "felkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          14
+        ]
+      ],
+      [
+        "helkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          9
+        ]
+      ],
+      [
+        "lelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          10
+        ]
+      ],
+      [
+        "melkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          11
+        ]
+      ],
+      [
+        "nelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          12
+        ]
+      ],
+      [
+        "olkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          13
+        ]
+      ],
+      [
+        "pelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          14
+        ]
+      ],
+      [
+        "qelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          15
+        ]
+      ],
+      [
+        "relkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          16
+        ]
+      ],
+      [
+        "selkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          11,
+          17
+        ]
+      ],
+      [
+        "telkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          9
+        ]
+      ],
+      [
+        "ulkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          10
+        ]
+      ],
+      [
+        "velkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          11
+        ]
+      ],
+      [
+        "welkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          12
+        ]
+      ],
+      [
+        "xelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          13
+        ]
+      ],
+      [
+        "yelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          14
+        ]
+      ],
+      [
+        "zelkleven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          15
+        ]
+      ],
+      [
+        "bralklev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          16
+        ]
+      ],
+      [
+        "dralklev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          12,
+          17
+        ]
+      ],
+      [
+        "fralklev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          9
+        ]
+      ],
+      [
+        "gralklev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          10
+        ]
+      ],
+      [
+        "kralklev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          11
+        ]
+      ],
+      [
+        "tralklev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          12
+        ]
+      ],
+      [
+        "bralkler",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          13
+        ]
+      ],
+      [
+        "dralkler",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          14
+        ]
+      ],
+      [
+        "fralkler",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          15
+        ]
+      ],
+      [
+        "gralkler",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          16
+        ]
+      ],
+      [
+        "kralkler",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          13,
+          17
+        ]
+      ],
+      [
+        "tralkler",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          9
+        ]
+      ],
+      [
+        "bralkrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          10
+        ]
+      ],
+      [
+        "dralkrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          11
+        ]
+      ],
+      [
+        "fralkrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          12
+        ]
+      ],
+      [
+        "gralkrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          13
+        ]
+      ],
+      [
+        "kralkrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          14
+        ]
+      ],
+      [
+        "tralkrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          15
+        ]
+      ],
+      [
+        "bralkrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          16
+        ]
+      ],
+      [
+        "dralkrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          14,
+          17
+        ]
+      ],
+      [
+        "fralkrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          9
+        ]
+      ],
+      [
+        "gralkrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          10
+        ]
+      ],
+      [
+        "kralkrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          11
+        ]
+      ],
+      [
+        "tralkrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          12
+        ]
+      ],
+      [
+        "bralkrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          13
+        ]
+      ],
+      [
+        "dralkrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          14
+        ]
+      ],
+      [
+        "fralkrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          15
+        ]
+      ],
+      [
+        "gralkrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          16
+        ]
+      ],
+      [
+        "kralkrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          15,
+          17
+        ]
+      ],
+      [
+        "tralkrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          13,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression": {
+    "continuousDesignIdentical": true,
+    "auditIdentical": true,
+    "waveSummaryIdentical": true,
+    "adversarialIdentical": true,
+    "clustersIdentical": true,
+    "contextsIdentical": true,
+    "priorAudit": {
+      "jointCases": 400,
+      "jointErrors": 0,
+      "frameOracle": 432,
+      "frameErrors": 0,
+      "sharedOracle": 36,
+      "sharedErrors": 0,
+      "witnessChecks": 2422,
+      "witnessErrors": 0,
+      "strictBoundaryCases": 11,
+      "strictBoundaryErrors": 0
+    }
+  },
+  "milestones": {
+    "passed": 9,
+    "total": 10,
+    "percent": 90,
+    "changePoints": 0,
+    "blind": "not conducted"
+  }
+}

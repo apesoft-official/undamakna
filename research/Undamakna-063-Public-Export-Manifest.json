@@ -1,0 +1,102 @@
+{
+  "sourceSweep": "063",
+  "baseSweep": "062 verified",
+  "status": "Reviewed public-ready language increment; not published; full initial seed review pending",
+  "files": {
+    "Undamakna-063.md": {
+      "sha256": "04daf11ebf069c8dee974d7e0558c60ff8314893e2272293b281d2bcf6a94bd2",
+      "characters": 35668
+    },
+    "Undamakna-063-Calibration.js": {
+      "sha256": "3b3e096cd75fef324a5b829b06d479c82784b44733620b6d51550e1e58e4f53c",
+      "characters": 5123
+    },
+    "Undamakna-063-Cluster.js": {
+      "sha256": "59b3ed5e49e872d47c328e6db94193904070d064930f7ae984dd12650c31b307",
+      "characters": 11376
+    },
+    "Undamakna-063-Design.js": {
+      "sha256": "9700109b77b1643aa0b30d3ebe2f9ea7bd5be0b4bbd2cd2e6ab7f34e418418b7",
+      "characters": 5056
+    },
+    "Undamakna-063-Grammar.js": {
+      "sha256": "be95d67e8dc85efed2c090bc557f7d20e43048060c847bb87542bf75eec51d8f",
+      "characters": 2401
+    },
+    "Undamakna-063-Lexicon.js": {
+      "sha256": "6a9515f21164ca3ad7f600af501b931d7f6c91bc4c9d8c811d3b93a6039a9d12",
+      "characters": 3975
+    },
+    "Undamakna-063-Words.json": {
+      "sha256": "30d63b8210316e9ab28e1e32136a0b6198566a9efcff11a9a49a1fc718a74f5c",
+      "characters": 12725
+    },
+    "Undamakna-063-Statements.json": {
+      "sha256": "39e56e923c5a144736ff59652420d8e457ab23a6051a752e39608f4f5fdb0c38",
+      "characters": 2583
+    },
+    "Undamakna-063-Results.json": {
+      "sha256": "7268715a64789bc0bc008ed14bd792064af2cb9b7be6c76e883637254f385bdc",
+      "characters": 69309
+    },
+    "Undamakna-063-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-063-Dictionary-Manifest.json": {
+      "sha256": "bda2bf64a1360cc432e245c61f7a04fb23788a108d1ea8512ea55058d8346d72",
+      "characters": 8521
+    },
+    "Undamakna-063-Run.js": {
+      "sha256": "ec1851f5f0b7f95c5b5219d32547316220454846fab27c19df47878a2011fdc8",
+      "characters": 1756
+    },
+    "Undamakna-063-Wave-Log-A.jsonl": {
+      "sha256": "944ad28e691707f48f5b2ae992322b792a14363a4083133f83b4a37854cdcf34",
+      "characters": 173177,
+      "records": 266
+    },
+    "Undamakna-063-Wave-Log-B.jsonl": {
+      "sha256": "3112748784f142aa2f35333a83baf535da7ce1c5938daf051b36813439459cea",
+      "characters": 171079,
+      "records": 267
+    },
+    "Undamakna-063-Wave-Log-C.jsonl": {
+      "sha256": "6ff89998a820a242e228f04ee1886edc5f0f455748972bfd05ec82d12642d59e",
+      "characters": 179694,
+      "records": 267
+    },
+    "Undamakna-063-Two-Capture-Log.jsonl": {
+      "sha256": "a7dd6302db9980793c35db11de17e8d5e5e647537bed4249ba2c781f43380eda",
+      "characters": 50141,
+      "records": 192
+    },
+    "Undamakna-063-Restricted-Decoder-Log.jsonl": {
+      "sha256": "224da70ab9bd9624b159e01eb8592e277e8b128c0c1979148de801e9a6d3dd38",
+      "characters": 4719,
+      "records": 192
+    }
+  },
+  "dependencies": {
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551"
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65"
+    },
+    "Undamakna-062-Continuous.js": {
+      "sha256": "9fe6d328d85ff1c6ad15b38402643cee72fb85620f4b494a97cde79042734642"
+    },
+    "Undamakna-062-Wave.js": {
+      "sha256": "04a7b2cf72112214c54861987fa1ab9102273e273d9f92c19959fb08f4735639"
+    },
+    "Undamakna-062-Results.json": {
+      "sha256": "d3c98884875d3bd214d4712f1710cc028ede13feaa51c2d371927280b0f7bdd3"
+    }
+  },
+  "dictionary": {
+    "Undamakna-062-Dictionary.jsonl": "69e2d8daf833553ebf86c2849d684284391bcd8bdcd7620f8531de3fdb62d3ff",
+    "Undamakna-063-Dictionary.jsonl": "abb04e9fcdff070d85bc98fa1613fcb9125fcdb97317c199a2957710f9ce30ab"
+  },
+  "review": "Language-only source, operational definitions, experiments, actual simulation logs and caveats; no credentials, user details, internal IDs, private game source/history, sealed test material or keys. No license change. Full historical seed and retirement ledger need separate review."
+}

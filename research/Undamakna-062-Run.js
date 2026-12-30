@@ -1,0 +1,6 @@
+const fs=require('fs'),continuous=require('./Undamakna-062-Continuous.js'),wave=require('./Undamakna-062-Wave.js'),grammar=require('./Undamakna-062-Grammar.js'),wire=require('./Undamakna-062-Lexicon.js');
+const r=continuous(),v=wave(r),g=grammar(v),prior=fs.readFileSync('Undamakna-061-Dictionary.jsonl','utf8').trimEnd().split('\n').map(JSON.parse),added=JSON.parse(fs.readFileSync('Undamakna-062-Words.json','utf8')),w=wire(prior,added,g.grammarScenes);
+let N=v.log.length/2;for(let [n,a] of [['Wave-Log-A',v.log.slice(0,N)],['Wave-Log-B',v.log.slice(N)],['Cluster-Log',v.clusterLog]])fs.writeFileSync('Undamakna-062-'+n+'.jsonl',a.map(JSON.stringify).join('\n'));
+const prev=require('./Undamakna-061-Schedule.js')(),old=JSON.parse(fs.readFileSync('Undamakna-061-Results.json','utf8'));
+console.log(JSON.stringify({audit:r.audit,continuousDesign:r.designs,wave:v.wave,adversarial:v.adversarial,clusters:v.clusters,clusterExample:v.clusterExample,scopeRows:v.scopeRows,grammar:g,wire:w,priorScheduleIdentical:JSON.stringify({...prev,log:undefined})===JSON.stringify(old.schedule),priorWaveLogIdentical:prev.log.map(JSON.stringify).join('\n')===fs.readFileSync('Undamakna-061-Wave-Log.jsonl','utf8')},null,2));
+// Also run node Undamakna-060-Signed-Rounding.js

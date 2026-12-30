@@ -1,4 +1,4 @@
-# A guide to records 001–061
+# A guide to records 001–064
 
 [Home](README.md) · [Grammar lessons](GRAMMAR.md) · [Evidence](RESEARCH.md)
 
@@ -81,3 +81,9 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 - [060](research/Undamakna-060.md): 64 additions, 3,732 active; [artifact manifest](research/Undamakna-060-Public-Export-Manifest.json).
 
 - [061](research/Undamakna-061.md): 64 additions, 3,796 active; [artifact manifest](research/Undamakna-061-Public-Export-Manifest.json).
+
+- [062](research/Undamakna-062.md): 64 additions, 3,860 active; [artifact manifest](research/Undamakna-062-Public-Export-Manifest.json).
+
+- [063](research/Undamakna-063.md): 64 additions, 3,924 active; [artifact manifest](research/Undamakna-063-Public-Export-Manifest.json).
+
+- [064](research/Undamakna-064.md): 64 additions, 3,988 active; [artifact manifest](research/Undamakna-064-Public-Export-Manifest.json).

@@ -1,4 +1,4 @@
-# Undamakna research · 061
+# Undamakna research · 064
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -53,3 +53,9 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 060 — Exact open-face edited rounding and active discrimination](research/Undamakna-060.md) — exact research, reproducible source, results and limitations.
 
 - [Undamakna 061 — Aggregate edit budgets and minimum active observation schedules](research/Undamakna-061.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 062 — Continuous calibration certificates and hidden pulse-count uncertainty](research/Undamakna-062.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 063 — Exact overlapping-pulse reconstruction and scope-aware decoding](research/Undamakna-063.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna research sweep 064 — Variable-width pulse support and exact mixed-domain inference](research/Undamakna-064.md) — exact research, reproducible source, results and limitations.

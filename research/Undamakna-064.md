@@ -1,0 +1,116 @@
+# Undamakna research sweep 064 — Variable-width pulse support and exact mixed-domain inference
+
+Apesoft Canada • 29 December 2026 (Vancouver). Previous verified sweep: 063. Additional research at fixed engineering completion 90% (9 of 10), change 0 percentage points. Blind independent meaning recovery remains untested. This is a known-code computational study, not an independent test of meaning, nor a claim of universal convergence.
+
+## Research question and mathematics
+
+Sweep 063 assumed a constant width within any one capture. Its deliberately heterogeneous support control rejected all 160 generating sources. Can a receiver model independently varying positive pulse widths without sacrificing exact edit feasibility, and can observed support distinguish pulse count from width? Previous arithmetic vocabulary (division, zero, fractions, remainders, undefinedness, signed arithmetic and comparisons) is retained. This sweep extends support algebra, integer optimization, measurement, ambiguity and inference, not basic arithmetic.
+
+A received component C=(s,w) represents maximal occupied sample indices [s,s+w). For a finite nonempty positive integer width domain S, a legal onset t in that component has at least one fitting width v in S satisfying t+v≤s+w. Define M(t)=max{v∈S:t+v≤s+w}, or 0 if none. Distinct onsets are assumed; supports extend forward. Observed components must be ordered, disjoint, separated by at least one silent sample, with integer nonnegative starts and widths at least min(S). The uniform-domain model is a special case S={v}. A pulse width does not imply amplitude or carrier frequency.
+
+Theorem (conditional on this model): if an onset set and some fitting widths reproduce C, replacing each width by M(t) also reproduces C. Each changed support contains its previous interval, while remaining within C, so original union ⊆ new union ⊆ original union. Therefore width enumeration is unnecessary for deciding onset-set feasibility, but the selected maximal width is a witness, not necessarily the physical width. Every ideal candidate onset A that is legal can be restored to any feasible reconstruction without expanding the measured support, decreasing deletion cost and not increasing nonideal insertion cost. Hence keeping all such points is simultaneously compatible with minimum deletion and minimum insertion. Illegal candidate points must be deleted.
+
+Exact optimization: scan each component at integer t from s to e−1 (e=s+w). State f is the exclusive end of the continuous covered prefix. Start f=s at zero charge. Skip only if f>t and t is not a mandatory retained ideal anchor. Include t only when t≤f and M(t)>0; transition to max(f,t+M(t)), charging 0 if ideal, 1 otherwise. Keep least cost for each new frontier at the same scan position and backtrack a witness. End at f=e. At t=s, skip is impossible, so the start is mandatory. Disjoint components add costs and retained-match counts. Reject if fewer than two ideal matches. Candidate acceptance in the complete receiver requires no more than one deletion and one insertion aggregated across chosen captures. This dynamic program scans positions, not time in seconds, so it is pseudopolynomial in observed component length; very large span resource limits have not been tested. A separate set-valued DP tracks all possible onset counts and combines components by set-sum; counts are not dictionary entries.
+
+Example: component [10,18), ideal A=[10,15], domain S={2,4}. A legal completion uses onsets 10,14,15 with widths 4,4,2. It reproduces all eight support samples with zero deletions and one insertion (two matches). Neither singleton width domain passes the same local budget. A four-sample component with S={2,3,4} allows counts 1,2,3. A three-sample component with S={2,4} permits exactly two onsets. With length one, no explanation exists in S={2,3,4}. These are concrete counterexamples to “component width equals pulse count” and “each capture must use one pulse width.” Cases where the correct source is still uniquely identifiable despite uncertain pulse count must not be mistaken for unique physical reconstruction.
+
+## Falsification and actual results
+
+Exhaustive independent onset/width enumerator: seven possible onset positions, each either absent or assigned one allowed width. Domains {2,3,4}, {2,4}, {3} respectively gave 16,384, 2,187 and 128 assignments; 121, 109 and 44 support groups; and 583, 446, 128 distinct support/onset-set preimages. Across these 18,699 assignments: 22,272 unrestricted formula feasibility comparisons (only when the finite window contains all legal onsets), 10,132 explicit witness checks, 46,598 dominance comparisons, 274 count-set checks, 1,157 maximal-width substitutions, 35,072 window-limited optimum checks using a separate DP that enumerates fitting widths, and five invalid-feature checks. All zero discrepancies. Counts refer to comparisons, not distinct physical messages. The finite audit does not prove correctness in another signal model.
+
+The 063 calibration (exact rational attainable rounded signatures, rate and phase uncertainty) and cluster tests regenerated identically on seven saved comparisons: calibration, audit, wave, two-capture, adversarial, scope rows and two-capture counterexamples. Replayed all 800 old simulated source schedules: the new independent-clock mixed-width decoder uniquely retained the true source in all 800, including all 160 formerly rejected heterogeneous-width schedules. Imposing a shared affine clock lost three independently clocked schedules (157/160 accepted); this is a model-scope control, not an observed regression under the original channel.
+
+Fresh deterministic seeded experiment (64037): eight source patterns, 16 trials per pattern, four conditions, 512 source schedules. With independent bounded affine rate/phase errors, each pulse chooses positive width 2–4 sample units, gain in [0.28,1], additive bounded sample noise up to ±0.04, and threshold 0.1; optional endpoint taper. The edited regimes generate at most one deletion and one near-survivor insertion per schedule; the receiver allows general insertion locations. The clean regime has no generated edits but the decoder retains the same edit allowance. Captures use the four inherited settings or the specified two-setting subset. Across 1,792 freshly generated discrete waveform traces, detected support exactly equaled the generating union in all 1,792; 943 traces merged supports. This is intentionally bounded positive-pulse simulation, not AWGN, radio, playback, microphone, sampled light hardware or physical trials.
+
+- Four edited mixed-width captures: 128/128 true, uniquely correct. Constant-width baseline: 0/128, all conflict; shared-clock mixed-width: 127/128, one conflict.
+- Two edited mixed-width captures: 128/128 truth retained, 117 uniquely correct, 11 ambiguous; zero conflicts and false unique outcomes. Constant-width baseline rejected all 128; shared-clock mixed-width retained 126/128, 115 unique, 11 ambiguous and two conflicts. Eight of the eleven ambiguous cases have explicit two-candidate edit and width witnesses rendered back to the identical features; the other three ambiguity cases are logged but not separately witnessed.
+- Four clean mixed-width captures: 128/128 uniquely correct; constant-width baseline rejected all 128.
+- Out-of-domain control: one width 1 or 5 pulse per case, 128 actual contaminated pulses. True source remained uniquely compatible for 37/128, and 91/128 conflicted. No false unique outcomes. A source that can be fitted despite contamination does not prove the underlying pulse widths obey the allowed domain.
+
+The in-domain fresh total is 384/384 truth retained, 373 unique, 11 ambiguous, zero conflicts or false unique. Four-capture advantage is empirical for these settings and finite samples, not a universal separation bound. Repeated old and newly seeded results are separated.
+
+## Lexical register and grammar
+
+Inherited 3,924 active; additions 64 base terms, retirements 0, active 3,988 (3,860 base, 128 lexicalized compounds). The 64 unregistered candidates of sweep 049 remain excluded. No spelling alias, generated phrase, truth profile, or tested wave token added to the word count. Exact unique forms and normalized definitions checked against the entire inherited dictionary; semantic scopes reviewed as mathematical operational definitions, but automated normalization cannot prove absence of conceptual overlap. This work uses new mixed-domain concepts and model-scoped predicates; some generalize earlier constant-width results without retiring them.
+
+New defined terms (form — definition):
+- shrevvak — Mixed-support edit feasibility predicate: a declared ideal onset set and observed maximal components admit an independent per-pulse width assignment within the local edit and match budgets.
+- shrevmek — Positive mixed-support insertion optimum predicate: the minimum number of nonideal onsets in a variable-width reconstruction is strictly positive.
+- shrevshun — Heterogeneous maximal-fit witness predicate: the selected reconstructed onset sequence uses at least two distinct maximal-fitting support widths.
+- shrevkor — Nonunique attainable pulse-count predicate: the set of possible onset cardinalities for one support observation and allowed width domain contains more than one integer.
+- shrevfen — Within-capture width relaxation recovery predicate: a designated generating candidate excluded by per-capture constant-width decoding is retained by independent per-pulse width decoding.
+- shrevbir — Unique correct mixed-width explanation predicate: exactly one candidate survives the designated independent per-pulse-width decoder and it is the generating codeword.
+- shrevgak — Mixed-domain support infeasibility predicate: no nonempty allowed width can fit at the first sample of at least one observed component or its topology is invalid.
+- shrevpaz — Essential local width heterogeneity predicate: a candidate is feasible within variable-width local edit budgets but is infeasible under every individual fixed allowed width.
+- alshreven — Variable-width forward support interval: the half-open integer sample interval from an emitted onset through its independently chosen positive duration.
+- belshreven — Mixed-width support union: set of occupied samples obtained by the union of intervals whose widths may differ among their onsets.
+- celshreven — Residual component reach: number of samples between a proposed onset and the exclusive right boundary of its containing component.
+- delshreven — Pointwise fitting width domain: subset of allowed widths no larger than the residual component reach at a specific onset.
+- elshreven — Maximal-fitting width selection: largest element of the pointwise fitting width domain, undefined when that subset is empty.
+- felshreven — Noncontiguous width-domain truncation: retain permissible widths at or below a specified residual reach without filling absent intermediate widths.
+- gelshreven — Variable-width legal-onset interval: all sample indices from a component start through its exclusive end minus the minimum allowed width, inclusive.
+- helshreven — Mixed-width terminal onset range: set of component-contained onset positions from which an allowed duration ends exactly at that component's exclusive boundary.
+- ilshreven — Terminal width determination: for an onset that alone reaches a component's right boundary exactly, its required width equals the residual reach.
+- jelshreven — Maximal-fit interval enlargement: replace any fitting onset duration by the greatest fitting allowed duration while keeping the onset unchanged.
+- kelshreven — Union sandwich invariance: if every enlarged interval contains its original and remains inside the original support union, their aggregate union is exactly unchanged.
+- lelshreven — Maximal-fit feasibility reduction: existence of a mixed-width reconstruction with a fixed onset set is equivalent to its maximal-fitting reconstruction reproducing the support.
+- melshreven — Width-witness compression: retain only the onset set and reconstruct a valid width witness deterministically using maximal-fitting selection.
+- nelshreven — Latent width assignment equivalence class: all width assignments for a single fixed onset set producing identical support components.
+- olshreven — Mixed-width mandatory start: first sample of a component is a compulsory onset regardless of the permissible width choices.
+- pelshreven — Width-domain minimum span: the least possible observed length of a nonempty positive-support component when each pulse may have its own allowed width.
+- qelshreven — Width-domain single-pulse span test: a component is explainable by one pulse exactly when its length itself belongs to the allowed width domain.
+- relshreven — Mixed-width mandatory-anchor mask: Boolean array over legal onset positions marking the component start and every retained ideal position as required.
+- selshreven — Exclusive covered frontier: first sample immediately to the right of the continuously covered component prefix after a partial onset reconstruction.
+- telshreven — Frontier state initialization: before scanning a component, the covered frontier equals its start and added-onset cost is zero.
+- ulshreven — Mandatory-point scan restriction: a legal onset marked required cannot be skipped by a mixed-width reconstruction transition.
+- velshreven — Covered-point skip transition: omit an optional scan position only when the existing frontier lies strictly to its right.
+- welshreven — Adjacent frontier extension: add an onset at the first not-yet-covered sample when its fitting support is nonempty, without leaving an internal gap.
+- xelshreven — Frontier overshoot prohibition: disallow any pulse support extending beyond the specified component end even when it would otherwise maximize coverage.
+- yelshreven — Max-frontier update: after adding a fitting pulse, set the covered frontier to the larger of its old value and the new interval's exclusive end.
+- zelshreven — Mixed-width frontier dead end: a scan state for which neither permitted skipping nor a fitting gap-free insertion is possible.
+- bralshrev — Equivalent frontier-state merger: for the same scan position and covered frontier, retain the smallest accumulated nonideal-onset cost.
+- dralshrev — Frontier predecessor certificate: stored transition decisions sufficient to backtrack from a complete frontier state to its achieving onset set.
+- fralshrev — Ideal-onset zero transition charge: increment insertion cost by zero when the scanned included point belongs to the candidate ideal sequence.
+- gralshrev — Nonideal-onset unit transition charge: increment insertion cost by one when the scanned included point is absent from the candidate ideal sequence.
+- kralshrev — Completed frontier acceptance: require the terminal covered frontier to equal the component's exclusive end after all scan positions are processed.
+- tralshrev — Mixed-width deletion optimum: number of ideal onsets outside all legal mixed-domain onset intervals, when the retained-anchor completion is possible.
+- bralshren — Mixed-width insertion optimum: minimum accumulated nonideal-onset charge among successful frontier paths retaining all legal ideal anchors.
+- dralshren — Domain-based simultaneous edit optimum: feasible mixed-width path whose deletion and insertion coordinates are each no greater than those of every competing reconstruction.
+- fralshren — Frontier minimum-stage cost invariant: after processing a prefix, each stored frontier cost equals the least charge of any admissible partial path ending at that frontier.
+- gralshren — Component width-domain additive optimum: independently solve disjoint maximal supports using their common allowed width set and sum the optimal edit charges.
+- kralshren — Finite onset-window compatibility: constrain emitted onsets to the declared finite integer test interval in addition to support and width requirements.
+- tralshren — Window-limited maximal-fit verification: compare the frontier optimizer with all feasible onset subsets restricted to an independently enumerated finite onset window.
+- bralshrok — Count-valued frontier propagation: associate each reachable frontier with the set of onset counts rather than the minimum insertion charge.
+- dralshrok — Count extension shift: including one new onset maps every previously reachable integer cardinality to that integer plus one.
+- fralshrok — Onset-count frontier merge: take set union of feasible cardinalities when alternative partial paths reach the same covered frontier.
+- gralshrok — Component count-set convolution: sum every possible cardinality from one disconnected component with every possible cardinality from another.
+- kralshrok — Sparse-domain singleton-count separation: an observed length absent from the width domain can still be explainable by exactly one cardinality greater than one.
+- tralshrok — Count ambiguity without code ambiguity: multiple emitted onset cardinalities remain physically compatible while the known-code interpretation has a unique source.
+- bralshrum — Maximal-fit substitution audit: for each enumerated mixed-width reconstruction replace all durations pointwise by their maximal fitting widths and verify identical support.
+- dralshrum — Width assignment to onset-preimage quotient: group distinct absent-or-duration assignments by the identical sorted set of present onset locations inside a support class.
+- fralshrum — Mixed-support exhaustive oracle: enumerate each sample onset as absent or assigned one member of the finite width domain and group by resulting support.
+- gralshrum — Exact domain cardinality search size: for n possible onset positions and k allowed widths, the enumeration contains exactly (k+1) to the power n assignments.
+- kralshrum — Singleton-domain optimizer specialization: restricting the mixed-width algorithm to one permissible width yields the corresponding fixed-width support problem.
+- tralshrum — Nonuniform width evidence necessity witness: one observed support and candidate pair meets edit constraints only with mixed pulse durations, not any constant duration allowed.
+- bralshrat — Per-pulse width independent-clock model: each capture may use its own admissible affine calibration and each emitted pulse its own admissible duration.
+- dralshrat — Per-pulse width shared-clock model: one admissible affine calibration applies to all captures but each emitted pulse can choose its independent duration.
+- fralshrat — Out-of-domain width contamination control: generate a designated pulse duration not belonging to the decoder's otherwise correct allowed width set.
+- gralshrat — Width-domain contamination masking: support overlap or alternative valid edits leave the generating candidate admissible despite an actual out-of-domain emitted pulse.
+- kralshrat — Mixed-width rival support certificate: two distinct candidate codewords with explicit legal per-pulse-width and edit witnesses reproduce the same complete observed component schedule.
+- tralshrat — Mixed-width capture-ablation contrast: compare recovery using a prescribed subset of captures with recovery using the complete tested capture schedule under independent per-pulse durations.
+
+Grammar branch: eight shrev predicates denote typed local or schedule-level measurements in an explicit paired fixture context. Retain prefix varkor (AND), varkal (OR), krevneg (NOT) with strong Kleene semantics (0 false, 1 true, 2 unknown). If F_d is the left-growing family at depth d, F_0 is 8 atoms and F_(d+1) consists of each F_d followed by one of two binary connectives in prefix order with one of eight right atoms: 8×16^d. Add eight one-level unary statements. Counts by depth: 8,128,2,048,32,768; 34,960 distinct syntax strings total including unary branch, not new words and not claims of 34,960 unique meanings. All parsed/serialized exactly; all 419,520 evaluations across 12 contexts agreed with a truth-table oracle; 58 distinct finite truth profiles only. Eight of eight malformed expressions rejected. Unavailable context is explicitly unknown, not false. Broader semantic equivalences and natural-language expressiveness remain untested.
+
+Worked example from the [10,18) sparse-domain context and designated earlier mixed-width record: varkor shrevvak shrevshun means “variable-width edit feasibility AND the selected maximal-fit witness has heterogeneous widths”; output true. varkor shrevkor shrevfen means “possible pulse counts are nonunique AND the designated source was recovered by allowing within-capture width variation”; output true. Scope tags must identify the local fixture and schedule record. In another context with an illegal one-sample component, local feasibility is false while the unrelated paired source record can still be uniquely decoded. The new predicates are not generic emotions or natural physical referents.
+
+Known-code wave serialization: preserve all 3,924 prior assigned prefix-free token codes; register 64 new codes using the new branch. Verified 3,988 unique codes, zero prefix collisions. Shuffled every active definition's word form and 64 selected compound grammar statements (296 statement tokens); 34,520 frequency/channel digits recovered, zero digit errors in each synthetic acoustic and optical simulation; 3,988/3,988 words and 64/64 statements per representation. These use a supplied codebook and synchronized digit framing: they do not infer a dictionary, recover meaning blindly, or demonstrate physical interoperability. The prior model for speech/script and wave grounding remains unchanged.
+
+## Fixed checklist, limitations and next experiment
+
+Nine inherited fixed milestones, 90% completed, +0 points this sweep. M10 requires two previously unexposed independent investigators using only waves under frozen rules. Neither has been tested. No materials sent; sealed assets excluded. No physical sensor experiments. No Nobel outcome, universal decipherability or optimality established.
+
+Next: prove or falsify four-setting separation under the variable-width receiver's unrestricted bounded-edit and continuous independent affine calibration model, using complete support-neighborhood intersections instead of Monte Carlo. Seek actual indistinguishable rival observations and minimum separating capture subsets; if finite search is too large, publish a certified lower bound rather than a completeness claim. Consider signed pulses and threshold cancellation only as separate models; the positive-support union theorem does not apply to them.
+
+Lore: two unrelated alien civilizations, Lirun and Mavi, independently discover Undamakna; each achieves planetary unity and they ironically conflict over protecting Earth. This is a fictional premise, not evidence of convergence in reality.
+
+Reproduction: place all listed dependencies and the prior dictionary in the same directory, run node Undamakna-064-Run.js, and compare the summary and output JSONL checksums in the manifest. Tests executed as standalone JavaScript in this session; Node script supplied for reproducibility but not launched in the unavailable local executor. All sources contain only language research and nonsealed simulations.

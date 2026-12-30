@@ -1,0 +1,6434 @@
+{
+  "ledger": {
+    "inherited": 3924,
+    "new": 64,
+    "retired": 0,
+    "active": 3988,
+    "base": 3860,
+    "lexicalizedCompounds": 128
+  },
+  "audit": {
+    "domains": [
+      {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "assignments": 16384,
+        "groups": 121,
+        "uniquePreimages": 583
+      },
+      {
+        "widths": [
+          2,
+          4
+        ],
+        "assignments": 2187,
+        "groups": 109,
+        "uniquePreimages": 446
+      },
+      {
+        "widths": [
+          3
+        ],
+        "assignments": 128,
+        "groups": 44,
+        "uniquePreimages": 128
+      }
+    ],
+    "formulaChecks": 22272,
+    "formulaErrors": 0,
+    "witnessChecks": 10132,
+    "witnessErrors": 0,
+    "dominanceChecks": 46598,
+    "dominanceErrors": 0,
+    "countChecks": 274,
+    "countErrors": 0,
+    "maxWidthSubstitutionChecks": 1157,
+    "maxWidthSubstitutionErrors": 0,
+    "windowedCostChecks": 35072,
+    "windowedCostErrors": 0,
+    "invalidChecks": 5,
+    "invalidErrors": 0
+  },
+  "replay": {
+    "clean-shared": {
+      "variable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      }
+    },
+    "edited-shared": {
+      "variable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      }
+    },
+    "independent-width": {
+      "variable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      }
+    },
+    "independent-clock": {
+      "variable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 160,
+        "truth": 157,
+        "uniqueCorrect": 157,
+        "ambiguous": 0,
+        "conflict": 3,
+        "falseUnique": 0
+      }
+    },
+    "mixed-within-capture": {
+      "variable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 160,
+        "truth": 0,
+        "uniqueCorrect": 0,
+        "ambiguous": 0,
+        "conflict": 160,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 160,
+        "truth": 160,
+        "uniqueCorrect": 160,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      }
+    }
+  },
+  "fresh": {
+    "mixed-four": {
+      "traces": 512,
+      "unionPass": 512,
+      "merged": 283,
+      "variable": {
+        "n": 128,
+        "truth": 128,
+        "uniqueCorrect": 128,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 128,
+        "truth": 0,
+        "uniqueCorrect": 0,
+        "ambiguous": 0,
+        "conflict": 128,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 128,
+        "truth": 127,
+        "uniqueCorrect": 127,
+        "ambiguous": 0,
+        "conflict": 1,
+        "falseUnique": 0
+      },
+      "outsideDomainPulses": 0
+    },
+    "mixed-two": {
+      "traces": 256,
+      "unionPass": 256,
+      "merged": 146,
+      "variable": {
+        "n": 128,
+        "truth": 128,
+        "uniqueCorrect": 117,
+        "ambiguous": 11,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 128,
+        "truth": 0,
+        "uniqueCorrect": 0,
+        "ambiguous": 0,
+        "conflict": 128,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 128,
+        "truth": 126,
+        "uniqueCorrect": 115,
+        "ambiguous": 11,
+        "conflict": 2,
+        "falseUnique": 0
+      },
+      "outsideDomainPulses": 0
+    },
+    "mixed-clean": {
+      "traces": 512,
+      "unionPass": 512,
+      "merged": 229,
+      "variable": {
+        "n": 128,
+        "truth": 128,
+        "uniqueCorrect": 128,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 128,
+        "truth": 0,
+        "uniqueCorrect": 0,
+        "ambiguous": 0,
+        "conflict": 128,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 128,
+        "truth": 128,
+        "uniqueCorrect": 128,
+        "ambiguous": 0,
+        "conflict": 0,
+        "falseUnique": 0
+      },
+      "outsideDomainPulses": 0
+    },
+    "domain-violation": {
+      "traces": 512,
+      "unionPass": 512,
+      "merged": 285,
+      "variable": {
+        "n": 128,
+        "truth": 37,
+        "uniqueCorrect": 37,
+        "ambiguous": 0,
+        "conflict": 91,
+        "falseUnique": 0
+      },
+      "constant": {
+        "n": 128,
+        "truth": 0,
+        "uniqueCorrect": 0,
+        "ambiguous": 0,
+        "conflict": 128,
+        "falseUnique": 0
+      },
+      "sharedVariable": {
+        "n": 128,
+        "truth": 35,
+        "uniqueCorrect": 35,
+        "ambiguous": 0,
+        "conflict": 93,
+        "falseUnique": 0
+      },
+      "outsideDomainPulses": 128
+    }
+  },
+  "countExamples": [
+    {
+      "C": [
+        [
+          10,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "C": [
+        [
+          10,
+          3
+        ]
+      ],
+      "S": [
+        2,
+        4
+      ],
+      "counts": [
+        2
+      ]
+    },
+    {
+      "C": [
+        [
+          10,
+          5
+        ]
+      ],
+      "S": [
+        2,
+        4
+      ],
+      "counts": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "C": [
+        [
+          10,
+          2
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "counts": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "C": [
+        [
+          10,
+          1
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "counts": []
+    }
+  ],
+  "stress": [
+    {
+      "A": [
+        10,
+        12
+      ],
+      "C": [
+        [
+          10,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 2,
+        "y": [
+          10,
+          12
+        ],
+        "W": [
+          4,
+          2
+        ],
+        "states": 4
+      },
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "constant": true
+    },
+    {
+      "A": [
+        10,
+        12
+      ],
+      "C": [
+        [
+          10,
+          5
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 2,
+        "y": [
+          10,
+          12
+        ],
+        "W": [
+          4,
+          3
+        ],
+        "states": 6
+      },
+      "counts": [
+        2,
+        3,
+        4
+      ],
+      "constant": true
+    },
+    {
+      "A": [
+        10,
+        15
+      ],
+      "C": [
+        [
+          10,
+          9
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 2,
+        "y": [
+          10,
+          14,
+          15
+        ],
+        "W": [
+          4,
+          4,
+          4
+        ],
+        "states": 18
+      },
+      "counts": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "constant": true
+    },
+    {
+      "A": [
+        10,
+        15
+      ],
+      "C": [
+        [
+          10,
+          8
+        ]
+      ],
+      "S": [
+        2,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 2,
+        "y": [
+          10,
+          14,
+          15
+        ],
+        "W": [
+          4,
+          4,
+          2
+        ],
+        "states": 19
+      },
+      "counts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": false
+    },
+    {
+      "A": [
+        10,
+        14
+      ],
+      "C": [
+        [
+          10,
+          3
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 2,
+        "y": [
+          10,
+          14
+        ],
+        "W": [
+          3,
+          4
+        ],
+        "states": 7
+      },
+      "counts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant": true
+    },
+    {
+      "A": [
+        10,
+        14
+      ],
+      "C": [
+        [
+          10,
+          1
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": null,
+      "counts": [],
+      "constant": false
+    },
+    {
+      "A": [
+        10,
+        13
+      ],
+      "C": [
+        [
+          10,
+          8
+        ]
+      ],
+      "S": [
+        2,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 2,
+        "y": [
+          10,
+          13,
+          16
+        ],
+        "W": [
+          4,
+          4,
+          2
+        ],
+        "states": 14
+      },
+      "counts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": true
+    },
+    {
+      "A": [
+        10,
+        13,
+        15
+      ],
+      "C": [
+        [
+          10,
+          9
+        ]
+      ],
+      "S": [
+        3
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 3,
+        "y": [
+          10,
+          13,
+          15,
+          16
+        ],
+        "W": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "states": 15
+      },
+      "counts": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": true
+    }
+  ],
+  "scopeRows": [
+    {
+      "A": [
+        10,
+        12
+      ],
+      "C": [
+        [
+          10,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 2,
+        "y": [
+          10,
+          12
+        ],
+        "W": [
+          4,
+          2
+        ],
+        "states": 4
+      },
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "constant": true,
+      "record": {
+        "mode": "mixed-within-capture",
+        "i": 0,
+        "t": 0,
+        "variable": [
+          0
+        ],
+        "constant": [],
+        "sharedVariable": [
+          0
+        ]
+      },
+      "context": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        12
+      ],
+      "C": [
+        [
+          10,
+          5
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 2,
+        "y": [
+          10,
+          12
+        ],
+        "W": [
+          4,
+          3
+        ],
+        "states": 6
+      },
+      "counts": [
+        2,
+        3,
+        4
+      ],
+      "constant": true,
+      "record": {
+        "mode": "clean-shared",
+        "i": 1,
+        "t": 1,
+        "variable": [
+          1
+        ],
+        "constant": [
+          1
+        ],
+        "sharedVariable": [
+          1
+        ]
+      },
+      "context": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        15
+      ],
+      "C": [
+        [
+          10,
+          9
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 2,
+        "y": [
+          10,
+          14,
+          15
+        ],
+        "W": [
+          4,
+          4,
+          4
+        ],
+        "states": 18
+      },
+      "counts": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "constant": true,
+      "record": {
+        "mode": "edited-shared",
+        "i": 2,
+        "t": 2,
+        "variable": [
+          2
+        ],
+        "constant": [
+          2
+        ],
+        "sharedVariable": [
+          2
+        ]
+      },
+      "context": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        15
+      ],
+      "C": [
+        [
+          10,
+          8
+        ]
+      ],
+      "S": [
+        2,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 2,
+        "y": [
+          10,
+          14,
+          15
+        ],
+        "W": [
+          4,
+          4,
+          2
+        ],
+        "states": 19
+      },
+      "counts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": false,
+      "record": {
+        "mode": "mixed-within-capture",
+        "i": 3,
+        "t": 3,
+        "variable": [
+          3
+        ],
+        "constant": [],
+        "sharedVariable": [
+          3
+        ]
+      },
+      "context": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "A": [
+        10,
+        14
+      ],
+      "C": [
+        [
+          10,
+          3
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 2,
+        "y": [
+          10,
+          14
+        ],
+        "W": [
+          3,
+          4
+        ],
+        "states": 7
+      },
+      "counts": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "constant": true,
+      "record": {
+        "mode": "clean-shared",
+        "i": 4,
+        "t": 4,
+        "variable": [
+          4
+        ],
+        "constant": [
+          4
+        ],
+        "sharedVariable": [
+          4
+        ]
+      },
+      "context": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        14
+      ],
+      "C": [
+        [
+          10,
+          1
+        ],
+        [
+          14,
+          4
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": null,
+      "counts": [],
+      "constant": false,
+      "record": {
+        "mode": "edited-shared",
+        "i": 5,
+        "t": 5,
+        "variable": [
+          5
+        ],
+        "constant": [
+          5
+        ],
+        "sharedVariable": [
+          5
+        ]
+      },
+      "context": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        13
+      ],
+      "C": [
+        [
+          10,
+          8
+        ]
+      ],
+      "S": [
+        2,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 2,
+        "y": [
+          10,
+          13,
+          16
+        ],
+        "W": [
+          4,
+          4,
+          2
+        ],
+        "states": 14
+      },
+      "counts": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": true,
+      "record": {
+        "mode": "mixed-within-capture",
+        "i": 6,
+        "t": 6,
+        "variable": [
+          6
+        ],
+        "constant": [],
+        "sharedVariable": [
+          6
+        ]
+      },
+      "context": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        10,
+        13,
+        15
+      ],
+      "C": [
+        [
+          10,
+          9
+        ]
+      ],
+      "S": [
+        3
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 3,
+        "y": [
+          10,
+          13,
+          15,
+          16
+        ],
+        "W": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "states": 15
+      },
+      "counts": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": true,
+      "record": {
+        "mode": "clean-shared",
+        "i": 7,
+        "t": 7,
+        "variable": [
+          7
+        ],
+        "constant": [
+          7
+        ],
+        "sharedVariable": [
+          7
+        ]
+      },
+      "context": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        20,
+        140,
+        144,
+        146,
+        148,
+        380,
+        500
+      ],
+      "C": [
+        [
+          20,
+          2
+        ],
+        [
+          140,
+          3
+        ],
+        [
+          144,
+          7
+        ],
+        [
+          380,
+          4
+        ],
+        [
+          500,
+          3
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 7,
+        "y": [
+          20,
+          140,
+          144,
+          146,
+          148,
+          380,
+          500
+        ],
+        "W": [
+          2,
+          3,
+          4,
+          4,
+          3,
+          4,
+          3
+        ],
+        "states": 21
+      },
+      "counts": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "constant": false,
+      "record": {
+        "mode": "mixed-two",
+        "i": 2,
+        "t": 6,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            146,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            2,
+            3,
+            4,
+            3,
+            3,
+            4,
+            3
+          ],
+          [
+            2,
+            3,
+            4,
+            2,
+            2
+          ]
+        ],
+        "params": [
+          [
+            [
+              "51",
+              "100"
+            ],
+            [
+              "-54",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-5",
+              "100"
+            ],
+            [
+              "-1594",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              2
+            ],
+            [
+              140,
+              3
+            ],
+            [
+              144,
+              7
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              3
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              470,
+              2
+            ],
+            [
+              620,
+              2
+            ]
+          ]
+        ],
+        "variable": [
+          0,
+          2
+        ],
+        "constant": [],
+        "sharedVariable": [
+          0,
+          2
+        ]
+      },
+      "context": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "A": [
+        20,
+        21,
+        83,
+        201,
+        261
+      ],
+      "C": [
+        [
+          20,
+          6
+        ],
+        [
+          83,
+          3
+        ],
+        [
+          201,
+          3
+        ],
+        [
+          261,
+          3
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 1,
+        "matched": 5,
+        "y": [
+          20,
+          21,
+          24,
+          83,
+          201,
+          261
+        ],
+        "W": [
+          4,
+          4,
+          2,
+          3,
+          3,
+          3
+        ],
+        "states": 18
+      },
+      "counts": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "constant": true,
+      "record": {
+        "mode": "domain-violation",
+        "i": 0,
+        "t": 0,
+        "ix": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            21,
+            83,
+            201,
+            261
+          ],
+          [
+            20,
+            110,
+            113,
+            290,
+            380
+          ],
+          [
+            20,
+            140,
+            144,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            4,
+            5,
+            3,
+            3,
+            3
+          ],
+          [
+            4,
+            3,
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            4,
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            4,
+            3,
+            2
+          ]
+        ],
+        "params": [
+          [
+            [
+              "-44",
+              "100"
+            ],
+            [
+              "3705",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-39",
+              "100"
+            ],
+            [
+              "2837",
+              "100"
+            ]
+          ],
+          [
+            [
+              "94",
+              "100"
+            ],
+            [
+              "419",
+              "100"
+            ]
+          ],
+          [
+            [
+              "53",
+              "100"
+            ],
+            [
+              "-1519",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              6
+            ],
+            [
+              83,
+              3
+            ],
+            [
+              201,
+              3
+            ],
+            [
+              261,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              110,
+              6
+            ],
+            [
+              290,
+              2
+            ],
+            [
+              380,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              140,
+              7
+            ],
+            [
+              380,
+              2
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              170,
+              3
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              470,
+              3
+            ],
+            [
+              620,
+              2
+            ]
+          ]
+        ],
+        "variable": [],
+        "constant": [],
+        "sharedVariable": []
+      },
+      "context": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "A": [
+        21,
+        81,
+        83,
+        261
+      ],
+      "C": [
+        [
+          21,
+          3
+        ],
+        [
+          81,
+          4
+        ],
+        [
+          261,
+          3
+        ]
+      ],
+      "S": [
+        2,
+        3,
+        4
+      ],
+      "f": {
+        "d": 0,
+        "e": 0,
+        "matched": 4,
+        "y": [
+          21,
+          81,
+          83,
+          261
+        ],
+        "W": [
+          3,
+          4,
+          2,
+          3
+        ],
+        "states": 10
+      },
+      "counts": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "constant": true,
+      "record": {
+        "mode": "mixed-four",
+        "i": 0,
+        "t": 0,
+        "ix": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "raw": [
+          [
+            21,
+            81,
+            83,
+            261
+          ],
+          [
+            20,
+            110,
+            113,
+            290,
+            380
+          ],
+          [
+            20,
+            140,
+            143,
+            144,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            3,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            4,
+            3,
+            3,
+            2
+          ],
+          [
+            3,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          [
+            2,
+            4,
+            2,
+            4,
+            2
+          ]
+        ],
+        "params": [
+          [
+            [
+              "-83",
+              "100"
+            ],
+            [
+              "3839",
+              "100"
+            ]
+          ],
+          [
+            [
+              "82",
+              "100"
+            ],
+            [
+              "3821",
+              "100"
+            ]
+          ],
+          [
+            [
+              "32",
+              "100"
+            ],
+            [
+              "-133",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-53",
+              "100"
+            ],
+            [
+              "-3106",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              21,
+              3
+            ],
+            [
+              81,
+              4
+            ],
+            [
+              261,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              110,
+              6
+            ],
+            [
+              290,
+              3
+            ],
+            [
+              380,
+              2
+            ]
+          ],
+          [
+            [
+              20,
+              3
+            ],
+            [
+              140,
+              8
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              4
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              4
+            ],
+            [
+              175,
+              2
+            ],
+            [
+              470,
+              4
+            ],
+            [
+              620,
+              2
+            ]
+          ]
+        ],
+        "variable": [
+          0
+        ],
+        "constant": [],
+        "sharedVariable": [
+          0
+        ]
+      },
+      "context": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "unavailable",
+      "context": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "counters": [
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 2,
+        "t": 6,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            146,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            2,
+            3,
+            4,
+            3,
+            3,
+            4,
+            3
+          ],
+          [
+            2,
+            3,
+            4,
+            2,
+            2
+          ]
+        ],
+        "params": [
+          [
+            [
+              "51",
+              "100"
+            ],
+            [
+              "-54",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-5",
+              "100"
+            ],
+            [
+              "-1594",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              2
+            ],
+            [
+              140,
+              3
+            ],
+            [
+              144,
+              7
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              3
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              470,
+              2
+            ],
+            [
+              620,
+              2
+            ]
+          ]
+        ],
+        "variable": [
+          0,
+          2
+        ],
+        "constant": [],
+        "sharedVariable": [
+          0,
+          2
+        ]
+      },
+      "candidates": [
+        {
+          "i": 0,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  2,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3
+                ],
+                "states": 28
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  7
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "states": 13
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  3
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  2,
+                  3,
+                  4,
+                  3,
+                  4,
+                  3
+                ],
+                "states": 25
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  7
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  3,
+                  4,
+                  2,
+                  2
+                ],
+                "states": 13
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  3
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 2,
+        "t": 10,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            145,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            180,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            3,
+            3,
+            2,
+            4,
+            3,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            4,
+            3,
+            4
+          ]
+        ],
+        "params": [
+          [
+            [
+              "-1",
+              "100"
+            ],
+            [
+              "-4979",
+              "100"
+            ]
+          ],
+          [
+            [
+              "0",
+              "100"
+            ],
+            [
+              "-2558",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              3
+            ],
+            [
+              140,
+              3
+            ],
+            [
+              144,
+              7
+            ],
+            [
+              380,
+              2
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              3
+            ],
+            [
+              170,
+              2
+            ],
+            [
+              180,
+              4
+            ],
+            [
+              470,
+              3
+            ],
+            [
+              620,
+              4
+            ]
+          ]
+        ],
+        "variable": [
+          1,
+          2
+        ],
+        "constant": [],
+        "sharedVariable": [
+          1,
+          2
+        ]
+      },
+      "candidates": [
+        {
+          "i": 1,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  3,
+                  4,
+                  3,
+                  2,
+                  3
+                ],
+                "states": 24
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  7
+                ],
+                [
+                  380,
+                  2
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  470,
+                  620
+                ],
+                "W": [
+                  3,
+                  2,
+                  4,
+                  3,
+                  4
+                ],
+                "states": 16
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  180,
+                  4
+                ],
+                [
+                  470,
+                  3
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  3,
+                  4,
+                  3,
+                  2,
+                  3
+                ],
+                "states": 24
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  7
+                ],
+                [
+                  380,
+                  2
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  470,
+                  620
+                ],
+                "W": [
+                  3,
+                  2,
+                  4,
+                  3,
+                  4
+                ],
+                "states": 16
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  180,
+                  4
+                ],
+                [
+                  470,
+                  3
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 2,
+        "t": 12,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            470,
+            620,
+            621
+          ]
+        ],
+        "Wlog": [
+          [
+            3,
+            3,
+            3,
+            4,
+            3,
+            4
+          ],
+          [
+            4,
+            3,
+            4,
+            2,
+            3,
+            3
+          ]
+        ],
+        "params": [
+          [
+            [
+              "83",
+              "100"
+            ],
+            [
+              "-1597",
+              "100"
+            ]
+          ],
+          [
+            [
+              "85",
+              "100"
+            ],
+            [
+              "-1421",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              3
+            ],
+            [
+              140,
+              3
+            ],
+            [
+              144,
+              3
+            ],
+            [
+              148,
+              4
+            ],
+            [
+              380,
+              3
+            ],
+            [
+              500,
+              4
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              170,
+              3
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              470,
+              2
+            ],
+            [
+              620,
+              4
+            ]
+          ]
+        ],
+        "variable": [
+          0,
+          2
+        ],
+        "constant": [],
+        "sharedVariable": [
+          0,
+          2
+        ]
+      },
+      "candidates": [
+        {
+          "i": 0,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  3,
+                  3,
+                  4,
+                  3,
+                  4
+                ],
+                "states": 20
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  3
+                ],
+                [
+                  148,
+                  4
+                ],
+                [
+                  380,
+                  3
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  620
+                ],
+                "W": [
+                  4,
+                  3,
+                  4,
+                  2,
+                  4
+                ],
+                "states": 17
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  3
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  3,
+                  3,
+                  4,
+                  3,
+                  4
+                ],
+                "states": 20
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  3
+                ],
+                [
+                  148,
+                  4
+                ],
+                [
+                  380,
+                  3
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  620
+                ],
+                "W": [
+                  4,
+                  3,
+                  4,
+                  2,
+                  4
+                ],
+                "states": 17
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  3
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 2,
+        "t": 15,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            142,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            180,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            4,
+            2,
+            2,
+            3,
+            4,
+            3
+          ],
+          [
+            2,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        ],
+        "params": [
+          [
+            [
+              "67",
+              "100"
+            ],
+            [
+              "-1906",
+              "100"
+            ]
+          ],
+          [
+            [
+              "64",
+              "100"
+            ],
+            [
+              "294",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              4
+            ],
+            [
+              140,
+              4
+            ],
+            [
+              148,
+              3
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              3
+            ],
+            [
+              175,
+              3
+            ],
+            [
+              180,
+              3
+            ],
+            [
+              470,
+              2
+            ],
+            [
+              620,
+              3
+            ]
+          ]
+        ],
+        "variable": [
+          1,
+          2
+        ],
+        "constant": [],
+        "sharedVariable": [
+          1,
+          2
+        ]
+      },
+      "candidates": [
+        {
+          "i": 1,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  4,
+                  4,
+                  3,
+                  4,
+                  3
+                ],
+                "states": 18
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  140,
+                  4
+                ],
+                [
+                  148,
+                  3
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  180,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  3,
+                  3,
+                  3,
+                  2,
+                  3
+                ],
+                "states": 16
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  3
+                ],
+                [
+                  175,
+                  3
+                ],
+                [
+                  180,
+                  3
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  4,
+                  4,
+                  3,
+                  4,
+                  3
+                ],
+                "states": 18
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  140,
+                  4
+                ],
+                [
+                  148,
+                  3
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  180,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  3,
+                  3,
+                  3,
+                  2,
+                  3
+                ],
+                "states": 16
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  3
+                ],
+                [
+                  175,
+                  3
+                ],
+                [
+                  180,
+                  3
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 3,
+        "t": 7,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            142,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            180,
+            185,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            2,
+            2,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            2,
+            3,
+            2,
+            2,
+            3
+          ]
+        ],
+        "params": [
+          [
+            [
+              "85",
+              "100"
+            ],
+            [
+              "1602",
+              "100"
+            ]
+          ],
+          [
+            [
+              "80",
+              "100"
+            ],
+            [
+              "-3066",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              2
+            ],
+            [
+              140,
+              6
+            ],
+            [
+              148,
+              4
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              4
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              170,
+              2
+            ],
+            [
+              180,
+              3
+            ],
+            [
+              185,
+              2
+            ],
+            [
+              470,
+              2
+            ],
+            [
+              620,
+              3
+            ]
+          ]
+        ],
+        "variable": [
+          2,
+          3
+        ],
+        "constant": [],
+        "sharedVariable": [
+          2,
+          3
+        ]
+      },
+      "candidates": [
+        {
+          "i": 2,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  2,
+                  4,
+                  2,
+                  4,
+                  4,
+                  4
+                ],
+                "states": 25
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  140,
+                  6
+                ],
+                [
+                  148,
+                  4
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  185,
+                  470,
+                  620
+                ],
+                "W": [
+                  4,
+                  2,
+                  3,
+                  2,
+                  2,
+                  3
+                ],
+                "states": 16
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  180,
+                  3
+                ],
+                [
+                  185,
+                  2
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                148,
+                152,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  2,
+                  4,
+                  2,
+                  4,
+                  4,
+                  4
+                ],
+                "states": 26
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  140,
+                  6
+                ],
+                [
+                  148,
+                  4
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  4
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                180,
+                185,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  185,
+                  470,
+                  620
+                ],
+                "W": [
+                  4,
+                  2,
+                  3,
+                  2,
+                  2,
+                  3
+                ],
+                "states": 16
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  180,
+                  3
+                ],
+                [
+                  185,
+                  2
+                ],
+                [
+                  470,
+                  2
+                ],
+                [
+                  620,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 3,
+        "t": 13,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            148,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            180,
+            185,
+            470,
+            620,
+            622
+          ]
+        ],
+        "Wlog": [
+          [
+            3,
+            4,
+            3,
+            2,
+            3
+          ],
+          [
+            4,
+            4,
+            4,
+            2,
+            3,
+            4,
+            2
+          ]
+        ],
+        "params": [
+          [
+            [
+              "0",
+              "100"
+            ],
+            [
+              "-4399",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-39",
+              "100"
+            ],
+            [
+              "-2811",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              3
+            ],
+            [
+              140,
+              4
+            ],
+            [
+              148,
+              3
+            ],
+            [
+              380,
+              2
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              4
+            ],
+            [
+              170,
+              4
+            ],
+            [
+              180,
+              4
+            ],
+            [
+              185,
+              2
+            ],
+            [
+              470,
+              3
+            ],
+            [
+              620,
+              4
+            ]
+          ]
+        ],
+        "variable": [
+          1,
+          3
+        ],
+        "constant": [],
+        "sharedVariable": [
+          1,
+          3
+        ]
+      },
+      "candidates": [
+        {
+          "i": 1,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  4,
+                  3,
+                  2,
+                  3
+                ],
+                "states": 15
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  4
+                ],
+                [
+                  148,
+                  3
+                ],
+                [
+                  380,
+                  2
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 5,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  185,
+                  470,
+                  620
+                ],
+                "W": [
+                  4,
+                  4,
+                  4,
+                  2,
+                  3,
+                  4
+                ],
+                "states": 21
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  4
+                ],
+                [
+                  180,
+                  4
+                ],
+                [
+                  185,
+                  2
+                ],
+                [
+                  470,
+                  3
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                148,
+                152,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 5,
+                "y": [
+                  20,
+                  140,
+                  148,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  4,
+                  3,
+                  2,
+                  3
+                ],
+                "states": 15
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  4
+                ],
+                [
+                  148,
+                  3
+                ],
+                [
+                  380,
+                  2
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                180,
+                185,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  185,
+                  470,
+                  620
+                ],
+                "W": [
+                  4,
+                  4,
+                  4,
+                  2,
+                  3,
+                  4
+                ],
+                "states": 21
+              },
+              "rendered": [
+                [
+                  20,
+                  4
+                ],
+                [
+                  170,
+                  4
+                ],
+                [
+                  180,
+                  4
+                ],
+                [
+                  185,
+                  2
+                ],
+                [
+                  470,
+                  3
+                ],
+                [
+                  620,
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 5,
+        "t": 4,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            146,
+            148,
+            152,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            180,
+            185,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            3,
+            3,
+            4,
+            4,
+            4,
+            3,
+            4,
+            2
+          ],
+          [
+            2,
+            4,
+            3,
+            3,
+            4,
+            3
+          ]
+        ],
+        "params": [
+          [
+            [
+              "-99",
+              "100"
+            ],
+            [
+              "4504",
+              "100"
+            ]
+          ],
+          [
+            [
+              "-16",
+              "100"
+            ],
+            [
+              "-670",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              3
+            ],
+            [
+              140,
+              3
+            ],
+            [
+              144,
+              11
+            ],
+            [
+              380,
+              4
+            ],
+            [
+              500,
+              2
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              4
+            ],
+            [
+              180,
+              3
+            ],
+            [
+              185,
+              3
+            ],
+            [
+              470,
+              4
+            ],
+            [
+              620,
+              3
+            ]
+          ]
+        ],
+        "variable": [
+          3,
+          5
+        ],
+        "constant": [],
+        "sharedVariable": [
+          3,
+          5
+        ]
+      },
+      "candidates": [
+        {
+          "i": 3,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                148,
+                152,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 6,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  152,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  3,
+                  4,
+                  4,
+                  3,
+                  4,
+                  2
+                ],
+                "states": 35
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  11
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  2
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                180,
+                185,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  185,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  4,
+                  3,
+                  3,
+                  4,
+                  3
+                ],
+                "states": 19
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  4
+                ],
+                [
+                  180,
+                  3
+                ],
+                [
+                  185,
+                  3
+                ],
+                [
+                  470,
+                  4
+                ],
+                [
+                  620,
+                  3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                152,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 7,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  152,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  3,
+                  4,
+                  4,
+                  3,
+                  4,
+                  2
+                ],
+                "states": 35
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  3
+                ],
+                [
+                  144,
+                  11
+                ],
+                [
+                  380,
+                  4
+                ],
+                [
+                  500,
+                  2
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                185,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  180,
+                  185,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  4,
+                  3,
+                  3,
+                  4,
+                  3
+                ],
+                "states": 19
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  4
+                ],
+                [
+                  180,
+                  3
+                ],
+                [
+                  185,
+                  3
+                ],
+                [
+                  470,
+                  4
+                ],
+                [
+                  620,
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "row": {
+        "mode": "mixed-two",
+        "i": 5,
+        "t": 9,
+        "ix": [
+          2,
+          3
+        ],
+        "raw": [
+          [
+            20,
+            140,
+            144,
+            146,
+            148,
+            152,
+            380,
+            500
+          ],
+          [
+            20,
+            170,
+            175,
+            180,
+            470,
+            620
+          ]
+        ],
+        "Wlog": [
+          [
+            3,
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            2,
+            4,
+            2,
+            3,
+            2
+          ]
+        ],
+        "params": [
+          [
+            [
+              "-26",
+              "100"
+            ],
+            [
+              "68",
+              "100"
+            ]
+          ],
+          [
+            [
+              "68",
+              "100"
+            ],
+            [
+              "-4708",
+              "100"
+            ]
+          ]
+        ],
+        "obs": [
+          [
+            [
+              20,
+              3
+            ],
+            [
+              140,
+              2
+            ],
+            [
+              144,
+              7
+            ],
+            [
+              152,
+              2
+            ],
+            [
+              380,
+              2
+            ],
+            [
+              500,
+              3
+            ]
+          ],
+          [
+            [
+              20,
+              2
+            ],
+            [
+              170,
+              2
+            ],
+            [
+              175,
+              4
+            ],
+            [
+              180,
+              2
+            ],
+            [
+              470,
+              3
+            ],
+            [
+              620,
+              2
+            ]
+          ]
+        ],
+        "variable": [
+          2,
+          5
+        ],
+        "constant": [],
+        "sharedVariable": [
+          2,
+          5
+        ]
+      },
+      "candidates": [
+        {
+          "i": 2,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 1,
+                "matched": 6,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  152,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  3
+                ],
+                "states": 25
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  2
+                ],
+                [
+                  144,
+                  7
+                ],
+                [
+                  152,
+                  2
+                ],
+                [
+                  380,
+                  2
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  180,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "states": 15
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  180,
+                  2
+                ],
+                [
+                  470,
+                  3
+                ],
+                [
+                  620,
+                  2
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "path": [
+            {
+              "ideal": [
+                20,
+                140,
+                144,
+                148,
+                152,
+                380,
+                500
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 0,
+                "e": 0,
+                "matched": 7,
+                "y": [
+                  20,
+                  140,
+                  144,
+                  148,
+                  152,
+                  380,
+                  500
+                ],
+                "W": [
+                  3,
+                  2,
+                  4,
+                  3,
+                  2,
+                  2,
+                  3
+                ],
+                "states": 25
+              },
+              "rendered": [
+                [
+                  20,
+                  3
+                ],
+                [
+                  140,
+                  2
+                ],
+                [
+                  144,
+                  7
+                ],
+                [
+                  152,
+                  2
+                ],
+                [
+                  380,
+                  2
+                ],
+                [
+                  500,
+                  3
+                ]
+              ]
+            },
+            {
+              "ideal": [
+                20,
+                170,
+                175,
+                180,
+                185,
+                470,
+                620
+              ],
+              "U": [
+                "0",
+                "1"
+              ],
+              "V": [
+                "0",
+                "1"
+              ],
+              "f": {
+                "d": 1,
+                "e": 0,
+                "matched": 6,
+                "y": [
+                  20,
+                  170,
+                  175,
+                  180,
+                  470,
+                  620
+                ],
+                "W": [
+                  2,
+                  2,
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "states": 15
+              },
+              "rendered": [
+                [
+                  20,
+                  2
+                ],
+                [
+                  170,
+                  2
+                ],
+                [
+                  175,
+                  4
+                ],
+                [
+                  180,
+                  2
+                ],
+                [
+                  470,
+                  3
+                ],
+                [
+                  620,
+                  2
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 419520,
+    "errors": 0,
+    "truthProfiles": 58,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor shrevvak shrevshun",
+        1
+      ],
+      [
+        "varkor shrevkor shrevfen",
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "shrevvak",
+      "shrevmek",
+      "shrevshun",
+      "shrevkor",
+      "shrevfen",
+      "shrevbir",
+      "shrevgak",
+      "shrevpaz",
+      "varkor shrevvak shrevvak",
+      "varkal shrevvak shrevvak",
+      "varkor shrevmek shrevvak",
+      "varkal shrevmek shrevvak",
+      "varkor shrevshun shrevvak",
+      "varkal shrevshun shrevvak",
+      "varkor shrevkor shrevvak",
+      "varkal shrevkor shrevvak",
+      "varkor shrevfen shrevvak",
+      "varkal shrevfen shrevvak",
+      "varkor shrevbir shrevvak",
+      "varkal shrevbir shrevvak",
+      "varkor shrevgak shrevvak",
+      "varkal shrevgak shrevvak",
+      "varkor shrevpaz shrevvak",
+      "varkal shrevpaz shrevvak",
+      "varkor varkor shrevvak shrevvak shrevvak",
+      "varkor varkor shrevvak shrevgak shrevgak",
+      "varkal varkal shrevvak shrevfen shrevfen",
+      "varkor varkor shrevmek shrevkor shrevkor",
+      "varkal varkal shrevmek shrevmek shrevmek",
+      "varkor varkor shrevshun shrevvak shrevvak",
+      "varkor varkor shrevshun shrevgak shrevgak",
+      "varkal varkal shrevshun shrevfen shrevfen",
+      "varkor varkor shrevkor shrevkor shrevkor",
+      "varkal varkal shrevkor shrevmek shrevmek",
+      "varkor varkor shrevfen shrevvak shrevvak",
+      "varkor varkor shrevfen shrevgak shrevgak",
+      "varkal varkal shrevfen shrevfen shrevfen",
+      "varkor varkor shrevbir shrevkor shrevkor",
+      "varkal varkal shrevbir shrevmek shrevmek",
+      "varkor varkor shrevgak shrevvak shrevvak",
+      "varkor varkor shrevgak shrevgak shrevgak",
+      "varkal varkal shrevgak shrevfen shrevfen",
+      "varkor varkor shrevpaz shrevkor shrevkor",
+      "varkal varkal shrevpaz shrevmek shrevmek",
+      "varkor varkor varkor shrevvak shrevvak shrevvak shrevvak",
+      "varkor varkor varkor shrevvak shrevgak shrevgak shrevgak",
+      "varkal varkal varkal shrevvak shrevfen shrevfen shrevfen",
+      "varkor varkor varkor shrevmek shrevkor shrevkor shrevkor",
+      "varkal varkal varkal shrevmek shrevmek shrevmek shrevmek",
+      "varkor varkor varkor shrevshun shrevvak shrevvak shrevvak",
+      "varkor varkor varkor shrevshun shrevgak shrevgak shrevgak",
+      "varkal varkal varkal shrevshun shrevfen shrevfen shrevfen",
+      "varkor varkor varkor shrevkor shrevkor shrevkor shrevkor",
+      "varkal varkal varkal shrevkor shrevmek shrevmek shrevmek",
+      "varkor varkor varkor shrevfen shrevvak shrevvak shrevvak",
+      "varkor varkor varkor shrevfen shrevgak shrevgak shrevgak",
+      "varkal varkal varkal shrevfen shrevfen shrevfen shrevfen",
+      "varkor varkor varkor shrevbir shrevkor shrevkor shrevkor",
+      "varkal varkal varkal shrevbir shrevmek shrevmek shrevmek",
+      "varkor varkor varkor shrevgak shrevvak shrevvak shrevvak",
+      "varkor varkor varkor shrevgak shrevgak shrevgak shrevgak",
+      "varkal varkal varkal shrevgak shrevfen shrevfen shrevfen",
+      "varkor varkor varkor shrevpaz shrevkor shrevkor shrevkor",
+      "varkal varkal varkal shrevpaz shrevmek shrevmek shrevmek"
+    ]
+  },
+  "wire": {
+    "old": 3924,
+    "new": 64,
+    "retired": 0,
+    "active": 3988,
+    "base": 3860,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3924,
+    "oldNormalizedGlosses": 3924,
+    "allCodes": 3988,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 34520,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 3988,
+    "opticalWords": 3988,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "shrevvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          9
+        ]
+      ],
+      [
+        "shrevmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          10
+        ]
+      ],
+      [
+        "shrevshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          11
+        ]
+      ],
+      [
+        "shrevkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          12
+        ]
+      ],
+      [
+        "shrevfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          13
+        ]
+      ],
+      [
+        "shrevbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          14
+        ]
+      ],
+      [
+        "shrevgak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          15
+        ]
+      ],
+      [
+        "shrevpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          16
+        ]
+      ],
+      [
+        "alshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          9,
+          17
+        ]
+      ],
+      [
+        "belshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          9
+        ]
+      ],
+      [
+        "celshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          10
+        ]
+      ],
+      [
+        "delshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          11
+        ]
+      ],
+      [
+        "elshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          12
+        ]
+      ],
+      [
+        "felshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          14
+        ]
+      ],
+      [
+        "helshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          9
+        ]
+      ],
+      [
+        "lelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          10
+        ]
+      ],
+      [
+        "melshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          11
+        ]
+      ],
+      [
+        "nelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          12
+        ]
+      ],
+      [
+        "olshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          13
+        ]
+      ],
+      [
+        "pelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          14
+        ]
+      ],
+      [
+        "qelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          15
+        ]
+      ],
+      [
+        "relshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          16
+        ]
+      ],
+      [
+        "selshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          11,
+          17
+        ]
+      ],
+      [
+        "telshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          9
+        ]
+      ],
+      [
+        "ulshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          10
+        ]
+      ],
+      [
+        "velshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          11
+        ]
+      ],
+      [
+        "welshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          12
+        ]
+      ],
+      [
+        "xelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          13
+        ]
+      ],
+      [
+        "yelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          14
+        ]
+      ],
+      [
+        "zelshreven",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          15
+        ]
+      ],
+      [
+        "bralshrev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          16
+        ]
+      ],
+      [
+        "dralshrev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          12,
+          17
+        ]
+      ],
+      [
+        "fralshrev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          9
+        ]
+      ],
+      [
+        "gralshrev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          10
+        ]
+      ],
+      [
+        "kralshrev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          11
+        ]
+      ],
+      [
+        "tralshrev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          12
+        ]
+      ],
+      [
+        "bralshren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          13
+        ]
+      ],
+      [
+        "dralshren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          14
+        ]
+      ],
+      [
+        "fralshren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          15
+        ]
+      ],
+      [
+        "gralshren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          16
+        ]
+      ],
+      [
+        "kralshren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          13,
+          17
+        ]
+      ],
+      [
+        "tralshren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          9
+        ]
+      ],
+      [
+        "bralshrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          10
+        ]
+      ],
+      [
+        "dralshrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          11
+        ]
+      ],
+      [
+        "fralshrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          12
+        ]
+      ],
+      [
+        "gralshrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          13
+        ]
+      ],
+      [
+        "kralshrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          14
+        ]
+      ],
+      [
+        "tralshrok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          15
+        ]
+      ],
+      [
+        "bralshrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          16
+        ]
+      ],
+      [
+        "dralshrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          14,
+          17
+        ]
+      ],
+      [
+        "fralshrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          9
+        ]
+      ],
+      [
+        "gralshrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          10
+        ]
+      ],
+      [
+        "kralshrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          11
+        ]
+      ],
+      [
+        "tralshrum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          12
+        ]
+      ],
+      [
+        "bralshrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          13
+        ]
+      ],
+      [
+        "dralshrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          14
+        ]
+      ],
+      [
+        "fralshrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          15
+        ]
+      ],
+      [
+        "gralshrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          16
+        ]
+      ],
+      [
+        "kralshrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          15,
+          17
+        ]
+      ],
+      [
+        "tralshrat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          14,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression": {
+    "calibration": true,
+    "audit": true,
+    "wave": true,
+    "two": true,
+    "adversarial": true,
+    "scopeRows": true,
+    "twoCounterexamples": true
+  },
+  "milestones": {
+    "passed": 9,
+    "total": 10,
+    "percentage": 90,
+    "change": 0,
+    "blind": "untested"
+  }
+}

@@ -1,0 +1,429 @@
+{
+  "sourceSweep": "064",
+  "format": "JSON Lines; entries [form, definition, sourceSweep, lexicalKind]; UTF-8 exact block interiors joined by LF, no terminal LF",
+  "active": 3988,
+  "base": 3860,
+  "lexicalizedCompounds": 128,
+  "new": 64,
+  "retiredThisSweep": 0,
+  "unregisteredSweep049": 64,
+  "priorDictionarySha256": "abb04e9fcdff070d85bc98fa1613fcb9125fcdb97317c199a2957710f9ce30ab",
+  "fullSha256": "f8ced742e8151df061f1a4494bffc95d1d3aaf754e51d5a22a90a6200211ee1d",
+  "entriesBySourceSweep": {
+    "1": {
+      "base": 12,
+      "compound": 0
+    },
+    "2": {
+      "base": 64,
+      "compound": 0
+    },
+    "3": {
+      "base": 0,
+      "compound": 64
+    },
+    "4": {
+      "base": 64,
+      "compound": 0
+    },
+    "5": {
+      "base": 64,
+      "compound": 0
+    },
+    "6": {
+      "base": 64,
+      "compound": 0
+    },
+    "7": {
+      "base": 64,
+      "compound": 0
+    },
+    "8": {
+      "base": 8,
+      "compound": 64
+    },
+    "9": {
+      "base": 64,
+      "compound": 0
+    },
+    "10": {
+      "base": 64,
+      "compound": 0
+    },
+    "11": {
+      "base": 64,
+      "compound": 0
+    },
+    "12": {
+      "base": 64,
+      "compound": 0
+    },
+    "13": {
+      "base": 64,
+      "compound": 0
+    },
+    "14": {
+      "base": 64,
+      "compound": 0
+    },
+    "15": {
+      "base": 64,
+      "compound": 0
+    },
+    "16": {
+      "base": 64,
+      "compound": 0
+    },
+    "17": {
+      "base": 64,
+      "compound": 0
+    },
+    "18": {
+      "base": 64,
+      "compound": 0
+    },
+    "19": {
+      "base": 64,
+      "compound": 0
+    },
+    "20": {
+      "base": 64,
+      "compound": 0
+    },
+    "21": {
+      "base": 64,
+      "compound": 0
+    },
+    "22": {
+      "base": 64,
+      "compound": 0
+    },
+    "23": {
+      "base": 64,
+      "compound": 0
+    },
+    "24": {
+      "base": 64,
+      "compound": 0
+    },
+    "25": {
+      "base": 64,
+      "compound": 0
+    },
+    "26": {
+      "base": 64,
+      "compound": 0
+    },
+    "27": {
+      "base": 64,
+      "compound": 0
+    },
+    "28": {
+      "base": 64,
+      "compound": 0
+    },
+    "29": {
+      "base": 64,
+      "compound": 0
+    },
+    "30": {
+      "base": 64,
+      "compound": 0
+    },
+    "31": {
+      "base": 64,
+      "compound": 0
+    },
+    "32": {
+      "base": 64,
+      "compound": 0
+    },
+    "33": {
+      "base": 64,
+      "compound": 0
+    },
+    "34": {
+      "base": 64,
+      "compound": 0
+    },
+    "35": {
+      "base": 64,
+      "compound": 0
+    },
+    "36": {
+      "base": 64,
+      "compound": 0
+    },
+    "37": {
+      "base": 64,
+      "compound": 0
+    },
+    "38": {
+      "base": 64,
+      "compound": 0
+    },
+    "39": {
+      "base": 64,
+      "compound": 0
+    },
+    "40": {
+      "base": 64,
+      "compound": 0
+    },
+    "41": {
+      "base": 64,
+      "compound": 0
+    },
+    "42": {
+      "base": 64,
+      "compound": 0
+    },
+    "43": {
+      "base": 64,
+      "compound": 0
+    },
+    "44": {
+      "base": 64,
+      "compound": 0
+    },
+    "45": {
+      "base": 64,
+      "compound": 0
+    },
+    "46": {
+      "base": 64,
+      "compound": 0
+    },
+    "47": {
+      "base": 64,
+      "compound": 0
+    },
+    "48": {
+      "base": 64,
+      "compound": 0
+    },
+    "50": {
+      "base": 64,
+      "compound": 0
+    },
+    "51": {
+      "base": 64,
+      "compound": 0
+    },
+    "52": {
+      "base": 64,
+      "compound": 0
+    },
+    "53": {
+      "base": 64,
+      "compound": 0
+    },
+    "54": {
+      "base": 64,
+      "compound": 0
+    },
+    "55": {
+      "base": 64,
+      "compound": 0
+    },
+    "56": {
+      "base": 64,
+      "compound": 0
+    },
+    "57": {
+      "base": 64,
+      "compound": 0
+    },
+    "58": {
+      "base": 64,
+      "compound": 0
+    },
+    "59": {
+      "base": 64,
+      "compound": 0
+    },
+    "60": {
+      "base": 64,
+      "compound": 0
+    },
+    "61": {
+      "base": 64,
+      "compound": 0
+    },
+    "62": {
+      "base": 64,
+      "compound": 0
+    },
+    "63": {
+      "base": 64,
+      "compound": 0
+    },
+    "64": {
+      "base": 64,
+      "compound": 0
+    }
+  },
+  "parts": [
+    {
+      "part": 1,
+      "entries": 128,
+      "sha256": "4f947fa97f2207b701f75aea7b0ad0a002e901dd39946ff6e38f6de238f518c5"
+    },
+    {
+      "part": 2,
+      "entries": 128,
+      "sha256": "b7406c824cf39d4a43e98f6f38fbc700f577e23995791a05df61b2d080968175"
+    },
+    {
+      "part": 3,
+      "entries": 128,
+      "sha256": "09d323d7db5edd687ff2cb63781351382351fa54b0ad62cc642b44a13bbf5924"
+    },
+    {
+      "part": 4,
+      "entries": 128,
+      "sha256": "7a5887df59665aa0b2e73f344da1b806d380f5f33b0ddcc4004aba72c15f15ce"
+    },
+    {
+      "part": 5,
+      "entries": 128,
+      "sha256": "ac6b80824d608d9170848cb10dc7a76bfa2ba872b0d76c9fc81fc83a21e1b374"
+    },
+    {
+      "part": 6,
+      "entries": 128,
+      "sha256": "1ab89dacae0839e4ce41c48b79fefca395416a4c0c92dc1280905716391a2fd7"
+    },
+    {
+      "part": 7,
+      "entries": 128,
+      "sha256": "25c64953e2751561de2af439c2bb6f510a521aaf0a58ac75e72bb7e0425b01e0"
+    },
+    {
+      "part": 8,
+      "entries": 128,
+      "sha256": "177bd081ef0b8f2ac596d4e0b62f5a4a557c27b4650cd547da8fff4e8058f481"
+    },
+    {
+      "part": 9,
+      "entries": 128,
+      "sha256": "29fa98102e04d0533dafb7c6bfcb20757d87de6299749a58889feed05f866ae1"
+    },
+    {
+      "part": 10,
+      "entries": 128,
+      "sha256": "c7ec5e464f74d02e68f5dd8f261cb59cf9bb312f8bb0f7967eff4bd1a8003f07"
+    },
+    {
+      "part": 11,
+      "entries": 128,
+      "sha256": "ec174d330610a32c7954dd8f1e1fcd86fef1beb3b5a224311b539cb5fb66a138"
+    },
+    {
+      "part": 12,
+      "entries": 128,
+      "sha256": "1c769f11af83c007f72b1c4d33b00d2e978fe73ddc201f378c9be08c5a9b017c"
+    },
+    {
+      "part": 13,
+      "entries": 128,
+      "sha256": "a7963b1d8c10cd316ea917a9a1347c0749a0e48e76fc9b45b9caf95eb8fc7f89"
+    },
+    {
+      "part": 14,
+      "entries": 128,
+      "sha256": "fc47f3603f65ca81b9e1796cb4a41d14cbab6cd04cbe226c4be6371556a739b6"
+    },
+    {
+      "part": 15,
+      "entries": 128,
+      "sha256": "b73f078a2bcf5007efd2b9da76b953e671e2089ace2174bdd3d51a75ec16a416"
+    },
+    {
+      "part": 16,
+      "entries": 128,
+      "sha256": "23890dadfca8d29fe69b5970bf914e5b7c99bc7929e3e5bb42b48ebb0be94c23"
+    },
+    {
+      "part": 17,
+      "entries": 128,
+      "sha256": "637055b0e689efa3f6ce6aac9e830262624b8877850d6a77a34a9da991edaf94"
+    },
+    {
+      "part": 18,
+      "entries": 128,
+      "sha256": "a7dd2b6289951bce5dc8470de5138e8d3c0ca69dcc23a97a550803daebcbd3e2"
+    },
+    {
+      "part": 19,
+      "entries": 128,
+      "sha256": "221757ad13ebacd453c9488d3e5e742373918fb3b5526646a61013ed2b3a26dd"
+    },
+    {
+      "part": 20,
+      "entries": 128,
+      "sha256": "bf32ec1a377194441866be9276e525e15ff611e4418897aada16abbe908ff510"
+    },
+    {
+      "part": 21,
+      "entries": 128,
+      "sha256": "22a21c1396f5447a32a62d3da9c077d5d53634da42343900973fe82ab8a93b2c"
+    },
+    {
+      "part": 22,
+      "entries": 128,
+      "sha256": "ae3cabf213df9e70f157336ee172ec832a16710d19d6561c74bb7b914cb46842"
+    },
+    {
+      "part": 23,
+      "entries": 128,
+      "sha256": "0f845a6f931f5a34ae4c75810617fcef5a5f43f08d5d5d08ca3e5c9b30c372f4"
+    },
+    {
+      "part": 24,
+      "entries": 128,
+      "sha256": "90d1869035d23d6ee6f1bf7d3c4967216b76b96c34125d87b114f1db4a613b59"
+    },
+    {
+      "part": 25,
+      "entries": 128,
+      "sha256": "bd78d77d0551a1b6be742464bbf3eeab747904d830a0f7434422b84cc9b5cda9"
+    },
+    {
+      "part": 26,
+      "entries": 128,
+      "sha256": "88d93e5deed50f8606810739cfb1b94bf2a246f9c8fe89acc1f6921d9a11fcda"
+    },
+    {
+      "part": 27,
+      "entries": 128,
+      "sha256": "b7bf4e7648b4ee3586ed20c3ab5d60e42f5b972b4ee95b035b65733ee8fe17bf"
+    },
+    {
+      "part": 28,
+      "entries": 128,
+      "sha256": "618dbcba8443fa902ff859986b5f9c3a2e5cabe082049ffaa4f34b2c01c2b9e0"
+    },
+    {
+      "part": 29,
+      "entries": 128,
+      "sha256": "0ab057a7dd6c6a81b76a63350a789913d14af1e25a8be1278ffb780552625a16"
+    },
+    {
+      "part": 30,
+      "entries": 128,
+      "sha256": "dda2efcaf6dc65f5aed751ce98c88b1f4d45d74b4f9dbc9aef6904aeee593bc2"
+    },
+    {
+      "part": 31,
+      "entries": 128,
+      "sha256": "7e9a730d3b486636fa505af8e49915e927fb39b3c89421c2d5d67404b55f6c4b"
+    },
+    {
+      "part": 32,
+      "entries": 20,
+      "sha256": "f438ee9e861ebdb9c86f35655981e1d9bac889e653dd2de7c97e6e1e016a1928"
+    }
+  ],
+  "notes": "All active language definitions in registration order. Historical numbered records retain retirement/correction information; 049 unregistered candidates excluded. Public-ready active dictionary only, no sealed challenge materials or private metadata."
+}

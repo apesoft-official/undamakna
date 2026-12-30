@@ -3795,3 +3795,195 @@ welprilen	Local allowance replication: reset a fixed edit allowance independentl
 xelprilen	Scope-matched decoder contrast: apply local and aggregate versions of the same numeric edit allowance to identical observations to expose scope-dependent conclusions.	061
 yelprilen	Whole-schedule mismatch total: sum across captures of the counts of ideal onsets missing from the respective observed lists.	061
 zelprilen	Whole-schedule spurious-onset total: sum across captures of the counts of observed onsets absent from the respective ideal lists.	061
+alzrevel	Additive rate perturbation coordinate: receiver sampling multiplier minus the nominal multiplier of a declared capture.	062
+belzrevel	Additive intercept perturbation coordinate: actual affine receiver clock intercept minus its nominal intercept.	062
+bralzrat	Cluster count upper bound: one plus the cluster span excess when distinct onset indices may occur at each consecutive sample.	062
+bralzren	Continuous signature enumeration certificate: exact collection of all rounded onset vectors attainable somewhere in a specified finite continuous calibration domain.	062
+bralzrev	Rounding transition line: locus in the calibration plane where a specified nominal anchor lies exactly on a half-integer sampling tie.	062
+bralzrok	Per-frame retained-support deficit: nonnegative difference between the required matched onset count and the number shared by both calibrated centers in one recording.	062
+bralzrum	Threshold support union: set of sample indices covered by at least one above-threshold ideal pulse when all pulses have the same positive bounded envelope.	062
+celzrevel	Milli-rate perturbation unit: coordinate equal to one thousand times the additive rate deviation.	062
+delzrevel	Milli-sample phase perturbation unit: coordinate equal to one thousand times the additive sample-coordinate offset deviation.	062
+dralzrat	Cluster multiplicity interval attainment: every integer count between the stated lower and upper cluster bounds is realizable by a connected onset configuration.	062
+dralzren	Partial signature feasibility pruning: reject a candidate prefix of rounded anchor coordinates when its accumulated strips have no common calibration solution.	062
+dralzrev	Vertical arrangement critical rate: rate coordinate of an intersection of two distinct nonparallel rounding or rectangle boundary lines within the rate range.	062
+dralzrok	Schedule accumulated exclusive-first count: sum over tagged capture indices of ideal onsets exclusive to the first candidate.	062
+dralzrum	Contiguous support component: maximal interval of consecutive above-threshold integer sample indices.	062
+elzrevel	Closed perturbation rectangle: Cartesian product of two inclusive finite intervals for affine rate and intercept errors.	062
+felzrevel	Shared additive rate-error constraint: equality of actual-minus-nominal sampling multipliers across distinct labelled captures.	062
+fralzrat	Disjoint cluster total count interval: add the separate component minimum and maximum onset counts to obtain overall attainable count bounds.	062
+fralzren	Shared signature extension: append another capture's rounded pattern only if all previous and new strips admit one common perturbation pair.	062
+fralzrev	Arrangement boundary-fiber probe: evaluate feasible offsets at a critical rate exactly rather than only within open intervals.	062
+fralzrok	Schedule accumulated exclusive-second count: sum over tagged capture indices of ideal onsets exclusive to the second candidate.	062
+fralzrum	Cluster span width: count of integer samples from the first index of a contiguous detected component through its last index inclusive.	062
+gelzrevel	Shared additive phase-error constraint: equality of actual-minus-nominal intercepts across distinct labelled captures.	062
+gralzrat	Width-preserving hidden-onset insertion: adding a distinct interior pulse to an existing contiguous support component without changing its observed start or width.	062
+gralzren	Full-catalogue signature projection: restrict an attainable rounded signature for all settings to a selected schedule without reselecting its common perturbation.	062
+gralzrev	Arrangement slab midpoint probe: inspect a rational rate strictly between consecutive critical rate coordinates where line ordering cannot change.	062
+gralzrok	Schedule additive support deficit: sum of the per-capture minimum extra exclusive retentions required to meet each candidate's local match floor.	062
+gralzrum	Touching-pulse coalescence: two fixed-width pulses with onset separation exactly their above-threshold duration have no intervening below-threshold sample.	062
+helzrevel	Candidate-specific calibration nuisance: alternative source explanations may choose different allowed perturbation parameters even for the same observed signal.	062
+ilzrevel	Independent continuous capture product: set of all tuples formed by independently choosing one permissible continuous perturbation pair per recording.	062
+jelzrevel	Shared perturbation diagonal restriction: retain only tuples whose perturbation coordinates are equal across all captures in a designated group.	062
+kelzrevel	Perturbation-rate uncertainty halfwidth: symmetric maximum absolute additive rate deviation from the nominal sampling multiplier.	062
+kralzrat	Merged-cluster exact count obstruction: two distinct integer onset sets emit the same above-threshold component sequence while having unequal cardinalities.	062
+kralzren	Arrangement-enumeration agreement test: compare exact feasible rounded signatures generated by strip intersection against signatures from boundary and cell probing.	062
+kralzrev	Arrangement intercept breakpoint probe: test the exact offset coordinate at a threshold or rectangular offset edge on the selected rate fiber.	062
+kralzrok	Aggregate cross-allowance feasibility limit: bound on schedule-wide exclusive onsets equal to one model's deletion allowance plus the rival model's insertion allowance.	062
+kralzrum	Cluster span excess: cluster span width minus the known isolated above-threshold pulse duration.	062
+lelzrevel	Perturbation-phase uncertainty halfwidth: symmetric maximum absolute intercept deviation in sample units.	062
+melzrevel	Calibration-box lower extreme time: least possible pre-rounding sample coordinate of a fixed nonnegative nominal anchor within a rectangular rate-offset uncertainty set.	062
+nelzrevel	Calibration-box upper extreme time: greatest possible pre-rounding sample coordinate of a fixed nonnegative nominal anchor within a rectangular rate-offset uncertainty set.	062
+olzrevel	Integer onset enclosure: inclusive integer range from rounding the two extreme sample coordinates over the specified calibration rectangle.	062
+pelzrevel	Joint rounded-signature candidate: vector of integer anchor lists selected from coordinatewise onset enclosures before shared feasibility is checked.	062
+qelzrevel	Perturbation strip lower face: inclusive linear constraint asserting that a pre-rounding coordinate is at least the chosen sample index minus one half.	062
+relzrevel	Perturbation strip upper face: exclusive linear constraint asserting that a pre-rounding coordinate is less than the chosen sample index plus one half.	062
+selzrevel	Intercept elimination pair inequality: consequence of requiring a selected affine lower intercept bound to lie at or below a selected affine upper intercept bound, strictly below when the latter is open.	062
+telzrevel	Rate inequality sign reversal: division of the intercept-eliminated inequality by a negative rate coefficient changes its upper bound into a lower bound.	062
+tralzrat	Cluster detector abstraction limit: width and start recovery under the declared positive bounded pulse and noise model does not establish identifiability under cancellation, unknown widths or hardware distortion.	062
+tralzren	Shared rounded-signature cardinality: number of distinct complete sampled vectors realized by one source shape throughout the common calibration region.	062
+tralzrev	Arrangement open-intercept probe: test a rational offset between consecutive feasible breakpoint offsets on the current sampled rate fiber.	062
+tralzrok	Continuous-correlation counterexample witness: independently admissible calibration choices and a common output vector that cannot coexist under a shared perturbation constraint.	062
+tralzrum	Cluster count lower bound: one plus the ceiling of cluster span excess divided by isolated pulse width for the distinct integer-onset no-gap model.	062
+ulzrevel	Zero-coefficient strict contradiction: an eliminated inequality with zero rate coefficient and a nonpositive strict right side has no solution.	062
+velzrevel	Open equal-rate endpoint rejection: coincident rate interval endpoints are infeasible if either required endpoint is excluded.	062
+welzrevel	Attained singleton rate interval: equal lower and upper rate limits retained only when both are inclusive.	062
+xelzrevel	Interior rational rate witness: midpoint of distinct feasible rational rate limits, guaranteed to avoid either excluded endpoint.	062
+yelzrevel	Bounded intercept fiber: all allowable intercept perturbations conditional on one fixed feasible rate perturbation.	062
+zelzrevel	Fiber midpoint certificate: choose the midpoint of the maximum lower and minimum upper intercept bounds, using the common value when both coincide inclusively.	062
+zrevbir	False shared-clock exclusion predicate: the generating codebook candidate fits its observed record under independent bounded perturbations but is excluded by a shared additive perturbation decoder.	062
+zrevfen	Shared continuous catalogue completeness predicate: the complete available settings distinguish every distinct codebook pair under a constant additive-affine error per candidate and the stated aggregate edit allowances.	062
+zrevgak	Cluster multiplicity ambiguity predicate: at least two different total onset counts realize the same complete observed cluster start-and-width sequence under the declared pulse width and spacing model.	062
+zrevkor	Independent continuous catalogue completeness predicate: selecting every available setting can distinguish every distinct codebook pair under independent bounded-affine uncertainty and the stated aggregate edit allowances.	062
+zrevmek	Shared additive-affine separation predicate: no common whole-schedule output exists when each candidate's rate perturbation and phase perturbation remain constant across its scheduled captures.	062
+zrevpaz	Extended detected cluster predicate: at least one contiguous above-threshold interval is longer than the isolated pulse width.	062
+zrevshun	Correlation-dependent separation predicate: a specified pair separates under shared continuous perturbations but overlaps when those perturbations can independently change between captures.	062
+zrevvak	Independent bounded-affine separation predicate: two source patterns have no common whole-schedule output when every capture independently varies rate and phase within the declared continuous rectangles and aggregate edit allowances.	062
+alkleven	Equal-width support interval preimage: set of possible integer pulse onset times whose entire fixed-width sample support lies inside one specified detected component.	063
+belkleven	Component left onset endpoint requirement: the first detected sample index in a nonempty component must itself be an emitted onset when supports extend only forward.	063
+bralkler	Shared-width and shared-affine intersection: constrain both an additive clock perturbation pair and one support duration to be common across a candidate's captures.	063
+bralklev	Preimage edit dominance audit: compare the component completion cost pair with every enumerated compatible emitted onset subset and verify neither coordinate can be improved.	063
+bralkrat	Rival insertion-to-survivor distance: minimum absolute sample-index difference from an inserted onset in a rival witness to any retained ideal onset of that rival.	063
+bralkrok	Cluster-cost frontier accumulation: add feasible per-capture deletion and insertion cost pairs under a declared whole-schedule bound and preserve reachable cost coordinates.	063
+bralkrum	Near-insertion observation neighborhood: all component signatures obtainable by a declared ideal list and width using at most one deletion and at most one adjacent insertion as specified.	063
+celkleven	Component right onset endpoint requirement: the final emitted onset in a component must equal its start plus observed width minus the isolated pulse width.	063
+delkleven	Candidate-compatible interior anchor set: all ideal candidate onsets belonging to the union of component onset preimage intervals at the chosen width.	063
+dralkler	Shared-affine independent-width explanation: require constant additive rate and phase errors across captures while allowing the isolated pulse duration to vary independently between them.	063
+dralklev	Unknown isolated support-width domain: finite set of allowed integer pulse support durations not supplied to the feature decoder.	063
+dralkrat	Shared support multiplicity under width uncertainty: different nominal onset counts and different or identical allowed widths may give identical component starts and spans.	063
+dralkrok	Width-conditioned calibration signature check: evaluate one attainable rounded ideal onset sequence against support components under a specific possible pulse width.	063
+dralkrum	Component signature edit-path deduplication: group emitted sequences with identical start-and-width representation and keep nondominated pairs of deletion and insertion operation counts.	063
+elkleven	Mandatory point augmentation: take the union of candidate-compatible anchors and the required first and last onset of each component.	063
+felkleven	Maximum simultaneous candidate retention: count of all candidate-compatible anchors, which can be included together in a completed onset set without increasing the component union.	063
+fralkler	Independent-affine shared-width explanation: allow a separate continuous calibration error pair in each capture but constrain one support duration across the schedule.	063
+fralklev	Per-capture width constancy: every emitted pulse within the specified capture has the same isolated threshold-support duration.	063
+fralkrat	Scale-induced cluster resolution: a larger sampling multiplier separates formerly touching supports when their nearest integer onset differences exceed the support duration.	063
+fralkrok	Cluster-start substitution baseline: use only maximal component start indices as the received onset list, discarding support widths and hidden interior onsets.	063
+fralkrum	Paired component-neighborhood intersection: observed component signatures occurring in both candidates' restricted edit neighborhoods under their independently chosen widths.	063
+gelkleven	Component-induced deletion lower bound: number of ideal candidate onsets lying outside every valid component onset preimage interval.	063
+gralkler	Independent-affine independent-width explanation: choose both admissible continuous calibration error and constant-within-capture isolated width separately for each capture.	063
+gralklev	Across-capture width constancy: one allowed isolated pulse support duration must account for all captures of a candidate explanation.	063
+gralkrat	Known-width no-edit contrast: compare two codebook candidates at one prescribed support duration without allowing onset deletion or insertion.	063
+gralkrok	Support-feature false uniqueness: exactly one known-code candidate is accepted from a component representation and differs from the generating candidate.	063
+gralkrum	Restricted common-component four-cost certificate: combined edit operation counts for two candidate sources generating one common observed component signature under the adjacency contract.	063
+helkleven	Missing boundary onset count: number of distinct mandatory component endpoints absent from the ideal candidate sequence.	063
+ilkleven	Mandatory-point consecutive gap: positive difference between adjacent sorted points in one component's augmented mandatory onset set.	063
+jelkleven	Minimum bridge insertion quantity: ceiling of a mandatory-point gap divided by isolated support width minus one.	063
+kelkleven	Aggregate interior bridge cost: sum of minimum bridge insertion quantities over consecutive mandatory-point gaps in all observed components.	063
+klevbir	Local multiple-width compatibility predicate: at least two distinct allowed integer isolated pulse widths make the same candidate and one observed component sequence compatible within the stated local edit and match allowance.	063
+klevfen	False common-width exclusion predicate: the generating candidate is admitted by the shared-clock independent-width model but excluded when the same unknown pulse support width is additionally imposed across all captures.	063
+klevgak	Sole correct feature-decoder candidate predicate: the declared known-code component decoder returns exactly one candidate and it equals the generating source pattern.	063
+klevkor	Cluster-start-only exclusion predicate: a generating codebook candidate is admitted by the full component start-and-width decoder under independent bounded calibration but excluded by a decoder treating only component starts as onsets.	063
+klevmek	Forced cluster bridge-cost predicate: the minimum-insertion witness for a candidate's observed component set requires at least one inserted onset strictly between consecutive mandatory points.	063
+klevpaz	Component topology violation predicate: a received component list cannot be a list of disjoint maximal above-threshold intervals of equal prescribed isolated pulse width because its indices, widths or gaps violate that model.	063
+klevshun	Forced component endpoint-cost predicate: at least one first or last onset required by the observed support components at the specified isolated width is missing from the ideal candidate list.	063
+klevvak	Cluster edit-budget compatibility predicate: a specified ideal onset list, constant pulse width and observed support components admit an emitted onset set within the deletion, insertion and minimum-match bounds.	063
+kralkler	Per-pulse width violation control: generate different isolated support durations within one capture despite a decoder requiring that capture to have constant width.	063
+kralklev	Independent capture-width product: each capture may select its own allowed isolated width without equality constraints across the schedule.	063
+kralkrat	Unrestricted decoder ambiguity under a restricted channel: a simulated record generated within the adjacency contract is accepted by multiple candidates because the receiver allows more general insertion locations.	063
+kralkrok	Cross-scope abstention evidence: an observation fits a relaxed component model but all candidates are excluded by a more constrained width or clock correlation model.	063
+kralkrum	Restricted schedule disjointness guarantee: none of the common-component cost sequences reach the separate aggregate bounds for two candidates under near-insertion restrictions.	063
+lelkleven	Endpoint-plus-bridge insertion optimum: sum of the missing boundary onset count and aggregate interior bridge cost for the fully retained candidate.	063
+melkleven	Dominating cluster edit witness: one reconstructed emitted onset sequence that simultaneously minimizes ideal-onset deletions and added-onset insertions among every feasible sequence for the specified width.	063
+nelkleven	Maximum-step bridging construction: successively insert onsets one isolated-support-width after the previous point until the remaining mandatory-point gap is no greater than the width.	063
+olkleven	Cluster union-preserving anchor restoration: restore a previously omitted ideal onset in a component's onset preimage without changing the measured support union.	063
+pelkleven	Cluster restoration dominance argument: restoring such an ideal onset reduces deletion cost without increasing the count of nonideal insertions, so the fully retained completion dominates.	063
+qelkleven	Component-gap lower bound: any two successive emitted onsets belonging to the same connected sample-support component must be separated by no more than the isolated support width.	063
+relkleven	Bridge lower-bound certificate: traversing a mandatory-point separation g with integer steps at most W requires at least ceiling(g/W) steps.	063
+selkleven	Independent component completion sum: combine disjoint component onset witnesses and add their missing-endpoint and bridging insertion counts.	063
+telkleven	Empty component-list preimage: the only onset set generating no support components in the positive fixed-width model is the empty onset set.	063
+tralkler	Width-scope truth retention measure: proportion of generating candidate cases accepted when a declared common or independent support-width constraint is used.	063
+tralklev	Width evidence projection: restrict a candidate's feasible explanation set to the isolated-width coordinate or sequence of such coordinates.	063
+tralkrat	Feature-only conflict limitation: rejection under a width and support model does not establish no physical signal could generate the received record under some different detector or emission law.	063
+tralkrok	Local insertion adjacency contract: an inserted onset must occupy a previously unused integer sample at distance one or two from a surviving ideal onset.	063
+tralkrum	Restricted versus unrestricted insertion gap: a common observed component vector is possible with an inserted onset beyond the declared adjacency distance but impossible under the restricted near-insertion model.	063
+ulkleven	Minimum-match infeasibility under component geometry: even retaining every ideal candidate anchor inside all allowed component onset ranges yields fewer than the required matched count.	063
+velkleven	Nonempty inter-component silence guard: successive maximal detected components must have at least one sample index between their supports.	063
+welkleven	Width-floor component guard: an observed nonempty component width cannot be less than the stipulated isolated pulse support width.	063
+xelkleven	Component endpoint degeneracy: when observed width equals isolated width the first and last required onset coincide and count once.	063
+yelkleven	Maximum-retention component identity check: recompute a reconstructed onset witness's support union and compare it exactly with every observed component.	063
+zelkleven	Exhaustive support-preimage class: all onset subsets within a declared finite sample domain whose positive equal-width support unions yield one identical component sequence.	063
+alshreven	Variable-width forward support interval: the half-open integer sample interval from an emitted onset through its independently chosen positive duration.	064
+belshreven	Mixed-width support union: set of occupied samples obtained by the union of intervals whose widths may differ among their onsets.	064
+bralshrat	Per-pulse width independent-clock model: each capture may use its own admissible affine calibration and each emitted pulse its own admissible duration.	064
+bralshren	Mixed-width insertion optimum: minimum accumulated nonideal-onset charge among successful frontier paths retaining all legal ideal anchors.	064
+bralshrev	Equivalent frontier-state merger: for the same scan position and covered frontier, retain the smallest accumulated nonideal-onset cost.	064
+bralshrok	Count-valued frontier propagation: associate each reachable frontier with the set of onset counts rather than the minimum insertion charge.	064
+bralshrum	Maximal-fit substitution audit: for each enumerated mixed-width reconstruction replace all durations pointwise by their maximal fitting widths and verify identical support.	064
+celshreven	Residual component reach: number of samples between a proposed onset and the exclusive right boundary of its containing component.	064
+delshreven	Pointwise fitting width domain: subset of allowed widths no larger than the residual component reach at a specific onset.	064
+dralshrat	Per-pulse width shared-clock model: one admissible affine calibration applies to all captures but each emitted pulse can choose its independent duration.	064
+dralshren	Domain-based simultaneous edit optimum: feasible mixed-width path whose deletion and insertion coordinates are each no greater than those of every competing reconstruction.	064
+dralshrev	Frontier predecessor certificate: stored transition decisions sufficient to backtrack from a complete frontier state to its achieving onset set.	064
+dralshrok	Count extension shift: including one new onset maps every previously reachable integer cardinality to that integer plus one.	064
+dralshrum	Width assignment to onset-preimage quotient: group distinct absent-or-duration assignments by the identical sorted set of present onset locations inside a support class.	064
+elshreven	Maximal-fitting width selection: largest element of the pointwise fitting width domain, undefined when that subset is empty.	064
+felshreven	Noncontiguous width-domain truncation: retain permissible widths at or below a specified residual reach without filling absent intermediate widths.	064
+fralshrat	Out-of-domain width contamination control: generate a designated pulse duration not belonging to the decoder's otherwise correct allowed width set.	064
+fralshren	Frontier minimum-stage cost invariant: after processing a prefix, each stored frontier cost equals the least charge of any admissible partial path ending at that frontier.	064
+fralshrev	Ideal-onset zero transition charge: increment insertion cost by zero when the scanned included point belongs to the candidate ideal sequence.	064
+fralshrok	Onset-count frontier merge: take set union of feasible cardinalities when alternative partial paths reach the same covered frontier.	064
+fralshrum	Mixed-support exhaustive oracle: enumerate each sample onset as absent or assigned one member of the finite width domain and group by resulting support.	064
+gelshreven	Variable-width legal-onset interval: all sample indices from a component start through its exclusive end minus the minimum allowed width, inclusive.	064
+gralshrat	Width-domain contamination masking: support overlap or alternative valid edits leave the generating candidate admissible despite an actual out-of-domain emitted pulse.	064
+gralshren	Component width-domain additive optimum: independently solve disjoint maximal supports using their common allowed width set and sum the optimal edit charges.	064
+gralshrev	Nonideal-onset unit transition charge: increment insertion cost by one when the scanned included point is absent from the candidate ideal sequence.	064
+gralshrok	Component count-set convolution: sum every possible cardinality from one disconnected component with every possible cardinality from another.	064
+gralshrum	Exact domain cardinality search size: for n possible onset positions and k allowed widths, the enumeration contains exactly (k+1) to the power n assignments.	064
+helshreven	Mixed-width terminal onset range: set of component-contained onset positions from which an allowed duration ends exactly at that component's exclusive boundary.	064
+ilshreven	Terminal width determination: for an onset that alone reaches a component's right boundary exactly, its required width equals the residual reach.	064
+jelshreven	Maximal-fit interval enlargement: replace any fitting onset duration by the greatest fitting allowed duration while keeping the onset unchanged.	064
+kelshreven	Union sandwich invariance: if every enlarged interval contains its original and remains inside the original support union, their aggregate union is exactly unchanged.	064
+kralshrat	Mixed-width rival support certificate: two distinct candidate codewords with explicit legal per-pulse-width and edit witnesses reproduce the same complete observed component schedule.	064
+kralshren	Finite onset-window compatibility: constrain emitted onsets to the declared finite integer test interval in addition to support and width requirements.	064
+kralshrev	Completed frontier acceptance: require the terminal covered frontier to equal the component's exclusive end after all scan positions are processed.	064
+kralshrok	Sparse-domain singleton-count separation: an observed length absent from the width domain can still be explainable by exactly one cardinality greater than one.	064
+kralshrum	Singleton-domain optimizer specialization: restricting the mixed-width algorithm to one permissible width yields the corresponding fixed-width support problem.	064
+lelshreven	Maximal-fit feasibility reduction: existence of a mixed-width reconstruction with a fixed onset set is equivalent to its maximal-fitting reconstruction reproducing the support.	064
+melshreven	Width-witness compression: retain only the onset set and reconstruct a valid width witness deterministically using maximal-fitting selection.	064
+nelshreven	Latent width assignment equivalence class: all width assignments for a single fixed onset set producing identical support components.	064
+olshreven	Mixed-width mandatory start: first sample of a component is a compulsory onset regardless of the permissible width choices.	064
+pelshreven	Width-domain minimum span: the least possible observed length of a nonempty positive-support component when each pulse may have its own allowed width.	064
+qelshreven	Width-domain single-pulse span test: a component is explainable by one pulse exactly when its length itself belongs to the allowed width domain.	064
+relshreven	Mixed-width mandatory-anchor mask: Boolean array over legal onset positions marking the component start and every retained ideal position as required.	064
+selshreven	Exclusive covered frontier: first sample immediately to the right of the continuously covered component prefix after a partial onset reconstruction.	064
+shrevbir	Unique correct mixed-width explanation predicate: exactly one candidate survives the designated independent per-pulse-width decoder and it is the generating codeword.	064
+shrevfen	Within-capture width relaxation recovery predicate: a designated generating candidate excluded by per-capture constant-width decoding is retained by independent per-pulse width decoding.	064
+shrevgak	Mixed-domain support infeasibility predicate: no nonempty allowed width can fit at the first sample of at least one observed component or its topology is invalid.	064
+shrevkor	Nonunique attainable pulse-count predicate: the set of possible onset cardinalities for one support observation and allowed width domain contains more than one integer.	064
+shrevmek	Positive mixed-support insertion optimum predicate: the minimum number of nonideal onsets in a variable-width reconstruction is strictly positive.	064
+shrevpaz	Essential local width heterogeneity predicate: a candidate is feasible within variable-width local edit budgets but is infeasible under every individual fixed allowed width.	064
+shrevshun	Heterogeneous maximal-fit witness predicate: the selected reconstructed onset sequence uses at least two distinct maximal-fitting support widths.	064
+shrevvak	Mixed-support edit feasibility predicate: a declared ideal onset set and observed maximal components admit an independent per-pulse width assignment within the local edit and match budgets.	064
+telshreven	Frontier state initialization: before scanning a component, the covered frontier equals its start and added-onset cost is zero.	064
+tralshrat	Mixed-width capture-ablation contrast: compare recovery using a prescribed subset of captures with recovery using the complete tested capture schedule under independent per-pulse durations.	064
+tralshren	Window-limited maximal-fit verification: compare the frontier optimizer with all feasible onset subsets restricted to an independently enumerated finite onset window.	064
+tralshrev	Mixed-width deletion optimum: number of ideal onsets outside all legal mixed-domain onset intervals, when the retained-anchor completion is possible.	064
+tralshrok	Count ambiguity without code ambiguity: multiple emitted onset cardinalities remain physically compatible while the known-code interpretation has a unique source.	064
+tralshrum	Nonuniform width evidence necessity witness: one observed support and candidate pair meets edit constraints only with mixed pulse durations, not any constant duration allowed.	064
+ulshreven	Mandatory-point scan restriction: a legal onset marked required cannot be skipped by a mixed-width reconstruction transition.	064
+velshreven	Covered-point skip transition: omit an optional scan position only when the existing frontier lies strictly to its right.	064
+welshreven	Adjacent frontier extension: add an onset at the first not-yet-covered sample when its fitting support is nonempty, without leaving an internal gap.	064
+xelshreven	Frontier overshoot prohibition: disallow any pulse support extending beyond the specified component end even when it would otherwise maximize coverage.	064
+yelshreven	Max-frontier update: after adding a fitting pulse, set the covered frontier to the larger of its old value and the new interval's exclusive end.	064
+zelshreven	Mixed-width frontier dead end: a scan state for which neither permitted skipping nor a fitting gap-free insertion is possible.	064
