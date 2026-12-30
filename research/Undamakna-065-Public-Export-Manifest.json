@@ -1,0 +1,106 @@
+{
+  "sourceSweep": "065",
+  "baseSweep": "064 verified",
+  "status": "Reviewed public-ready language increment; not published; complete historical initial seed review pending",
+  "files": {
+    "Undamakna-065.md": {
+      "sha256": "57fe1cbe4e9e8a915c7f380e0cdf2126f21e52018fe863cb17da4c1627eaffbd",
+      "characters": 27270
+    },
+    "Undamakna-065-Intersect.js": {
+      "sha256": "5d97f36dcba2ebf928adb4d46767849be2856acfb90dc7f3bc799d7c73f98942",
+      "characters": 8102
+    },
+    "Undamakna-065-Wave.js": {
+      "sha256": "69c4959fb27fa1a1f8f2453120b32e4ebfd90db4c6a976f4646826accbfded74",
+      "characters": 5238
+    },
+    "Undamakna-065-Grammar.js": {
+      "sha256": "6a2c71791806812a4df1d1e16aa272c94f25506b71c10e2fc538ba40fda8641a",
+      "characters": 2420
+    },
+    "Undamakna-065-Lexicon.js": {
+      "sha256": "f5d24fd220c5d74e336a260460e58ed2c29605341a514fa46e84148279bec4eb",
+      "characters": 4079
+    },
+    "Undamakna-065-Words.json": {
+      "sha256": "e5cde9d471e8f922dda6837a229ddb97b319e3334f000356ff0d9f5a198e5713",
+      "characters": 12215
+    },
+    "Undamakna-065-Statements.json": {
+      "sha256": "5e15ecc63eea960c289e56754f19f2384363bddc45efebf921e7765beccde5ad",
+      "characters": 2763
+    },
+    "Undamakna-065-Results.json": {
+      "sha256": "f31618f268b5d54b413e235a639d1e3108166ca0902253a6e351ee65ef285675",
+      "characters": 46678
+    },
+    "Undamakna-065-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-065-Dictionary-Manifest.json": {
+      "sha256": "97873c18d61b5c7bcd593e634251bfe27bc3d583f7972847337004be7a17cd73",
+      "characters": 8771
+    },
+    "Undamakna-065-Run.js": {
+      "sha256": "c071656dd36638006bf7780ad9aed6de87c06800d6c5b7123565016d3f6f75be",
+      "characters": 1752
+    },
+    "Undamakna-065-Design-Log-A.jsonl": {
+      "sha256": "8f0cdca5e01464537f0990b0532e8fae83d240ece8318af20ed9811636af9c6c",
+      "characters": 102992,
+      "records": 16
+    },
+    "Undamakna-065-Design-Log-B.jsonl": {
+      "sha256": "a38dcfe950946a72918acf5793ef8eff6cac955fa74e23606e2b3d92a62f2d50",
+      "characters": 103075,
+      "records": 18
+    },
+    "Undamakna-065-Design-Log-C.jsonl": {
+      "sha256": "ba408c3467db15eae1d42c39a4fbf15dabbd3707acf6b7b08af5f66c55cd2b63",
+      "characters": 104986,
+      "records": 14
+    },
+    "Undamakna-065-Design-Log-D.jsonl": {
+      "sha256": "8e19129c7dd7b561ef6af2f4ed07338f1c07d4bb9185c23104f5208c3918ff47",
+      "characters": 36747,
+      "records": 8
+    },
+    "Undamakna-065-Wave-Log-A.jsonl": {
+      "sha256": "3e73bfb29da8f0aeb6723ce91388fa6a2e84cdc2a4e7cde1ad8ceb45c69fec97",
+      "characters": 109940,
+      "records": 251
+    },
+    "Undamakna-065-Wave-Log-B.jsonl": {
+      "sha256": "e1524855c376d9ecf7cba5d7e9c3fcbad5ea9926a1e5a9b17f1c9a22093287af",
+      "characters": 11125,
+      "records": 37
+    }
+  },
+  "dependencies": {
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551"
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65"
+    },
+    "Undamakna-063-Calibration.js": {
+      "sha256": "3b3e096cd75fef324a5b829b06d479c82784b44733620b6d51550e1e58e4f53c"
+    },
+    "Undamakna-063-Cluster.js": {
+      "sha256": "59b3ed5e49e872d47c328e6db94193904070d064930f7ae984dd12650c31b307"
+    },
+    "Undamakna-064-Variable.js": {
+      "sha256": "c9d9ae33f6a47803b443984b1106e334aa9f48415ccf7397d0b87bbd9ac4f64d"
+    },
+    "Undamakna-064-Results.json": {
+      "sha256": "be142e07284977ed1f1ead9c06231138669acd7b589d523a1d520bf7f8576309"
+    }
+  },
+  "dictionary": {
+    "Undamakna-064-Dictionary.jsonl": "f8ced742e8151df061f1a4494bffc95d1d3aaf754e51d5a22a90a6200211ee1d",
+    "Undamakna-065-Dictionary.jsonl": "12b6d52b0ef63f7b5b842111a21c1d81d3622c8142b54e404c30a363ab5dca89"
+  },
+  "review": "Language-only, no credentials, account data, internal Library/Page IDs, private repository metadata, unrelated source/history, sealed challenge materials or keys. No license change. First complete historical seed requires separate review."
+}

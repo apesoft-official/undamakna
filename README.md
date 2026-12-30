@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 064 · 29 December 2026**
+**Public edition 066 · 29 December 2026**
 
-The register contains 3,988 distinct provisional headwords from research records 001–048 and verified records 050–064. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,116 distinct provisional headwords from research records 001–048 and verified records 050–066. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [Recorded results](results-048.txt)
 
 ## What changed
+
+- [Latest verified numbered sweep 066](research/Undamakna-066.md); all covered increments have language-only numbered manifests, sources and results.
 
 - [Latest verified numbered sweep 064](research/Undamakna-064.md); all covered increments have language-only numbered manifests, sources and results.
 
@@ -16,8 +18,8 @@ The register contains 3,988 distinct provisional headwords from research records
 
 - [Sweep 050](research/Undamakna-050.md) registers 64 new timing and experiment terms; the older register is unchanged. Sweeps 051–054 add 256 further defined words. Numbered source archive catch-up is in progress, so earlier raw artifacts and later sweeps are not yet fully mirrored.
 
-- [Records 001–064](RECORDS.md) connects the dictionary to the grammar and the experiments behind it.
-- [Comparing two events](proposals/intervals.md) tests 13 draft relations. They have no assigned codes and do not count toward the 3,988 active entries.
+- [Records 001–066](RECORDS.md) connects the dictionary to the grammar and the experiments behind it.
+- [Comparing two events](proposals/intervals.md) tests 13 draft relations. They have no assigned codes and do not count toward the 4,116 active entries.
 - Run `node verify.cjs` in the repository root to compare the TSV and all dictionary pages, check the draft vocabulary, and rerun the endpoint experiment.
 
 ## Your first sentence
@@ -91,5 +93,9 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 063 additions](dictionary/sweep-063.md) (64)
 
 - [Sweep 064 additions](dictionary/sweep-064.md) (64)
+
+- [Sweep 065 additions](dictionary/sweep-065.md) (64)
+
+- [Sweep 066 additions](dictionary/sweep-066.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

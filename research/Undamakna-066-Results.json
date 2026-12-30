@@ -1,0 +1,7851 @@
+{
+  "ledger": {
+    "inherited": 4052,
+    "new": 64,
+    "retired": 0,
+    "active": 4116,
+    "base": 3988,
+    "lexicalizedCompounds": 128
+  },
+  "design": {
+    "audit": {
+      "oracleMaps": 33,
+      "oracleEmissionAssignments": 645436,
+      "oracleOutputKeys": 46479,
+      "oraclePairs": 198,
+      "oracleMismatch": 0,
+      "localCalls": 562,
+      "localSteps": 36921,
+      "stateVisits": 8162628,
+      "matchingTransitions": 37884517,
+      "witnessChecks": 16082,
+      "witnessErrors": 0,
+      "calibrationWitnessChecks": 28328,
+      "calibrationWitnessErrors": 0
+    },
+    "domains": [
+      {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "sets": 11,
+        "checks": 66,
+        "errors": 0
+      },
+      {
+        "widths": [
+          2,
+          4
+        ],
+        "sets": 11,
+        "checks": 66,
+        "errors": 0
+      },
+      {
+        "widths": [
+          3
+        ],
+        "sets": 11,
+        "checks": 66,
+        "errors": 0
+      }
+    ],
+    "metrics": [
+      {
+        "sharedClock": false,
+        "D": 1,
+        "I": 1,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          }
+        ],
+        "best": 28,
+        "min": 3,
+        "optima": [
+          14
+        ]
+      },
+      {
+        "sharedClock": false,
+        "D": 2,
+        "I": 1,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          }
+        ],
+        "best": 15,
+        "min": 4,
+        "optima": [
+          15
+        ]
+      },
+      {
+        "sharedClock": false,
+        "D": 1,
+        "I": 2,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          }
+        ],
+        "best": 15,
+        "min": 4,
+        "optima": [
+          15
+        ]
+      },
+      {
+        "sharedClock": false,
+        "D": 2,
+        "I": 2,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          }
+        ],
+        "best": 12,
+        "min": 3,
+        "optima": [
+          14
+        ]
+      },
+      {
+        "sharedClock": true,
+        "D": 1,
+        "I": 1,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          }
+        ],
+        "best": 28,
+        "min": 3,
+        "optima": [
+          14
+        ]
+      },
+      {
+        "sharedClock": true,
+        "D": 2,
+        "I": 1,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          }
+        ],
+        "best": 15,
+        "min": 4,
+        "optima": [
+          15
+        ]
+      },
+      {
+        "sharedClock": true,
+        "D": 1,
+        "I": 2,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          }
+        ],
+        "best": 15,
+        "min": 4,
+        "optima": [
+          15
+        ]
+      },
+      {
+        "sharedClock": true,
+        "D": 2,
+        "I": 2,
+        "counts": [
+          {
+            "mask": 0,
+            "K": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "K": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "K": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "K": [
+              0,
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 4,
+            "K": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "K": [
+              0,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 6,
+            "K": [
+              1,
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 7,
+            "K": [
+              0,
+              1,
+              2
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 8,
+            "K": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "K": [
+              0,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 10,
+            "K": [
+              1,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 11,
+            "K": [
+              0,
+              1,
+              3
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 12,
+            "K": [
+              2,
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 13,
+            "K": [
+              0,
+              2,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 14,
+            "K": [
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 15,
+            "K": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          }
+        ],
+        "best": 12,
+        "min": 3,
+        "optima": [
+          14
+        ]
+      }
+    ],
+    "distinctSignatures": 364,
+    "repetition": [
+      {
+        "n": 0,
+        "tested": 1,
+        "best": 0,
+        "optima": [
+          {
+            "C": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          }
+        ],
+        "complete": []
+      },
+      {
+        "n": 1,
+        "tested": 4,
+        "best": 0,
+        "optima": [
+          {
+            "C": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          }
+        ],
+        "complete": []
+      },
+      {
+        "n": 2,
+        "tested": 10,
+        "best": 0,
+        "optima": [
+          {
+            "C": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                5,
+                7
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          }
+        ],
+        "complete": []
+      },
+      {
+        "n": 3,
+        "tested": 20,
+        "best": 12,
+        "optima": [
+          {
+            "C": [
+              0,
+              0,
+              0,
+              3
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              2,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              3,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              0,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              2,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          }
+        ],
+        "complete": []
+      },
+      {
+        "n": 4,
+        "tested": 35,
+        "best": 12,
+        "optima": [
+          {
+            "C": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              1,
+              3
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              3,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              0,
+              4,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              0,
+              3
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              1,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              2,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              1,
+              3,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              2,
+              1,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              2,
+              2,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              3,
+              0,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              3,
+              1,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              0,
+              4,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              0,
+              3
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              1,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              2,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              0,
+              3,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              1,
+              0,
+              2
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              1,
+              2,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              2,
+              0,
+              1
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              2,
+              1,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          },
+          {
+            "C": [
+              1,
+              3,
+              0,
+              0
+            ],
+            "unresolved": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                5
+              ],
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                6,
+                7
+              ]
+            ]
+          }
+        ],
+        "complete": []
+      },
+      {
+        "n": 5,
+        "tested": 56,
+        "best": 28,
+        "optima": [
+          {
+            "C": [
+              0,
+              0,
+              0,
+              5
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              0,
+              1,
+              4
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              0,
+              2,
+              3
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              0,
+              3,
+              2
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              0,
+              4,
+              1
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              0,
+              5,
+              0
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              1,
+              0,
+              4
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              1,
+              1,
+              3
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              1,
+              2,
+              2
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              1,
+              3,
+              1
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              1,
+              4,
+              0
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              2,
+              0,
+              3
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              2,
+              1,
+              2
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              2,
+              2,
+              1
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              2,
+              3,
+              0
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              3,
+              0,
+              2
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              3,
+              1,
+              1
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              3,
+              2,
+              0
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              4,
+              0,
+              1
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              4,
+              1,
+              0
+            ],
+            "unresolved": []
+          },
+          {
+            "C": [
+              0,
+              5,
+              0,
+              0
+            ],
+            "unresolved": []
+          }
+        ],
+        "complete": [
+          [
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            5,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            1,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            3,
+            1
+          ],
+          [
+            0,
+            1,
+            4,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            3
+          ],
+          [
+            0,
+            2,
+            1,
+            2
+          ],
+          [
+            0,
+            2,
+            2,
+            1
+          ],
+          [
+            0,
+            2,
+            3,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            2
+          ],
+          [
+            0,
+            3,
+            1,
+            1
+          ],
+          [
+            0,
+            3,
+            2,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            1
+          ],
+          [
+            0,
+            4,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "chosen": [
+      0,
+      0,
+      0,
+      5
+    ],
+    "K": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "chosenAmb": [],
+    "contexts": [
+      {
+        "mask": 0,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 1,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 3,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 5,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 6,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 7,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 12,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 13,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 14,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "mask": 15,
+        "kind": "distinct",
+        "context": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "n": 0,
+        "kind": "repeat",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "n": 1,
+        "kind": "repeat",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "n": 2,
+        "kind": "repeat",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "n": 3,
+        "kind": "repeat",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "n": 4,
+        "kind": "repeat",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "n": 5,
+        "kind": "repeat",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "kind": "unknown",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "baseline": {
+      "mask": 14,
+      "separable": 12,
+      "ambiguous": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "strong": {
+      "mask": 15,
+      "separable": 12,
+      "ambiguous": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "prefix4Amb": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        7
+      ]
+    ]
+  },
+  "waves": {
+    "summary": {
+      "five-repeat": {
+        "traces": 640,
+        "unionPass": 640,
+        "merged": 127,
+        "full": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 128,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "prefix3": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 121,
+          "ambiguous": 7,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "prefix4": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 128,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "oldBound": {
+          "n": 128,
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 128,
+          "falseUnique": 0
+        },
+        "outsidePulses": 0
+      },
+      "four-distinct": {
+        "traces": 512,
+        "unionPass": 512,
+        "merged": 266,
+        "full": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 127,
+          "ambiguous": 1,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "prefix3": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 103,
+          "ambiguous": 25,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "prefix4": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 127,
+          "ambiguous": 1,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "oldBound": {
+          "n": 128,
+          "truth": 6,
+          "uniqueCorrect": 6,
+          "ambiguous": 0,
+          "conflict": 122,
+          "falseUnique": 0
+        },
+        "outsidePulses": 0
+      },
+      "outside-width": {
+        "traces": 640,
+        "unionPass": 640,
+        "merged": 130,
+        "full": {
+          "n": 128,
+          "truth": 20,
+          "uniqueCorrect": 20,
+          "ambiguous": 0,
+          "conflict": 108,
+          "falseUnique": 0
+        },
+        "prefix3": {
+          "n": 128,
+          "truth": 76,
+          "uniqueCorrect": 68,
+          "ambiguous": 8,
+          "conflict": 52,
+          "falseUnique": 0
+        },
+        "prefix4": {
+          "n": 128,
+          "truth": 47,
+          "uniqueCorrect": 47,
+          "ambiguous": 0,
+          "conflict": 81,
+          "falseUnique": 0
+        },
+        "oldBound": {
+          "n": 128,
+          "truth": 0,
+          "uniqueCorrect": 0,
+          "ambiguous": 0,
+          "conflict": 128,
+          "falseUnique": 0
+        },
+        "outsidePulses": 128
+      }
+    },
+    "adversarial": {
+      "pairs": 16,
+      "sideSchedules": 32,
+      "retainsBoth": 32,
+      "sourceRetained": 32,
+      "traceChecks": 128,
+      "traceFailures": 0,
+      "oldBoundTruth": 7
+    },
+    "repeatRivals": {
+      "pairs": 16,
+      "sideSchedules": 32,
+      "fourRetainBoth": 32,
+      "fiveUniqueCorrect": 32,
+      "traceChecks": 160,
+      "traceFailures": 0
+    }
+  },
+  "grammar": {
+    "contexts": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 594320,
+    "errors": 0,
+    "truthProfiles": 27,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor zharnshun zharnmek",
+        1
+      ],
+      [
+        "varkor zharngak krevneg zharnpaz",
+        1
+      ]
+    ],
+    "grammarScenes": [
+      "zharnvak",
+      "zharnmek",
+      "zharnshun",
+      "zharnkor",
+      "zharnfen",
+      "zharnbir",
+      "zharngak",
+      "zharnpaz",
+      "varkor zharnvak zharnvak",
+      "varkal zharnvak zharnvak",
+      "varkor zharnmek zharnvak",
+      "varkal zharnmek zharnvak",
+      "varkor zharnshun zharnvak",
+      "varkal zharnshun zharnvak",
+      "varkor zharnkor zharnvak",
+      "varkal zharnkor zharnvak",
+      "varkor zharnfen zharnvak",
+      "varkal zharnfen zharnvak",
+      "varkor zharnbir zharnvak",
+      "varkal zharnbir zharnvak",
+      "varkor zharngak zharnvak",
+      "varkal zharngak zharnvak",
+      "varkor zharnpaz zharnvak",
+      "varkal zharnpaz zharnvak",
+      "varkor varkor zharnvak zharnvak zharnvak",
+      "varkor varkor zharnvak zharngak zharngak",
+      "varkal varkal zharnvak zharnfen zharnfen",
+      "varkor varkor zharnmek zharnkor zharnkor",
+      "varkal varkal zharnmek zharnmek zharnmek",
+      "varkor varkor zharnshun zharnvak zharnvak",
+      "varkor varkor zharnshun zharngak zharngak",
+      "varkal varkal zharnshun zharnfen zharnfen",
+      "varkor varkor zharnkor zharnkor zharnkor",
+      "varkal varkal zharnkor zharnmek zharnmek",
+      "varkor varkor zharnfen zharnvak zharnvak",
+      "varkor varkor zharnfen zharngak zharngak",
+      "varkal varkal zharnfen zharnfen zharnfen",
+      "varkor varkor zharnbir zharnkor zharnkor",
+      "varkal varkal zharnbir zharnmek zharnmek",
+      "varkor varkor zharngak zharnvak zharnvak",
+      "varkor varkor zharngak zharngak zharngak",
+      "varkal varkal zharngak zharnfen zharnfen",
+      "varkor varkor zharnpaz zharnkor zharnkor",
+      "varkal varkal zharnpaz zharnmek zharnmek",
+      "varkor varkor varkor zharnvak zharnvak zharnvak zharnvak",
+      "varkor varkor varkor zharnvak zharngak zharngak zharngak",
+      "varkal varkal varkal zharnvak zharnfen zharnfen zharnfen",
+      "varkor varkor varkor zharnmek zharnkor zharnkor zharnkor",
+      "varkal varkal varkal zharnmek zharnmek zharnmek zharnmek",
+      "varkor varkor varkor zharnshun zharnvak zharnvak zharnvak",
+      "varkor varkor varkor zharnshun zharngak zharngak zharngak",
+      "varkal varkal varkal zharnshun zharnfen zharnfen zharnfen",
+      "varkor varkor varkor zharnkor zharnkor zharnkor zharnkor",
+      "varkal varkal varkal zharnkor zharnmek zharnmek zharnmek",
+      "varkor varkor varkor zharnfen zharnvak zharnvak zharnvak",
+      "varkor varkor varkor zharnfen zharngak zharngak zharngak",
+      "varkal varkal varkal zharnfen zharnfen zharnfen zharnfen",
+      "varkor varkor varkor zharnbir zharnkor zharnkor zharnkor",
+      "varkal varkal varkal zharnbir zharnmek zharnmek zharnmek",
+      "varkor varkor varkor zharngak zharnvak zharnvak zharnvak",
+      "varkor varkor varkor zharngak zharngak zharngak zharngak",
+      "varkal varkal varkal zharngak zharnfen zharnfen zharnfen",
+      "varkor varkor varkor zharnpaz zharnkor zharnkor zharnkor",
+      "varkal varkal varkal zharnpaz zharnmek zharnmek zharnmek"
+    ]
+  },
+  "wire": {
+    "old": 4052,
+    "new": 64,
+    "retired": 0,
+    "active": 4116,
+    "base": 3988,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4052,
+    "oldNormalizedGlosses": 4052,
+    "allCodes": 4116,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 36056,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4116,
+    "opticalWords": 4116,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "zharnvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          9
+        ]
+      ],
+      [
+        "zharnmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          10
+        ]
+      ],
+      [
+        "zharnshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          11
+        ]
+      ],
+      [
+        "zharnkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          12
+        ]
+      ],
+      [
+        "zharnfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          13
+        ]
+      ],
+      [
+        "zharnbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          14
+        ]
+      ],
+      [
+        "zharngak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          15
+        ]
+      ],
+      [
+        "zharnpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          16
+        ]
+      ],
+      [
+        "alzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          9,
+          17
+        ]
+      ],
+      [
+        "belzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          9
+        ]
+      ],
+      [
+        "celzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          10
+        ]
+      ],
+      [
+        "delzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          11
+        ]
+      ],
+      [
+        "elzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          12
+        ]
+      ],
+      [
+        "felzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          14
+        ]
+      ],
+      [
+        "helzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          9
+        ]
+      ],
+      [
+        "lelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          10
+        ]
+      ],
+      [
+        "melzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          11
+        ]
+      ],
+      [
+        "nelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          12
+        ]
+      ],
+      [
+        "olzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          13
+        ]
+      ],
+      [
+        "pelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          14
+        ]
+      ],
+      [
+        "qelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          15
+        ]
+      ],
+      [
+        "relzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          16
+        ]
+      ],
+      [
+        "selzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          11,
+          17
+        ]
+      ],
+      [
+        "telzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          9
+        ]
+      ],
+      [
+        "ulzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          10
+        ]
+      ],
+      [
+        "velzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          11
+        ]
+      ],
+      [
+        "welzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          12
+        ]
+      ],
+      [
+        "xelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          13
+        ]
+      ],
+      [
+        "yelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          14
+        ]
+      ],
+      [
+        "zelzharnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          15
+        ]
+      ],
+      [
+        "bralzharn",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          16
+        ]
+      ],
+      [
+        "dralzharn",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          12,
+          17
+        ]
+      ],
+      [
+        "fralzharn",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          9
+        ]
+      ],
+      [
+        "gralzharn",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          10
+        ]
+      ],
+      [
+        "kralzharn",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          11
+        ]
+      ],
+      [
+        "tralzharn",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          12
+        ]
+      ],
+      [
+        "bralzharen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          13
+        ]
+      ],
+      [
+        "dralzharen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          14
+        ]
+      ],
+      [
+        "fralzharen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          15
+        ]
+      ],
+      [
+        "gralzharen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          16
+        ]
+      ],
+      [
+        "kralzharen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          13,
+          17
+        ]
+      ],
+      [
+        "tralzharen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          9
+        ]
+      ],
+      [
+        "bralzharok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          10
+        ]
+      ],
+      [
+        "dralzharok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          11
+        ]
+      ],
+      [
+        "fralzharok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          12
+        ]
+      ],
+      [
+        "gralzharok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          13
+        ]
+      ],
+      [
+        "kralzharok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          14
+        ]
+      ],
+      [
+        "tralzharok",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          15
+        ]
+      ],
+      [
+        "bralzharum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          16
+        ]
+      ],
+      [
+        "dralzharum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          14,
+          17
+        ]
+      ],
+      [
+        "fralzharum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          9
+        ]
+      ],
+      [
+        "gralzharum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          10
+        ]
+      ],
+      [
+        "kralzharum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          11
+        ]
+      ],
+      [
+        "tralzharum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          12
+        ]
+      ],
+      [
+        "bralzharat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          13
+        ]
+      ],
+      [
+        "dralzharat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          14
+        ]
+      ],
+      [
+        "fralzharat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          15
+        ]
+      ],
+      [
+        "gralzharat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          16
+        ]
+      ],
+      [
+        "kralzharat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          15,
+          17
+        ]
+      ],
+      [
+        "tralzharat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          16,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression": [
+    {
+      "scope": false,
+      "counts": true
+    },
+    {
+      "scope": true,
+      "counts": true
+    }
+  ],
+  "milestones": {
+    "passed": 9,
+    "total": 10,
+    "percentage": 90,
+    "change": 0,
+    "blind": "untested"
+  }
+}

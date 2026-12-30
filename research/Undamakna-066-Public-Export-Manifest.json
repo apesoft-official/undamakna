@@ -1,0 +1,105 @@
+{
+  "sourceSweep": "066",
+  "baseSweep": "065 verified",
+  "status": "Language-only increment; reviewed, pending public archive",
+  "files": {
+    "Undamakna-066.md": {
+      "sha256": "60dad2ac34e2193f3d8f2359bfba65c3ed9db3c9ae5d2561e8f8282cb0ad8584",
+      "characters": 18772
+    },
+    "Undamakna-066-Generalized.js": {
+      "sha256": "f9adce204f6f3e3d8d8dc578579760fb80bd35a0c070e4bff28853022295290e",
+      "characters": 9135
+    },
+    "Undamakna-066-Wave.js": {
+      "sha256": "869d996341b96c9a7984e6d6df163151d17266b024d1d1ef8281656c94863d20",
+      "characters": 6444
+    },
+    "Undamakna-066-Grammar.js": {
+      "sha256": "03053807fcf8ef5831db66d433148c294c886b8bee2ecabb7d93ba71705e6750",
+      "characters": 2443
+    },
+    "Undamakna-066-Lexicon.js": {
+      "sha256": "6abc7f8fcec5023360f34c02bf624a00b54c49760c8bf7137a17aeb8516935c0",
+      "characters": 4131
+    },
+    "Undamakna-066-Words.json": {
+      "sha256": "ad2371fb13805c5fdfe6147df89762b699f2165355fe56926fe869b8de05478d",
+      "characters": 12277
+    },
+    "Undamakna-066-Statements.json": {
+      "sha256": "94bbf5dd171bc333dde13dea94beef95bb62d6bd411075847a15089d39847c6d",
+      "characters": 2763
+    },
+    "Undamakna-066-Results.json": {
+      "sha256": "444e1cd9b2963b25c34141793f8343c47b349bbb31641bae7af918d8da3e3b13",
+      "characters": 132716
+    },
+    "Undamakna-066-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-066-Dictionary-Manifest.json": {
+      "sha256": "289bc72165d6d0c9e9b607d0ff0645d5c797fd3e3d405b3915e448c47fcb0875",
+      "characters": 8964
+    },
+    "Undamakna-066-Run.js": {
+      "sha256": "74f66942f87db0c3bc9b5b6001f743cf26eeb931201df89014013471d4fb96df",
+      "characters": 2319
+    },
+    "Undamakna-066-Design-Log-A.jsonl": {
+      "sha256": "60a7ca2205635de70737eb4d1d917e0c4e1758a45047e52ec4ba332da660bacf",
+      "characters": 109673,
+      "records": 380
+    },
+    "Undamakna-066-Design-Log-B.jsonl": {
+      "sha256": "447baf0f3010ae04760c35e88c57a5a54882b223c97cfb1e44d5a009fe64fecd",
+      "characters": 109895,
+      "records": 379
+    },
+    "Undamakna-066-Design-Log-C.jsonl": {
+      "sha256": "da45484a06d1932f56986002803d5352ebf1f4ba2e3f775cc012e4b7bea3f5d2",
+      "characters": 92283,
+      "records": 73
+    },
+    "Undamakna-066-Wave-Log-A.jsonl": {
+      "sha256": "4939b6cc98f97f67f86b66bc62ddda500251b7ed328b833fbb651a0a007b8afa",
+      "characters": 109736,
+      "records": 102
+    },
+    "Undamakna-066-Wave-Log-B.jsonl": {
+      "sha256": "bc1b9f6329ab9240a98839937996cf0e7aaf5ff081af8da6585029d666dd1489",
+      "characters": 109054,
+      "records": 119
+    },
+    "Undamakna-066-Wave-Log-C.jsonl": {
+      "sha256": "d704ba0ad46feec915ef49975853326affc98cebc71dafd0649b88ebb79c5505",
+      "characters": 109084,
+      "records": 109
+    },
+    "Undamakna-066-Wave-Log-D.jsonl": {
+      "sha256": "7658b4b6ea32dff84b270d20581dfa0dceb0887a03c6505267a8a3094b8befd4",
+      "characters": 82240,
+      "records": 118
+    }
+  },
+  "dependencies": {
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551"
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65"
+    },
+    "Undamakna-063-Calibration.js": {
+      "sha256": "3b3e096cd75fef324a5b829b06d479c82784b44733620b6d51550e1e58e4f53c"
+    },
+    "Undamakna-065-Results.json": {
+      "sha256": "f31618f268b5d54b413e235a639d1e3108166ca0902253a6e351ee65ef285675"
+    }
+  },
+  "dictionary": {
+    "Undamakna-065-Dictionary.jsonl": "12b6d52b0ef63f7b5b842111a21c1d81d3622c8142b54e404c30a363ab5dca89",
+    "Undamakna-066-Dictionary.jsonl": "ef487d158d04da1c7c7a8ae5f71cdc9cc080dea12905dd39f3a742a7e7ee4956"
+  },
+  "review": "No credentials, private metadata, internal IDs, unrelated game source/history, sealed materials or keys included. No license change."
+}

@@ -1,0 +1,2777 @@
+{
+  "ledger": {
+    "inherited": 3988,
+    "new": 64,
+    "retired": 0,
+    "active": 4052,
+    "base": 3924,
+    "lexicalizedCompounds": 128
+  },
+  "calibration": {
+    "shapes": [
+      [
+        0,
+        750,
+        775,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        800,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        775,
+        800,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        800,
+        825,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        825,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        775,
+        800,
+        825,
+        2250,
+        3000
+      ],
+      [
+        0,
+        750,
+        800,
+        2250,
+        2275,
+        3000
+      ],
+      [
+        0,
+        750,
+        775,
+        2250,
+        2275,
+        3000
+      ]
+    ],
+    "settings": [
+      {
+        "a": 2,
+        "p": 15,
+        "name": "2@15/20"
+      },
+      {
+        "a": 3,
+        "p": 7,
+        "name": "3@7/20"
+      },
+      {
+        "a": 4,
+        "p": 7,
+        "name": "4@7/20"
+      },
+      {
+        "a": 5,
+        "p": 7,
+        "name": "5@7/20"
+      }
+    ],
+    "frameVariants": [
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ]
+    ],
+    "sharedVariants": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "calibrationAudit": {
+    "frameChecks": 32,
+    "frameErrors": 0,
+    "sharedChecks": 8,
+    "sharedErrors": 0,
+    "witnessChecks": 72,
+    "witnessErrors": 0,
+    "strictLists": 56,
+    "nonStrictLists": 0
+  },
+  "design": {
+    "audit": {
+      "oracleMaps": 60,
+      "oracleEmissionAssignments": 32740,
+      "oracleOutputKeys": 6703,
+      "oraclePairs": 630,
+      "oracleMismatch": 0,
+      "localCalls": 994,
+      "localSteps": 30394,
+      "stateVisits": 965975,
+      "matchingTransitions": 2896392,
+      "witnessChecks": 3127,
+      "witnessErrors": 0,
+      "calibrationWitnessChecks": 3116,
+      "calibrationWitnessErrors": 0
+    },
+    "domains": [
+      {
+        "widths": [
+          2,
+          3,
+          4
+        ],
+        "sets": 20,
+        "comparisons": 210,
+        "fail": 0
+      },
+      {
+        "widths": [
+          2,
+          4
+        ],
+        "sets": 20,
+        "comparisons": 210,
+        "fail": 0
+      },
+      {
+        "widths": [
+          3
+        ],
+        "sets": 20,
+        "comparisons": 210,
+        "fail": 0
+      }
+    ],
+    "models": [
+      {
+        "sharedClock": false,
+        "counts": [
+          {
+            "mask": 0,
+            "indices": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "indices": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "indices": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "indices": [
+              0,
+              1
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 4,
+            "indices": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "indices": [
+              0,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 6,
+            "indices": [
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 7,
+            "indices": [
+              0,
+              1,
+              2
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 8,
+            "indices": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "indices": [
+              0,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 10,
+            "indices": [
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 11,
+            "indices": [
+              0,
+              1,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 12,
+            "indices": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "indices": [
+              0,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 14,
+            "indices": [
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          },
+          {
+            "mask": 15,
+            "indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          }
+        ],
+        "full": 28,
+        "min": 3,
+        "optima": [
+          {
+            "mask": 14,
+            "indices": [
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          }
+        ],
+        "unseparable": []
+      },
+      {
+        "sharedClock": true,
+        "counts": [
+          {
+            "mask": 0,
+            "indices": [],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 1,
+            "indices": [
+              0
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 2,
+            "indices": [
+              1
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 3,
+            "indices": [
+              0,
+              1
+            ],
+            "separable": 1,
+            "ambiguous": 27
+          },
+          {
+            "mask": 4,
+            "indices": [
+              2
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 5,
+            "indices": [
+              0,
+              2
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 6,
+            "indices": [
+              1,
+              2
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 7,
+            "indices": [
+              0,
+              1,
+              2
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 8,
+            "indices": [
+              3
+            ],
+            "separable": 0,
+            "ambiguous": 28
+          },
+          {
+            "mask": 9,
+            "indices": [
+              0,
+              3
+            ],
+            "separable": 7,
+            "ambiguous": 21
+          },
+          {
+            "mask": 10,
+            "indices": [
+              1,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 11,
+            "indices": [
+              0,
+              1,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 12,
+            "indices": [
+              2,
+              3
+            ],
+            "separable": 12,
+            "ambiguous": 16
+          },
+          {
+            "mask": 13,
+            "indices": [
+              0,
+              2,
+              3
+            ],
+            "separable": 15,
+            "ambiguous": 13
+          },
+          {
+            "mask": 14,
+            "indices": [
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          },
+          {
+            "mask": 15,
+            "indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          }
+        ],
+        "full": 28,
+        "min": 3,
+        "optima": [
+          {
+            "mask": 14,
+            "indices": [
+              1,
+              2,
+              3
+            ],
+            "separable": 28,
+            "ambiguous": 0
+          }
+        ],
+        "unseparable": []
+      }
+    ],
+    "localDistinctSignatures": 364,
+    "contexts": [
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "mask": 0,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "mask": 1,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "mask": 12,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "mask": 14,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "mask": 15,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          2
+        ],
+        "mask": 12,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          3
+        ],
+        "mask": 12,
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          5
+        ],
+        "mask": 14,
+        "context": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          1,
+          2
+        ],
+        "mask": 3,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "pair": [
+          1,
+          3
+        ],
+        "mask": 5,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "pair": [
+          1,
+          7
+        ],
+        "mask": 9,
+        "context": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "pair": [
+          2,
+          6
+        ],
+        "mask": 15,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "pair": [
+          0,
+          1
+        ],
+        "mask": 2,
+        "context": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "unknown",
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "example": {
+      "one": {
+        "pair": [
+          0,
+          1
+        ],
+        "row": {
+          "mask": 1,
+          "frontier": [
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "witness": {
+            "v": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "rows": [
+              {
+                "v": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "A": [
+                  21,
+                  81,
+                  83,
+                  201,
+                  261
+                ],
+                "B": [
+                  21,
+                  81,
+                  85,
+                  201,
+                  261
+                ],
+                "a": {
+                  "y": [
+                    21,
+                    81,
+                    83,
+                    201,
+                    261
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    4,
+                    2,
+                    2
+                  ]
+                },
+                "b": {
+                  "y": [
+                    21,
+                    81,
+                    85,
+                    201,
+                    261
+                  ],
+                  "W": [
+                    2,
+                    4,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "C": [
+                  [
+                    21,
+                    2
+                  ],
+                  [
+                    81,
+                    6
+                  ],
+                  [
+                    201,
+                    2
+                  ],
+                  [
+                    261,
+                    2
+                  ]
+                ],
+                "setting": 0,
+                "parameters": {
+                  "a": {
+                    "u": [
+                      "0",
+                      "1"
+                    ],
+                    "v": [
+                      "0",
+                      "1"
+                    ]
+                  },
+                  "b": {
+                    "u": [
+                      "0",
+                      "1"
+                    ],
+                    "v": [
+                      "0",
+                      "1"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "two": {
+        "pair": [
+          0,
+          1
+        ],
+        "row": {
+          "mask": 12,
+          "frontier": [
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "witness": {
+            "v": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "rows": [
+              {
+                "v": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "A": [
+                  20,
+                  140,
+                  144,
+                  380,
+                  501
+                ],
+                "B": [
+                  20,
+                  140,
+                  148,
+                  380,
+                  501
+                ],
+                "a": {
+                  "y": [
+                    20,
+                    140,
+                    144,
+                    148,
+                    380,
+                    501
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "b": {
+                  "y": [
+                    20,
+                    140,
+                    144,
+                    148,
+                    380,
+                    501
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "C": [
+                  [
+                    20,
+                    2
+                  ],
+                  [
+                    140,
+                    2
+                  ],
+                  [
+                    144,
+                    2
+                  ],
+                  [
+                    148,
+                    2
+                  ],
+                  [
+                    380,
+                    2
+                  ],
+                  [
+                    501,
+                    2
+                  ]
+                ],
+                "setting": 2,
+                "parameters": {
+                  "a": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  },
+                  "b": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  }
+                }
+              },
+              {
+                "v": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "A": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  621
+                ],
+                "B": [
+                  20,
+                  170,
+                  180,
+                  470,
+                  621
+                ],
+                "a": {
+                  "y": [
+                    20,
+                    170,
+                    470,
+                    621
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "b": {
+                  "y": [
+                    20,
+                    170,
+                    470,
+                    621
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "C": [
+                  [
+                    20,
+                    2
+                  ],
+                  [
+                    170,
+                    2
+                  ],
+                  [
+                    470,
+                    2
+                  ],
+                  [
+                    621,
+                    2
+                  ]
+                ],
+                "setting": 3,
+                "parameters": {
+                  "a": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  },
+                  "b": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "resolved": {
+        "pair": [
+          0,
+          1
+        ],
+        "two": {
+          "mask": 12,
+          "frontier": [
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "witness": {
+            "v": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "rows": [
+              {
+                "v": [
+                  0,
+                  1,
+                  0,
+                  1
+                ],
+                "A": [
+                  20,
+                  140,
+                  144,
+                  380,
+                  501
+                ],
+                "B": [
+                  20,
+                  140,
+                  148,
+                  380,
+                  501
+                ],
+                "a": {
+                  "y": [
+                    20,
+                    140,
+                    144,
+                    148,
+                    380,
+                    501
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "b": {
+                  "y": [
+                    20,
+                    140,
+                    144,
+                    148,
+                    380,
+                    501
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "C": [
+                  [
+                    20,
+                    2
+                  ],
+                  [
+                    140,
+                    2
+                  ],
+                  [
+                    144,
+                    2
+                  ],
+                  [
+                    148,
+                    2
+                  ],
+                  [
+                    380,
+                    2
+                  ],
+                  [
+                    501,
+                    2
+                  ]
+                ],
+                "setting": 2,
+                "parameters": {
+                  "a": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  },
+                  "b": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  }
+                }
+              },
+              {
+                "v": [
+                  1,
+                  0,
+                  1,
+                  0
+                ],
+                "A": [
+                  20,
+                  170,
+                  175,
+                  470,
+                  621
+                ],
+                "B": [
+                  20,
+                  170,
+                  180,
+                  470,
+                  621
+                ],
+                "a": {
+                  "y": [
+                    20,
+                    170,
+                    470,
+                    621
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "b": {
+                  "y": [
+                    20,
+                    170,
+                    470,
+                    621
+                  ],
+                  "W": [
+                    2,
+                    2,
+                    2,
+                    2
+                  ]
+                },
+                "C": [
+                  [
+                    20,
+                    2
+                  ],
+                  [
+                    170,
+                    2
+                  ],
+                  [
+                    470,
+                    2
+                  ],
+                  [
+                    621,
+                    2
+                  ]
+                ],
+                "setting": 3,
+                "parameters": {
+                  "a": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  },
+                  "b": {
+                    "u": [
+                      "11",
+                      "12"
+                    ],
+                    "v": [
+                      "45",
+                      "1"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "four": {
+          "mask": 15,
+          "frontier": []
+        }
+      }
+    }
+  },
+  "waves": {
+    "summary": {
+      "mixed-three": {
+        "traces": 384,
+        "unionPass": 384,
+        "merged": 206,
+        "three": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 128,
+          "ambiguous": 0,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "two": {
+          "n": 128,
+          "truth": 128,
+          "uniqueCorrect": 122,
+          "ambiguous": 6,
+          "conflict": 0,
+          "falseUnique": 0
+        },
+        "outsideDomainPulses": 0
+      },
+      "domain-violation": {
+        "traces": 384,
+        "unionPass": 384,
+        "merged": 207,
+        "three": {
+          "n": 128,
+          "truth": 33,
+          "uniqueCorrect": 33,
+          "ambiguous": 0,
+          "conflict": 95,
+          "falseUnique": 0
+        },
+        "two": {
+          "n": 128,
+          "truth": 80,
+          "uniqueCorrect": 72,
+          "ambiguous": 8,
+          "conflict": 48,
+          "falseUnique": 0
+        },
+        "outsideDomainPulses": 128
+      }
+    },
+    "adversarial": {
+      "pairs": 16,
+      "sideSchedules": 32,
+      "twoRetainsBoth": 32,
+      "threeUniqueCorrect": 32,
+      "traceChecks": 96,
+      "traceFailures": 0,
+      "failed": []
+    }
+  },
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 489440,
+    "errors": 0,
+    "truthProfiles": 45,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor vraskmek vraskkor",
+        1
+      ],
+      [
+        "varkor vraskvak vraskpaz",
+        0
+      ]
+    ],
+    "grammarScenes": [
+      "vraskvak",
+      "vraskmek",
+      "vraskshun",
+      "vraskkor",
+      "vraskfen",
+      "vraskbir",
+      "vraskgak",
+      "vraskpaz",
+      "varkor vraskvak vraskvak",
+      "varkal vraskvak vraskvak",
+      "varkor vraskmek vraskvak",
+      "varkal vraskmek vraskvak",
+      "varkor vraskshun vraskvak",
+      "varkal vraskshun vraskvak",
+      "varkor vraskkor vraskvak",
+      "varkal vraskkor vraskvak",
+      "varkor vraskfen vraskvak",
+      "varkal vraskfen vraskvak",
+      "varkor vraskbir vraskvak",
+      "varkal vraskbir vraskvak",
+      "varkor vraskgak vraskvak",
+      "varkal vraskgak vraskvak",
+      "varkor vraskpaz vraskvak",
+      "varkal vraskpaz vraskvak",
+      "varkor varkor vraskvak vraskvak vraskvak",
+      "varkor varkor vraskvak vraskgak vraskgak",
+      "varkal varkal vraskvak vraskfen vraskfen",
+      "varkor varkor vraskmek vraskkor vraskkor",
+      "varkal varkal vraskmek vraskmek vraskmek",
+      "varkor varkor vraskshun vraskvak vraskvak",
+      "varkor varkor vraskshun vraskgak vraskgak",
+      "varkal varkal vraskshun vraskfen vraskfen",
+      "varkor varkor vraskkor vraskkor vraskkor",
+      "varkal varkal vraskkor vraskmek vraskmek",
+      "varkor varkor vraskfen vraskvak vraskvak",
+      "varkor varkor vraskfen vraskgak vraskgak",
+      "varkal varkal vraskfen vraskfen vraskfen",
+      "varkor varkor vraskbir vraskkor vraskkor",
+      "varkal varkal vraskbir vraskmek vraskmek",
+      "varkor varkor vraskgak vraskvak vraskvak",
+      "varkor varkor vraskgak vraskgak vraskgak",
+      "varkal varkal vraskgak vraskfen vraskfen",
+      "varkor varkor vraskpaz vraskkor vraskkor",
+      "varkal varkal vraskpaz vraskmek vraskmek",
+      "varkor varkor varkor vraskvak vraskvak vraskvak vraskvak",
+      "varkor varkor varkor vraskvak vraskgak vraskgak vraskgak",
+      "varkal varkal varkal vraskvak vraskfen vraskfen vraskfen",
+      "varkor varkor varkor vraskmek vraskkor vraskkor vraskkor",
+      "varkal varkal varkal vraskmek vraskmek vraskmek vraskmek",
+      "varkor varkor varkor vraskshun vraskvak vraskvak vraskvak",
+      "varkor varkor varkor vraskshun vraskgak vraskgak vraskgak",
+      "varkal varkal varkal vraskshun vraskfen vraskfen vraskfen",
+      "varkor varkor varkor vraskkor vraskkor vraskkor vraskkor",
+      "varkal varkal varkal vraskkor vraskmek vraskmek vraskmek",
+      "varkor varkor varkor vraskfen vraskvak vraskvak vraskvak",
+      "varkor varkor varkor vraskfen vraskgak vraskgak vraskgak",
+      "varkal varkal varkal vraskfen vraskfen vraskfen vraskfen",
+      "varkor varkor varkor vraskbir vraskkor vraskkor vraskkor",
+      "varkal varkal varkal vraskbir vraskmek vraskmek vraskmek",
+      "varkor varkor varkor vraskgak vraskvak vraskvak vraskvak",
+      "varkor varkor varkor vraskgak vraskgak vraskgak vraskgak",
+      "varkal varkal varkal vraskgak vraskfen vraskfen vraskfen",
+      "varkor varkor varkor vraskpaz vraskkor vraskkor vraskkor",
+      "varkal varkal varkal vraskpaz vraskmek vraskmek vraskmek"
+    ]
+  },
+  "wire": {
+    "old": 3988,
+    "new": 64,
+    "retired": 0,
+    "active": 4052,
+    "base": 3924,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3988,
+    "oldNormalizedGlosses": 3988,
+    "allCodes": 4052,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 35288,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4052,
+    "opticalWords": 4052,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "vraskvak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          9
+        ]
+      ],
+      [
+        "vraskmek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          10
+        ]
+      ],
+      [
+        "vraskshun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          11
+        ]
+      ],
+      [
+        "vraskkor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          12
+        ]
+      ],
+      [
+        "vraskfen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          13
+        ]
+      ],
+      [
+        "vraskbir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          14
+        ]
+      ],
+      [
+        "vraskgak",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          15
+        ]
+      ],
+      [
+        "vraskpaz",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          16
+        ]
+      ],
+      [
+        "alvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          9,
+          17
+        ]
+      ],
+      [
+        "belvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          9
+        ]
+      ],
+      [
+        "celvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          10
+        ]
+      ],
+      [
+        "delvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          11
+        ]
+      ],
+      [
+        "elvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          12
+        ]
+      ],
+      [
+        "felvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          14
+        ]
+      ],
+      [
+        "helvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          9
+        ]
+      ],
+      [
+        "lelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          10
+        ]
+      ],
+      [
+        "melvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          11
+        ]
+      ],
+      [
+        "nelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          12
+        ]
+      ],
+      [
+        "olvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          13
+        ]
+      ],
+      [
+        "pelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          14
+        ]
+      ],
+      [
+        "qelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          15
+        ]
+      ],
+      [
+        "relvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          16
+        ]
+      ],
+      [
+        "selvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          11,
+          17
+        ]
+      ],
+      [
+        "telvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          9
+        ]
+      ],
+      [
+        "ulvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          10
+        ]
+      ],
+      [
+        "velvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          11
+        ]
+      ],
+      [
+        "welvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          12
+        ]
+      ],
+      [
+        "xelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          13
+        ]
+      ],
+      [
+        "yelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          14
+        ]
+      ],
+      [
+        "zelvrasken",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          15
+        ]
+      ],
+      [
+        "bralvrask",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          16
+        ]
+      ],
+      [
+        "dralvrask",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          12,
+          17
+        ]
+      ],
+      [
+        "fralvrask",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          9
+        ]
+      ],
+      [
+        "gralvrask",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          10
+        ]
+      ],
+      [
+        "kralvrask",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          11
+        ]
+      ],
+      [
+        "tralvrask",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          12
+        ]
+      ],
+      [
+        "bralvrasen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          13
+        ]
+      ],
+      [
+        "dralvrasen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          14
+        ]
+      ],
+      [
+        "fralvrasen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          15
+        ]
+      ],
+      [
+        "gralvrasen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          16
+        ]
+      ],
+      [
+        "kralvrasen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          13,
+          17
+        ]
+      ],
+      [
+        "tralvrasen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          9
+        ]
+      ],
+      [
+        "bralvrakor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          10
+        ]
+      ],
+      [
+        "dralvrakor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          11
+        ]
+      ],
+      [
+        "fralvrakor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          12
+        ]
+      ],
+      [
+        "gralvrakor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          13
+        ]
+      ],
+      [
+        "kralvrakor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          14
+        ]
+      ],
+      [
+        "tralvrakor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          15
+        ]
+      ],
+      [
+        "bralvrarum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          16
+        ]
+      ],
+      [
+        "dralvrarum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          14,
+          17
+        ]
+      ],
+      [
+        "fralvrarum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          9
+        ]
+      ],
+      [
+        "gralvrarum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          10
+        ]
+      ],
+      [
+        "kralvrarum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          11
+        ]
+      ],
+      [
+        "tralvrarum",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          12
+        ]
+      ],
+      [
+        "bralvrarat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          13
+        ]
+      ],
+      [
+        "dralvrarat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          14
+        ]
+      ],
+      [
+        "fralvrarat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          15
+        ]
+      ],
+      [
+        "gralvrarat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          16
+        ]
+      ],
+      [
+        "kralvrarat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          15,
+          17
+        ]
+      ],
+      [
+        "tralvrarat",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          16,
+          15,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression": {
+    "audit": true,
+    "replay": true,
+    "fresh": true,
+    "countExamples": true,
+    "stress": true,
+    "scopeRows": true,
+    "counters": true
+  },
+  "milestones": {
+    "passed": 9,
+    "total": 10,
+    "percentage": 90,
+    "change": 0,
+    "blind": "untested"
+  }
+}

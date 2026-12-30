@@ -1,4 +1,4 @@
-# Undamakna grammar · 064
+# Undamakna grammar · 066
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -146,3 +146,7 @@ Use the inherited prefix connectives **varkor** for AND, **varkal** for OR, **kr
 - [Scope and worked examples: 063](research/Undamakna-063.md)
 
 - [Scope and worked examples: 064](research/Undamakna-064.md)
+
+- [Scope and worked examples: 065](research/Undamakna-065.md)
+
+- [Scope and worked examples: 066](research/Undamakna-066.md)

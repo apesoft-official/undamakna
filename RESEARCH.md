@@ -1,4 +1,4 @@
-# Undamakna research · 064
+# Undamakna research · 066
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -59,3 +59,7 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 063 — Exact overlapping-pulse reconstruction and scope-aware decoding](research/Undamakna-063.md) — exact research, reproducible source, results and limitations.
 
 - [Undamakna research sweep 064 — Variable-width pulse support and exact mixed-domain inference](research/Undamakna-064.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 065 — Exact paired mixed-width channel discrimination](research/Undamakna-065.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 066 — Exact double-budget separation by repeated captures](research/Undamakna-066.md) — exact research, reproducible source, results and limitations.

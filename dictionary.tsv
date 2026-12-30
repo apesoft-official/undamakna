@@ -3987,3 +3987,131 @@ welshreven	Adjacent frontier extension: add an onset at the first not-yet-covere
 xelshreven	Frontier overshoot prohibition: disallow any pulse support extending beyond the specified component end even when it would otherwise maximize coverage.	064
 yelshreven	Max-frontier update: after adding a fitting pulse, set the covered frontier to the larger of its old value and the new interval's exclusive end.	064
 zelshreven	Mixed-width frontier dead end: a scan state for which neither permitted skipping nor a fitting gap-free insertion is possible.	064
+alvrasken	Paired residual-support state: ordered pair of integers giving each rival emission's remaining covered samples at the start of a scan tick.	065
+belvrasken	Sample-synchronous support equality constraint: require both emitted unions either to cover the current integer sample or to omit it.	065
+bralvrakor	Independent-clock pair frontier union: combine all local frontier possibilities from every attainable rounded signature pair at one capture, then remove dominated costs.	065
+bralvrarat	Superset separation monotonicity: if a selected capture subset excludes every common observation for a source pair, adding more capture constraints cannot reintroduce one under unchanged aggregate budgets.	065
+bralvrarum	Full-pair separation count: number of unordered distinct codebook source pairs whose common-observation frontier is empty for the specified capture subset.	065
+bralvrasen	Matching transition count: number of tested pairs of onset choices that satisfy sample-synchronous occupancy equality and both edit allowances before state merging.	065
+bralvrask	Source-side budget rectangle: independent deletion and insertion bounds for one side of a two-source observation intersection, differing in principle from the rival's bounds.	065
+celvrasken	Residual span consumption: map a nonnegative residual coverage length to one less when positive, otherwise zero, after processing a sample.	065
+delvrasken	Independent residual refresh: for one source, take the maximum of the old remaining coverage and its newly chosen onset width before consuming a sample.	065
+dralvrakor	Shared-clock signature-vector pairing: select one attainable full-schedule rounded signature vector for each candidate before computing local overlap frontiers across settings.	065
+dralvrarat	Design-wide unresolved pair set: all distinct source pairs that admit a common observation after applying every available capture setting.	065
+dralvrarum	Pair-separation coverage ceiling: total number of unordered distinct pairs among the nominated finite source codebook, equal to n(n−1)/2.	065
+dralvrasen	Paired transition branching bound: product of the two sources' at-most-one absent-onset choice and allowed positive-width choices before budget and occupancy filtering.	065
+dralvrask	Rival budget product: Cartesian product of two source-side budget rectangles, preserving their four coordinates rather than pooling them across sources.	065
+elvrasken	Paired support mismatch transition: a candidate paired step whose refreshed residual lengths differ in being zero versus positive.	065
+felvrasken	Paired coverage parity indicator: Boolean equality of the two refreshed residual lengths' positivity indicators, irrespective of their exact values.	065
+fralvrakor	Calibration-scope-safe dominance: discard inferior cost rows only within a fixed calibration correlation scope, never mixing incompatible shared vectors across settings.	065
+fralvrarat	Optimal-subset exclusion certificate: exact empty mixed-support paired frontiers for every unordered codebook pair at a selected minimum-size capture mask.	065
+fralvrarum	Mask-size discrimination maximum: greatest full-pair separation count over all tested capture subsets containing exactly a given number of settings.	065
+fralvrasen	Packed-state cardinality bound: maximum width squared times sixteen possible four-bit edit flag assignments for the paired residual automaton.	065
+fralvrask	Full-window paired oracle: enumerate all absent or width-assigned emitted pulses for both candidates, including remote insertion sites inside a specified larger test window, and intersect support keys.	065
+gelvrasken	Four-bit edit-state packing: concatenate independent binary deletion and insertion flags for the first source and then for the second source.	065
+gralvrakor	Independent-clock schedule product frontier: multiply local signature choices by capture and accumulate four-coordinate costs within each source's budget across the schedule.	065
+gralvrarat	Minimality counter-witness collection: at least one explicit rival common-observation certificate per smaller capture mask, establishing that none gives full separation.	065
+gralvrarum	Minimum full-coverage capture size: least cardinality of a capture subset whose separation count equals the entire pair coverage ceiling.	065
+gralvrasen	Signature-pair memoization: reuse a computed mixed-width local frontier for identical ordered rounded ideal-onset lists regardless of which calibration witness generated them.	065
+gralvrask	Paired oracle cost-key canonicalization: lexically sort each nondominated joint frontier's four-coordinate encodings for exact comparison with an independent solver.	065
+helvrasken	Paired automaton state index: encode residual coordinates r,s in radix maximum pulse width followed by four binary edit flags.	065
+ilvrasken	Deleted ideal tick transition: at an ideal onset location choose no new pulse and spend the source's deletion flag, regardless of existing coverage.	065
+jelvrasken	Retained ideal tick transition: at an ideal onset location choose one allowed positive width without spending a new edit flag.	065
+kelvrasken	Nonideal active tick transition: choose one allowed pulse width at a nonideal location while spending only that source's insertion flag.	065
+kralvrakor	Shared-clock outer frontier union: after forming valid per-vector-pair whole-schedule frontiers, union their cost rows and retain nondominated vectors.	065
+kralvrarat	Adversarial third-capture extension: append a legally emitted observation at the additional separating setting to each side's preexisting common two-capture witness, preserving the side's aggregate edit budget.	065
+kralvrarum	Unique minimum separating subset: exactly one subset of the minimum full-coverage capture size achieves full-pair separation.	065
+kralvrasen	Calibration-labeled local witness: a common support certificate annotated with separately attainable affine calibration parameters for its two ideal onset sequences.	065
+kralvrask	Window-independent lower-frontier comparison: check whether widening the independent brute-force insertion window beyond the locality envelope introduces any new nondominated costs.	065
+lelvrasken	Nonideal silent-onset choice: choose no new onset at a nonideal tick, without requiring the measured sample itself to be silent.	065
+melvrasken	Residual-equal successor quotient: merge two partial paired emission histories when both residuals and all four accumulated edit flags coincide at the same scan position.	065
+nelvrasken	Paired successor validity filter: reject a paired transition if either source exceeds its edit cap or cannot retain the required number of ideal onsets.	065
+olvrasken	Linked onset-history certificate: append each selected source onset and duration to a predecessor chain while merging equivalent automaton states.	065
+pelvrasken	Terminal zero-residual pair: final state in which neither alternative emits occupied samples beyond the scanned interval.	065
+qelvrasken	Paired ideal anchor union: sorted set containing every ideal onset of either nominated candidate for a single capture.	065
+relvrasken	Joint insertion locality envelope: nonnegative integer indices within one maximum allowable width of any member of the paired ideal anchor union.	065
+selvrasken	Both-rival remote insertion component: a common support component isolated from all retained ideal onsets on both sides, requiring the sole inserted pulse of each source.	065
+telvrasken	Remote common-component cancellation: erase a both-rival remote insertion component from both emissions without changing their retained ideal points or the equality of remaining supports.	065
+tralvrakor	Empty-mask ambiguity baseline: for two rival sources with zero observations the common-observation cost vector is the all-zero tuple.	065
+tralvrarat	Paired witness ablation recovery contrast: render a certified rival intersection on both source sides, then compare candidate sets before and after the additional separating observation.	065
+tralvrarum	Essential setting within unique optimum: a capture setting present in the sole minimum full-coverage subset whose removal leaves at least one pair unresolved.	065
+tralvrasen	Recomputed rounded witness check: generate both local ideal onset lists again from their recorded rational parameter witnesses and specified capture setting.	065
+tralvrask	Paired state-visit count: total number of retained joint residual-and-edit states processed across scan ticks, counting revisits at different ticks separately.	065
+ulvrasken	Remote insertion dominance certificate: common observation with a remote component has an alternative with both insertion coordinates reduced by one and unchanged deletion coordinates.	065
+velvrasken	Finite envelope completeness claim: every nondominated common-observation edit cost has a witness whose inserted onsets lie inside the joint insertion locality envelope.	065
+vraskbir	Shared-clock-only exclusion predicate: a selected mixed-support frontier is nonempty with independent per-capture calibration but empty when each source must keep its own affine calibration fixed across captures.	065
+vraskfen	Zero-edit mixed-support overlap predicate: the selected capture mask admits a common observation whose four source-specific edit costs are all zero.	065
+vraskgak	Multirow joint-edit frontier predicate: the selected capture mask has at least two distinct nondominated four-coordinate common-observation costs.	065
+vraskkor	Reference ambiguity resolution predicate: the reference two-capture overlap holds but the selected capture mask has an empty independent-clock common-observation frontier.	065
+vraskmek	Selected-mask mixed-support separation predicate: the exact independent-clock paired frontier for the two nominated source patterns and selected capture mask is empty.	065
+vraskpaz	Fully saturated joint cost predicate: a nondominated common-observation cost for the selected mask has all four independent unit-budget coordinates equal to one.	065
+vraskshun	Reference two-capture overlap predicate: the nominated source pair admits a common observation specifically at the inherited settings indexed 2 and 3.	065
+vraskvak	Selected-mask mixed-support overlap predicate: two nominated source patterns have a nonempty common-observation cost frontier under the independent-clock, per-pulse-width model.	065
+welvrasken	Residual flush extension: augment each eligible onset tick with its next maximum-width-minus-one sample ticks so all possible occupancy is examined.	065
+xelvrasken	Gap skipping validity condition: an unvisited interval between selected scan ticks can be skipped only after both residual-support coordinates reach zero.	065
+yelvrasken	Sparse paired scan tick union: union of occupancy flush extensions of all indices in the joint insertion locality envelope.	065
+zelvrasken	Unrestricted-to-finite Pareto reduction: use remote-component cancellation to reduce the infinite nonnegative insertion-location domain to finite ticks without losing a nondominated joint edit vector.	065
+alzharnen	Multi-insertion support chain: a sequence of connected pulse intervals introduced by two or more distinct nonideal onsets of one source.	066
+belzharnen	Inserted-chain anchor distance: minimum number of interval-to-interval adjacency links through inserted pulses needed to reach a retained ideal interval.	066
+bralzharat	Extra-observation budget depletion: an additional independently calibrated capture may force a rival to spend more edits than remain after explaining preceding observations.	066
+bralzharen	Single-budget coverage deficit: difference between all unordered source pairs and those separated under one specified choice of operation bounds.	066
+bralzharn	Deletion-only budget enlargement: increase each alternative's deletion allowance from one to two while leaving its insertion allowance at one.	066
+bralzharok	Setting multiplicity vector: ordered nonnegative integer counts specifying the number of times each active capture setting is independently repeated.	066
+bralzharum	Repeated-setting coverage envelope: maximum number of separated pairs attainable over all setting multiplicities of one fixed given total length.	066
+celzharnen	Insertion-only component size bound: total span of a connected component containing at most K inserted positive pulses and no retained ideal pulse is no greater than K times maximum width.	066
+delzharnen	Generalized joint locality radius: product K times maximum width, where K is the larger allowed insertion count of either competing source.	066
+dralzharat	Repeatable zero-edit obstruction: if two candidates can share an observation with zero edits at every available setting, no independent repetitions of those settings alone can distinguish them.	066
+dralzharen	Coverage-loss increment: drop in separated-pair count caused by raising one or both operation budgets while fixing the observation setting subset.	066
+dralzharn	Insertion-only budget enlargement: increase each alternative's insertion allowance from one to two while leaving its deletion allowance at one.	066
+dralzharok	Multiset capture length: sum of the entries of a setting multiplicity vector.	066
+dralzharum	Repeated-setting coverage plateau: successive tested total capture lengths have the same maximum separated-pair count.	066
+elzharnen	Multi-pulse paired locality envelope: union of nonnegative integer positions at distance at most the generalized joint locality radius from any ideal onset on either source side.	066
+felzharnen	Anchorless multi-pulse common component: a connected common observed support interval containing no retained ideal onset of either competing sequence.	066
+fralzharat	Full-budget repeated witness replay: evaluate an explicit common-observation certificate against a known-code decoder using the doubled aggregate operation allowances.	066
+fralzharen	Asymmetric budget sensitivity: compare the pair coverage losses from separately doubling deletion versus insertion allowance.	066
+fralzharn	Symmetric double-budget enlargement: increase both operation allowances from one to two independently for each alternative.	066
+fralzharok	Independent repeated-capture product: repeat the same setting's feasible local signature frontier once for each occurrence while keeping a common whole-schedule edit cap.	066
+fralzharum	Minimum repeated-capture full-separation length: least total number of independent captures over available settings for which some multiplicity vector separates all pairs at the selected budget.	066
+gelzharnen	Anchorless component erasure count: ordered pair of the numbers of inserted pulses removed on the two sides when deleting an entire anchorless common component.	066
+gralzharat	Old-budget rejection contrast: compare true-source retention of the same doubled-corruption schedule under the old unit-bound decoder and the new doubled-bound decoder.	066
+gralzharen	Double-budget best-distinct setting size: minimum number of distinct available settings attaining the highest separation count possible at the doubled bounds.	066
+gralzharn	Budget rectangle inclusion monotonicity: a common observation permitted under smaller operation caps remains permitted when every cap is weakly increased.	066
+gralzharok	Capture order invariance: for independent calibration, identical setting multiplicities produce the same attainable aggregate edit vectors regardless of observation ordering.	066
+gralzharum	Multiplicity-minimality exhaustion certificate: all setting count vectors of every strictly smaller total length fail to attain full pair separation.	066
+helzharnen	Anchorless component Pareto cancellation: deleting an anchorless common component from both emissions simultaneously reduces their insertion counts by their respective erasure counts without changing ideal deletions.	066
+ilzharnen	Retained-anchor path bound: any inserted onset belonging to a component with an ideal anchor on its side lies within K maximum-width units of some retained ideal onset.	066
+jelzharnen	Rival-side anchor distance bound: when one side's component contains only inserted pulses and the other contains an ideal anchor, all its inserted onsets lie within the insertion-only total component span of that anchor.	066
+kelzharnen	General multi-insertion finite-envelope theorem: all nondominated paired mixed-width edit costs admit a witness with each inserted onset inside the generalized locality envelope.	066
+kralzharat	Repeat-design ablation ambiguity: remove occurrence constraints from a separating repeated schedule and test whether competing known source candidates survive.	066
+kralzharen	Strong-model unresolved pair certificate: same full observed capture schedule generated by two distinct source alternatives inside the larger edit caps.	066
+kralzharn	Budget-induced separation antitonicity: a codeword pair separable at a larger edit budget is still separable at every coordinatewise smaller budget for the same settings.	066
+kralzharok	Fixed-length multiplicity enumeration: enumerate nonnegative integer vectors over the available settings whose coordinate sum equals the capture length.	066
+kralzharum	Repeated-capture multiplicity tie set: all distinct multiplicity vectors achieving the same maximum coverage at a specified total length.	066
+lelzharnen	Double-width-radius specialization: with two allowed insertions and a maximum duration M the generalized locality radius equals 2M.	066
+melzharnen	Ternary edit counter: integer variable with allowed values zero, one and two tracking one source-side operation count.	066
+nelzharnen	Mixed-radix generalized edit state: two residual coverage coordinates followed by four counters with independently specified bounded integer domains.	066
+olzharnen	Double-budget packed-state capacity: M squared times 81, maximum possible paired residual-and-four-counter states for a width limit M and edit caps two.	066
+pelzharnen	Counter choice saturation guard: allow a new operation only when its corresponding current integer count is strictly below its prescribed limit.	066
+qelzharnen	Multiple-deletion retained-anchor guard: reject a partial state when candidate ideal cardinality minus accumulated deletions falls below the required minimum retained count.	066
+relzharnen	Counter-valued predecessor merge: identify partial histories with identical current residuals and four integer operation counters after the same scanned tick.	066
+selzharnen	Two-deletion subset enumeration: enumerate every subset of an ideal list of cardinality zero, one or two without replacement.	066
+telzharnen	Two-insertion subset enumeration: enumerate every distinct nonideal location subset of cardinality at most two inside a declared finite test window.	066
+tralzharat	Repeat-design scope limitation: a minimum repetition guarantee established with independently selectable calibration parameters per capture must not be generalized to other media or unmodeled calibration laws.	066
+tralzharen	Unit-model regression projection: recover all original unit-bound distinct-setting separation counts from the generalized solver and compare them with the saved prior exact design.	066
+tralzharn	Budget-lattice corner comparison: compare full separation outcomes at the four deletion-insertion bound pairs (1,1), (2,1), (1,2), and (2,2).	066
+tralzharok	Stars-and-bars multiplicity count: the number of four-setting multiplicity vectors of total length n equals the binomial coefficient (n+3 choose 3).	066
+tralzharum	Certified repeat-placement recommendation: choose an enumerated full-separating multiplicity vector of minimum length, with no requirement that its entries be binary.	066
+ulzharnen	Binary support-mask assignment: map each occupied integer sample to a bit position and combine independently chosen pulse intervals by bitwise OR.	066
+velzharnen	Support-key counter-set bit encoding: represent all attainable deletion-insertion pairs 0–2 for one support mask with nine membership bits.	066
+welzharnen	Paired counter-mask Cartesian expansion: decode two support-key membership bit sets into all feasible four-coordinate shared-observation cost tuples.	066
+xelzharnen	Finite-oracle storage ceiling: greatest sample index that must fit in the declared fixed-width binary mask used for exact support enumeration.	066
+yelzharnen	Insertion-envelope extension audit: compare the generalized paired optimizer against explicit emission subset and width enumeration with a wider finite insertion window.	066
+zelzharnen	Nested edit-budget frontier projection: restrict the computed double-budget nondominated cost set to a smaller coordinatewise budget before schedule combination.	066
+zharnbir	Budget-induced pair-coverage reduction predicate: the number of separated pairs at two deletions and two insertions is lower than at one of each for the same distinct-setting subset.	066
+zharnfen	Insertion-doubled full-separation predicate: the selected distinct-setting subset distinguishes every pair with one deletion and two insertions per alternative.	066
+zharngak	Repeated-setting length feasibility predicate: at the stated total capture count there is at least one multiset of available capture settings giving full pair separation under double edit bounds.	066
+zharnkor	Deletion-doubled full-separation predicate: the selected distinct-setting subset distinguishes all source pairs with two deletions and one insertion per alternative.	066
+zharnmek	Double-budget unresolved-design predicate: at least one distinct source pair can reproduce common observations at the specified nonrepeated capture subset under two deletions and two insertions per alternative.	066
+zharnpaz	Repeated-setting length singleton-optimum predicate: exactly one setting multiset of the stated capture length gives full pair separation under double edit bounds.	066
+zharnshun	Unit-to-double budget guarantee loss predicate: the specified distinct-setting subset separates every pair at unit edit bounds but not at double bounds.	066
+zharnvak	Double-budget distinct-setting separation predicate: the specified nonrepeated capture subset separates all source pairs with up to two deletions and two insertions per alternative.	066
