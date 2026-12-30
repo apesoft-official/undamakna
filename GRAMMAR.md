@@ -1,4 +1,4 @@
-# Undamakna grammar · 070
+# Undamakna grammar · 071
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -205,3 +205,7 @@ For example, suppose a complete path is possible with one change, and none is po
 ## Erasure and retention scope (070)
 
 Eight batch predicates extend the inherited prefix three-valued grammar. **varkor svalmin svalsol**: a path fits with at most one erasure, and minimum erasure count is one. True in a one-width rescue; false in a compatible unerased batch; unknown in absent context. **krevneg svaltor** remains unknown if no constraint family is available. An optional erasure is not a necessarily retained observation. [Full grammar and examples](research/Undamakna-070.md).
+
+## Modular check scope (071)
+
+Eight typed predicates describe joint residue-check support under declared data and check budgets. **varkor rymmin rymtor** means one data miss suffices, and zero data misses do not. True on one-data batch 5, false on clean batch 0, unknown without observations. The prefix connectives retain three-valued occurrence semantics. [Full grammar and examples](research/Undamakna-071.md).

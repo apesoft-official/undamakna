@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 070 · 30 December 2026**
+**Public edition 071 · 30 December 2026**
 
-The register contains 4,372 distinct provisional headwords from research records 001–048 and verified records 050–070. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,436 distinct provisional headwords from research records 001–048 and verified records 050–071. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 071](research/Undamakna-071.md) adds 64 words and tests separately acquired modular checks. With one data replacement, both-check radius-one inference retained every original tuple and uniquely corrected ten of 24 changed positions. Two cancelling changes and coherent replacements break that premise.
 
 - [Can two sounds fill one silence?](proposals/handoff.md) introduces 13 written proposals. Of 63,726 valid cases, 3,960 needed both sounds to fill the gap. Asking whether the sounds were separated, touching or overlapping resolved every ambiguity left by describing each sound separately on this grid.
 
@@ -46,7 +48,9 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Register comparison](register-070-results.json) · All 4,372 headwords match the [070 research export](research/Undamakna-070-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-070.cjs` to reproduce the comparison.
+[Register comparison](register-071-results.json) · All 4,436 headwords match the [071 research export](research/Undamakna-071-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-071.cjs` to reproduce the comparison.
+
+The [071 experiment](research/Undamakna-071.md) recovered 1,800 simulated support captures; check filtering is conditional on declared error budgets and does not authenticate intent.
 
 The [070 experiment](research/Undamakna-070.md) recovered 1,500 simulated support captures and distinguishes an erased observation from a recovered source. No independent blind recovery.
 
@@ -104,5 +108,7 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 068 additions](dictionary/sweep-068.md) (64)
 - [Sweep 069 additions](dictionary/sweep-069.md) (64)
 - [Sweep 070 additions](dictionary/sweep-070.md) (64)
+
+- [Sweep 071 additions](dictionary/sweep-071.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

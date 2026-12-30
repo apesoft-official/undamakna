@@ -1,0 +1,113 @@
+{
+  "sourceSweep": "071",
+  "baseSweep": "070 verified",
+  "status": "Reviewed language-only research; no license change; no sealed blind assets",
+  "files": {
+    "Undamakna-071-Signal.js": {
+      "sha256": "f492c537e37ef5249685cdfc11889a8196f031c8a00b5e0c974ec16fe7777373",
+      "characters": 6179
+    },
+    "Undamakna-071-Inference.js": {
+      "sha256": "3767eccc782b5fff7932386c78425017f6356b637e44ed2eb98bf53f656c81dd",
+      "characters": 7128
+    },
+    "Undamakna-071-Grammar.js": {
+      "sha256": "546edd3ebbc1f9fbff05178cca7d1249064bd9a70904d6f021f5d14a4bc27db4",
+      "characters": 2465
+    },
+    "Undamakna-071-Lexicon.js": {
+      "sha256": "5862a9d0e4108b4ba749222dd469379702c406c52dfeb6aea44bf02ff8e77bf9",
+      "characters": 4391
+    },
+    "Undamakna-071-Words.json": {
+      "sha256": "ca2f360789e30e60b6de9f5c48fbce0be459a3af629239e0077317eb9bcf29d7",
+      "characters": 12013
+    },
+    "Undamakna-071-Statements.json": {
+      "sha256": "02bf1c7301f2992c6b6106344102944cbbe9b2ec6c5393a141ec80b8f70ecb03",
+      "characters": 2440
+    },
+    "Undamakna-071-Dictionary.jsonl": {
+      "sha256": "7f22d738abbedac38d74d3a1fad937483091e551538daf1d0719918b222a1e9f",
+      "characters": 593794
+    },
+    "Undamakna-071-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-071-Results.json": {
+      "sha256": "48fd194e14f98242ab0ae20fd339f25cf718c58500dcd63135774217857b7203",
+      "characters": 80164
+    },
+    "Undamakna-071-Wave-Log-01.jsonl": {
+      "sha256": "d75c6fcac544dc553a011c55fa9ddc7481f9dd1324c48dd67645b7267d41477a",
+      "characters": 108893
+    },
+    "Undamakna-071-Inference-Log-01.jsonl": {
+      "sha256": "746eb45a78bf75835e8928f8ca0a3a8c58b33c4f346d93d68cd56c567c1dbb05",
+      "characters": 20234
+    },
+    "Undamakna-071-Wave-Log-02.jsonl": {
+      "sha256": "094cc5220f130c2a180329c81aaa695fbb2094bac444d8b5badeefee6cafa50e",
+      "characters": 110128
+    },
+    "Undamakna-071-Inference-Log-02.jsonl": {
+      "sha256": "65a1f26f14f2541d22a634b6abf82d786d5f03e52d58deb06cf9d6984b5a7826",
+      "characters": 20573
+    },
+    "Undamakna-071-Wave-Log-03.jsonl": {
+      "sha256": "62c074ba8e65975cac3d40c8a09acb74ae526761d7be88bd9051f178e614dd04",
+      "characters": 110131
+    },
+    "Undamakna-071-Inference-Log-03.jsonl": {
+      "sha256": "428f7a157e69cc04d2e61714c56672f18df99ff9b2935499886d830a248240e5",
+      "characters": 20612
+    },
+    "Undamakna-071-Wave-Log-04.jsonl": {
+      "sha256": "bcfdb5b9a9b83d13af9138311f4e0a67b999b8b6fea1b1f3665efe6ce57f4c89",
+      "characters": 111301
+    },
+    "Undamakna-071-Inference-Log-04.jsonl": {
+      "sha256": "b856f742a59195496357b838d9756fd50c612934fd4c74cd9bfd43670f544fc8",
+      "characters": 20636
+    },
+    "Undamakna-071-Wave-Log-05.jsonl": {
+      "sha256": "f1e9d944d22997da4d070b69b45936f59a413376f16e9eee3b1bc0106106cdef",
+      "characters": 109826
+    },
+    "Undamakna-071-Inference-Log-05.jsonl": {
+      "sha256": "464446eee075dd87130e652013b3fcb546ec066179ff4b21e5799dca7ab1f102",
+      "characters": 20577
+    },
+    "Undamakna-071-Run.js": {
+      "sha256": "af007cdbdb8ddda6d31af5a3ea739c8505fa0b5b004030613b2b2c4689eed31c",
+      "characters": 1576
+    },
+    "Undamakna-071.md": {
+      "sha256": "50da2bca2e0bd8e036e96ef57da27e4d4fad56a31018dedef84aca4aae90877d",
+      "characters": 21631
+    }
+  },
+  "dependencies": {
+    "Undamakna-063-Calibration.js": {
+      "sha256": "3b3e096cd75fef324a5b829b06d479c82784b44733620b6d51550e1e58e4f53c",
+      "characters": 5123
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65",
+      "characters": 7288
+    },
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551",
+      "characters": 8112
+    },
+    "Undamakna-068-Results.json": {
+      "sha256": "2bee39ff1055602df417e0d52546ef81c3be3353a8d0fe4aeaba51b27b9d6ed1",
+      "characters": 358520
+    },
+    "Undamakna-070-Dictionary.jsonl": {
+      "sha256": "ae86936c52d3cfb564ed8f77e2287e283299918457da9e9e129ca1532269f5ed",
+      "characters": 582168
+    }
+  }
+}

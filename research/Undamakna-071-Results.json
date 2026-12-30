@@ -1,0 +1,4722 @@
+{
+  "ledger": {
+    "prior": 4372,
+    "additions": 64,
+    "retired": 0,
+    "active": 4436,
+    "base": 4308,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 62
+  },
+  "signal": {
+    "seed": 71031,
+    "policies": [
+      {
+        "name": "alternating-clean-double",
+        "budgets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "alternating-clean-double-reverse",
+        "budgets": [
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "alternating-deletion-insertion",
+        "budgets": [
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "alternating-deletion-insertion-reverse",
+        "budgets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      {
+        "name": "ramp",
+        "budgets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      {
+        "name": "ramp-reverse",
+        "budgets": [
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "batches": 120,
+    "messages": 720
+  },
+  "inference": {
+    "tiny": {
+      "inputs": 81,
+      "cases": 972,
+      "errors": 0
+    },
+    "distance": {
+      "codewords": 4096,
+      "minimum": 2,
+      "differenceHistogram": [
+        0,
+        0,
+        6,
+        124,
+        537,
+        1596,
+        1832
+      ],
+      "unorderedPairs": [
+        0,
+        0,
+        12288,
+        253952,
+        1099776,
+        3268608,
+        3751936
+      ],
+      "witness": {
+        "zero": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "other": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          0
+        ]
+      },
+      "cancel": {
+        "a": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          4,
+          0,
+          4,
+          0
+        ],
+        "checksA": [
+          0,
+          0
+        ],
+        "checksB": [
+          0,
+          0
+        ]
+      }
+    },
+    "arithmetic": {
+      "inverseResidues": [
+        1,
+        3,
+        5,
+        7
+      ],
+      "divisionCases": 64,
+      "zeroSolution": 21,
+      "oneSolution": 32,
+      "multiSolution": 11,
+      "singleDataChecks": 28,
+      "sumDetectionFailures": 0,
+      "weightAnnihilations": 4,
+      "locatable": 24,
+      "locationAmbiguities": 4,
+      "errors": 0
+    },
+    "audit": {
+      "batches": 120,
+      "oracleCases": 840,
+      "tupleTrials": 3440640,
+      "oracleErrors": 0,
+      "monotone": 720,
+      "monotoneErrors": 0,
+      "captures": 1800,
+      "exact": 1800,
+      "emittedSupportErrors": 0
+    },
+    "summaries": {
+      "clean": {
+        "local": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 9,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 457,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 64,
+          "falseUnique": 0,
+          "ambiguous": 32,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 64
+        },
+        "sum0": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 14,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 111,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 71,
+          "falseUnique": 0,
+          "ambiguous": 25,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 71
+        },
+        "both0": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 17,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 48,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 78,
+          "falseUnique": 0,
+          "ambiguous": 18,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 78
+        },
+        "sum1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 8,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 1223,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 32,
+          "falseUnique": 0,
+          "ambiguous": 64,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 32
+        },
+        "both1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 14,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 373,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 56,
+          "falseUnique": 0,
+          "ambiguous": 40,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 56
+        },
+        "both2": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 1539,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1check1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 2804,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 14,
+          "falseUnique": 0,
+          "ambiguous": 82,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 14
+        }
+      },
+      "one-data": {
+        "local": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 7,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 7,
+          "candidateTuples": 962,
+          "positions": 96,
+          "originalSupported": 79,
+          "uniqueCorrect": 42,
+          "falseUnique": 10,
+          "ambiguous": 44,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 10,
+          "cleanCorrect": 42
+        },
+        "sum0": {
+          "batches": 24,
+          "empty": 11,
+          "tupleRetained": 7,
+          "emittedTupleRetained": 2,
+          "uniqueTupleCorrect": 1,
+          "uniqueTupleWrong": 2,
+          "candidateTuples": 233,
+          "positions": 96,
+          "originalSupported": 44,
+          "uniqueCorrect": 13,
+          "falseUnique": 4,
+          "ambiguous": 35,
+          "conflict": 44,
+          "changedPositions": 24,
+          "changedCorrect": 1,
+          "changedWrong": 2,
+          "cleanCorrect": 12
+        },
+        "both0": {
+          "batches": 24,
+          "empty": 13,
+          "tupleRetained": 7,
+          "emittedTupleRetained": 0,
+          "uniqueTupleCorrect": 2,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 60,
+          "positions": 96,
+          "originalSupported": 36,
+          "uniqueCorrect": 12,
+          "falseUnique": 1,
+          "ambiguous": 31,
+          "conflict": 52,
+          "changedPositions": 24,
+          "changedCorrect": 2,
+          "changedWrong": 1,
+          "cleanCorrect": 10
+        },
+        "sum1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 2,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 1928,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 0,
+          "uniqueTupleCorrect": 10,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 497,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 44,
+          "falseUnique": 0,
+          "ambiguous": 52,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 10,
+          "changedWrong": 0,
+          "cleanCorrect": 34
+        },
+        "both2": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 0,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 1810,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1check1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 6,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 3239,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        }
+      },
+      "two-cancel": {
+        "local": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 1,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 13,
+          "candidateTuples": 1175,
+          "positions": 96,
+          "originalSupported": 51,
+          "uniqueCorrect": 31,
+          "falseUnique": 34,
+          "ambiguous": 31,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 34,
+          "cleanCorrect": 31
+        },
+        "sum0": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 1,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 16,
+          "candidateTuples": 347,
+          "positions": 96,
+          "originalSupported": 51,
+          "uniqueCorrect": 34,
+          "falseUnique": 35,
+          "ambiguous": 27,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 35,
+          "cleanCorrect": 34
+        },
+        "both0": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 1,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 18,
+          "candidateTuples": 149,
+          "positions": 96,
+          "originalSupported": 51,
+          "uniqueCorrect": 36,
+          "falseUnique": 38,
+          "ambiguous": 22,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 38,
+          "cleanCorrect": 36
+        },
+        "sum1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 2,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 6,
+          "candidateTuples": 2310,
+          "positions": 96,
+          "originalSupported": 67,
+          "uniqueCorrect": 12,
+          "falseUnique": 12,
+          "ambiguous": 72,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 12,
+          "cleanCorrect": 12
+        },
+        "both1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 2,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 10,
+          "candidateTuples": 710,
+          "positions": 96,
+          "originalSupported": 61,
+          "uniqueCorrect": 26,
+          "falseUnique": 26,
+          "ambiguous": 44,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 26,
+          "cleanCorrect": 26
+        },
+        "both2": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 1845,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1check1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 2,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 4653,
+          "positions": 96,
+          "originalSupported": 91,
+          "uniqueCorrect": 8,
+          "falseUnique": 2,
+          "ambiguous": 86,
+          "conflict": 0,
+          "changedPositions": 48,
+          "changedCorrect": 0,
+          "changedWrong": 2,
+          "cleanCorrect": 8
+        }
+      },
+      "coherent": {
+        "local": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 3,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 9,
+          "candidateTuples": 1303,
+          "positions": 96,
+          "originalSupported": 75,
+          "uniqueCorrect": 41,
+          "falseUnique": 15,
+          "ambiguous": 40,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 15,
+          "cleanCorrect": 41
+        },
+        "sum0": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 2,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 13,
+          "candidateTuples": 423,
+          "positions": 96,
+          "originalSupported": 75,
+          "uniqueCorrect": 45,
+          "falseUnique": 15,
+          "ambiguous": 36,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 15,
+          "cleanCorrect": 45
+        },
+        "both0": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 2,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 14,
+          "candidateTuples": 270,
+          "positions": 96,
+          "originalSupported": 75,
+          "uniqueCorrect": 48,
+          "falseUnique": 17,
+          "ambiguous": 31,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 17,
+          "cleanCorrect": 48
+        },
+        "sum1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 4,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 8,
+          "candidateTuples": 2631,
+          "positions": 96,
+          "originalSupported": 84,
+          "uniqueCorrect": 24,
+          "falseUnique": 8,
+          "ambiguous": 64,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 8,
+          "cleanCorrect": 24
+        },
+        "both1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 3,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 11,
+          "candidateTuples": 1429,
+          "positions": 96,
+          "originalSupported": 78,
+          "uniqueCorrect": 36,
+          "falseUnique": 11,
+          "ambiguous": 49,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 11,
+          "cleanCorrect": 36
+        },
+        "both2": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 3,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 3584,
+          "positions": 96,
+          "originalSupported": 86,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1check1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 8,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 5075,
+          "positions": 96,
+          "originalSupported": 86,
+          "uniqueCorrect": 11,
+          "falseUnique": 3,
+          "ambiguous": 82,
+          "conflict": 0,
+          "changedPositions": 24,
+          "changedCorrect": 0,
+          "changedWrong": 3,
+          "cleanCorrect": 11
+        }
+      },
+      "check-only": {
+        "local": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 7,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 462,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 60,
+          "falseUnique": 0,
+          "ambiguous": 36,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 60
+        },
+        "sum0": {
+          "batches": 24,
+          "empty": 9,
+          "tupleRetained": 11,
+          "emittedTupleRetained": 11,
+          "uniqueTupleCorrect": 4,
+          "uniqueTupleWrong": 1,
+          "candidateTuples": 213,
+          "positions": 96,
+          "originalSupported": 58,
+          "uniqueCorrect": 32,
+          "falseUnique": 1,
+          "ambiguous": 27,
+          "conflict": 36,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 32
+        },
+        "both0": {
+          "batches": 24,
+          "empty": 15,
+          "tupleRetained": 3,
+          "emittedTupleRetained": 3,
+          "uniqueTupleCorrect": 2,
+          "uniqueTupleWrong": 3,
+          "candidateTuples": 124,
+          "positions": 96,
+          "originalSupported": 32,
+          "uniqueCorrect": 20,
+          "falseUnique": 4,
+          "ambiguous": 12,
+          "conflict": 60,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 20
+        },
+        "sum1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 11,
+          "emittedTupleRetained": 11,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 2187,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1": {
+          "batches": 24,
+          "empty": 5,
+          "tupleRetained": 3,
+          "emittedTupleRetained": 3,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 3,
+          "candidateTuples": 1045,
+          "positions": 96,
+          "originalSupported": 70,
+          "uniqueCorrect": 13,
+          "falseUnique": 4,
+          "ambiguous": 59,
+          "conflict": 20,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 13
+        },
+        "both2": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 3,
+          "emittedTupleRetained": 3,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 3537,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        },
+        "both1check1": {
+          "batches": 24,
+          "empty": 0,
+          "tupleRetained": 24,
+          "emittedTupleRetained": 24,
+          "uniqueTupleCorrect": 0,
+          "uniqueTupleWrong": 0,
+          "candidateTuples": 3104,
+          "positions": 96,
+          "originalSupported": 96,
+          "uniqueCorrect": 0,
+          "falseUnique": 0,
+          "ambiguous": 96,
+          "conflict": 0,
+          "changedPositions": 0,
+          "changedCorrect": 0,
+          "changedWrong": 0,
+          "cleanCorrect": 0
+        }
+      }
+    },
+    "witnesses": {
+      "conflict": {
+        "mode": "one-data",
+        "t": 1,
+        "truth": [
+          3,
+          1,
+          3,
+          3
+        ],
+        "emit": [
+          3,
+          5,
+          3,
+          3
+        ],
+        "checks": [
+          2,
+          2
+        ],
+        "emittedChecks": [
+          2,
+          2
+        ],
+        "bad": [
+          1
+        ],
+        "badChecks": [],
+        "D": [
+          8,
+          40,
+          10,
+          8
+        ],
+        "C": [
+          4,
+          4
+        ],
+        "methods": {
+          "local": {
+            "count": 4,
+            "projection": [
+              8,
+              40,
+              10,
+              8
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "sum0": {
+            "count": 1,
+            "projection": [
+              8,
+              8,
+              2,
+              8
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": 1739
+          },
+          "both0": {
+            "count": 0,
+            "projection": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "sum1": {
+            "count": 9,
+            "projection": [
+              138,
+              42,
+              138,
+              138
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": null
+          },
+          "both1": {
+            "count": 3,
+            "projection": [
+              10,
+              34,
+              10,
+              136
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": null
+          },
+          "both2": {
+            "count": 11,
+            "projection": [
+              238,
+              110,
+              238,
+              187
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": null
+          },
+          "both1check1": {
+            "count": 21,
+            "projection": [
+              170,
+              59,
+              138,
+              255
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          }
+        },
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      "rescue": {
+        "mode": "one-data",
+        "t": 5,
+        "truth": [
+          2,
+          5,
+          2,
+          4
+        ],
+        "emit": [
+          2,
+          5,
+          4,
+          4
+        ],
+        "checks": [
+          5,
+          2
+        ],
+        "emittedChecks": [
+          5,
+          2
+        ],
+        "bad": [
+          2
+        ],
+        "badChecks": [],
+        "D": [
+          4,
+          32,
+          16,
+          16
+        ],
+        "C": [
+          32,
+          4
+        ],
+        "methods": {
+          "local": {
+            "count": 1,
+            "projection": [
+              4,
+              32,
+              16,
+              16
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": 1380
+          },
+          "sum0": {
+            "count": 0,
+            "projection": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "both0": {
+            "count": 0,
+            "projection": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "sum1": {
+            "count": 4,
+            "projection": [
+              5,
+              40,
+              20,
+              20
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": null
+          },
+          "both1": {
+            "count": 1,
+            "projection": [
+              4,
+              32,
+              4,
+              16
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": 1364
+          },
+          "both2": {
+            "count": 6,
+            "projection": [
+              84,
+              51,
+              84,
+              153
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": null
+          },
+          "both1check1": {
+            "count": 7,
+            "projection": [
+              21,
+              108,
+              20,
+              20
+            ],
+            "truth": true,
+            "emitted": false,
+            "singleton": null
+          }
+        },
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      "cancel": {
+        "mode": "two-cancel",
+        "t": 0,
+        "truth": [
+          0,
+          2,
+          2,
+          1
+        ],
+        "emit": [
+          4,
+          2,
+          6,
+          1
+        ],
+        "checks": [
+          5,
+          6
+        ],
+        "emittedChecks": [
+          5,
+          6
+        ],
+        "bad": [
+          0,
+          2
+        ],
+        "badChecks": [],
+        "D": [
+          27,
+          239,
+          66,
+          78
+        ],
+        "C": [
+          32,
+          206
+        ],
+        "methods": {
+          "local": {
+            "count": 224,
+            "projection": [
+              27,
+              239,
+              66,
+              78
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "sum0": {
+            "count": 30,
+            "projection": [
+              27,
+              239,
+              66,
+              78
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "both0": {
+            "count": 19,
+            "projection": [
+              27,
+              239,
+              66,
+              78
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "sum1": {
+            "count": 166,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          },
+          "both1": {
+            "count": 103,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          },
+          "both2": {
+            "count": 247,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          },
+          "both1check1": {
+            "count": 929,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          }
+        },
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "coherent": {
+        "mode": "coherent",
+        "t": 0,
+        "truth": [
+          0,
+          3,
+          1,
+          0
+        ],
+        "emit": [
+          0,
+          6,
+          1,
+          0
+        ],
+        "checks": [
+          4,
+          1
+        ],
+        "emittedChecks": [
+          7,
+          7
+        ],
+        "bad": [
+          1
+        ],
+        "badChecks": [
+          0,
+          1
+        ],
+        "D": [
+          1,
+          64,
+          19,
+          1
+        ],
+        "C": [
+          197,
+          129
+        ],
+        "methods": {
+          "local": {
+            "count": 3,
+            "projection": [
+              1,
+              64,
+              19,
+              1
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "sum0": {
+            "count": 3,
+            "projection": [
+              1,
+              64,
+              19,
+              1
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "both0": {
+            "count": 2,
+            "projection": [
+              1,
+              64,
+              18,
+              1
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "sum1": {
+            "count": 31,
+            "projection": [
+              255,
+              255,
+              23,
+              255
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "both1": {
+            "count": 9,
+            "projection": [
+              19,
+              69,
+              19,
+              83
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "both2": {
+            "count": 72,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          },
+          "both1check1": {
+            "count": 42,
+            "projection": [
+              255,
+              255,
+              23,
+              255
+            ],
+            "truth": false,
+            "emitted": true,
+            "singleton": null
+          }
+        },
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "check": {
+        "mode": "check-only",
+        "t": 0,
+        "truth": [
+          3,
+          1,
+          7,
+          4
+        ],
+        "emit": [
+          3,
+          1,
+          7,
+          4
+        ],
+        "checks": [
+          7,
+          2
+        ],
+        "emittedChecks": [
+          1,
+          2
+        ],
+        "bad": [],
+        "badChecks": [
+          0
+        ],
+        "D": [
+          40,
+          78,
+          197,
+          27
+        ],
+        "C": [
+          95,
+          239
+        ],
+        "methods": {
+          "local": {
+            "count": 128,
+            "projection": [
+              40,
+              78,
+              197,
+              27
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          },
+          "sum0": {
+            "count": 96,
+            "projection": [
+              40,
+              78,
+              197,
+              27
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "both0": {
+            "count": 89,
+            "projection": [
+              40,
+              78,
+              197,
+              27
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "sum1": {
+            "count": 672,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "both1": {
+            "count": 595,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "both2": {
+            "count": 1591,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": false,
+            "emitted": false,
+            "singleton": null
+          },
+          "both1check1": {
+            "count": 869,
+            "projection": [
+              255,
+              255,
+              255,
+              255
+            ],
+            "truth": true,
+            "emitted": true,
+            "singleton": null
+          }
+        },
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    "contexts": [
+      {
+        "mode": "clean",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 22,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "clean",
+        "t": 23,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 1,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 5,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 7,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 9,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 10,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 11,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 13,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 15,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 17,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 19,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 21,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 22,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "one-data",
+        "t": 23,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 22,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "two-cancel",
+        "t": 23,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 1,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 3,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 5,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 7,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 9,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 11,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 13,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 14,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 15,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 17,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 18,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 19,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 20,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 21,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 22,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "coherent",
+        "t": 23,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 0,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 1,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 2,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 3,
+        "context": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 4,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 5,
+        "context": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 6,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 7,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 8,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 9,
+        "context": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 10,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 11,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 12,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 13,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 14,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 15,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 16,
+        "context": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 17,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 18,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 19,
+        "context": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 20,
+        "context": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 21,
+        "context": [
+          0,
+          0,
+          0,
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 22,
+        "context": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "mode": "check-only",
+        "t": 23,
+        "context": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "context": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "grammar": {
+    "contexts": [
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        2,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048,
+      32768
+    ],
+    "unary": 8,
+    "structures": 34960,
+    "uniqueSyntax": 34960,
+    "roundtripFailures": 0,
+    "evaluations": 454480,
+    "errors": 0,
+    "truthProfiles": 270,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "varkor rymmin rymtor",
+        1
+      ],
+      [
+        "krevneg rymtor",
+        2
+      ]
+    ],
+    "grammarScenes": [
+      "rymdren",
+      "rymmin",
+      "rymtor",
+      "rymsek",
+      "rympem",
+      "rymsol",
+      "rymmur",
+      "rymrel",
+      "varkor rymdren rymdren",
+      "varkal rymdren rymdren",
+      "varkor rymmin rymdren",
+      "varkal rymmin rymdren",
+      "varkor rymtor rymdren",
+      "varkal rymtor rymdren",
+      "varkor rymsek rymdren",
+      "varkal rymsek rymdren",
+      "varkor rympem rymdren",
+      "varkal rympem rymdren",
+      "varkor rymsol rymdren",
+      "varkal rymsol rymdren",
+      "varkor rymmur rymdren",
+      "varkal rymmur rymdren",
+      "varkor rymrel rymdren",
+      "varkal rymrel rymdren",
+      "varkor varkor rymdren rymdren rymdren",
+      "varkor varkor rymdren rymmur rymmur",
+      "varkal varkal rymdren rympem rympem",
+      "varkor varkor rymmin rymsek rymsek",
+      "varkal varkal rymmin rymmin rymmin",
+      "varkor varkor rymtor rymdren rymdren",
+      "varkor varkor rymtor rymmur rymmur",
+      "varkal varkal rymtor rympem rympem",
+      "varkor varkor rymsek rymsek rymsek",
+      "varkal varkal rymsek rymmin rymmin",
+      "varkor varkor rympem rymdren rymdren",
+      "varkor varkor rympem rymmur rymmur",
+      "varkal varkal rympem rympem rympem",
+      "varkor varkor rymsol rymsek rymsek",
+      "varkal varkal rymsol rymmin rymmin",
+      "varkor varkor rymmur rymdren rymdren",
+      "varkor varkor rymmur rymmur rymmur",
+      "varkal varkal rymmur rympem rympem",
+      "varkor varkor rymrel rymsek rymsek",
+      "varkal varkal rymrel rymmin rymmin",
+      "varkor varkor varkor rymdren rymdren rymdren rymdren",
+      "varkor varkor varkor rymdren rymmur rymmur rymmur",
+      "varkal varkal varkal rymdren rympem rympem rympem",
+      "varkor varkor varkor rymmin rymsek rymsek rymsek",
+      "varkal varkal varkal rymmin rymmin rymmin rymmin",
+      "varkor varkor varkor rymtor rymdren rymdren rymdren",
+      "varkor varkor varkor rymtor rymmur rymmur rymmur",
+      "varkal varkal varkal rymtor rympem rympem rympem",
+      "varkor varkor varkor rymsek rymsek rymsek rymsek",
+      "varkal varkal varkal rymsek rymmin rymmin rymmin",
+      "varkor varkor varkor rympem rymdren rymdren rymdren",
+      "varkor varkor varkor rympem rymmur rymmur rymmur",
+      "varkal varkal varkal rympem rympem rympem rympem",
+      "varkor varkor varkor rymsol rymsek rymsek rymsek",
+      "varkal varkal varkal rymsol rymmin rymmin rymmin",
+      "varkor varkor varkor rymmur rymdren rymdren rymdren",
+      "varkor varkor varkor rymmur rymmur rymmur rymmur",
+      "varkal varkal varkal rymmur rympem rympem rympem",
+      "varkor varkor varkor rymrel rymsek rymsek rymsek",
+      "varkal varkal varkal rymrel rymmin rymmin rymmin"
+    ]
+  },
+  "wire": {
+    "old": 4372,
+    "new": 64,
+    "retired": 0,
+    "active": 4436,
+    "base": 4308,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4372,
+    "oldNormalizedGlosses": 4372,
+    "allCodes": 4436,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 39896,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4436,
+    "opticalWords": 4436,
+    "grammarStatements": 64,
+    "grammarWordTokens": 296,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "rymdren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          9
+        ]
+      ],
+      [
+        "rymmin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          10
+        ]
+      ],
+      [
+        "rymtor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          11
+        ]
+      ],
+      [
+        "rymsek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          12
+        ]
+      ],
+      [
+        "rympem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          13
+        ]
+      ],
+      [
+        "rymsol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          14
+        ]
+      ],
+      [
+        "rymmur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          15
+        ]
+      ],
+      [
+        "rymrel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          16
+        ]
+      ],
+      [
+        "arvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          9,
+          17
+        ]
+      ],
+      [
+        "bervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          9
+        ]
+      ],
+      [
+        "cirvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          10
+        ]
+      ],
+      [
+        "dorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          11
+        ]
+      ],
+      [
+        "ervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          12
+        ]
+      ],
+      [
+        "forvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          13
+        ]
+      ],
+      [
+        "gervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          14
+        ]
+      ],
+      [
+        "horvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          15
+        ]
+      ],
+      [
+        "irvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          16
+        ]
+      ],
+      [
+        "jorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          10,
+          17
+        ]
+      ],
+      [
+        "kervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          9
+        ]
+      ],
+      [
+        "lorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          10
+        ]
+      ],
+      [
+        "mervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          11
+        ]
+      ],
+      [
+        "norvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          12
+        ]
+      ],
+      [
+        "orvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          13
+        ]
+      ],
+      [
+        "porvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          14
+        ]
+      ],
+      [
+        "qervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          15
+        ]
+      ],
+      [
+        "rorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          16
+        ]
+      ],
+      [
+        "servrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          11,
+          17
+        ]
+      ],
+      [
+        "torvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          9
+        ]
+      ],
+      [
+        "urvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          10
+        ]
+      ],
+      [
+        "vorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          11
+        ]
+      ],
+      [
+        "wervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          12
+        ]
+      ],
+      [
+        "xorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          13
+        ]
+      ],
+      [
+        "yervrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          14
+        ]
+      ],
+      [
+        "zorvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          15
+        ]
+      ],
+      [
+        "avrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          16
+        ]
+      ],
+      [
+        "bevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          12,
+          17
+        ]
+      ],
+      [
+        "cavrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          9
+        ]
+      ],
+      [
+        "devrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          10
+        ]
+      ],
+      [
+        "evrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          11
+        ]
+      ],
+      [
+        "fevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          12
+        ]
+      ],
+      [
+        "gavrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          13
+        ]
+      ],
+      [
+        "hevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          14
+        ]
+      ],
+      [
+        "ivrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          15
+        ]
+      ],
+      [
+        "jevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          16
+        ]
+      ],
+      [
+        "kevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          13,
+          17
+        ]
+      ],
+      [
+        "levrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          9
+        ]
+      ],
+      [
+        "mevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          10
+        ]
+      ],
+      [
+        "nevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          11
+        ]
+      ],
+      [
+        "ovrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          12
+        ]
+      ],
+      [
+        "pevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          13
+        ]
+      ],
+      [
+        "qevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          14
+        ]
+      ],
+      [
+        "revrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          15
+        ]
+      ],
+      [
+        "sevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          16
+        ]
+      ],
+      [
+        "tevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          14,
+          17
+        ]
+      ],
+      [
+        "uvrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          9
+        ]
+      ],
+      [
+        "vevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          10
+        ]
+      ],
+      [
+        "wevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          11
+        ]
+      ],
+      [
+        "xevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          12
+        ]
+      ],
+      [
+        "yevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          13
+        ]
+      ],
+      [
+        "zevrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          14
+        ]
+      ],
+      [
+        "avunrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          15
+        ]
+      ],
+      [
+        "bevunrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          16
+        ]
+      ],
+      [
+        "cevunrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          15,
+          17
+        ]
+      ],
+      [
+        "devunrymnen",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          12,
+          16,
+          9
+        ]
+      ]
+    ]
+  }
+}

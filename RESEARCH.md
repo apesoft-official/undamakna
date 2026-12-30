@@ -1,4 +1,4 @@
-# Undamakna research · 070
+# Undamakna research · 071
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -6,11 +6,15 @@
 
 [Lesson and definitions](proposals/handoff.md) · [Test](handoff.cjs) · [Measurements](proposals/handoff-results.json) · [All drafts](proposals/index.md)
 
-The new unnumbered study adds 12 proposed placement words and one proposed shared-duration predicate. All 75 draft terms remain outside the register. The numbered edition stays at 070 with 4,372 headwords. Comparing with [048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) again found all 3,028 earlier rows, the same results file and every nonempty line of the earlier grammar and research log apart from the edition headings. No registered spelling, sense or code changed.
+The new unnumbered study adds 12 proposed placement words and one proposed shared-duration predicate. All 75 draft terms remain outside the register. At the time of this unnumbered study, the numbered edition was 070 with 4,372 headwords; the 75 draft terms remain excluded in edition 071. Comparing with [048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) again found all 3,028 earlier rows, the same results file and every nonempty line of the earlier grammar and research log apart from the edition headings. No registered spelling, sense or code changed.
 
 The new test evaluated 63,726 valid assignments of four measured intervals. Describing each sound separately left 31 of 196 groups ambiguous, affecting 8,634 assignments. Comparing the sounds as separated, touching or overlapping resolved all 31 on this grid. Each of the three yes/no questions in isolation still left 31 ambiguous groups. In 3,960 assignments the two sounds filled the gap together while neither could do so alone.
 
 The test checked 1,529,424 qualified claims, 127,452 disjunctions, seven examples and 19 invalid inputs. It compared endpoint and tick-by-tick measurements, swapped signal roles and changed the origin and scale of the clock. This guided study used known timings. It supplies no blind inference or pronunciation evidence.
+
+## Modular relational checks (071)
+
+[Record 071](research/Undamakna-071.md) · [Register check](register-071-results.json) · [Raw summary](research/Undamakna-071-Results.json). 120 batches, 720 symbol observations, 1,800 simulated captures; 840 complete tuple-set oracle comparisons agree. Both checks plus one data mismatch retained all 24 original one-substitution tuples, ten changed positions uniquely corrected, no false unique. Coherent replacement and cancelling pairs defeat the trust premise. Known-code, not blind.
 
 ## Erasure-aware inference (070)
 
