@@ -1,0 +1,33 @@
+{
+  "draftWords": 12,
+  "indexedDrafts": 111,
+  "clippedPairs": 441,
+  "requiredPairs": 30,
+  "counts": {
+    "-": 411,
+    "B/meet/D": 2,
+    "B/overlap/D": 4,
+    "B/meet/Equal": 1,
+    "B/overlap/Equal": 2,
+    "B/overlap/B": 4,
+    "B/meet/B": 2,
+    "D/meet/B": 2,
+    "D/overlap/B": 4,
+    "D/overlap/Equal": 2,
+    "D/overlap/D": 4,
+    "D/meet/Equal": 1,
+    "D/meet/D": 2
+  },
+  "patterns": 13,
+  "families": 8191,
+  "atomicChecks": 196584,
+  "compositionChecks": 32764,
+  "distinctPredicates": 24,
+  "priorProfiles": 22,
+  "combinedProfiles": 616,
+  "varies": 4,
+  "divided": 1440,
+  "examples": 5,
+  "documentedClauses": 5,
+  "invalidRejected": 15
+}

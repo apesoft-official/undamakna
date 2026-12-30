@@ -1,0 +1,13 @@
+proposal	mode	condition	definition
+zavlakar	some	meetB	In at least one admissible timing, both sounds are needed to fill the gap by exact contact and B covers more of the gap than D.
+zavmakar	every	meetB	In every admissible timing, both sounds are needed to fill the gap by exact contact and B covers more of the gap than D.
+zavlakel	some	meetD	In at least one admissible timing, both sounds are needed to fill the gap by exact contact and D covers more of the gap than B.
+zavmakel	every	meetD	In every admissible timing, both sounds are needed to fill the gap by exact contact and D covers more of the gap than B.
+zavlakin	some	meetEqual	In at least one admissible timing, both sounds are needed to fill the gap by exact contact and B and D cover equal durations inside the gap.
+zavmakin	every	meetEqual	In every admissible timing, both sounds are needed to fill the gap by exact contact and B and D cover equal durations inside the gap.
+zavlamar	some	overlapB	In at least one admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D.
+zavmamar	every	overlapB	In every admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D.
+zavlamel	some	overlapD	In at least one admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B.
+zavmamel	every	overlapD	In every admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B.
+zavlamin	some	overlapEqual	In at least one admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap.
+zavmamin	every	overlapEqual	In every admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap.

@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 99 written proposals across eight studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 111 written proposals across nine studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -19,6 +19,18 @@
 | fusvath | A starts strictly after B ends | [intervals](intervals.md) | [TSV](intervals.tsv) |
 | fusveth | A finishes strictly before B begins | [intervals](intervals.md) | [TSV](intervals.tsv) |
 | fuszun | A and B have identical endpoints | [intervals](intervals.md) | [TSV](intervals.tsv) |
+| zavlakar | In at least one admissible timing, both sounds are needed to fill the gap by exact contact and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavlakel | In at least one admissible timing, both sounds are needed to fill the gap by exact contact and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavlakin | In at least one admissible timing, both sounds are needed to fill the gap by exact contact and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavlamar | In at least one admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavlamel | In at least one admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavlamin | In at least one admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavmakar | In every admissible timing, both sounds are needed to fill the gap by exact contact and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavmakel | In every admissible timing, both sounds are needed to fill the gap by exact contact and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavmakin | In every admissible timing, both sounds are needed to fill the gap by exact contact and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavmamar | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavmamel | In every admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
+| zavmamin | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
 | zethkar | B covers all of A but does not cover all of C. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethkel | B covers all of C but does not cover all of A. | [gap](gap.md) | [TSV](gap.tsv) |
 | zethkum | B covers all of A and all of C. | [gap](gap.md) | [TSV](gap.tsv) |

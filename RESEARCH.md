@@ -2,6 +2,16 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Duration inside a gap
+
+[Lesson](proposals/duration.md) · [Definitions](proposals/duration.tsv) · [Test](duration.cjs) · [Results](proposals/duration-results.json)
+
+Twelve unnumbered proposals ask which sound covers more of a gap during a necessary handoff. Moving an exact contact from tick two to tick four inside a six-tick gap can reverse the duration comparison while preserving all twelve earlier direction answers.
+
+On a common six-tick grid, 30 of 441 interval pairs needed both sounds. Across 8,191 nonempty sets of patterns, the number of distinct answer sets rose from 22 to 616. In 1,440 sets, exact contact and a longer B were each possible but never occurred together. These are guided comparisons with known meanings. They give no evidence of blind comprehension or real-world frequency.
+
+The [index](proposals/index.md) now lists 111 drafts. The direction test retains its original eight tables and 99-entry result. The duration test checks all nine. All 3,028 rows from [edition 048](https://github.com/apesoft-official/undamakna/commit/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) still match the active register exactly. No active spelling, meaning, code or release number changed.
+
 ## 30 December 2026 · Mixed erasure and substitution · 073
 
 [Record](research/Undamakna-073.md) · [Runner](research/Undamakna-073-Run.js) · [Results](research/Undamakna-073-Results.json) · [Manifest](research/Undamakna-073-Public-Export-Manifest.json)
@@ -24,7 +34,7 @@ The [guide](guide-073-results.json) covers 4,564 registered headwords and 40 dic
 
 Twelve new draft predicates distinguish the starter of a necessary handoff and whether the two sounds overlap or meet at a boundary. With directions distinguished, the earlier 15 timing patterns become 17. Of 131,071 nonempty sets, 15 require a handoff in every timing. Nine of those leave its direction open. Adding the new questions increases the number of distinguishable answer patterns from 22 to 162 on the same sets.
 
-The [index](proposals/index.md) contains 99 drafts. The earlier reliability check remains scoped to its seven original studies, preserving its 87-entry result. The new test compares all eight studies. This was a guided enumeration with known meanings. No active definition, code, numbered edition or pronunciation changed.
+The [index](proposals/index.md) contained 99 drafts at that stage. The earlier reliability check remains scoped to its seven original studies, preserving its 87-entry result. The new test compares all eight studies. This was a guided enumeration with known meanings. No active definition, code, numbered edition or pronunciation changed.
 
 ## 30 December 2026 · Uncertain coverage
 

@@ -10,6 +10,7 @@ const active=new Set(rows.map(r=>r[0])).size
 const pages=new Set(Array.from(home.matchAll(/\]\((dictionary\/[^)]+\.md)\)/g),m=>m[1])).size
 const guide=json('guide-'+edition+'-results.json'),register=json('register-'+edition+'-results.json')
 const intervals=json('proposals/interval-results.json')
+const studies=Array.from(records.split('## Unnumbered studies').at(-1).matchAll(/\| (\d+) \| \[[^\]]+\]\((proposals\/[^)]+-results\.json)\)/g))
 const drafts=read('proposals/index.md').split('\n').filter(l=>/^\| [a-z]+ \|/.test(l)).length
 const count=String(active).replace(/\B(?=(\d{3})+(?!\d))/g,',')
 check(rows.length===active&&/^\d{3}$/.test(edition),'dictionary.tsv')
@@ -21,6 +22,10 @@ check(grammar.split('\n')[0].endsWith('· '+edition)&&grammar.includes('Undamakn
 check(research.split('\n')[0].endsWith('· '+edition)&&research.includes('Numbered continuation 050–'+edition),'research')
 check(records.split('\n')[0].endsWith('001–'+edition)&&records.includes('](guide-'+edition+'-results.json)'),'records')
 check(guide.active===active&&guide.pages===pages&&guide.archivedDraftCount<=drafts,'guide')
+check(home.includes('['+drafts+' current timing proposals](proposals/index.md)')&&
+ records.includes('indexes '+drafts+' written proposals')&&
+ read('proposals/index.md').includes('· '+drafts+' written proposals across')&&
+ studies.reduce((n,m)=>n+Number(m[1]),0)===drafts&&json(studies.at(-1)[2]).indexedDrafts===drafts,'current draft count')
 check(register.headwords===active&&register.edition===edition,'register')
 check(intervals.active===active&&intervals.pages===pages,'interval report')
 console.log(JSON.stringify({edition,active,pages,drafts}))

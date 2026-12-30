@@ -130,6 +130,12 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Duration inside a gap (draft)
+
+For the [duration questions](proposals/duration.md), first clip both sounds to the gap. Count shared time for both. The registered word `sen` compares durations. The twelve draft predicates also require a handoff, a particular join and a quantifier over admissible timings. They are complete claims within this exercise. Neither sound may fill the gap alone for a handoff to occur.
+
+Let B cover [0,2) and D [2,6), or let B cover [0,4) and D [4,6). B always starts the handoff and the sounds always meet exactly. The longer sound changes. Use `kev zivmakan nim roz zavmakar roz zavmakel zavmakin`. The first clause fixes the direction and join. The second denies that any one duration comparison holds throughout. In contrast, `nim zavmakar` by itself only denies that every timing has a contact with B longer. It allows ties, overlap and even timings without a handoff.
+
 ### Handoff direction (draft)
 
 Use the [direction questions](proposals/direction.md) with the same gap and sound identities across all possible timings. A handoff requires both sounds together to fill the gap and neither to fill it alone. In a valid timing without a handoff, neither sound qualifies as its starter.

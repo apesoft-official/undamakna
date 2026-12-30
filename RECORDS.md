@@ -110,7 +110,7 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 ## Unnumbered studies
 
-The [draft dictionary](proposals/index.md) indexes 99 written proposals. They are excluded from the active register.
+The [draft dictionary](proposals/index.md) indexes 111 written proposals. They are excluded from the active register.
 
 | Study | Proposals | Results |
 | --- | ---: | --- |
@@ -122,3 +122,4 @@ The [draft dictionary](proposals/index.md) indexes 99 written proposals. They ar
 | [Two signals in a gap](proposals/handoff.md) | 13 | [Joint coverage](proposals/handoff-results.json) |
 | [Uncertain coverage](proposals/reliability.md) | 12 | [Alternatives](proposals/reliability-results.json) |
 | [Handoff direction](proposals/direction.md) | 12 | [Starter and join](proposals/direction-results.json) |
+| [Duration inside a gap](proposals/duration.md) | 12 | [Join and duration](proposals/duration-results.json) |
