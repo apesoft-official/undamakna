@@ -8,6 +8,8 @@ The register contains 4,756 distinct provisional headwords from research records
 
 ## What changed
 
+- [Did the flash start first?](GRAMMAR.md#did-the-flash-start-first) shows how to describe two starts, reverse a comparison and distinguish a tie from an unknown order. [Six readings checked across 36 pairs of start times](onset-results.json).
+
 - [Edition 076](research/Undamakna-076.md) adds 64 defined words and tests agreement across three reports. One coherent substitute is rejected by a majority of original reports, but repeated common-mode corruption can yield wrong agreement.
 
 - [Which three facts happened together?](proposals/joint.md) adds twelve written proposals for the starter, join and relative duration in one timing. Together with one earlier coverage question they distinguished all 8,191 sets of modeled patterns. Exact timestamps remained ambiguous. [See the guided results](proposals/joint-results.json).

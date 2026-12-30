@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Comparing two known starts
+
+[Grammar lesson](GRAMMAR.md#did-the-flash-start-first) · [Run the check](check-onsets.cjs) · [Results](onset-results.json)
+
+Run `node check-onsets.cjs` at the repository root. Six expressions from records 002 and 003 were evaluated on every ordered pair of start times from tick 0 through tick 5. All 216 evaluations agreed with the signed time difference and the assumption that both events occurred. Reversing the arguments and replacing earlier with later preserved the same 15 positive cases. Negating earlier admitted 21 pairs, including all six ties. A conjunction of two starts held in all 36 cases.
+
+The check also matched nine definitions and rejected six strings outside this lesson's fragment. This guided test assumes exact timestamps. It measures neither perception nor independent understanding, and supplies no pronunciation evidence. The register and proposal index are unchanged.
+
 ## 30 December 2026 · One timing, three facts
 
 [Lesson](proposals/joint.md) · [Definitions](proposals/joint.tsv) · [Test](joint.cjs) · [Measurements](proposals/joint-results.json)

@@ -56,6 +56,23 @@ Compare instants with **ven** (earlier) or **torf** (later). Compare durations w
 
 If the pulse starts before the tone, then the echo delay is shorter than the pulse duration and the next flash does not repeat.
 
+### Did the flash start first?
+
+Suppose you heard a pulse and saw a flash. You know both happened during the observation, but you need their start times to decide which came first.
+
+| Observation | Reading |
+| --- | --- |
+| `kev dap nel pav nel` | Both begin. Their order is unspecified. |
+| `dapdin ven pavdin` | The flash starts before the pulse. |
+| `pavdin torf dapdin` | The pulse starts after the flash. |
+| `pavdin ven dapdin` | The pulse starts before the flash. |
+| `nim dapdin ven pavdin` | The flash starts at the same time as the pulse or later. |
+| `kev nim dapdin ven pavdin nim pavdin ven dapdin` | Neither starts earlier. The two known start times coincide. |
+
+If the flash starts at tick 2 and the pulse at tick 4, the second and third rows describe the same observation. Move both starts to tick 2. The first, fifth and sixth rows now hold. A missing timestamp gives no evidence of a tie.
+
+[Check the examples](check-onsets.cjs) · [Results](onset-results.json)
+
 ## Order changes the answer · 005
 
 Read a chain of unary operations from the number outward.
