@@ -102,9 +102,9 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 - [071](research/Undamakna-071.md): 64 additions, 4,436 active, zero retired; [artifact manifest](research/Undamakna-071-Public-Export-Manifest.json).
 
-[Record counts and example check](guide-071-results.json) · Run `node check-guide-071.cjs` to compare this guide through 071 with the register.
-
 - [072](research/Undamakna-072.md): 64 additions, 4,500 active, zero retired; [artifact manifest](research/Undamakna-072-Public-Export-Manifest.json).
+
+[Record counts and example check](guide-072-results.json) · Run `node check-guide-072.cjs` to compare all entries through 072 with the register and linked dictionary pages. [Earlier comparison](guide-071-results.json).
 
 ## Unnumbered studies
 
