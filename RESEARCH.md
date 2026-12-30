@@ -6,6 +6,16 @@
 
 [Record 070](research/Undamakna-070.md) · [Register check](register-070-results.json) · [Raw summary](research/Undamakna-070-Results.json). 100 batches, 600 messages, 1,500 simulated support captures. Mask-first and path-first inference agree on all 2,200 mask cases; valid substitutions undermine original-identity assertions even with physically compatible observations. All-mask abstention preserves uncertainty at considerable coverage cost. No blind semantic recovery or physical recording.
 
+### Checking the 070 logs
+
+30 December 2026 · [Script](check-erasure-070.cjs) · [Results](erasure-070-results.json)
+
+Run `node check-erasure-070.cjs` from the root. The script pairs the five public wave logs with the five inference logs by batch and message. It selects feasible masks from 2,200 recorded rows, unions the possible sources for each position and withholds a decision wherever any selected mask could erase that position. It then compares nine counts for each of five methods in five conditions. All 225 values matched.
+
+In the substitution condition, allowing up to one erasure and choosing the fewest erasures gave correct answers on 62 of 100 clean positions. On the 20 substituted positions it made 13 assertions, all wrong about the original source. Keeping every feasible mask up to the same limit left every position open to erasure. It withheld all 120 answers. A lack of errors here gives no evidence that the original sources were recovered.
+
+This is a consistency check of a published simulation. It takes the logged feasible paths as input and uses the recorded labels for scoring. It adds no independent observations or vocabulary.
+
 ## 30 December 2026 · A signal between two flashes
 
 The [three-event study](proposals/gap.md) adds 12 proposed placement labels and a separate coverage predicate. Of 46,656 ordered interval triples, 2,772 were in scope. For two placements, the same label applied whether or not the middle event filled the gap. The additional predicate distinguished those cases. The [test](gap.cjs) checked 66,528 qualified expressions against endpoint comparisons and earlier pairwise constraints. [Recorded results](proposals/gap-results.json) describe a finite guided simulation. There was no blind inference or acoustic test.
