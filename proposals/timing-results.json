@@ -1,0 +1,10 @@
+{
+  "draftWords": 12,
+  "nonemptySets": 8191,
+  "atomicChecks": 98292,
+  "compositionChecks": 32764,
+  "distinctTruthFunctions": 12,
+  "invalidRejected": 9,
+  "uncertain": 8178,
+  "stillShared": 502
+}
