@@ -1,0 +1,17 @@
+proposal	first	second	definition
+zomnulnul	nul	nul	At the first tone onset observe neither signal and at the second observe neither signal.
+zomnulfes	nul	fes	At the first tone onset observe neither signal and at the second observe the flash alone.
+zomnulpul	nul	pul	At the first tone onset observe neither signal and at the second observe the pulse alone.
+zomnuldar	nul	dar	At the first tone onset observe neither signal and at the second observe both signals.
+zomfesnul	fes	nul	At the first tone onset observe the flash alone and at the second observe neither signal.
+zomfesfes	fes	fes	At the first tone onset observe the flash alone and at the second observe the flash alone.
+zomfespul	fes	pul	At the first tone onset observe the flash alone and at the second observe the pulse alone.
+zomfesdar	fes	dar	At the first tone onset observe the flash alone and at the second observe both signals.
+zompulnul	pul	nul	At the first tone onset observe the pulse alone and at the second observe neither signal.
+zompulfes	pul	fes	At the first tone onset observe the pulse alone and at the second observe the flash alone.
+zompulpul	pul	pul	At the first tone onset observe the pulse alone and at the second observe the pulse alone.
+zompuldar	pul	dar	At the first tone onset observe the pulse alone and at the second observe both signals.
+zomdarnul	dar	nul	At the first tone onset observe both signals and at the second observe neither signal.
+zomdarfes	dar	fes	At the first tone onset observe both signals and at the second observe the flash alone.
+zomdarpul	dar	pul	At the first tone onset observe both signals and at the second observe the pulse alone.
+zomdardar	dar	dar	At the first tone onset observe both signals and at the second observe both signals.

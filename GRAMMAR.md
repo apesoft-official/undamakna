@@ -214,6 +214,21 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Two tone onsets (draft)
+
+Fix one observed pair of tone onsets (**kivdin**, record 003). The [sixteen draft predicates](proposals/probes.md) describe the observed flash and pulse at those two instants. They make no claim about activity between them. Use one pair throughout an expression.
+
+A flash lasts from tick 0 until tick 2 and a pulse from tick 2 until tick 4. Sample at ticks 1 and 2. The ending flash is absent at tick 2 and the starting pulse is present.
+
+| Expression | Reading | Here |
+| --- | --- | --- |
+| `zomfespul` | Flash alone first, pulse alone second. | True |
+| `nim zomdardar` | It is false that both signals were present at both readings. | True |
+| `roz zomfespul zomdarpul` | Flash alone or both first, then pulse alone. | True |
+| `kev nim zomnulnul nim zomdardar` | Exclude two empty readings and exclude two readings with both signals. | True |
+
+The second expression allows both signals to be present once. It also allows two empty readings. The fourth excludes the latter. With a missing reading, leave the expression unevaluated.
+
 ### Comparing shared time (draft)
 
 Choose a nonempty set of allowed timings in which a flash and a pulse overlap for positive time. Divide the shared time first by **dapnuv** (flash duration), then by **pavnuv** (pulse duration). A [draft word](proposals/shares.md) requires both shares in the same timing.

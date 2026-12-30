@@ -1,0 +1,28 @@
+{
+  "draftWords": 16,
+  "indexedDrafts": 208,
+  "pairs": 9261,
+  "counts": {
+    "zomnulnul": 1631,
+    "zomnulfes": 476,
+    "zomnulpul": 476,
+    "zomnuldar": 406,
+    "zomfesnul": 1092,
+    "zomfesfes": 476,
+    "zomfespul": 294,
+    "zomfesdar": 294,
+    "zompulnul": 1092,
+    "zompulfes": 294,
+    "zompulpul": 476,
+    "zompuldar": 294,
+    "zomdarnul": 966,
+    "zomdarfes": 294,
+    "zomdarpul": 294,
+    "zomdardar": 406
+  },
+  "hiddenBetweenEmptyReadings": 798,
+  "checks": 37044,
+  "threeSamples": 15435,
+  "observedTriples": 49,
+  "impossible": 15
+}

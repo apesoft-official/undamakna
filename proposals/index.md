@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 192 written proposals across fifteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 208 written proposals across sixteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -125,6 +125,22 @@
 | zokpelvutar | In at least one admissible timing, the pulse starts first and the pulse returns first with a wider separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
 | zokpelvutin | In at least one admissible timing, the pulse starts first and the pulse returns first with the same separation as at the start. | [returns](returns.md) | [TSV](returns.tsv) |
 | zokpelvutul | In at least one admissible timing, the pulse starts first and the pulse returns first with a narrower separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
+| zomdardar | At the first tone onset observe both signals and at the second observe both signals. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomdarfes | At the first tone onset observe both signals and at the second observe the flash alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomdarnul | At the first tone onset observe both signals and at the second observe neither signal. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomdarpul | At the first tone onset observe both signals and at the second observe the pulse alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomfesdar | At the first tone onset observe the flash alone and at the second observe both signals. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomfesfes | At the first tone onset observe the flash alone and at the second observe the flash alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomfesnul | At the first tone onset observe the flash alone and at the second observe neither signal. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomfespul | At the first tone onset observe the flash alone and at the second observe the pulse alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomnuldar | At the first tone onset observe neither signal and at the second observe both signals. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomnulfes | At the first tone onset observe neither signal and at the second observe the flash alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomnulnul | At the first tone onset observe neither signal and at the second observe neither signal. | [probes](probes.md) | [TSV](probes.tsv) |
+| zomnulpul | At the first tone onset observe neither signal and at the second observe the pulse alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zompuldar | At the first tone onset observe the pulse alone and at the second observe both signals. | [probes](probes.md) | [TSV](probes.tsv) |
+| zompulfes | At the first tone onset observe the pulse alone and at the second observe the flash alone. | [probes](probes.md) | [TSV](probes.tsv) |
+| zompulnul | At the first tone onset observe the pulse alone and at the second observe neither signal. | [probes](probes.md) | [TSV](probes.tsv) |
+| zompulpul | At the first tone onset observe the pulse alone and at the second observe the pulse alone. | [probes](probes.md) | [TSV](probes.tsv) |
 | zothkar | B covers the whole gap and D covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothkel | D covers the whole gap and B covers only part of it. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothkum | B and D each cover the whole gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |

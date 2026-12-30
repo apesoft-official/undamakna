@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Two observations of continuous signals
+
+[Study](proposals/probes.md) · [Proposed definitions](proposals/probes.tsv) · [Grammar](GRAMMAR.md#two-tone-onsets-draft) · [Runner](probes.cjs) · [Results](proposals/probes-results.json)
+
+All 16 transitions occurred in 9,261 interval and sample combinations on ticks 0–6. In 798 of the 1,631 cases with two empty readings, at least one signal was active at an intervening tick. Empty samples alone cannot establish silence throughout the gap.
+
+Of 64 three-reading patterns, 49 occurred across 15,435 cases. Each of the other 15 requires at least one signal to be present, absent, then present again. The conclusion depends on both signals being uninterrupted. Four grammar expressions passed 37,044 guided evaluations. No blind inference, physical capture or pronunciation testing was performed. These 16 unnumbered proposals bring the [draft index](proposals/index.md) to 208. Active headwords remain at 5,076.
+
 ## 30 December 2026 · End order and duration
 
 [Examples](GRAMMAR.md#does-ending-later-mean-lasting-longer) · [Run the check](check-span.cjs) · [Results](span-results.json)
@@ -24,7 +32,7 @@ Run `node shares.cjs`. On ticks 0–8, 876 pairs overlapped for positive time an
 
 Four grammar examples passed 262,140 guided evaluations on all 65,535 nonempty sets of classes. In 8,192 sets both half-and-whole alternatives were possible while full mutual coverage was absent. Fourteen malformed or out-of-domain inputs were rejected. These are checks of supplied meanings. No pronunciation, transmission codes or blind inference results were added.
 
-The [draft index](proposals/index.md) now lists 192 written proposals across fifteen studies. The edition 080 export retains its historical 176 drafts and 5,012 active headwords. The 3,028 entries from [edition 048](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) still match the current register by spelling, definition and record.
+At that point the [draft index](proposals/index.md) listed 192 written proposals across fifteen studies. The edition 080 export retains its historical 176 drafts and 5,012 active headwords. The 3,028 entries from [edition 048](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) still match the current register by spelling, definition and record.
 
 ## 30 December 2026 · Comparing both boundaries
 
