@@ -31,3 +31,5 @@ An atom applies to the supplied nonempty set of possible relations between the t
 Run `node verify.cjs` and `node timing.cjs` from the root. The second test constructs interval witnesses on ticks 0–4 from the printed inequalities. Each row of [the interval table](intervals.tsv) corresponds to one bit in file order, starting at the least significant bit. The first example uses mask 7 and the second uses mask 12.
 
 All 8,191 nonempty subsets were evaluated. Of 8,178 subsets admitting multiple relations, 502 guaranteed positive overlap. A separate count gives the same result. Nine relations imply positive overlap, giving 2⁹ − 1 − 9 = 502 subsets with at least two members. The test checks classifications given a set. It does not infer that set from recordings or estimate the frequency of ambiguity in nature.
+
+[Next study](order.md) asks whether two separately possible observations can always be supported by one timing.
