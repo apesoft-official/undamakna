@@ -18,6 +18,10 @@ The [index](proposals/index.md) now lists 111 drafts. The direction test retains
 
 64 additions, 4,628 active, no retirements. With exact hard observations at the mixed erasure/error boundary, every one of 180 aligned tags allows a weighted correct singleton, whereas all 720 wrong-location tags yield a wrong singleton. The 40-batch calibration and 120-batch held-out simulations use 2,000 pulse captures. Reversal adds seven wrong unique answers beyond unweighted ranking; uniform location adds nine. The full radius-one family retains every original in the three one-error holdout regimes. Neither ranking nor guided decoding proves independent meaning recovery. Nine milestones remain credited.
 
+### Publication check for 074
+
+The [guide](guide-074-results.json) covers 41 dictionary pages. The [register comparison](register-074-results.json) accounts for 4,560 normalized matches and 68 documented wording variants. All 111 timing drafts remain outside the 4,628 active headwords. Updating the [interval report](proposals/interval-results.json) left the 1,296 ordered pairs and 2,592 example checks unchanged. The publication check now verifies the number of later records, archived draft count and current guide command alongside the totals. This reconciliation adds no trials or entries.
+
 ## 30 December 2026 · Mixed erasure and substitution · 073
 
 [Record](research/Undamakna-073.md) · [Runner](research/Undamakna-073-Run.js) · [Results](research/Undamakna-073-Results.json) · [Manifest](research/Undamakna-073-Public-Export-Manifest.json)
@@ -166,7 +170,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–073
+## Numbered continuation 050–074
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -212,3 +216,4 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 071 — Modular relational checks](research/Undamakna-071.md) · [Register comparison](register-071-results.json)
 - [Undamakna 072 — Prime checks and unknown error location](research/Undamakna-072.md) · [Register comparison](register-072-results.json) · [Guide comparison](guide-072-results.json)
 - [Undamakna 073 — Mixed erasure and substitution](research/Undamakna-073.md) · [Register comparison](register-073-results.json) · [Guide comparison](guide-073-results.json)
+- [Undamakna 074 — Reliability ranking](research/Undamakna-074.md) · [Measurements](research/Undamakna-074-Results.json) · [Register comparison](register-074-results.json)

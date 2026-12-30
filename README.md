@@ -60,7 +60,7 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 073 guide check](guide-073-results.json) · All 48 early examples, 24 later record totals and 4,564 definitions on 40 pages agree with the register. The edition archived 99 drafts. All [111 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-073.cjs` and `node check-publication.cjs` from the repository root.
+[Edition 074 guide check](guide-074-results.json) · All 48 early examples, 25 later record totals and 4,628 definitions on 41 pages agree with the register. The edition archived 111 drafts. All [111 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-074.cjs` and `node check-publication.cjs` from the repository root.
 
 [Register comparison](register-074-results.json) · All 4,628 headwords match the [074 research export](research/Undamakna-074-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-074.cjs` to reproduce the comparison.
 

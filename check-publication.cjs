@@ -17,6 +17,10 @@ check(rows.length===active&&/^\d{3}$/.test(edition),'dictionary.tsv')
 check(home.includes('Public edition '+edition+' ·')&&home.includes(count+' distinct provisional headwords'),'README heading')
 const summary=home.split('\n').find(s=>s.startsWith('[Edition '+edition+' guide check](guide-'+edition+'-results.json)'))
 check(summary&&summary.includes(count+' definitions on '+pages+' pages'),'README guide')
+check(summary.includes(guide.examples+' early examples, '+guide.later+' later record totals')&&
+ summary.includes('archived '+guide.archivedDraftCount+' drafts')&&
+ summary.includes('node check-guide-'+edition+'.cjs'),'guide details')
+check(research.includes('- [Undamakna '+edition+' ')&&research.includes('](research/Undamakna-'+edition+'.md)'),'research navigation')
 check(home.includes('](register-'+edition+'-results.json)')&&home.includes('](dictionary/sweep-'+edition+'.md)'),'README links')
 check(grammar.split('\n')[0].endsWith('· '+edition)&&grammar.includes('Undamakna-'+edition+'-Dictionary.jsonl'),'grammar')
 check(research.split('\n')[0].endsWith('· '+edition)&&research.includes('Numbered continuation 050–'+edition),'research')
