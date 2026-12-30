@@ -1,0 +1,67 @@
+{
+  "draftWords": 13,
+  "exclusiveLabels": 12,
+  "qualifiedPatterns": 14,
+  "qualifiedChecks": 66528,
+  "gridTriples": 46656,
+  "accepted": 2772,
+  "rejected": 43884,
+  "pairCombinations": 25,
+  "boundaryCases": 16,
+  "examples": 5,
+  "invalidRejected": 13,
+  "ambiguous": [
+    "zethkar",
+    "zethkel"
+  ],
+  "stats": {
+    "zethmarik": {
+      "filled": 84,
+      "unfilled": 0
+    },
+    "zethmalum": {
+      "filled": 126,
+      "unfilled": 0
+    },
+    "zethmasan": {
+      "filled": 0,
+      "unfilled": 84
+    },
+    "zethnerik": {
+      "filled": 126,
+      "unfilled": 0
+    },
+    "zethnelum": {
+      "filled": 126,
+      "unfilled": 0
+    },
+    "zethnesan": {
+      "filled": 0,
+      "unfilled": 126
+    },
+    "zethvorik": {
+      "filled": 0,
+      "unfilled": 84
+    },
+    "zethvolum": {
+      "filled": 0,
+      "unfilled": 126
+    },
+    "zethvosan": {
+      "filled": 0,
+      "unfilled": 84
+    },
+    "zethkar": {
+      "filled": 462,
+      "unfilled": 210
+    },
+    "zethkel": {
+      "filled": 462,
+      "unfilled": 210
+    },
+    "zethkum": {
+      "filled": 462,
+      "unfilled": 0
+    }
+  }
+}
