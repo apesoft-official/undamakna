@@ -30,6 +30,47 @@ Replace one term with **kai**. In the bounded arithmetic lesson, test zero throu
 
 Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** marks its onset, **pavnuv** measures its duration, and **pavzel** measures the interval to the next pulse onset. A missing next pulse leaves the interval undefined. In a sampled pulse window, **pavnavum** counts samples and **pavzarem** sums their signed values.
 
+## Listening for a change · 002–003
+
+Say `pav tas` when a pulse repeats. Keep the second word and change the first to `dap`. Now `dap tas` reports a repeating flash. Keep the flash and change the second word to `vor`. The flash ends.
+
+| Unda | Meaning |
+|---|---|
+| `kiv pel` | The tone weakens. |
+| `nim kiv pel` | The tone does not weaken. |
+| `kev pav tas kiv pel` | The pulse repeats and the tone weakens. |
+| `roz pav tas kiv pel` | The pulse repeats, the tone weakens, or both happen. |
+| `nim roz pav tas kiv pel` | Neither event occurs. |
+
+The first word tells you how much to read. **Nim** takes one complete expression. **Kev**, **roz**, **sut**, **fal** and **zim** take two. They express conjunction, inclusive or, exclusive or, implication and equivalence. With **fal**, read the condition first.
+
+Compare instants with **ven** (earlier) or **torf** (later). Compare durations with **sen** (longer) or **lum** (shorter).
+
+`fal pavdin ven kivdin kev lirhes lum pavnuv nim dapsuv tas`
+
+If the pulse starts before the tone, then the echo delay is shorter than the pulse duration and the next flash does not repeat.
+
+## Order changes the answer · 005
+
+Read a chain of unary operations from the number outward.
+
+- `duv nex kis es dol` takes the successor of three and doubles it to get eight.
+- `nex duv kis es sha` doubles three and takes the successor to get seven.
+
+## Making a measurement · 008
+
+Two tones last 180 and 100 milliseconds. Their duration ratio is 9/5. In `wir nuv sela daro gorin fra kis tov`, **wir** introduces the ratio, **nuv** selects duration, and **sela daro** places the first channel above the second. The comparison asks whether 9/5 exceeds 3/2. It does. Reverse the channels and the ratio falls to 5/9.
+
+## Counting true claims · 010–012
+
+Use **terav** for exactly, **nirak** for at least and **vosik** for at most. Supply the target count, then the number of claims, then the claims themselves. **Remul** asks for a strict majority and takes only the number of claims before the claims. The original exercise accepts one to eight claims.
+
+`nirak tov kis pem zan pem es tov tov mur tov es lan kis ket pem es pem`
+
+At least two of three claims must hold. The first two are true (1 + 1 = 2 and 2 × 2 = 4). The last is false (3 − 1 ≠ 1). The whole statement is true.
+
+When an observation is missing, **tevon** and a slot number refer to the same observation each time they recur. Ask whether a claim holds for every completion (**suran**), some completion (**melik**), both possible outcomes across completions (**navol**) or no completion (**helor**). In the two-source exercise **vesan** allows errors in individual reports and **kirav** allows whole sources to be ignored. Each accepts a budget of zero or one.
+
 ## Release 048 · When witnesses share a source
 
 Two labels can describe the same source. A listener who counts them as independent may accept a false lesson. Release 048 considers every allowed grouping and withholds a unique answer if the surviving explanations disagree.
