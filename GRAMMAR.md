@@ -225,6 +225,21 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### The next change (draft)
+
+A flash lasts from tick 0 until tick 2. A pulse starts at tick 2 and ends at tick 5. At the tone onset at tick 1, only the flash is present. Both signals change together at tick 2.
+
+The [twelve written proposals](proposals/edges.md) describe one observed timeline. Both signals must have a change ahead when the tone starts. Include an onset at the sample and exclude an ending there. If the next change is unknown, leave even a negated report unevaluated.
+
+| Draft expression | Reading | Here |
+| --- | --- | --- |
+| `zodfessim` | Flash alone now, both change together next. | True |
+| `nim zodfesfen` | Exclude flash alone followed by the flash changing first. | True |
+| `roz zodfesfen zodfespon` | Flash alone now, then one signal changes before the other. | False |
+| `kev nim zodfesfen nim zodfespon` | Exclude both strict orders starting from flash alone. | True |
+
+The last line implies the first only if the flash alone was present. If both signals were present instead, the two exclusions would still hold. **Nim** negates a whole report, including its initial condition.
+
 ### Two tone onsets (draft)
 
 Fix one observed pair of tone onsets (**kivdin**, record 003). The [sixteen draft predicates](proposals/probes.md) describe the observed flash and pulse at those two instants. They make no claim about activity between them. Use one pair throughout an expression.

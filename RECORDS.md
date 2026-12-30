@@ -124,9 +124,13 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 [Record counts and example check](guide-082-results.json) · Run `node check-guide-082.cjs` to compare all entries through 082 with the register and linked dictionary pages. [Earlier comparison](guide-081-results.json).
 
+## Historical transmission codes
+
+The [048 lookup](research/wire-048.tsv) pairs each early spelling and original gloss with its ordered symbols from the public export. Spaces separate symbols. Use [dictionary.tsv](dictionary.tsv) for current definitions and record numbers. [Run the historical check](check-wire.cjs) · [Results](wire-results.json)
+
 ## Unnumbered studies
 
-The [draft dictionary](proposals/index.md) indexes 208 written proposals. They are excluded from the active register.
+The [draft dictionary](proposals/index.md) indexes 220 written proposals. They are excluded from the active register.
 
 | Study | Proposals | Results |
 | --- | ---: | --- |
@@ -146,3 +150,4 @@ The [draft dictionary](proposals/index.md) indexes 208 written proposals. They a
 | [Return order](proposals/returns.md) | 17 | [Repeat timing](proposals/returns-results.json) |
 | [Shared time](proposals/shares.md) | 16 | [Coverage of each signal](proposals/shares-results.json) |
 | [Two tone onsets](proposals/probes.md) | 16 | [Observation patterns](proposals/probes-results.json) |
+| [Next change](proposals/edges.md) | 12 | [Observation order](proposals/edges-results.json) |

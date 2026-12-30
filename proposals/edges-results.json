@@ -1,0 +1,127 @@
+{
+  "draftWords": 12,
+  "eligible": 1547,
+  "excluded": 1099,
+  "evaluations": 6188,
+  "counts": {
+    "zodnulfen": 133,
+    "zodnulpon": 133,
+    "zodnulsim": 105,
+    "zodfesfen": 56,
+    "zodfespon": 182,
+    "zodfessim": 70,
+    "zodpulfen": 182,
+    "zodpulpon": 56,
+    "zodpulsim": 70,
+    "zoddarfen": 182,
+    "zoddarpon": 182,
+    "zoddarsim": 196
+  },
+  "secondSamples": 6895,
+  "timedSummary": {
+    "1": {
+      "one": 59,
+      "two": 2,
+      "three": 13
+    },
+    "2": {
+      "one": 21,
+      "two": 8,
+      "three": 39
+    },
+    "3": {
+      "one": 15,
+      "two": 2,
+      "three": 35
+    },
+    "4": {
+      "one": 11,
+      "two": 2,
+      "three": 23
+    },
+    "5": {
+      "one": 7,
+      "two": 0,
+      "three": 13
+    },
+    "6": {
+      "one": 0,
+      "two": 0,
+      "three": 4
+    }
+  },
+  "byReadings": {
+    "zomnulnul": [
+      "zodnulfen",
+      "zodnulpon",
+      "zodnulsim"
+    ],
+    "zomnulfes": [
+      "zodnulfen",
+      "zodnulpon",
+      "zodnulsim"
+    ],
+    "zomnulpul": [
+      "zodnulfen",
+      "zodnulpon",
+      "zodnulsim"
+    ],
+    "zomnuldar": [
+      "zodnulfen",
+      "zodnulpon",
+      "zodnulsim"
+    ],
+    "zomfesnul": [
+      "zodfesfen",
+      "zodfespon",
+      "zodfessim"
+    ],
+    "zomfesfes": [
+      "zodfesfen",
+      "zodfespon",
+      "zodfessim"
+    ],
+    "zomfespul": [
+      "zodfesfen",
+      "zodfespon",
+      "zodfessim"
+    ],
+    "zomfesdar": [
+      "zodfespon"
+    ],
+    "zompulnul": [
+      "zodpulfen",
+      "zodpulpon",
+      "zodpulsim"
+    ],
+    "zompulfes": [
+      "zodpulfen",
+      "zodpulpon",
+      "zodpulsim"
+    ],
+    "zompulpul": [
+      "zodpulfen",
+      "zodpulpon",
+      "zodpulsim"
+    ],
+    "zompuldar": [
+      "zodpulfen"
+    ],
+    "zomdarnul": [
+      "zoddarfen",
+      "zoddarpon",
+      "zoddarsim"
+    ],
+    "zomdarfes": [
+      "zoddarpon"
+    ],
+    "zomdarpul": [
+      "zoddarfen"
+    ],
+    "zomdardar": [
+      "zoddarfen",
+      "zoddarpon",
+      "zoddarsim"
+    ]
+  }
+}

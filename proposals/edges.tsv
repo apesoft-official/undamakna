@@ -1,0 +1,13 @@
+proposal	initial	change	definition
+zodnulfen	nul	fen	At tone onset observe neither signal. At the next change the flash changes first.
+zodnulpon	nul	pon	At tone onset observe neither signal. At the next change the pulse changes first.
+zodnulsim	nul	sim	At tone onset observe neither signal. At the next change both change together.
+zodfesfen	fes	fen	At tone onset observe the flash alone. At the next change the flash changes first.
+zodfespon	fes	pon	At tone onset observe the flash alone. At the next change the pulse changes first.
+zodfessim	fes	sim	At tone onset observe the flash alone. At the next change both change together.
+zodpulfen	pul	fen	At tone onset observe the pulse alone. At the next change the flash changes first.
+zodpulpon	pul	pon	At tone onset observe the pulse alone. At the next change the pulse changes first.
+zodpulsim	pul	sim	At tone onset observe the pulse alone. At the next change both change together.
+zoddarfen	dar	fen	At tone onset observe both signals. At the next change the flash changes first.
+zoddarpon	dar	pon	At tone onset observe both signals. At the next change the pulse changes first.
+zoddarsim	dar	sim	At tone onset observe both signals. At the next change both change together.

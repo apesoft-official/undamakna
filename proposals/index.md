@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 208 written proposals across sixteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 220 written proposals across seventeen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -108,6 +108,18 @@
 | zivmakel | In every admissible timing, D starts a necessary handoff to B. | [direction](direction.md) | [TSV](direction.tsv) |
 | zivmakem | In every admissible timing, D hands off to B with positive overlap, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
 | zivmaken | In every admissible timing, D hands off to B by exact contact, with both sounds needed. | [direction](direction.md) | [TSV](direction.tsv) |
+| zoddarfen | At tone onset observe both signals. At the next change the flash changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zoddarpon | At tone onset observe both signals. At the next change the pulse changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zoddarsim | At tone onset observe both signals. At the next change both change together. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodfesfen | At tone onset observe the flash alone. At the next change the flash changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodfespon | At tone onset observe the flash alone. At the next change the pulse changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodfessim | At tone onset observe the flash alone. At the next change both change together. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodnulfen | At tone onset observe neither signal. At the next change the flash changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodnulpon | At tone onset observe neither signal. At the next change the pulse changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodnulsim | At tone onset observe neither signal. At the next change both change together. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodpulfen | At tone onset observe the pulse alone. At the next change the flash changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodpulpon | At tone onset observe the pulse alone. At the next change the pulse changes first. | [edges](edges.md) | [TSV](edges.tsv) |
+| zodpulsim | At tone onset observe the pulse alone. At the next change both change together. | [edges](edges.md) | [TSV](edges.tsv) |
 | zokdarkanar | In at least one admissible timing, the flash starts first and the flash returns first with a wider separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |
 | zokdarkanin | In at least one admissible timing, the flash starts first and the flash returns first with the same separation as at the start. | [returns](returns.md) | [TSV](returns.tsv) |
 | zokdarkanul | In at least one admissible timing, the flash starts first and the flash returns first with a narrower separation than at the start. | [returns](returns.md) | [TSV](returns.tsv) |

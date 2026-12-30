@@ -2,6 +2,24 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Next change after a tone
+
+[Study](proposals/edges.md) · [Definitions](proposals/edges.tsv) · [Grammar](GRAMMAR.md#the-next-change-draft) · [Checker](edges.cjs) · [Results](proposals/edges-results.json)
+
+On ticks 0–6, choose one positive interval for each signal and a tone onset on ticks 0–5. Both signals still had a change ahead in 1,547 of 2,646 cases. The other 1,099 fall outside the draft. All 12 words occurred. Direct endpoint comparisons agreed with a separate scan of occupied ticks. Four example expressions passed 6,188 guided evaluations.
+
+Adding a later reading gave 6,895 cases. Grouped by just the two observed states, four of the 16 patterns forced the next change. The other twelve allowed all three orders. An initial assumption that adjacent samples always settle the question failed when the state stayed unchanged. At one tick of separation, 59 of 74 groups defined by exact ticks and readings had a unique answer, two had two answers and 13 had three. This depends on the integer grid and uninterrupted signals. Blind interpretation and physical testing remain open.
+
+Run `node edges.cjs`. The [draft index](proposals/index.md) now contains 220 proposals across 17 studies. The earlier two-reading checker counts only its original studies so its archived report stays reproducible. No active headwords or numbered releases were added.
+
+## 30 December 2026 · Historic register and symbol sequences
+
+[Archived 048 codes](research/wire-048.tsv) · [Checker](check-wire.cjs) · [Results](wire-results.json)
+
+All 3,028 register rows through 048 matched the [published 048 dictionary](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv). The historical lookup preserves the three fields from the public 001–048 export’s LEXICON.csv. Of the original glosses, 2,942 exactly match the [082 cumulative export](research/Undamakna-082-Dictionary.jsonl). Fourteen differ by hyphenation and 72 by a leading article. The [register check](check-register-082.cjs) separately reconciles that export with current dictionary wording.
+
+Run `node check-wire.cjs`. The original symbol sequences were distinct and none was a prefix of another. All words decoded in both alphabetical directions and the arithmetic example decoded as written. These tests concern exact symbol streams. They do not demonstrate audio recovery, pronunciation, blind understanding or assignments for later entries.
+
 ## 30 December 2026 · End order and recurrence
 
 [Examples](GRAMMAR.md#which-signal-came-back-after-the-endings) · [Checker](check-recurrence.cjs) · [Results](recurrence-results.json)

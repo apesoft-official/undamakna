@@ -8,7 +8,11 @@ const reg=rows('dictionary.tsv'),lex=new Map(reg)
 for(const [w,g] of Object.entries({dap:'flash.',pav:'pulse.',kivdin:'onset of the tone',kev:'and.',roz:'inclusive or.',nim:'not.'}))
  check(lex.get(w)===g,w)
 const names=new Set(reg.map(r=>norm(r[0]))),defs=new Set(reg.map(r=>norm(r[1])))
-const drafts=read('proposals/index.md').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s))
+// Keep the original index size reproducible as later studies are added.
+const studies=read('RECORDS.md').split('## Unnumbered studies').at(-1).split('](proposals/probes.md)')[0]
+const historical=new Set([...studies.matchAll(/\]\(proposals\/([a-z]+)\.md\) \| \d+ \|/g)].map(m=>m[1]))
+historical.add('probes')
+const drafts=read('proposals/index.md').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s)&&historical.has(s.split('[TSV](')[1].split('.')[0]))
 for(const row of drafts){
  if(row.includes('[probes]'))continue
  const [w,g]=row.split(' | ')
