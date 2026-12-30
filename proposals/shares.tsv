@@ -1,0 +1,17 @@
+proposal	flash	pulse	definition
+zefralral	all	all	In at least one admissible timing, the shared interval covers all of the flash and all of the pulse.
+zefralmir	all	majority	In at least one admissible timing, the shared interval covers all of the flash and more than half but less than all of the pulse.
+zefralvos	all	half	In at least one admissible timing, the shared interval covers all of the flash and exactly half of the pulse.
+zefralkun	all	minority	In at least one admissible timing, the shared interval covers all of the flash and less than half of the pulse.
+zefmirral	majority	all	In at least one admissible timing, the shared interval covers more than half but less than all of the flash and all of the pulse.
+zefmirmir	majority	majority	In at least one admissible timing, the shared interval covers more than half but less than all of the flash and more than half but less than all of the pulse.
+zefmirvos	majority	half	In at least one admissible timing, the shared interval covers more than half but less than all of the flash and exactly half of the pulse.
+zefmirkun	majority	minority	In at least one admissible timing, the shared interval covers more than half but less than all of the flash and less than half of the pulse.
+zefvosral	half	all	In at least one admissible timing, the shared interval covers exactly half of the flash and all of the pulse.
+zefvosmir	half	majority	In at least one admissible timing, the shared interval covers exactly half of the flash and more than half but less than all of the pulse.
+zefvosvos	half	half	In at least one admissible timing, the shared interval covers exactly half of the flash and exactly half of the pulse.
+zefvoskun	half	minority	In at least one admissible timing, the shared interval covers exactly half of the flash and less than half of the pulse.
+zefkunral	minority	all	In at least one admissible timing, the shared interval covers less than half of the flash and all of the pulse.
+zefkunmir	minority	majority	In at least one admissible timing, the shared interval covers less than half of the flash and more than half but less than all of the pulse.
+zefkunvos	minority	half	In at least one admissible timing, the shared interval covers less than half of the flash and exactly half of the pulse.
+zefkunkun	minority	minority	In at least one admissible timing, the shared interval covers less than half of the flash and less than half of the pulse.

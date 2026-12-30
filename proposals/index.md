@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 176 written proposals across fourteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 192 written proposals across fifteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -31,6 +31,18 @@
 | zavmamar | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B covers more of the gap than D. | [duration](duration.md) | [TSV](duration.tsv) |
 | zavmamel | In every admissible timing, both sounds are needed to fill the gap with positive overlap and D covers more of the gap than B. | [duration](duration.md) | [TSV](duration.tsv) |
 | zavmamin | In every admissible timing, both sounds are needed to fill the gap with positive overlap and B and D cover equal durations inside the gap. | [duration](duration.md) | [TSV](duration.tsv) |
+| zefkunkun | In at least one admissible timing, the shared interval covers less than half of the flash and less than half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefkunmir | In at least one admissible timing, the shared interval covers less than half of the flash and more than half but less than all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefkunral | In at least one admissible timing, the shared interval covers less than half of the flash and all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefkunvos | In at least one admissible timing, the shared interval covers less than half of the flash and exactly half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefmirkun | In at least one admissible timing, the shared interval covers more than half but less than all of the flash and less than half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefmirmir | In at least one admissible timing, the shared interval covers more than half but less than all of the flash and more than half but less than all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefmirral | In at least one admissible timing, the shared interval covers more than half but less than all of the flash and all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefmirvos | In at least one admissible timing, the shared interval covers more than half but less than all of the flash and exactly half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefralkun | In at least one admissible timing, the shared interval covers all of the flash and less than half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefralmir | In at least one admissible timing, the shared interval covers all of the flash and more than half but less than all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefralral | In at least one admissible timing, the shared interval covers all of the flash and all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefralvos | In at least one admissible timing, the shared interval covers all of the flash and exactly half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
 | zefrasar | In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is longer than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
 | zefrasin | In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is equal to the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
 | zefrasul | In at least one admissible timing, silence occurs between and after the sounds only and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
@@ -42,7 +54,11 @@
 | zefverul | In at least one admissible timing, silence occurs before and between the sounds only and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
 | zefvosar | In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is longer than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
 | zefvosin | In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is equal to the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefvoskun | In at least one admissible timing, the shared interval covers exactly half of the flash and less than half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefvosmir | In at least one admissible timing, the shared interval covers exactly half of the flash and more than half but less than all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
+| zefvosral | In at least one admissible timing, the shared interval covers exactly half of the flash and all of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
 | zefvosul | In at least one admissible timing, silence occurs before, between and after the sounds and the middle pause is shorter than the combined duration of both sounds inside the gap. | [pause](pause.md) | [TSV](pause.tsv) |
+| zefvosvos | In at least one admissible timing, the shared interval covers exactly half of the flash and exactly half of the pulse. | [shares](shares.md) | [TSV](shares.tsv) |
 | zemkanar | In at least one admissible timing, B starts a necessary handoff at exact contact and B lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zemkanel | In at least one admissible timing, B starts a necessary handoff at exact contact and D lasts longer inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |
 | zemkanin | In at least one admissible timing, B starts a necessary handoff at exact contact and the durations are equal inside the gap. | [joint](joint.md) | [TSV](joint.tsv) |

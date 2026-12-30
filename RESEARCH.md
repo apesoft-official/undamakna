@@ -2,6 +2,18 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Two shares of one overlap
+
+[Lesson](proposals/shares.md) · [Definitions](proposals/shares.tsv) · [Grammar](GRAMMAR.md#comparing-shared-time-draft) · [Check](shares.cjs) · [Results](proposals/shares-results.json)
+
+The start and end order can stay fixed while the shared time shrinks from three quarters of each signal to one quarter. The overlap coefficient **deshnel** also stays at 1 whenever one signal fully contains the other. The proposed words distinguish how much of each signal is covered in a single timing.
+
+Run `node shares.cjs`. On ticks 0–8, 876 pairs overlapped for positive time and 420 were excluded. Endpoint arithmetic agreed with independent slot counts. The smallest integer grid starting at zero that represented all sixteen meanings ended at tick 6. The earlier [boundary study](overlap-results.json) counted the same 301 overlapping pairs on that smaller grid.
+
+Four grammar examples passed 262,140 guided evaluations on all 65,535 nonempty sets of classes. In 8,192 sets both half-and-whole alternatives were possible while full mutual coverage was absent. Fourteen malformed or out-of-domain inputs were rejected. These are checks of supplied meanings. No pronunciation, transmission codes or blind inference results were added.
+
+The [draft index](proposals/index.md) now lists 192 written proposals across fifteen studies. The edition 080 export retains its historical 176 drafts and 5,012 active headwords. The 3,028 entries from [edition 048](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv) still match the current register by spelling, definition and record.
+
 ## 30 December 2026 · Comparing both boundaries
 
 [Lesson](GRAMMAR.md#which-signal-lasted-beyond-the-other) · [Test](check-overlap.cjs) · [Results](overlap-results.json)

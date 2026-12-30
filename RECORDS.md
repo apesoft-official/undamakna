@@ -124,7 +124,7 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 ## Unnumbered studies
 
-The [draft dictionary](proposals/index.md) indexes 176 written proposals. They are excluded from the active register.
+The [draft dictionary](proposals/index.md) indexes 192 written proposals. They are excluded from the active register.
 
 | Study | Proposals | Results |
 | --- | ---: | --- |
@@ -142,3 +142,4 @@ The [draft dictionary](proposals/index.md) indexes 176 written proposals. They a
 | [Silence across alternatives](proposals/silence.md) | 12 | [Silence and coverage](proposals/silence-results.json) |
 | [Length of the middle pause](proposals/pause.md) | 12 | [Boundary changes](proposals/pause-results.json) |
 | [Return order](proposals/returns.md) | 17 | [Repeat timing](proposals/returns-results.json) |
+| [Shared time](proposals/shares.md) | 16 | [Coverage of each signal](proposals/shares-results.json) |

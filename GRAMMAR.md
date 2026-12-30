@@ -201,6 +201,23 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Comparing shared time (draft)
+
+Choose a nonempty set of allowed timings in which a flash and a pulse overlap for positive time. Divide the shared time first by **dapnuv** (flash duration), then by **pavnuv** (pulse duration). A [draft word](proposals/shares.md) requires both shares in the same timing.
+
+Suppose the flash lasts from 1 to 5 and the pulse from 2 to 4, or the signals trade places. The shorter signal is fully covered in either case. Only the two listed alternatives are allowed.
+
+| Draft expression | Reading in this example |
+| --- | --- |
+| `kev zefvosral zefralvos` | Both alternatives are possible. Each needs a different timing. |
+| `roz zefvosral zefralvos` | At least one of the alternatives is possible. |
+| `nim zefvosvos` | No timing covers exactly half of each signal. |
+| `kev zefvosral nim zefralvos` | The first alternative is possible and the reverse is excluded. This is false here. |
+
+The first line does not license **zefralral**. Full coverage of the flash in one timing and full coverage of the pulse in another cannot establish full coverage of both together.
+
+[All sixteen examples](proposals/shares.md) · [Guided results](proposals/shares-results.json)
+
 ### Comparing returns (draft)
 
 A flash starts at tick 0. A pulse starts at tick 2 and returns at tick 4. Suppose the flash takes longer to repeat than the pulse. That still leaves three answers.
