@@ -1,13 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 066 · 29 December 2026**
+**Public edition 067 · 30 December 2026**
 
-The register contains 4,116 distinct provisional headwords from research records 001–048 and verified records 050–066. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,180 distinct provisional headwords from research records 001–048 and verified records 050–067. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
 
+- [Edition 067](research/Undamakna-067.md) adds 64 defined words and tests ordered corruption allowances, candidate-specific sensing and profile misspecification. Across 81 profiles, minimum lengths range from one to five under the bounded catalogue model.
 - [Edition 066](research/Undamakna-066.md) adds 64 words and reports 21 minimum-length capture designs in its bounded model. [See the record guide](RECORDS.md) for earlier additions and the gap at 049.
 - [Uncertain timing](proposals/timing.md) adds 12 experimental predicates to the [13 proposed interval relations](proposals/intervals.md). All 25 remain outside the active count.
 - Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the separate uncertainty experiment.
@@ -30,6 +31,8 @@ A single word names an event. A second word tells you what changed.
 Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begins and the flash ends. Use **tas** only when you observe repetition. See [the event grammar](GRAMMAR.md#listening-for-a-change--002003) for scope and grouping.
 
 ## Evidence and limits
+
+The [067 experiment](research/Undamakna-067.md) records 288/288 correct known-code simulated cases under the assigned budgets, and 203 conflicts under reversed budget assignment. Physical tests and independent decipherment remain untested.
 
 The [066 study](research/Undamakna-066.md) reports that four repeated captures left 16 source pairs unresolved. Five repeats of its selected setting distinguished all 28 pairs under the specified aggregate error bounds. The result depends on those bounds.
 
@@ -89,5 +92,7 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 065 additions](dictionary/sweep-065.md) (64)
 
 - [Sweep 066 additions](dictionary/sweep-066.md) (64)
+
+- [Sweep 067 additions](dictionary/sweep-067.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

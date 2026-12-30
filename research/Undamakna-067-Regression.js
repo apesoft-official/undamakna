@@ -1,0 +1,10 @@
+function regression67(d,old){
+const key=x=>x.join(','),le=(a,b)=>a.every((x,i)=>x<=b[i]),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),by=new Map(d.profiles.map(p=>[key(p.budget),p])),sf=new Map(d.scheduleLog.map(q=>[key(q.C),q.costs])),supports=(costs,b)=>costs.some(v=>le(v,b));
+let oldComparisons=0,oldErrors=0;for(let m of old.design.metrics.filter(x=>!x.sharedClock)){let budget=[m.D,m.I,m.D,m.I];for(let x of m.counts){let C=[0,1,2,3].map(k=>Number(!!(x.mask&(1<<k)))),n=sf.get(key(C)).filter(q=>!supports(q,budget)).length;oldComparisons++;oldErrors+=Number(n!==x.separable)}}
+let s=by.get('2,2,2,2');for(let i=0;i<s.levels.length;i++){let x=s.levels[i],y=old.design.repetition[i];oldComparisons++;oldErrors+=Number(x.tested!==y.tested||x.best!==y.best||!eq(x.complete,y.complete)||!eq(x.optima,y.optima.map(v=>v.C)))}
+let latticeEdges=0,latticeComparisons=0,latticeErrors=0;for(let p of d.profiles)for(let k=0;k<4;k++)if(p.budget[k]<2){let b=p.budget.slice();b[k]++;latticeEdges++;for(let q of d.scheduleLog)for(let v of q.costs){latticeComparisons++;if(supports(v,p.budget)&&!supports(v,b))latticeErrors++}}
+let prefixComparisons=0,prefixErrors=0;for(let q of d.scheduleLog)for(let k=0;k<4;k++)if(q.C[k]){let C=q.C.slice();C[k]--;let prev=sf.get(key(C));for(let p of d.profiles)for(let j=0;j<q.costs.length;j++){prefixComparisons++;if(supports(q.costs[j],p.budget)&&!supports(prev[j],p.budget))prefixErrors++}}
+let swaps=0,swapMinDisagreements=0,swapFamilyDisagreements=0;for(let p of d.profiles){let q=by.get(key([p.budget[2],p.budget[3],p.budget[0],p.budget[1]]));swaps++;swapMinDisagreements+=Number(p.min!==q.min);swapFamilyDisagreements+=Number(!eq(p.levels[p.min].complete,q.levels[q.min].complete))}
+return {oldComparisons,oldErrors,latticeEdges,latticeComparisons,latticeErrors,prefixComparisons,prefixErrors,swaps,swapMinDisagreements,swapFamilyDisagreements}
+}
+module.exports=regression67;

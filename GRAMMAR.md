@@ -1,4 +1,4 @@
-# Undamakna grammar · 066
+# Undamakna grammar · 067
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -159,3 +159,7 @@ Use the inherited prefix connectives **varkor** for AND, **varkal** for OR, **kr
 - [Scope and worked examples: 065](research/Undamakna-065.md)
 
 - [Scope and worked examples: 066](research/Undamakna-066.md)
+
+## Ordered allowances (067)
+
+Eight new predicates evaluate typed ordered budget profiles. Example: **varkor yavdren yavmin** means that the lower-index candidate has strictly smaller deletion and insertion caps. At [0,0,2,2] this evaluates true. An unavailable scope remains unknown. [Grammar and 64 new definitions](research/Undamakna-067.md).

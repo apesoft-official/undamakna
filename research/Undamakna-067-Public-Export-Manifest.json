@@ -1,0 +1,105 @@
+{
+  "sourceSweep": "067",
+  "baseSweep": "066 verified",
+  "status": "Reviewed language-only research increment; no license change",
+  "files": {
+    "Undamakna-067.md": {
+      "sha256": "b71dc1572a4f742d7f60828a386136db42eb9ff4d45933c8196c0a2bb93391b9",
+      "characters": 19984
+    },
+    "Undamakna-067-Asymmetric.js": {
+      "sha256": "862004277bb98732a7d94639fdef1d80be05ae6112eed8520fcb3c53c80deaaa",
+      "characters": 8685
+    },
+    "Undamakna-067-Wave.js": {
+      "sha256": "33141a1facd168cb3e668bad7268c58065c52fba4e021f61e9b6c1b24004867d",
+      "characters": 6556
+    },
+    "Undamakna-067-Grammar.js": {
+      "sha256": "d23074c2304b6669b54eb8a39f288ca79e1e795c44200b76e3107a595659f9d8",
+      "characters": 2388
+    },
+    "Undamakna-067-Lexicon.js": {
+      "sha256": "c496aeaf7873908b7921bfa2dcaaebf39c942489d476f40d6d148ec03baed729",
+      "characters": 4183
+    },
+    "Undamakna-067-Regression.js": {
+      "sha256": "f69dfbad746cd3f46b73aed97f3ffe81157c2e2d3fe93bdf439aea917565b739",
+      "characters": 1910
+    },
+    "Undamakna-067-Words.json": {
+      "sha256": "80b9fb6650d5a72197409e831db19cdfe242fe9bd40bad04ef38cf123702e4fa",
+      "characters": 10704
+    },
+    "Undamakna-067-Statements.json": {
+      "sha256": "f22a40e322d95a8451a6c16bfe1add0fab62d25f3a0f31fe424269f5aa2e5c2e",
+      "characters": 2439
+    },
+    "Undamakna-067-Results.json": {
+      "sha256": "f9c90bc8038c006f6453456081274fde4ca5fe8622c49b7c92d0509e14861c41",
+      "characters": 186740
+    },
+    "Undamakna-067-Milestones.md": {
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5",
+      "characters": 2506
+    },
+    "Undamakna-067-Run.js": {
+      "sha256": "b59fe9e89fae9a24216387156f9491c74969fcb1f2a0983ae19a2430aab026b1",
+      "characters": 1798
+    },
+    "Undamakna-067-Design-Log.jsonl": {
+      "sha256": "ce8c9d82b4852ecbb3ef9d8253a50b7475177861a4d895297dafc4d9deb3e2d3",
+      "characters": 69914
+    },
+    "Undamakna-067-Profile-Log-A.jsonl": {
+      "sha256": "71afa46a1f37fe88e11d275e1218c51256061139e88352600b09b1a9bbd551ec",
+      "characters": 109702
+    },
+    "Undamakna-067-Profile-Log-B.jsonl": {
+      "sha256": "2987594583f1d2eab01e8326c0e0539651cd98346c8ec5b2af2a4e6b31023e61",
+      "characters": 51200
+    },
+    "Undamakna-067-Wave-Log-A.jsonl": {
+      "sha256": "d6d2392b834021a224c65ba91ccf9ffca381bad82624af8f7667c94d6ae4e287",
+      "characters": 109854
+    },
+    "Undamakna-067-Wave-Log-B.jsonl": {
+      "sha256": "cbca760c8db7d827ce75fbd1aee59e107834ece573c98b2df93a32bf43c7d0da",
+      "characters": 109868
+    },
+    "Undamakna-067-Wave-Log-C.jsonl": {
+      "sha256": "49585e760d9b04c0a9b5eb64e8013b1bc6361cf89992eea7832d50461edc0d95",
+      "characters": 109468
+    },
+    "Undamakna-067-Wave-Log-D.jsonl": {
+      "sha256": "2bdc86543887d6defe5fef8ee670497b6786fadd50b3a54f0b6d3a5c27c1abef",
+      "characters": 67456
+    },
+    "Undamakna-067-Dictionary.jsonl": {
+      "sha256": "bbdc988549e708e48ea97c2eaa33d43f096b7b237d9f822de0d2ab07e6181897",
+      "characters": 550740
+    }
+  },
+  "dependencies": {
+    "Undamakna-059-Core.js": {
+      "sha256": "8873807f278e3ddba3355bf5d3aea457157a17a079f828dc5a98aa5e73d66551"
+    },
+    "Undamakna-060-Core.js": {
+      "sha256": "c1f826e89fcad7198b13b4d8a8cc56b176ccf5aaeb3ea6fcbaaaf897f63ade65"
+    },
+    "Undamakna-063-Calibration.js": {
+      "sha256": "3b3e096cd75fef324a5b829b06d479c82784b44733620b6d51550e1e58e4f53c"
+    },
+    "Undamakna-066-Results.json": {
+      "sha256": "444e1cd9b2963b25c34141793f8343c47b349bbb31641bae7af918d8da3e3b13"
+    },
+    "Undamakna-066-Dictionary.jsonl": {
+      "sha256": "ef487d158d04da1c7c7a8ae5f71cdc9cc080dea12905dd39f3a742a7e7ee4956"
+    }
+  },
+  "dictionary": {
+    "Undamakna-066-Dictionary.jsonl": "ef487d158d04da1c7c7a8ae5f71cdc9cc080dea12905dd39f3a742a7e7ee4956",
+    "Undamakna-067-Dictionary.jsonl": "bbdc988549e708e48ea97c2eaa33d43f096b7b237d9f822de0d2ab07e6181897"
+  },
+  "review": "Language-only; no credentials, account data, internal Library/Page IDs, private repository metadata, unrelated project source/history, or sealed independent challenge assets. Public-readable does not imply open-source."
+}

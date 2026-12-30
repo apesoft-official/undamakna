@@ -1,6 +1,10 @@
-# Undamakna research · 066
+# Undamakna research · 067
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Edition 067 asymmetric corruption profiles
+
+[Exact ordered-budget designs](research/Undamakna-067.md): 81 profiles, three identity-specific policies, 126 schedules, 296,352 pair-profile-schedule judgments; 2,916 small-domain comparisons with zero disagreement, 1,748 simulated traces, 288/288 in-model unique correct and 8/96 unique correct when a width falls outside the model. No physical or independent semantic test. 64 definitions added, zero retired; 4,180 active, fixed milestone score 90%.
 
 ## 30 December 2026 · Edition 066 audit and uncertainty experiment
 
@@ -69,3 +73,5 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 065 — Exact paired mixed-width channel discrimination](research/Undamakna-065.md) — exact research, reproducible source, results and limitations.
 
 - [Undamakna 066 — Exact double-budget separation by repeated captures](research/Undamakna-066.md) — exact research, reproducible source, results and limitations.
+
+- [Undamakna 067 — Asymmetric corruption profiles and identity-conditioned sensing](research/Undamakna-067.md) — exact records, source, simulated failures and limitations.

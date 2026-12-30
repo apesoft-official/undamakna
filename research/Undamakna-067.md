@@ -1,0 +1,100 @@
+# Undamakna 067 — Asymmetric corruption profiles and identity-conditioned sensing
+
+Apesoft Canada experimental language research · 30 December 2026 (Vancouver). Verified predecessor 066 (dictionary SHA-256 ef487d158d04da1c7c7a8ae5f71cdc9cc080dea12905dd39f3a742a7e7ee4956). Engineering milestones 9/10, 90%, change zero percentage points. Independent blind meaning recovery remains untested. Lirun and Mavi independently discover Undamakna in the fictional lore; both aim at planetary unity but conflict over protecting Earth. Universal convergence and optimality remain hypotheses or fiction, not demonstrated facts.
+
+## Mathematical and physical grounding
+
+Prior division, zero, fractional quantities, remainder, undefined cases, signed operations and comparison terms remain unchanged. This sweep extends ordered cap lattices, exact conditional inference and repeated measurements. Retain the eight source patterns and four measurement settings of 063/066. The receiver knows a candidate catalogue, setting indices, exact rounded onset feasibility with independent affine calibration parameters per capture (u in [-1,1], v in [-50,50]), positive integer widths 2,3,4, nonnegative onset positions, and at least two retained ideal points in each capture. Observe the union of positive supports. No cancellation, hardware or independent semantic induction. Source-wise edit caps apply across the complete capture sequence, never afresh per capture.
+
+For a rival pair (i,j) ordered by catalogue indices i<j, an ordered budget b=(D_i,I_i,D_j,I_j) limits deletions and insertions separately, each integer 0..2. There are 81 ordered profiles. A common observation is admitted iff at least one nondominated edit cost vector v in the exact four-coordinate frontier lies in [0,b]. This follows from the finite envelope proof in 066 under global cap (2,2,2,2): any witness using an insertion-only support component on both sides can delete that component on both sides, preserving equality; otherwise an insertion lies at distance at most 2*M from an ideal on either side, with M=max width. Lowering an allowed budget cannot introduce a new nondominated witness outside the larger cap. Restricting the maximal frontier therefore retains all lower-cap feasibility. Sweep 067 caches the four-coordinate frontier by each rival and capture count vector C. Base C=0 gives cost zero; each predecessor removes one occurrence of any positive coordinate; add the local frontier for that setting, clip at global cap and Pareto prune. Dominance is preserved by addition of nonnegative costs. Independent calibration means repeated occurrences can select different feasible rounded ideal lists. This recurrence is an existence proof within the bounded model, not a proof for shared calibration or arbitrary waveforms.
+
+For policy-specific tests, assign each identity its own pair of caps, then form the ordered pair cap by evaluating this assignment on i and j. The candidate-conditioned decoder applies only each candidate's own caps; a uniform coordinatewise maximum is a relaxation and a uniform coordinatewise minimum is a restriction. Neither replacement is assumed equivalent. No real receiver has been shown to know these assignments unaided.
+
+## Exact design results and counterexamples
+
+126 count vectors through length five, 28 unordered pairs, 81 ordered budget profiles plus three catalogue-specific policies: 296352 exact pair-profile-schedule judgments, reusing 3528 cached frontiers. Profile minimum lengths: 1 profile at one capture, 8 at two, 27 at three, 28 at four, 17 at five. Among all 81 ordered profiles, reversing cap roles changes no minimum length but changes the family of minimum separating schedules for 62 ordered profiles. This is specific to the indexed catalogue, not a general theorem that orientation leaves minimum unchanged. Example: profile [0,2,2,0] has 21 optimum five-capture multisets; [2,0,0,2] has 55. The latter permits [1,0,0,4] and the former does not; 34 additional optima under that reversal. With zero budget, three distinct one-capture settings suffice separately; symmetric double caps retain the 21 previous optima.
+
+Three candidate labelings: alternating [0,0]/[2,2] -> minimum five with 21 optima; alternating [2,0]/[0,2] -> minimum five with 21 optima; ramp labels [0,0],[1,0],[2,0],[0,1],[1,1],[2,1],[0,2],[1,2] -> minimum four with 15 optima. In all three cases a homogeneous repeat of setting index 3 is chosen. For alternating deletion/insertion caps the four-repeat predecessor leaves two unresolved pairs, with certificates in Results.json. Teaching example: source 1 ideal [20,170,180,470,621] has allowance [0,2]; source 2 ideal [20,170,175,180,470,621] has [2,0]. First two captures: source 1 inserts 175, source 2 retains all, common list [20,170,175,180,470,621]. Next two: source 1 stays clean, source 2 deletes 175, common [20,170,180,470,621]. Widths 2, u=11/12, v=45, total cost [0,2,2,0]. Four readings cannot distinguish them; a fifth under this bounded model separates the pair. This contrasts insertion-only versus deletion-only explanations and does not teach an unaware learner with demonstrated independent success.
+
+Audit: exact rational calibration 32 independent frame and 8 shared-enumeration comparisons, 72 witness checks, zero errors. Small-domain independent full-window enumeration of 6 maps, 49,500 emission assignments and 6,818 distinct support keys across maps, compares 36 ordered onset-list pairs and all 81 cap profiles = 2,916 checks, zero mismatches. Main paired residual DP: 400 local calls, 34,267 scan ticks, 7,990,263 state visits, 37,020,249 matched transitions, 1,711 support/cost/width checks and 16 selected calibration witness checks, zero errors. 70 comparisons against 066 symmetric design results, zero regressions. Across 216 lattice cover edges, 762,048 pair-schedule monotonic checks, zero violations; 635,040 prefix monotonic checks, zero violations. Shared calibration not assessed in the new design.
+
+## Actual wave simulation
+
+Seed 67037; positive additive samples with randomized pulse amplitude 0.28–1, optional 0.8 endpoint factors and bounded noise ±0.04; threshold 0.1. Simulated independent calibrations, exact specified integer edits (chosen capture locations), independently allowed widths. Three 96-case in-model cohorts, 1,344 traces; 288/288 unique correct at chosen schedule, 0 false unique, 0 conflicts. Wrong reversed identity-budget assignment retains 48, 0, 37 truths respectively (85 total; 203 conflicts), uniform minimum retains 48, 0, 14 (62 total; 226 conflicts); uniform maximum happens to retain 288 true unique in this finite sample, not proof that relaxation is equivalent. At one fewer capture the in-model cohorts have 96,96,95 unique results, one ambiguity, despite exact counterexamples in the model: absence of random failures cannot certify the shorter designs.
+
+Out-of-model width 1 or 5 once per ramp schedule: 96 cases, 384 traces; 8 unique correct, 88 conflicts. Uniform max yields 42 unique correct, 54 conflicts; reversed label 13 unique correct, 83 conflicts; no false unique observed. The exact two four-repeat rivals replayed on both candidate sides: all 4 retain both at four; all 4 unique correct at five, 20 traces. Total 1,748 rendered traces with exact union recovery; zero candidate-set inclusion violations. No physical trials. Known-code only.
+
+## Lexicon and grammar
+
+64 new distinct technical base entries; zero retirement. 4,116 + 64 = 4,180 active, of which 4,052 base and 128 lexicalized compounds. All forms and normalized glosses checked against inherited entries; prior code assignments preserved. Proposed spelling yavrek collided with an existing headword and was not registered; yavdren chosen instead. Definitions reviewed for distinctions from prior abstract cap allowance, frontier restriction and repeated-setting concepts; normalized uniqueness is not a proof of absence of synonyms. 049 still excluded. Eight executable atoms below, 56 technical definitions (not all have executable semantics), none of the generated expressions counted as words.
+
+1. **yavdren** — Ordered deletion-cap precedence predicate: the deletion allowance of the lower-indexed candidate is strictly smaller than that of the higher-indexed candidate.
+2. **yavmin** — Ordered insertion-cap precedence predicate: the insertion allowance of the lower-indexed candidate is strictly smaller than that of the higher-indexed candidate.
+3. **yavtor** — Two-component cap equality predicate: both candidate deletion allowances and both candidate insertion allowances agree, respectively.
+4. **yavsek** — Sub-five optimum predicate: the least fully separating repeated-capture length for a stated ordered cap profile is strictly below five.
+5. **yavpem** — One-capture optimum predicate: the shortest fully separating repeated-capture multiset for the stated ordered cap profile has size one.
+6. **yavsol** — Singleton optimum-family predicate: exactly one fully separating multiset exists at the profile's minimum length.
+7. **yavmur** — Homogeneous optimum existence predicate: at least one minimum-length full-separation multiset uses just one distinct capture setting.
+8. **yavrel** — Mixed optimum existence predicate: at least one minimum-length full-separation multiset uses two or more distinct capture settings.
+9. **arvyaven** — Ordered four-coordinate cap lattice: all possible pairs of integer deletion and insertion allowances for two competing candidate identities, partially ordered coordinatewise.
+10. **bervyaven** — Cap-lattice cover edge: ordered pair of profiles differing by one unit in exactly one coordinate with the larger profile above the smaller.
+11. **cirvyaven** — Minimal ambiguity threshold: a cap profile admitting a rival common observation such that every strictly smaller profile excludes that rival.
+12. **dorvyaven** — Maximal separation threshold: a profile excluding a specified rival for which each strictly larger allowed profile admits that rival.
+13. **eravyaven** — Profile meet: componentwise minimum of two ordered four-coordinate allowance profiles.
+14. **forvyaven** — Profile join: componentwise maximum of two ordered four-coordinate allowance profiles.
+15. **gervyaven** — Cap incomparability: neither of two ordered allowance quadruples is coordinatewise no greater than the other.
+16. **horvyaven** — Budget-box cardinality: number of integer cost vectors coordinatewise between zero and a specified ordered allowance quadruple, inclusive.
+17. **iravyaven** — Opposite-role profile involution: exchange the first two and last two allowances, mapping the ordered rival test to its reverse assignment.
+18. **jorvyaven** — Role-balanced profile orbit: the equivalence class containing a cap profile and its opposite-role transform, with a singleton exactly when the two pairs coincide.
+19. **keravyaven** — Directional coverage gap: signed difference in the number of unordered source pairs separated when the low-index and high-index cap assignments are exchanged.
+20. **lorvyaven** — Direction-invariant coverage row: a fixed multiset whose count of separated source pairs agrees under exchange of the two assigned cap pairs.
+21. **meravyaven** — Ordering-dependent minimum: two opposing cap assignments have different shortest fully separating lengths for the same indexed catalogue.
+22. **norvyaven** — Orientation-union ambiguity: a source pair is feasible under at least one of the two opposing ordered allowance assignments.
+23. **oravyaven** — Orientation-intersection ambiguity: a source pair is feasible under both opposing ordered allowance assignments, possibly through different observation witnesses.
+24. **porvyaven** — Unordered robust separation: excluding the same rival pair under either of the two possible assignments of two distinct allowance pairs.
+25. **qeravyaven** — Catalogue budget labeling: function that assigns one deletion and insertion allowance pair to each individual source identity before observing the signal.
+26. **rorvyaven** — Identity parity labeling: assigning one declared allowance pair to even-numbered source identifiers and a second to odd-numbered identifiers.
+27. **seravyaven** — Budget-label histogram: counts of source identities assigned to each distinct deletion and insertion allowance pair.
+28. **torvyaven** — Policy-induced rival cap: the ordered quadruple obtained by evaluating a catalogue budget-labeling function at two candidate identities.
+29. **uravyaven** — Candidate-conditioned feasible set: source identities whose own assigned aggregate allowances can explain every observed capture jointly.
+30. **vorvyaven** — Uniform-envelope relaxation: replace every candidate-specific allowance pair with the coordinatewise maximum over the entire source catalogue.
+31. **weravyaven** — Uniform-core restriction: replace every candidate-specific allowance pair with the coordinatewise minimum over the entire source catalogue.
+32. **xorvyaven** — Policy relaxation survivor increment: number of additional candidate identities retained by a specified uniform-envelope decoder compared with the candidate-conditioned decoder.
+33. **yeravyaven** — Zero-edit candidate class: the subset of labeled source identities permitted neither deletions nor insertions across the capture schedule.
+34. **zorvyaven** — Deletion-only candidate class: labeled identities allowed at least one missing ideal pulse but no added nonideal onset.
+35. **avryaven** — Insertion-only candidate class: labeled identities allowed added nonideal onsets but no missing ideal pulse.
+36. **bevryaven** — Bidirectional-edit candidate class: labeled identities having positive allowances for both missing and nonideal onsets.
+37. **cavryaven** — Budget-class cross-pair: unordered rival identity pair whose two members are assigned distinct allowance pairs.
+38. **devryaven** — Budget-class within-pair: unordered rival identity pair whose two members receive exactly the same allowance pair.
+39. **evryaven** — Budget-class cut size: count of all rival pairs whose assigned allowance pairs differ.
+40. **fevryaven** — Class-conditioned separation rate: separated fraction of the rival pairs within a designated budget-class pairing, undefined for an empty pairing.
+41. **gavryaven** — Schedule predecessor: multiset formed by removing one occurrence of any setting with positive multiplicity from a nonempty capture multiset.
+42. **hevryaven** — Schedule successor: multiset formed by increasing the multiplicity of exactly one available capture setting by one.
+43. **ivryaven** — Minimum-family intersection: capture multisets that are minimum-length full-separation solutions for both of two stated cap profiles.
+44. **jevryaven** — Minimum-family union: multisets that belong to either of two stated profile-specific minimum solution families.
+45. **kevryaven** — Universal-profile schedule: multiset separating every rival under every profile in a stated set of cap profiles.
+46. **levryaven** — Worst-profile optimum length: maximum over stated cap profiles of their individually minimum fully separating capture counts.
+47. **mevryaven** — Shared-design overhead: minimum length of a universal-profile separating schedule minus the largest individually optimal length over those profiles.
+48. **nevryaven** — Profile-indexed schedule regret: excess length of a separating schedule above the exact minimum for its stated allowance profile.
+49. **ovryaven** — Frontier-sum recurrence: calculate a longer schedule's common-observation frontier through coordinatewise addition to a predecessor frontier then remove dominated costs.
+50. **pevryaven** — Frontier-cache identity: combined key consisting of the rival identity pair and the vector of capture-setting multiplicities.
+51. **qevryaven** — Frontier clipping cell: a nondominated common-observation cost vector retained after enforcing every coordinate of an ordered allowance profile.
+52. **revryaven** — Cap-boundary witness: a common-observation certificate whose edit cost exactly reaches at least one declared positive cap.
+53. **sevryaven** — Strict budget slack witness: common-observation certificate with positive difference between every declared cap and corresponding cost.
+54. **tevryaven** — Per-coordinate slack vector: ordered cap quadruple minus a feasible certificate's ordered aggregate edit cost vector.
+55. **uvryaven** — Witness binding-coordinate set: indices at which a feasible witness cost exactly equals its assigned cap, including zero caps.
+56. **vevryaven** — Pairwise impossibility certificate by frontier: empty intersection between the complete nondominated common-observation costs and a declared cap box.
+57. **wevryaven** — Prefix witness persistence: a joint rival certificate restricted to fewer captures is still admissible under the same aggregate allowances.
+58. **xevryaven** — Same-length design dominance: a capture multiset separates a superset of the rivals separated by another multiset of equal size under a stated profile.
+59. **yevryaven** — Strict same-length coverage dominance: equal-size schedules where one's separated set contains and is strictly larger than the other's.
+60. **zevryaven** — Minimum-family multiplicity: number of distinct capture-setting count vectors achieving full separation at the first feasible length.
+61. **avunyaven** — Single-setting repetition axis: sequence of multisets obtained by repeating one fixed capture setting zero, one, two or more times.
+62. **bevunyaven** — Minimal prefix failure length: first length along a fixed nested schedule at which an independently demonstrated true source is rejected under the assumed channel model.
+63. **cevunyaven** — Candidate-specific underbound rejection: true source excluded by a decoder imposing a stricter-than-real allowance on that particular identity.
+64. **devunyaven** — Candidate-specific overbound ambiguity: a true source retained alongside at least one rival only after a candidate allowance is relaxed beyond the stated policy.
+
+The eight predicate atoms use inherited prefix varkor (AND), varkal (OR), krevneg (NOT) under strong Kleene truth logic. An absent scope yields unknown. Example at ordered profile [0,0,2,2]: “varkor yavdren yavmin” = both the lower-index candidate deletion and insertion caps are strictly smaller; true. “varkor yavmur krevneg yavtor” = a homogeneous minimum design exists and the candidates have unequal cap pairs; true. In each left-deep construction step select either binary connective and one of eight atoms, multiplying syntax by 16 per depth. Exact counts 8, 128, 2048, 32768 through depth three, plus eight unary = 34960 unique parsed structures. 82 contexts (81 selected profile values and all unknown), 2866720 evaluations checked against truth-possibility operator oracle, zero mismatches, 73 observed truth profiles, eight malformed rejected. These are actual finite truth profiles, not all possible meanings. Transport: 36,824 digits in each simulated sinusoidal and optical representation, all 4,180 words and 64 grammar statements recovered; 0 digit errors. These are known-code, known-grid transport tests, not speech pronunciation or independent meaning.
+
+## Reproduction and next experiment
+
+Use Node.js and all numbered dependencies in research/, run node Undamakna-067-Run.js > reproduced-results.json; compare results, split JSONL and dictionary against manifest. Sources executed in JavaScript; separate Node filesystem wrapper packaged for reproduction. Archive includes exact numeric logs and failures, not a sealed challenge. Fixed milestones unchanged; milestone 10 cannot be credited without two eligible independent investigators under the frozen protocol. Next: uncertainty over assignment itself, infer bounds or prove robust separation simultaneously for a family of identity labelings; include tests of profile misspecification and partial identification. Physical wave transmission and independent meaning remain open.
