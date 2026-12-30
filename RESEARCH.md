@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 29 December 2026 · Publication review and an unnumbered timing experiment
+
+The [record guide](RECORDS.md) now covers all 48 records. We checked the 12 foundational meanings against record 001, reconstructed all 64 stem and selector combinations in 003, and matched the other 2,952 definition rows against their source registers. The 16 Markdown pages and TSV agree in order, spelling, definition and record number. The earlier correction **huf** for “below” remains in place. No active spellings, codes or meanings changed.
+
+The [interval proposal](proposals/intervals.md) contains 13 draft words, with no assigned codes. In a new exhaustive simulation, 36 positive-length intervals on ticks 0 through 8 yielded 1,296 ordered pairs. Comparing only the signs of the start, end and duration differences gave 13 signatures. Despite the matching number of signatures and relations, **672 pairs shared a signature with a different relation**. A comparison across the two events’ opposite endpoints resolves the illustrated ambiguity.
+
+All 1,296 classifications matched independently evaluated endpoint constraints. All 2,592 conjunction and negation checks passed. Four invalid intervals and five invalid expressions were refused. The proposed spellings have no exact collision with an active entry or a concatenation of two active entries. Normalized draft definitions are distinct from existing definitions by string comparison. Neither check demonstrates semantic novelty or pronunciation. The test was run as JavaScript in V8. [Reproduction script](verify.cjs) · [Measured results](proposals/interval-results.json)
+
 ## Research log
 
 Release 048 reports 1,374 numerical corruption trials with exact recovery under the specified model. All 48 guided waveform conditions recovered the mapping in the stronger design. A separate ambiguous case led the new method to withhold judgment in 12 replays. Independent blind decipherment remains untested. These results come from the recorded experiments.
