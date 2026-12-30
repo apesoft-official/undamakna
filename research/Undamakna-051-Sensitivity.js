@@ -1,0 +1,8 @@
+function sensitivity51(){
+const pc=x=>{let n=0;while(x){x&=x-1;n++}return n};const all=Array.from({length:5},(_,i)=>Array.from({length:i},(_,j)=>(1<<i)|(1<<j))).flat(),bound=(s,nu,a)=>pc(s)-Math.min(nu,a);
+let table=[];for(let g=0;g<1024;g++){let e=all.filter((_,i)=>g&(1<<i)),m=new Int8Array(32).fill(-1);m[0]=0;function nu(s){if(m[s]>=0)return m[s];let b=s&-s,r=s^b,v=nu(r);for(let x of e)if((x&b)&&(x&s)===x)v=Math.max(v,1+nu(s^x));return m[s]=v}for(let s=0;s<32;s++)nu(s);table.push(m)}
+let capTests=0,edgeTests=0,vertexTests=0,failures=0;for(let g=0;g<1024;g++)for(let s=0;s<32;s++)for(let a=0;a<=2;a++){let c=bound(s,table[g][s],a);if(a<2){let n=bound(s,table[g][s],a+1);capTests++;if(c-n<0||c-n>1)failures++}for(let i=0;i<10;i++)if(!(g&(1<<i))){let n=bound(s,table[g|(1<<i)][s],a);edgeTests++;if(c-n<0||c-n>1)failures++}for(let i=0;i<5;i++)if(!(s&(1<<i))){let t=s|(1<<i),n=bound(t,table[g][t],a);vertexTests++;if(n-c<0||n-c>1)failures++}}
+// Valid but incorrect nominal reconstruction when calibration is forged: no noise, 11 pilot onsets at 20-sample period. Two labels share actual nominal 20. Claimed scale factors differ.
+let t=Array.from({length:11},(_,i)=>20*i);let effective=(t[10]-t[0])/10,nomA=effective/1,nomB=effective/2;return {capTests,edgeTests,vertexTests,failures,calibrationLie:{onsets:t,effectivePeriod:effective,trueNominalA:20,trueNominalB:20,claimedScaleA:1,claimedScaleB:2,recoveredA:[nomA,nomA],recoveredB:[nomB,nomB],falseExclusion:nomA!==nomB}}
+}
+console.log(JSON.stringify(sensitivity51(),null,2));

@@ -1,0 +1,15 @@
+function grammar52(){
+const A=["trazhek","traznul","trazusk","trazfal","trazcap","trazdif","trazcov","trazsur"],AND="varkor",OR="varkal",NOT="krevneg";
+const fixtures=[
+[[3,5,6],true,2,2,1,false,true],[[7,3,1],true,2,2,1,true,false],[[1,2,0],false,2,2,2,false,true],[[1,1,0],true,2,2,1,false,true],[[0,0,0],null,2,2,1,false,null],[[7,7,7],true,1,2,2,false,true],[[1,2,4],false,3,3,3,false,false],[[1,1,1],true,3,3,1,true,false]];
+function context([m,e,b,p,t,c,s]){let k=m.filter(Boolean),joint=k.reduce((v,x)=>v&x,7),all=k.length===3;return [all?Number(joint!==0):joint===0?0:2,Number(k.length>0&&joint===0),Number(!all&&joint!==0),all?Number((m[0]&m[1])&&(m[0]&m[2])&&(m[1]&m[2])&&!joint?1:0):2,e===null?(b<2?0:2):Number(e&&b>=2),Number(t<p),Number(c),s===null?2:Number(s)]}
+const C=fixtures.map(context),not=x=>x===2?2:1-x,and=(x,y)=>x===0||y===0?0:x===1&&y===1?1:2,or=(x,y)=>x===1||y===1?1:x===0&&y===0?0:2;
+function parse(s){let a=s.split(" "),i=0;function f(){let t=a[i++];if(A.includes(t))return t;if(t===NOT)return [t,f()];if(t===AND||t===OR)return [t,f(),f()];throw Error("bad token")}let x=f();if(i!==a.length)throw Error("trailing token");return x}
+function serial(t){return typeof t==="string"?t:t.map(serial).join(" ")}
+function ev(t,c){if(typeof t==="string")return c[A.indexOf(t)];let x=ev(t[1],c);return t[0]===NOT?not(x):t[0]===AND?and(x,ev(t[2],c)):or(x,ev(t[2],c))}
+const possibilities=v=>v===2?[false,true]:[!!v];function oracle(t,c){if(typeof t==="string")return c[A.indexOf(t)];let a=possibilities(oracle(t[1],c)),b=t[0]===NOT?[]:possibilities(oracle(t[2],c)),out=new Set();if(t[0]===NOT)a.forEach(x=>out.add(!x));else for(let x of a)for(let y of b)out.add(t[0]===AND?x&&y:x||y);return out.size===2?2:Number([...out][0])}
+let levels=[A],all=A.slice();for(let d=1;d<=2;d++){let l=[];for(let t of levels[d-1])for(let op of [AND,OR])for(let a of A)l.push([op,t,a]);levels.push(l);all.push(...l)}all.push(...A.map(x=>[NOT,x]));let tested=0,errors=0,roundtrip=0,profiles=new Set();for(let t of all){let x=parse(serial(t));if(serial(x)!==serial(t))roundtrip++;let p=[];for(let c of C){let y=ev(x,c);p.push(y);tested++;if(y!==oracle(t,c))errors++}profiles.add(p.join(""))}
+let bad=["","trazhek traznul","varkor trazhek","krevneg","badword","varkal trazhek traznul trazusk","trazhek  traznul","varkor badword trazcov"],rejected=0;for(let x of bad)try{parse(x)}catch{rejected++}
+return {fixtures,contexts:C,depthCounts:levels.map(x=>x.length),unary:8,structures:all.length,uniqueSyntax:new Set(all.map(serial)).size,roundtripFailures:roundtrip,evaluations:tested,errors,truthProfiles:profiles.size,malformed:bad.length,rejected,examples:[serial([AND,"trazfal",[NOT,"trazhek"]]),ev([AND,"trazfal",[NOT,"trazhek"]],C[0]),serial([AND,"trazcap","trazcov"]),ev([AND,"trazcap","trazcov"],C[1])]}
+}
+console.log(JSON.stringify(grammar52(),null,2));

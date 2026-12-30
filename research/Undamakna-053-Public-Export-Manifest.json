@@ -1,0 +1,51 @@
+{
+  "sourceSweep": "053",
+  "baseSweep": "052 verified",
+  "status": "reviewed incremental export; not published",
+  "encoding": "UTF-8 exact fence interior, no terminal newline",
+  "dependencies": [
+    {
+      "file": "Undamakna-052-Dictionary.jsonl",
+      "sha256": "2a68f57a1ed213bc04ffb0ab4ae211e35ee351a8b30e332e9d01887202fcb818"
+    }
+  ],
+  "files": [
+    {
+      "file": "Undamakna-053.md",
+      "sha256": "20339b44722fb0daee3283925196dd076cea9e74229a05a061a1dce42a609448"
+    },
+    {
+      "file": "Undamakna-053-Timing.js",
+      "sha256": "604445af6834405c44f0f4c6119a632e90fa6f78b27f0618095d6824fad60b5e"
+    },
+    {
+      "file": "Undamakna-053-Partition-Family.js",
+      "sha256": "0ea7da75fc42cb77d3fa22030d0f9f2c3ba53e9f3ed412f76f0a6698700ddde7"
+    },
+    {
+      "file": "Undamakna-053-Grammar.js",
+      "sha256": "8175c9526e57b842df976a316d85a8f873aa88e7bcc079afb60ac3d21d69ffeb"
+    },
+    {
+      "file": "Undamakna-053-Lexicon.js",
+      "sha256": "36aefc94ec0f0015c304eab7e7c4355922162fb3c9c90115c8c84bf6a8c0248f"
+    },
+    {
+      "file": "Undamakna-053-Words.json",
+      "sha256": "6a8c066dbd31be5f636bb3964c1596bb03d1c95c299bacff47c7cf35d73e7410"
+    },
+    {
+      "file": "Undamakna-053-Statements.json",
+      "sha256": "b27d94967cd123e1c144b5e5b80f265e19c54f5f77095bd2edc22aea65906e9b"
+    },
+    {
+      "file": "Undamakna-053-Results.json",
+      "sha256": "011781fa003a329cdcc5eb22650608a1fd956016006d53639ae6995d7a116a02"
+    },
+    {
+      "file": "Undamakna-053-Milestones.md",
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5"
+    }
+  ],
+  "review": "Language metadata and active definitions, simulated results and reproducible source only. No credentials, account IDs, private repository metadata, game code, internal storage IDs, sealed blind challenge data or keys. Historical exports must still be reviewed and combined before initial complete public seed. No license change."
+}

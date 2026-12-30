@@ -1,0 +1,47 @@
+{
+  "sourceSweep": "054",
+  "baseSweep": "053 verified",
+  "status": "reviewed incremental export; not published",
+  "encoding": "UTF-8 exact fence interiors without terminal newline",
+  "dependencies": [
+    {
+      "file": "Undamakna-053-Dictionary.jsonl",
+      "sha256": "cb24c2cc60e05dbbb6762823c003c78382f1c379a731b33de432736a40cc84c1"
+    }
+  ],
+  "files": [
+    {
+      "file": "Undamakna-054.md",
+      "sha256": "9744ccdc9fb9c2d953fd2caee4467e33d4655ad0b8c6709e43cc8f1acf3e3204"
+    },
+    {
+      "file": "Undamakna-054-Reference.js",
+      "sha256": "c32b19bea75d1f4aad071ad215148136535865e00c8367e86a2e9b4e8a7611a1"
+    },
+    {
+      "file": "Undamakna-054-Grammar.js",
+      "sha256": "1e6ef3a99cf52d5f52b734079326d4a59be1b8f581f8c88cd1604da47b775a29"
+    },
+    {
+      "file": "Undamakna-054-Lexicon.js",
+      "sha256": "c576af9eddc18ea5c7f2593c714dad18416903cc052d55a353cfe3624c1847bd"
+    },
+    {
+      "file": "Undamakna-054-Words.json",
+      "sha256": "38a832a9fcd922aa5a27330ca485cb510ffaff70fb709707188abd4dec418f81"
+    },
+    {
+      "file": "Undamakna-054-Statements.json",
+      "sha256": "3a3cdf448b9877ada10afb28664d8a813fb792093dd424e1a97ad52c234cab43"
+    },
+    {
+      "file": "Undamakna-054-Results.json",
+      "sha256": "9da5fd34a1e9e44394e8d1b976e2a6dae264033a6b8b5b89562b7797e04c5381"
+    },
+    {
+      "file": "Undamakna-054-Milestones.md",
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5"
+    }
+  ],
+  "review": "Language definitions, mathematical specification and ordinary simulation code/results only. No internal storage/account identifiers, credentials, private Git history, game source, or sealed blind challenge material or keys. Combine with reviewed historical exports before complete initial public seed. No license changes."
+}

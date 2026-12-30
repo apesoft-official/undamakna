@@ -1,4 +1,4 @@
-# Undamakna research · 050
+# Undamakna research · 054
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -31,3 +31,11 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 ## Numbered continuation 050
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
+
+- [Undamakna 051 — insertion-tolerant pilots and multiple permitted source-pair merges](research/Undamakna-051.md) — exact research, reproducible source, results, limitations and dictionary additions.
+
+- [Undamakna 052 — Three-label source hypotheses and joint wave-period support](research/Undamakna-052.md) — exact research, reproducible source, results, limitations and dictionary additions.
+
+- [Undamakna 053 — Correlated receiver clocks and measured sparse-period ambiguity](research/Undamakna-053.md) — exact research, reproducible source, results, limitations and dictionary additions.
+
+- [Undamakna 054 — Reference-grounded receiver calibration and uncertain clock partitions](research/Undamakna-054.md) — exact research, reproducible source, results, limitations and dictionary additions.

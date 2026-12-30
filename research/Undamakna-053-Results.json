@@ -1,0 +1,2330 @@
+{
+  "ledger": {
+    "inherited": 3220,
+    "new": 64,
+    "retired": 0,
+    "active": 3284,
+    "base": 3156,
+    "lexicalizedCompounds": 128,
+    "unregistered049": 64
+  },
+  "milestones": {
+    "passed": 9,
+    "total": 10,
+    "percentage": 90,
+    "change": 0,
+    "independentBlind": "untested"
+  },
+  "timing": {
+    "tests": 184320,
+    "errors": 0,
+    "refinementViolations": 0,
+    "strictGridChanges": 4530,
+    "statusTests": 7680,
+    "statusErrors": 0,
+    "boundaryTouch": {
+      "status": 1,
+      "intervals": [
+        [
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      ],
+      "groups": [
+        {
+          "g": 0,
+          "known": [
+            0,
+            1
+          ],
+          "local": [
+            [
+              [
+                11,
+                1
+              ],
+              [
+                11,
+                1
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    "invalid": {
+      "status": 2,
+      "intervals": [],
+      "reason": "invalid calibration or assignment"
+    },
+    "falsePair": {
+      "shared": {
+        "status": 0,
+        "intervals": [],
+        "groups": [
+          {
+            "g": 0,
+            "known": [
+              0,
+              1
+            ],
+            "local": []
+          }
+        ]
+      },
+      "independent": {
+        "status": 1,
+        "intervals": [
+          [
+            [
+              30,
+              1
+            ],
+            [
+              30,
+              1
+            ]
+          ]
+        ],
+        "groups": [
+          {
+            "g": 0,
+            "known": [
+              0
+            ],
+            "local": [
+              [
+                [
+                  30,
+                  1
+                ],
+                [
+                  30,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "g": 1,
+            "known": [
+              1
+            ],
+            "local": [
+              [
+                [
+                  33,
+                  1
+                ],
+                [
+                  33,
+                  1
+                ]
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "fixture": {
+      "onsets": [
+        [
+          0,
+          60,
+          120,
+          180,
+          240,
+          300
+        ],
+        [
+          0,
+          90,
+          180,
+          270
+        ],
+        [
+          0,
+          180,
+          360
+        ]
+      ],
+      "supports": [
+        [
+          [
+            [
+              30,
+              1
+            ],
+            [
+              30,
+              1
+            ]
+          ],
+          [
+            [
+              60,
+              1
+            ],
+            [
+              60,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              18,
+              1
+            ],
+            [
+              18,
+              1
+            ]
+          ],
+          [
+            [
+              45,
+              2
+            ],
+            [
+              45,
+              2
+            ]
+          ],
+          [
+            [
+              30,
+              1
+            ],
+            [
+              30,
+              1
+            ]
+          ],
+          [
+            [
+              45,
+              1
+            ],
+            [
+              45,
+              1
+            ]
+          ],
+          [
+            [
+              90,
+              1
+            ],
+            [
+              90,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              36,
+              1
+            ],
+            [
+              36,
+              1
+            ]
+          ],
+          [
+            [
+              45,
+              1
+            ],
+            [
+              45,
+              1
+            ]
+          ],
+          [
+            [
+              60,
+              1
+            ],
+            [
+              60,
+              1
+            ]
+          ],
+          [
+            [
+              90,
+              1
+            ],
+            [
+              90,
+              1
+            ]
+          ],
+          [
+            [
+              180,
+              1
+            ],
+            [
+              180,
+              1
+            ]
+          ]
+        ]
+      ],
+      "pairs": [
+        [
+          [
+            [
+              30,
+              1
+            ],
+            [
+              30,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              60,
+              1
+            ],
+            [
+              60,
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            [
+              45,
+              1
+            ],
+            [
+              45,
+              1
+            ]
+          ],
+          [
+            [
+              90,
+              1
+            ],
+            [
+              90,
+              1
+            ]
+          ]
+        ]
+      ],
+      "joint": {
+        "status": 0,
+        "intervals": [],
+        "groups": [
+          {
+            "g": 0,
+            "known": [
+              0,
+              1,
+              2
+            ],
+            "local": []
+          }
+        ]
+      }
+    },
+    "waves": [
+      {
+        "medium": "square",
+        "mode": "shared-narrow",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 191,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 52,
+        "jointAdmitted": 68,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 52,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 4,
+        "sharedExcluded": 52
+      },
+      {
+        "medium": "square",
+        "mode": "independent-narrow",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 169,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 57,
+        "jointAdmitted": 63,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 57,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 0,
+        "sharedExcluded": 0
+      },
+      {
+        "medium": "square",
+        "mode": "shared-wide",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 174,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 63,
+        "jointAdmitted": 57,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 63,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 63,
+        "sharedExcluded": 63
+      },
+      {
+        "medium": "square",
+        "mode": "independent-wide",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 174,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 3,
+        "jointAdmitted": 117,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 3,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 0,
+        "sharedExcluded": 0
+      },
+      {
+        "medium": "shaped",
+        "mode": "shared-narrow",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 171,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 59,
+        "jointAdmitted": 61,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 59,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 4,
+        "sharedExcluded": 59
+      },
+      {
+        "medium": "shaped",
+        "mode": "independent-narrow",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 169,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 57,
+        "jointAdmitted": 63,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 57,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 0,
+        "sharedExcluded": 0
+      },
+      {
+        "medium": "shaped",
+        "mode": "shared-wide",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 170,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 61,
+        "jointAdmitted": 59,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 61,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 61,
+        "sharedExcluded": 61
+      },
+      {
+        "medium": "shaped",
+        "mode": "independent-wide",
+        "batches": 120,
+        "traces": 360,
+        "detected": 360,
+        "periodRetained": 360,
+        "insertions": 174,
+        "pairTruthChecks": 120,
+        "pairTruthRetained": 120,
+        "allPairs": 120,
+        "phantom": 3,
+        "jointAdmitted": 117,
+        "jointUnknown": 0,
+        "knownOnlyExcluded": 3,
+        "commonTruthCases": 30,
+        "commonTruthRetained": 30,
+        "independentRetainsSharedExclusion": 0,
+        "sharedExcluded": 0
+      }
+    ],
+    "misspecification": {
+      "trials": 200,
+      "independentTrue": 200,
+      "wrongSharedExcludes": 200,
+      "detect": 400
+    },
+    "firstFailure": null
+  },
+  "totals": {
+    "batches": 960,
+    "traces": 2880,
+    "detected": 2880,
+    "periodRetained": 2880,
+    "insertions": 1392,
+    "pairTruthChecks": 960,
+    "pairTruthRetained": 960,
+    "allPairs": 960,
+    "phantom": 355,
+    "jointAdmitted": 605,
+    "jointUnknown": 0,
+    "knownOnlyExcluded": 355,
+    "commonTruthCases": 240,
+    "commonTruthRetained": 240,
+    "independentRetainsSharedExclusion": 132,
+    "sharedExcluded": 235
+  },
+  "partitionFamily": {
+    "tests": 190464,
+    "errors": 0,
+    "partitionDependent": 16938,
+    "dominanceChecks": 98304,
+    "independentDominanceFailures": 0,
+    "emptyFamily": {
+      "status": "invalid",
+      "possible": [],
+      "necessary": []
+    }
+  },
+  "grammar": {
+    "fixtures": [
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  30,
+                  1
+                ],
+                [
+                  30,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  33,
+                  1
+                ],
+                [
+                  33,
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          30,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  11,
+                  1
+                ],
+                [
+                  12,
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "T": [
+          11,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  30,
+                  1
+                ],
+                [
+                  30,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "unknown",
+            "intervals": []
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          30,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  30,
+                  1
+                ],
+                [
+                  30,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  33,
+                  1
+                ],
+                [
+                  33,
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "G": [
+          0,
+          1
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          30,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  11,
+                  1
+                ],
+                [
+                  12,
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "T": [
+          11,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ],
+        "D": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              9,
+              1
+            ]
+          ]
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "unknown",
+            "intervals": []
+          },
+          {
+            "status": "unknown",
+            "intervals": []
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          99,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  12,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  12,
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          10,
+          1
+        ],
+        "scale": [
+          11,
+          10
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  10,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  20,
+                  1
+                ],
+                [
+                  20,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "unknown",
+            "intervals": []
+          }
+        ],
+        "G": [
+          0,
+          0,
+          1
+        ],
+        "C": [
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          10,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      },
+      {
+        "P": [
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  10,
+                  1
+                ],
+                [
+                  10,
+                  1
+                ]
+              ]
+            ]
+          },
+          {
+            "status": "valid",
+            "intervals": [
+              [
+                [
+                  11,
+                  1
+                ],
+                [
+                  11,
+                  1
+                ]
+              ]
+            ]
+          }
+        ],
+        "G": [
+          0,
+          0
+        ],
+        "C": [
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            [
+              11,
+              10
+            ]
+          ]
+        ],
+        "T": [
+          10,
+          1
+        ],
+        "scale": [
+          1,
+          1
+        ]
+      }
+    ],
+    "contexts": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "unary": 8,
+    "structures": 2192,
+    "uniqueSyntax": 2192,
+    "roundtripFailures": 0,
+    "evaluations": 19728,
+    "errors": 0,
+    "truthProfiles": 71,
+    "malformed": 8,
+    "rejected": 8,
+    "example": [
+      "varkor kralvex krevneg kraltun",
+      1
+    ],
+    "grammarScenes": [
+      "kralzem",
+      "varkal kralvex kraltun",
+      "varkal kraldor kralhev",
+      "varkal kralmiv kralpav",
+      "varkor varkor kralzem kralzem kralzem",
+      "varkor varkor kralzem kraltun kraltun",
+      "varkor varkor kralzem kralhev kralhev",
+      "varkor varkor kralzem kralpav kralpav",
+      "varkal varkal kralzem kralzem kralzem",
+      "varkal varkal kralzem kraltun kraltun",
+      "varkal varkal kralzem kralhev kralhev",
+      "varkal varkal kralzem kralpav kralpav",
+      "varkor varkor kralvex kralvex kralzem",
+      "varkor varkor kralvex kraldor kraltun",
+      "varkor varkor kralvex kralmiv kralhev",
+      "varkor varkor kralvex kralzan kralpav",
+      "varkal varkal kralvex kralvex kralzem",
+      "varkal varkal kralvex kraldor kraltun",
+      "varkal varkal kralvex kralmiv kralhev",
+      "varkal varkal kralvex kralzan kralpav",
+      "varkor varkor kraltun kraltun kralzem",
+      "varkor varkor kraltun kralhev kraltun",
+      "varkor varkor kraltun kralpav kralhev",
+      "varkor varkal kraltun kralzem kralpav",
+      "varkal varkal kraltun kraltun kralzem",
+      "varkal varkal kraltun kralhev kraltun",
+      "varkal varkal kraltun kralpav kralhev",
+      "varkal varkor kraldor kralzem kralpav",
+      "varkor varkor kraldor kraldor kralzem",
+      "varkor varkor kraldor kralmiv kraltun",
+      "varkor varkor kraldor kralzan kralhev",
+      "varkor varkal kraldor kralvex kralpav",
+      "varkal varkal kraldor kraldor kralzem",
+      "varkal varkal kraldor kralmiv kraltun",
+      "varkal varkal kraldor kralzan kralhev",
+      "varkal varkor kralhev kralvex kralpav",
+      "varkor varkor kralhev kralhev kralzem",
+      "varkor varkor kralhev kralpav kraltun",
+      "varkor varkal kralhev kralzem kralhev",
+      "varkor varkal kralhev kraltun kralpav",
+      "varkal varkal kralhev kralhev kralzem",
+      "varkal varkal kralhev kralpav kraltun",
+      "varkal varkor kralmiv kralzem kralhev",
+      "varkal varkor kralmiv kraltun kralpav",
+      "varkor varkor kralmiv kralmiv kralzem",
+      "varkor varkor kralmiv kralzan kraltun",
+      "varkor varkal kralmiv kralvex kralhev",
+      "varkor varkal kralmiv kraldor kralpav",
+      "varkal varkal kralmiv kralmiv kralzem",
+      "varkal varkal kralmiv kralzan kraltun",
+      "varkal varkor kralpav kralvex kralhev",
+      "varkal varkor kralpav kraldor kralpav",
+      "varkor varkor kralpav kralpav kralzem",
+      "varkor varkal kralpav kralzem kraltun",
+      "varkor varkal kralpav kraltun kralhev",
+      "varkor varkal kralpav kralhev kralpav",
+      "varkal varkal kralpav kralpav kralzem",
+      "varkal varkor kralzan kralzem kraltun",
+      "varkal varkor kralzan kraltun kralhev",
+      "varkal varkor kralzan kralhev kralpav",
+      "varkor varkor kralzan kralzan kralzem",
+      "varkor varkal kralzan kralvex kraltun",
+      "varkor varkal kralzan kraldor kralhev",
+      "varkor varkal kralzan kralmiv kralpav"
+    ]
+  },
+  "wire": {
+    "old": 3220,
+    "new": 64,
+    "retired": 0,
+    "active": 3284,
+    "base": 3156,
+    "lexicalizedCompounds": 128,
+    "oldForms": 3220,
+    "oldNormalizedGlosses": 3220,
+    "allCodes": 3284,
+    "prefixFree": true,
+    "digits": 26606,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 3284,
+    "opticalWords": 3284,
+    "grammarStatements": 64,
+    "grammarWordTokens": 310,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "kralzem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          9
+        ]
+      ],
+      [
+        "kralvex",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          10
+        ]
+      ],
+      [
+        "kraltun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          11
+        ]
+      ],
+      [
+        "kraldor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          12
+        ]
+      ],
+      [
+        "kralhev",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          13
+        ]
+      ],
+      [
+        "kralmiv",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          14
+        ]
+      ],
+      [
+        "kralpav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          15
+        ]
+      ],
+      [
+        "kralzan",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          16
+        ]
+      ],
+      [
+        "alcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          9,
+          17
+        ]
+      ],
+      [
+        "belcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          9
+        ]
+      ],
+      [
+        "celcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          10
+        ]
+      ],
+      [
+        "delcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          11
+        ]
+      ],
+      [
+        "elcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          12
+        ]
+      ],
+      [
+        "felcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          14
+        ]
+      ],
+      [
+        "helcravik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          15
+        ]
+      ],
+      [
+        "alcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          16
+        ]
+      ],
+      [
+        "belcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          10,
+          17
+        ]
+      ],
+      [
+        "celcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          9
+        ]
+      ],
+      [
+        "delcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          10
+        ]
+      ],
+      [
+        "elcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          11
+        ]
+      ],
+      [
+        "felcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          12
+        ]
+      ],
+      [
+        "gelcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          13
+        ]
+      ],
+      [
+        "helcrenik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          14
+        ]
+      ],
+      [
+        "algrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          15
+        ]
+      ],
+      [
+        "belgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          16
+        ]
+      ],
+      [
+        "celgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          11,
+          17
+        ]
+      ],
+      [
+        "delgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          9
+        ]
+      ],
+      [
+        "elgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          10
+        ]
+      ],
+      [
+        "felgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          11
+        ]
+      ],
+      [
+        "gelgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          12
+        ]
+      ],
+      [
+        "helgrevik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          13
+        ]
+      ],
+      [
+        "aldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          14
+        ]
+      ],
+      [
+        "beldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          15
+        ]
+      ],
+      [
+        "celdrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          16
+        ]
+      ],
+      [
+        "deldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          12,
+          17
+        ]
+      ],
+      [
+        "eldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          9
+        ]
+      ],
+      [
+        "feldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          10
+        ]
+      ],
+      [
+        "geldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          11
+        ]
+      ],
+      [
+        "heldrevim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          12
+        ]
+      ],
+      [
+        "alvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          13
+        ]
+      ],
+      [
+        "belvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          14
+        ]
+      ],
+      [
+        "celvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          15
+        ]
+      ],
+      [
+        "delvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          16
+        ]
+      ],
+      [
+        "elvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          13,
+          17
+        ]
+      ],
+      [
+        "felvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          9
+        ]
+      ],
+      [
+        "gelvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          10
+        ]
+      ],
+      [
+        "helvelzik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          11
+        ]
+      ],
+      [
+        "alzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          12
+        ]
+      ],
+      [
+        "belzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          13
+        ]
+      ],
+      [
+        "celzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          14
+        ]
+      ],
+      [
+        "delzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          15
+        ]
+      ],
+      [
+        "elzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          16
+        ]
+      ],
+      [
+        "felzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          14,
+          17
+        ]
+      ],
+      [
+        "gelzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          9
+        ]
+      ],
+      [
+        "helzerkim",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          10
+        ]
+      ],
+      [
+        "alnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          11
+        ]
+      ],
+      [
+        "belnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          12
+        ]
+      ],
+      [
+        "celnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          13
+        ]
+      ],
+      [
+        "delnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          14
+        ]
+      ],
+      [
+        "elnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          15
+        ]
+      ],
+      [
+        "felnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          16
+        ]
+      ],
+      [
+        "gelnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          15,
+          17
+        ]
+      ],
+      [
+        "helnervik",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          11,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "regression052": {
+    "exactReproduction": true,
+    "traceCount": 2400,
+    "retained": 2400,
+    "finite": 512,
+    "errors": 0
+  },
+  "developmentFailure": {
+    "firstRunOracleDisagreements": 15,
+    "reason": "oracle omitted declared nominal-domain lower bound at T=1/2 for all-unknown fixtures",
+    "correctedOracleDisagreements": 0
+  }
+}

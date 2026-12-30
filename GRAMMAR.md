@@ -1,4 +1,4 @@
-# Undamakna grammar · 050
+# Undamakna grammar · 054
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -118,3 +118,11 @@ Read **varkor** as “both.” The certificate must satisfy the numerical test a
 ## Deletion-tolerant timing and logic (050)
 
 Use the inherited prefix connectives **varkor** for AND, **varkal** for OR, **krevneg** for NOT. For the scoped timing predicates, an unavailable observation yields unknown; negation preserves unknown. [Worked examples and tested grammar](research/Undamakna-050.md). This extension does not establish independent meaning recovery.
+
+- [Scope and worked examples: 051](research/Undamakna-051.md)
+
+- [Scope and worked examples: 052](research/Undamakna-052.md)
+
+- [Scope and worked examples: 053](research/Undamakna-053.md)
+
+- [Scope and worked examples: 054](research/Undamakna-054.md)

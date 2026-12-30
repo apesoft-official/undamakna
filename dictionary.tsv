@@ -3091,3 +3091,259 @@ pilermis	The number of detected onsets in the first pilot is below the explicitl
 pilerok	Both selected deletion-tolerant pilots have nonempty model-consistent period supports rather than unresolved status	050
 pilerone	The first calibrated pilot support is exactly one rational point rather than a nonzero-width interval or multiple points	050
 pilerwid	The sum of widths of the first pilot's disjoint nominal-period components is strictly greater than a supplied nonnegative rational tolerance	050
+alburkem	No-survivor adversarial hybrid construction, when two cuts cover all labels assign observations from each of two distinct maps on its respective unomitted labels, which are disjoint, making both maps feasible	051
+aldivkem	One-pair specialization identity, with merge allowance one the matching-based cut formula reduces to subtract one exactly when an induced edge exists	051
+alqulkem	Spurious onset timing separation, simulated false edge begins at least a stated number of samples away from every true onset so it cannot merge into its envelope	051
+alrenkem	Matching recursion pivot, choose one vertex of the induced mask and split optimizations into unmatched and matched-to-neighbor branches	051
+alspurkem	False-onset allowance, maximum number of detected edges permitted to be spurious within a pilot under the current insertion model	051
+altemkem	Insertion-aware pre-feasibility branch count, sum over legal observed-retention subsets of the number of increasing normalized ordinal assignments	051
+alvarkem	Induced eligible-pair subgraph on an omitted-label cut, retain only pair edges with both endpoints in the cut	051
+belburkem	Graph restriction survivor gain, minimum guaranteed common surviving label count under a declared eligible graph minus that under unrestricted pair eligibility at the same budgets	051
+beldivkem	Two-pair feasibility witness, find two eligible cut edges with no common endpoint	051
+belqulkem	Insertion-aware period projection union, combine nominal-period branches across all permissible observed-retention subsets without assuming false-onset location	051
+belrenkem	Unmatched pivot branch, recursively maximize matching after removing only the chosen pivot vertex	051
+belspurkem	Observed-retention subset, choose a subsequence of detected onsets after excluding at most the false-onset allowance	051
+beltemkem	Optional-insertion branch overhead, when both retention sizes are legal the extra raw ordinal assignments due to allowing one discarded observation equal m times choose(N-1,m-2), with m detected observations	051
+belvarkem	Matching number of the induced eligible-pair cut graph, the maximum cardinality of any vertex-disjoint permitted edge collection inside it	051
+celburkem	Merge-cap union-family nestedness, every two-explanation cut union admitted at a smaller merge cap remains admitted at any larger cap	051
+celdivkem	Disjoint-triangles matching cap, a graph consisting of two vertex-disjoint three-label cliques has maximum matching number two	051
+celqulkem	False-edge ambiguity audit, count pilot sets where multiple discard choices remain feasible despite bounded physical timing	051
+celrenkem	Matched pivot branch, add one edge and recursively maximize after removing both the pivot and one eligible neighbor	051
+celspurkem	No-discard sentinel, branch indicator minus one marking retention of all detected onsets rather than removal of one indexed observation	051
+celtemkem	Excess detected-count impossibility, more than N plus the false-onset allowance observations cannot leave at most N assigned genuine pulses	051
+celvarkem	Capped feasible pair count, minimum of the merge allowance and the matching number of the induced cut graph	051
+delburkem	Triangle-intersection obstruction, any two six-label cuts each using a pair in both of two disjoint three-label cliques must share at least one label in each clique	051
+deldivkem	Six-label four-source cut, an omitted six-label mask requires two disjoint permitted doubleton merges to fit a four-source fault allowance	051
+delqulkem	True false-onset attribution retention, the generating inserted edge remains one permissible discard choice even if not uniquely identified	051
+delrenkem	Matching submask memoization, retain an already computed optimum cardinality keyed by the remaining vertex mask	051
+delspurkem	Joint insertion-deletion branch, first select observed-retention subsequence then an increasing assignment to original pilot ordinals	051
+deltemkem	Mandatory one-discard condition, with exactly N plus one detected observations under a one-insertion model every feasible branch discards one observation	051
+delvarkem	Graph-restricted multi-pair cut cost, omitted-label cardinality minus the capped feasible pair count	051
+elburkem	Key-specific survivor failure witness, record a reachable residue key and a maximal cut-union mask leaving no observation that supplies that key	051
+eldivkem	Merged-pair cut cardinality ceiling, every fault cut has at most the source allowance plus the smaller of matching allowance and source allowance labels	051
+elqulkem	Deletion-only support undercoverage, known true oscillator period is absent from the previous model because that model forbids any spurious detected edge	051
+elrenkem	Empty matching base case, recurrence returns cardinality zero on the empty induced graph	051
+elspurkem	Observed versus transmitted count asymmetry, detected count may exceed transmitted pilot count when false onsets are allowed	051
+eltemkem	Fault-budget slack of a selected cut, declared maximum source-fault count minus the minimum graph-compatible source cost	051
+elvarkem	Isolated-cut vertex charge, each vertex with no incident eligible cut edge must consume one distinct singleton fault source	051
+felburkem	Singleton full-map augmentation group, add one label whose own observations identify all reachable keys and eliminate every wrong role permutation	051
+feldivkem	Whole-block fault cover witness, construct a valid admissible partition and designate precisely the blocks contained in the selected omitted-label mask	051
+felqulkem	Insertion-model enlargement monotonicity, allowing one optional false onset cannot remove a support point from a valid zero-insertion pilot	051
+felrenkem	Pair-merge expenditure saturation, adding eligible edges cannot lower the cut cost once the matching number reaches its declared merge allowance	051
+felspurkem	Discard-then-retention gate, test retained subset length against transmitted pilot count and minimum retained true-pulse count after candidate spurious observations are removed	051
+feltemkem	Unit merge-cap sensitivity, increasing the permitted pair-merge expenditure by one lowers a particular cut's minimum source cost by either zero or one	051
+felvarkem	Nonreusable label constraint, a label cannot be included in two merged doubleton source blocks in the same explanatory partition	051
+gelburkem	Universal augmentation preservation, adding two full-map groups to a schedule already certified for every original survivor pair certifies all old and new survivor pairs	051
+geldivkem	Two-explanation matching independence, separate candidate source partitions may use different disjoint eligible matchings when producing their respective fault cuts	051
+gelqulkem	Over-budget insertion refusal, no branch remains consistent when a recording contains more false onsets than the model permits and timing checks fail	051
+gelrenkem	Matching restriction monotonicity, removal of eligible edges cannot increase maximum matching cardinality	051
+gelspurkem	Conditional discard support, set of feasible nominal periods attributable to one named false-onset removal choice	051
+geltemkem	Single-edge cost sensitivity, adding one eligible graph edge lowers a particular capped matching-based cut cost by at most one	051
+gelvarkem	Constructive capped matching partition, choose the allowed number of disjoint eligible edges and place every unmatched label into its own source block	051
+helburkem	Restricted-versus-universal fallback separation, a schedule passing the graph-specific certificate is not deployable under broader unrestricted two-pair assumptions without a fresh pass	051
+heldivkem	Eligible clique block-size caveat, three mutually adjacent labels can realize only one pair merge within that clique when each source block is constrained to size at most two	051
+helqulkem	False certainty from calibration lie, a consistent effective-period reconstruction can exclude a true shared nominal oscillator if a supplied time-scale interval is incorrect	051
+helrenkem	All-graph small-order oracle, enumerate every undirected graph on a fixed number of labelled vertices and compare recurrence against explicit disjoint-edge subsets	051
+helspurkem	Discard-choice projection, set of observed indices or no-discard sentinel realized by any feasible timing branch	051
+heltemkem	Single-label cut-extension monotonicity, adding an omitted vertex to a cut increases the minimum graph-compatible source cost by zero or one	051
+helvarkem	Overlapping eligible-edge fallacy, subtracting the number of induced edges instead of the maximum disjoint matching overstates the achievable reduction in source faults	051
+merduo	Two independently admissible fault cuts can together cover the entire declared label universe, leaving no guaranteed common teaching row	051
+merhad	Selected omitted-label mask is admissible under the graph-restricted fault model after optimizing over permitted disjoint pair merges	051
+merkap	Maximum disjoint eligible-pair count within the selected cut is at least the declared pair-merge expenditure allowance	051
+merstrik	Maximum eligible matching in the cut strictly exceeds the allowed pair-merge expenditure, so the allowance is active	051
+spuradd	The exact nominal-period support with an optional false onset contains some period not in the nonempty deletion-only support	051
+spuridx	A supplied observed-onset index occurs as a discard choice in at least one model-consistent insertion-tolerant pilot branch	051
+spurwhy	Every valid insertion-tolerant pilot branch discards exactly the same one nonnegative observed-onset index	051
+spurzero	At least one valid branch of an insertion-tolerant pilot retains every detected onset without making a false-onset discard	051
+azhekor	Triple-induced certificate regression count, number of maximal cut unions failing an inherited schedule after newly permitted triple blocks are admitted	052
+azheldar	Non-singleton count budget, bound on the number of merged blocks regardless of their cardinalities	052
+azhemun	Known-only joint conflict, empty intersection among resolved member supports suffices to exclude the whole proposed shared-period block even with unresolved other members	052
+azhesol	Disconnected-support triple intersection, intersection of three finite unions of closed rational intervals computed without convexification	052
+azhetrum	Triple-source block, one hypothetical source containing exactly three distinct observed labels	052
+azhevik	Triple-block induced restriction, retain only eligible tripletons wholly contained in the omitted mask	052
+azhezen	Triple-induced cut enlargement, newly admissible omission masks when eligible triples are added with fixed pair eligibility and allowances	052
+bezhekor	Single-survivor row repair, add teaching observations to a label until it alone identifies the complete required map and role assignment	052
+bezheldar	Budget interpretation disagreement, different minimum source charges under equal numerical block-count and merge-expenditure limits	052
+bezhemun	Unknown-compatible triple retention, retain an unresolved triple candidate when the resolved members have a common feasible period or no resolved members exist	052
+bezhesol	Interval-component cross product, ordered choice of one connected support interval from each selected pilot before testing intersection	052
+bezhetrum	Rank-three eligibility family, permitted non-singleton source blocks have either two or three labels	052
+bezhevik	Eligible-block overlap conflict, two proposed merged blocks cannot coexist because their label intersection is nonempty	052
+bezhezen	One-triple certificate stress family, two disjoint pair-overlap triangles with only the first triangle additionally eligible as a whole triple	052
+cezhekor	Post-repair row elimination, remove one teaching row only when every triple-model maximal-union obligation remains satisfied	052
+cezheldar	Pivot singleton recursion branch, leave the selected lowest-index remaining label unmatched and recur on the residual mask with unchanged allowance	052
+cezhemun	Universal unknown support interpretation, treat an unresolved pilot as imposing no period exclusion rather than imposing an empty feasible set	052
+cezhesol	Joint lower endpoint, maximum of the chosen three component lower endpoints	052
+cezhetrum	Tripleton expenditure, two units of merge budget consumed by a single three-label source block	052
+cezhevik	Pair-triple competition, a feasible pair and a feasible triple sharing a label require choosing at most one of them in a partition	052
+cezhezen	Two-triple certificate stress family, both disjoint pair-overlap triangles additionally eligible as whole triple source blocks	052
+dezhekor	Triple-aware schedule overhead, difference in teaching row counts between repaired and inherited plans under otherwise equal fault and expenditure bounds	052
+dezheldar	Pivot triple recursion branch, reserve an eligible three-label block containing the pivot and recur after removing all three labels and two allowance units	052
+dezhemun	Triple proof asymmetry, a known-only contradiction proves model incompatibility while nonempty overlap establishes only possibility, not common physical origin	052
+dezhesol	Joint upper endpoint, minimum of the chosen three component upper endpoints	052
+dezhetrum	Mixed-rank source packing, vertex-disjoint collection of eligible pairs and triples within an omitted-label set	052
+dezhevik	Disjoint triple coexistence, two permitted triple blocks have no common labels and jointly require four expenditure units	052
+dezhezen	Disjoint six-label cover construction, assign one eligible triple and three singleton labels to each of two disjoint omission masks covering twelve labels	052
+ezhekor	Full-family eligibility signature, canonical ordered list of all retained pairs followed by all retained triples for one simulated multi-label pilot batch	052
+ezheldar	Pivot pair recursion branch, reserve an eligible two-label block containing the pivot and recur after removing both labels and one allowance unit	052
+ezhemun	Shared-oscillator triple truth, three labels generated with identical nominal period by the same simulated oscillator hypothesis	052
+ezhesol	Joint component feasibility, chosen closed intervals share a point exactly when their joint lower endpoint does not exceed their joint upper endpoint	052
+ezhetrum	Weighted eligible-block saving, sum of each selected block cardinality minus one over a mixed-rank packing	052
+ezhevik	Triple budget bottleneck, an otherwise eligible triple is unusable when its residual expenditure allowance is one	052
+ezhezen	Single-survivor certificate obligation, a maximal omission union leaves one label which must by itself identify every required map key and the role order	052
+fezhekor	Family-exact batch count, number of simulated batches whose retained pair and triple sets exactly match the predetermined shared-period groups	052
+fezheldar	Residual packing state, ordered pair of remaining label mask and unspent expenditure allowance in the exact recurrence	052
+fezhemun	Triple truth exclusion count, number of simulated genuine shared-period tripletons rejected by the joint-support rule	052
+fezhesol	Degenerate joint witness, a triple overlap consisting of one rational point because the joint endpoints coincide	052
+fezhetrum	Expenditure-constrained packing optimum, largest total block saving attainable without exceeding the assigned total merge allowance	052
+fezhevik	Triple-only saving jump, a single eligible triple may permit a saving of two relative to singleton partitioning	052
+fezhezen	Triple-driven zero-survivor obstruction, two independently feasible triple-enabled cuts eliminate all labels between their competing explanations	052
+gezhekor	Finite-support phantom-clique oracle, enumerate nonempty subsets of a finite period grid and compare all pair overlaps with the exact joint intersection	052
+gezheldar	Weighted packing terminal state, empty remaining mask or zero allowance makes additional merge saving zero	052
+gezhemun	Nontruth triple retention count, number of three-label subsets not designated genuine shared-period triples but retained as possible source blocks	052
+gezhesol	Triple support coalescence, merge overlapping closed intersections of component triples into a canonical disjoint union	052
+gezhetrum	Mixed-rank minimum cut source charge, omitted cardinality minus the expenditure-constrained packing optimum	052
+gezhevik	Pair-only false rejection fixture, three labels with permitted triple but only one source fault and two expenditure units are feasible under triple packing yet infeasible under pair packing	052
+gezhezen	Rank-three universal cut ceiling, every admissible cut has cardinality at most the source fault bound plus the merge expenditure bound even when triple blocks are allowed	052
+hezhekor	Physical-source nonidentifiability under common cadence, distinct transmitters can share a nominal oscillation rate while remaining distinct actual fault sources	052
+hezheldar	Partition-enumeration oracle, enumerate all singleton-pair-triple partitions of a finite cut then minimize the number of blocks subject to eligibility and expenditure	052
+hezhemun	Clique-to-hyperedge refinement count, number of candidate triples retained by all pair checks but excluded by the exact joint-period rule	052
+hezhesol	Pairwise-overlap false clique, the three pairwise nonempty intersections have no single common period	052
+hezhetrum	Tripleton extension gap, pair-only minimum source charge minus triple-enabled minimum source charge for the same cut and expenditure	052
+hezhevik	Full-rank singleton extension, extend a packing on the omitted subset to the entire label universe by keeping all exterior labels singleton	052
+hezhezen	Triple-aware fourteen-label fallback, require identification from every pair of surviving labels when two cuts can each omit at most six of fourteen labels	052
+trazcap	A selected tripleton source block is eligible and fits the remaining merge-expenditure allowance of at least two	052
+trazcov	A selected pair of triple-enabled admissible cuts has union equal to the entire labelled universe	052
+trazdif	A selected cut has strictly lower minimum source cost when eligible triples are allowed than under the same pair-only model	052
+trazfal	All three pairwise intersections are nonempty but the exact three-way intersection is empty	052
+trazhek	Three selected valid pilot supports share at least one exact rational nominal period	052
+traznul	Intersection of the known supports among three selected pilots is empty, irrespective of an unresolved third pilot	052
+trazsur	A selected teaching plan passes every maximal two-cut union certificate of the triple-enabled source model	052
+trazusk	A three-label eligibility decision is unresolved because one or more pilot supports are unknown and the known supports do not conflict	052
+alcravik	Receiver-clock equivalence partition, assignment of pilot labels to groups whose receiver time-scale multipliers are constrained to be identical	053
+alcrenik	Clock-partition coarsening, impose equal receiver multipliers across previously separate groups while retaining their original compatible bound constraints	053
+aldrevim	Sparse periodic witness, detected onsets produced by a proper subset of the original equally spaced ordinal events with known maximum ordinal span	053
+algrevik	Local clock product constraint, a positive nominal period multiplied by a receiver scale equals the compatible observed sample-period value	053
+alnervik	Per-period calibration-oracle comparison, test grouped projection membership at an explicit nominal point using separately computed conditional receiver-scale feasibility	053
+alvelzik	Matched-period witness positive control, generate all selected sparse pilots at one nominal period while retaining different permitted ordinal patterns	053
+alzerkim	Calibration-width ablation, compare narrow independently justified multiplier intervals against wider valid intervals without changing the underlying equality-constraint rule	053
+belcravik	Shared receiver multiplier, one positive scale variable applied to the local periods of every pilot within a particular clock-equivalence group	053
+belcrenik	Fixed-calibration refinement monotonicity, every feasible nominal period under common-scale constraints remains feasible under their removal with all individual scale bounds fixed	053
+beldrevim	Normalized sparse ordinal spacing, difference between successive retained original integer event indices after shifting the first retained index to zero	053
+belgrevik	Group-scale conditional feasible set, all shared multiplier values compatible with the specified nominal period and every resolved local support in that group	053
+belnervik	Oracle nominal-domain discrepancy, mismatch caused when one test includes points outside the specified positive nominal search region and the other excludes them	053
+belvelzik	Mismatched-period witness negative control, generate a set in which at least one selected pilot has a different nominal period while permitting its pairwise alias overlaps	053
+belzerkim	Common-scale wide-bound immunity to relative mismatch, a disjoint local-period intersection remains disjoint regardless of how wide the same positive group's scale bounds become	053
+celcravik	Clock-equivalence distinction, two signals may originate from different transmitters while being timestamped by one receiver clock	053
+celcrenik	Strict refinement enlargement witness, a period belongs to the refined clock partition's support but not to the original coarser partition's support	053
+celdrevim	Sparse harmonic divisor support, feasible local periods obtained by dividing the exact retained equal spacing by permitted positive ordinal gaps	053
+celgrevik	Conditional scale-component quotient, divide one local-period interval's endpoints by a fixed positive nominal-period point to obtain a permitted receiver-scale interval	053
+celnervik	Group-validity truth classification, status true for compatible fully resolved groups, false for known conflict, unresolved for compatible incomplete evidence or invalid contract	053
+celvelzik	Correct-clock joint truth retention, simulated true nominal period belongs to the joint group support under the actual receiver clock partition and valid calibration bounds	053
+celzerkim	Independent-scale wide-bound alias enlargement, allowing larger separate receiver-scale intervals can admit nominal periods previously excluded under narrow separate bounds	053
+delcravik	Shared-clock intersection-before-normalization rule, intersect local period unions within a clock group before dividing by that group's calibration interval	053
+delcrenik	Partition-family possibility support, union of feasible nominal-period sets over all admissible receiver-clock partitions	053
+deldrevim	Ordinal-span divisor ceiling, largest constant positive retained ordinal gap with product of that gap and one less than retained-event count not exceeding the supplied original span	053
+delgrevik	Component-tuple scale witness, one common scale interval obtained by choosing one local support component from each resolved member then intersecting their conditional scale ranges	053
+delnervik	Grouped period candidate witness reconstruction, retain chosen clock-group local support values and compatible scale witnesses for a claimed nominal period	053
+delvelzik	Clock-misspecification false exclusion, a valid common nominal period is rejected only because distinct receiver scale variables were incorrectly constrained equal	053
+delzerkim	Known-clock equality evidence requirement, receiver metadata or independent measurement must justify grouping clocks before a stricter shared-scale exclusion may be trusted	053
+elcravik	Independent-clock projection relaxation, replace each common receiver scale variable with a separate variable having the same individual bounds	053
+elcrenik	Partition-family necessity support, intersection of feasible nominal-period sets over all admissible receiver-clock partitions	053
+eldrevim	Sparse timing triple fixture, six onsets spaced sixty samples, four spaced ninety samples and three spaced one hundred eighty samples under the specified eleven-event bound	053
+elgrevik	Group-calibration bound violation, a candidate group scale lies outside the independently specified lower and upper multiplier limits	053
+elnervik	Shared-clock conditional field typing, distinguish local sample periods, nominal time periods, dimensionless receiver multipliers and clock partition identifiers	053
+elvelzik	Clock-group stress contraction count, number of simulated batches ruled out by a correct shared-clock model that were not ruled out by the independent per-pilot relaxation	053
+elzerkim	Clock-group assignment sensitivity, change in nominal feasibility induced by replacing the stated receiver-scale equivalence partition with another candidate partition	053
+felcravik	Correlation-loss false admission, a nominal candidate feasible after independent projection but infeasible when the given shared receiver variable is enforced	053
+felcrenik	Partition-dependent nominal period, point in the partition-family possibility support but outside its necessity support	053
+feldrevim	Pair-specific harmonic explanation, a common period for one pair of sparse pilots that need not equal the common period for another pair	053
+felgrevik	Nominal-domain clipping after grouped quotient, remove periods outside the declared positive nominal-period search range after shared scale feasibility is projected	053
+felnervik	Calibration equality versus oscillator equality, equality of receiver scale parameters does not itself establish equality of physical source periods	053
+felvelzik	Noncommon-period residual admission count, count of negative-control batches with a nonempty joint support even though their generating nominal periods were not equal	053
+felzerkim	Unknown clock-partition conservative relaxation, retain a nominal period when at least one permitted valid clock assignment can support it rather than assuming the strictest partition	053
+gelcravik	Cross-group nominal meet, intersection of normalized period supports from distinct clock groups after solving each group's common local period	053
+gelcrenik	Partition-independent exclusion, a period ruled out under each admissible valid clock partition	053
+geldrevim	Sparse witness shared-period obstruction, the exact empty intersection among three detected sparse pulse trains despite their distinct pairwise harmonic explanations	053
+gelgrevik	All-unresolved group vacuity, a group with no resolved pilot places no timing restriction on the nominal period within the declared domain	053
+gelnervik	Sparse-trace ambiguity failure mode, multiple ordinal assignments yield different viable periods when too many original events are unobserved	053
+gelvelzik	Pair-level positive truth retention, count of positive-control label pairs whose compatible support contains their generator's common nominal period	053
+gelzerkim	Group-local exact-endpoint witness, zero-width local intersection formed when closed support boundaries of members coincide	053
+helcravik	Clock-partition refinement, split one or more existing receiver-scale groups without merging any previously separate ones	053
+helcrenik	All-singleton partition dominance, if completely independent clocks are permissible and bounds unchanged the union over clock-partition hypotheses equals the independent-clock support	053
+heldrevim	Physical fixture versus abstract support distinction, reconstructed period unions from sampled pulses are evidentially different from manually stipulated sets of candidate periods	053
+helgrevik	Invalid calibration contract refusal, nonpositive or reversed scale bounds or invalid group assignments produce unresolved inference rather than a physical impossibility verdict	053
+helnervik	Clock-link provenance state, whether a claimed receiver-scale equality has verified, disproven or unresolved independent evidence	053
+helvelzik	Cross-medium sparse-pulse consistency check, reproduce grouped timing conclusions on two separately simulated pulse-envelope media without claiming physical capture	053
+helzerkim	Simulated clock-correlation counterexample, local periods thirty and thirty-three each fit nominal thirty with scales one and eleven tenths respectively yet no single shared scale works	053
+kraldor	A selected nominal-period candidate survives at least one member but not every member of a declared finite family of clock partitions	053
+kralhev	A selected verified shared multiplier is compatible with all resolved local periods at the proposed positive nominal period	053
+kralmiv	A selected unresolved pilot imposes no local-period restriction on the grouped calculation and the other resolved pilots remain mutually compatible	053
+kralpav	The selected shared-clock group's resolved local support intersection is nonempty but its quotient does not meet the declared nominal-period domain	053
+kraltun	A selected nominal-period candidate survives every member of a declared finite family of possible receiver clock partitions	053
+kralvex	Selected complete clock-group model has empty joint nominal-period support while independent per-pilot calibration relaxation has nonempty support	053
+kralzan	A selected zero-width common local-period witness remains feasible at the exact closed calibration boundary	053
+kralzem	Selected nominal-period candidate lies in the joint receiver-clock-group support computed by intersecting local intervals before scale conversion	053
+alvrakem	Individual reference interval vector, one exact calibrated affine scale interval for each separately measured receiver label	054
+alvrasik	Reference waveform threshold match, the onsets extracted from the sampled tagged reference envelope equal the injected onset indices in the simulation	054
+alvrekim	Tagged anchor minimum for scale inference, at least two observations at distinct supplied nominal coordinates are required to constrain slope independently of unrestricted offset	054
+alvrenol	Tagged-calibration two-stage feasible set, first derive and intersect group scale constraints then project the payload's local-period supports through those constraints	054
+alvrezin	Tagged affine reference observation, ordered correspondence between a known nominal reference coordinate and its measured receiver sample index	054
+alvrithen	Quadratic reference drift specimen, anchor onset generator includes displacement proportional to squared normalized nominal coordinate in addition to an affine clock	054
+alvrushen	Numerical scale equality ambiguity, separate clocks with identical rates and one shared clock satisfy the same noiseless affine-scale observations	054
+belvrakem	Clock-group reference meet, intersection of the independent reference-derived scale intervals of all labels assigned to one proposed receiver group	054
+belvrasik	Reference interval truth retention, generator's actual constant affine multiplier remains within the inferred reference scale interval	054
+belvrekim	Sparse reference tag retention, known original coordinate labels remain attached to detected anchors after other calibration events are deliberately absent	054
+belvrenol	Reference-filtered possibility support, union of payload nominal-period supports over only reference-consistent partition members	054
+belvrezin	Reference anchor residual strip, set of offset-scale pairs whose predicted receiver position differs from a particular tagged anchor position by at most its allowed residual	054
+belvrithen	Affine-reference drift rejection count, number of nonaffine synthetic reference captures for which all permitted constant-slope and offset hypotheses are inconsistent	054
+belvrushen	Reference-equality nonconfirmation, overlapping calibrated scale intervals do not prove the underlying receiver clocks are one physical device	054
+celvrakem	Reference-consistent partition filter, retain exactly proposed equality-group assignments whose group reference meets are all nonempty	054
+celvrasik	Reference-positive grouping retention, the simulation's true equality-group partition remains in the reference-admissible family	054
+celvrekim	Nonuniform reference coordinate schedule, prescribed distinct nominal anchor positions whose successive spacings are not all identical	054
+celvrenol	Reference-filtered necessity support, intersection of payload nominal-period supports over only reference-consistent partition members	054
+celvrezin	Reference nuisance offset, additive shift common to one tagged calibration capture but not assumed common across separate captures	054
+celvrithen	Bounded drift absorption, a mildly nonlinear generated trace remains compatible with an affine reference model because its residuals fit the declared bound	054
+celvrushen	Separated-scale reference exclusion, disjoint independently derived calibration intervals rule out equality of constant scale multipliers within the stated model	054
+delvrakem	Reference-only partition exclusion, impossibility of a proposed common multiplier follows from calibration anchors before examining payload period supports	054
+delvrasik	Reference-matched payload truth retention, a generated common nominal period survives the calibrated partition family's possibility support	054
+delvrekim	Reference-label correspondence assumption, observed anchor indices are associated with their correct nominal coordinates by externally established tags or ordering	054
+delvrenol	Reference-induced candidate elimination, a nominal candidate survives the broad-prior family but not the independently calibrated family	054
+delvrezin	Tagged anchor pair slope band, interval from measured index difference minus and plus twice the sample residual bound divided by the positive nominal coordinate difference	054
+delvrithen	Reference-model falsification ambiguity, infeasibility of the affine calibration contract may arise from drift, wrong labels, outlying samples or invalid bounds rather than uniquely identifying a cause	054
+delvrushen	Reference-only unique partition qualification, one equality-constraint assignment survives the enumerated family but the result depends on the supplied completeness and model assumptions	054
+elvrakem	Reference-versus-payload distinction, partition eligibility from tagged calibration data is logically prior to the payload-period compatibility test	054
+elvrasik	Reference-assisted negative-control exclusion, a mismatched-period payload batch has empty possible support under every reference-admissible partition	054
+elvrekim	Tagged sample-index transposition error, a recorded onset is incorrectly assigned another prescribed anchor coordinate before calibration	054
+elvrenol	Reference-driven family contraction, count of declared receiver partitions rejected solely by the tagged affine reference observations	054
+elvrezin	Reference slope-band intersection, exact intersection of all tagged pair slope bands with the original positive receiver-scale prior	054
+elvrithen	Anchor-reference inverse feasibility oracle, test a proposed scale by intersecting all conditional offset ranges without using the projected slope-band algorithm	054
+elvrushen	Nearly matched scale resolution loss, small differences between true receiver multipliers remain observationally compatible with equality under finite anchor uncertainty	054
+felvrakem	Reference-admissible payload obstruction, a partition's common scale groups have feasible reference intervals but no nominal period explains all resolved payloads	054
+felvrasik	Reference-only added exclusion count, negative-control batches rejected after tagged calibration but admitted under the original broad prior	054
+felvrekim	Tagged reference prior fallback, lack of sufficient anchors preserves the original positive scale bounds instead of pretending no scale is possible	054
+felvrenol	Independent-bound contraction effect, narrowing separate clock-scale intervals can shrink the family possibility support even when the fully independent partition is still allowed	054
+felvrezin	Conditional reference offset band, intersection across anchors of measured position minus proposed scaled nominal coordinate plus or minus the allowed sample residual	054
+felvrithen	Group-reference pairwise interval oracle, determine whether a proposed equality group has any common scale by checking all member interval lower endpoints against all upper endpoints	054
+felvrushen	Reference trace span, distance between earliest and latest identified nominal calibration coordinates	054
+gelvrakem	Empty reference-hypothesis-family refusal, no candidate partition satisfies valid anchor constraints so no ordinary payload exclusion verdict is issued	054
+gelvrasik	Reference phase-shift stress, vary the unobserved additive sample offset separately for each capture without altering its anchor coordinate labels	054
+gelvrekim	Reference contract conflict state, well-formed anchor data inconsistent with every affine explanation within the selected bounds	054
+gelvrenol	Reference-filter versus scale-narrowing distinction, pruning equality partitions alone may not shrink possibility when the unchanged all-singleton model dominates	054
+gelvrezin	Affine reference projection identity, a positive scale satisfies every pair slope-band constraint if and only if the shared conditional offset band is nonempty	054
+gelvrithen	End-to-end conditional scale oracle, for fixed nominal payload period intersect independent anchor calibration bounds with each possible local payload interval divided by that period	054
+gelvrushen	Anchor-span uncertainty contribution, width four times the uniform sample residual bound divided by the extreme anchor coordinate separation for its untruncated pair slope band	054
+helvrakem	Per-label scale-prior inheritance, an unresolved reference preserves its label's predeclared scale range when merged into a common-clock group	054
+helvrasik	Missing-anchor uncertainty stress, a simulated reference with only one tagged event tests whether prior scale uncertainty is retained conservatively	054
+helvrekim	Malformed reference input state, invalid coordinate ordering, mismatched vector lengths, noninteger samples or invalid residual bounds prevent reference evaluation	054
+helvrenol	Reference-conditioned partition dependence, a nominal period survives some but not all reference-admissible receiver partitions	054
+helvrezin	Reference scale endpoint clipping, truncate an otherwise feasible anchor-derived scale interval to the supplied physical scale prior	054
+helvrithen	Reference-calibration transfer assumption, independently grounded reference and payload captures share a stable receiver multiplier over their respective observation intervals	054
+helvrushen	Same-scale reference invariance to phase, independent additive capture offsets do not alter the exact feasible slope obtained from anchor differences	054
+vrelbir	Selected receiver partition satisfies all reference intervals but has no joint compatible nominal period for the payload supports	054
+vrelfen	Selected nominal period was compatible before tagged-reference calibration but is excluded by every surviving receiver partition afterward	054
+vrelgak	Exactly one of the declared receiver-partition hypotheses survives the tagged-reference constraints, without establishing physical clock identity	054
+vrelkor	Selected receiver partition is excluded by disjoint tagged-reference calibration intervals within at least one proposed common-clock group	054
+vrelmek	Selected well-formed tagged reference observations have no affine offset and positive scale fitting their stated residual and prior bounds	054
+vrelpaz	Selected tagged reference yields a strictly narrower scale interval than its original positive prior bound	054
+vrelshun	Selected tagged reference capture has fewer than two identified anchors and therefore retains its prior scale interval without narrowing it	054
+vrelzak	Selected tagged reference capture yields a nonempty exact affine receiver-scale interval from at least two correctly identified anchors	054

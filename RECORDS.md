@@ -1,4 +1,4 @@
-# A guide to records 001–050
+# A guide to records 001–054
 
 [Home](README.md) · [Grammar lessons](GRAMMAR.md) · [Evidence](RESEARCH.md)
 
@@ -59,3 +59,11 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 - 049: unregistered proposals; no active words added.
 - [050](research/Undamakna-050.md): 64 additions, 3,092 active; exact deletion-tolerant timing witnesses and three-valued compositional evaluation. Source artifacts and hashes in [manifest](research/Undamakna-050-Public-Export-Manifest.json).
+
+- [051](research/Undamakna-051.md): 64 additions, 3,156 active; [artifact manifest](research/Undamakna-051-Public-Export-Manifest.json).
+
+- [052](research/Undamakna-052.md): 64 additions, 3,220 active; [artifact manifest](research/Undamakna-052-Public-Export-Manifest.json).
+
+- [053](research/Undamakna-053.md): 64 additions, 3,284 active; [artifact manifest](research/Undamakna-053-Public-Export-Manifest.json).
+
+- [054](research/Undamakna-054.md): 64 additions, 3,348 active; [artifact manifest](research/Undamakna-054-Public-Export-Manifest.json).

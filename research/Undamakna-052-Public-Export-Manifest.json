@@ -1,0 +1,45 @@
+{
+  "sourceSweep": "052",
+  "baseSweep": "051 interim verified",
+  "status": "incremental export prepared in private checkpoint; not published",
+  "format": "UTF-8 exact fence interior; no terminal newline",
+  "files": [
+    {
+      "file": "Undamakna-052.md",
+      "sha256": "512153330dd9cbb9d41cbef4ac359e5c6cce177205e8bde6fbbb86fc837e92ff"
+    },
+    {
+      "file": "Undamakna-052-Timing.js",
+      "sha256": "e942673dc94a2164acfac97e360bc506c3ae321a64482bda02a9c159b3905453"
+    },
+    {
+      "file": "Undamakna-052-Design.js",
+      "sha256": "fac2953032ac7b9968d69e5e63907f77e772444a261120a6abe92a28e432727f"
+    },
+    {
+      "file": "Undamakna-052-Design-Inputs.json",
+      "sha256": "3ab83bdb0dcc76dbcda8e28518b63bf4b77bcbbc7f97ca88d5b289678526cd78"
+    },
+    {
+      "file": "Undamakna-052-Grammar.js",
+      "sha256": "1afb799f1fd6ad0d7d87ed00462c9cc4af77c67f5d6b85e10d3f85bd79c25a49"
+    },
+    {
+      "file": "Undamakna-052-Lexicon.js",
+      "sha256": "7bfe0a175a83beecd83227c8c5433d6df978417764cf3e7ee6e24af4876c8fee"
+    },
+    {
+      "file": "Undamakna-052-Words.json",
+      "sha256": "4026878a32aba9f3a9d0e99f3ecdb8d878e9f1956b0eb16769255954fd80c1e1"
+    },
+    {
+      "file": "Undamakna-052-Results.json",
+      "sha256": "fa477e218c4c13a60df68aa0c2716040d7d8c95d823fc199b64aacd36394913d"
+    },
+    {
+      "file": "Undamakna-052-Milestones.md",
+      "sha256": "252715fd6bd059726ce355bf1ee20bdc06c487cab6985411770ce11108cf48b5"
+    }
+  ],
+  "review": "Contains language research, synthetic test code, definitions, nonsealed examples and results. No credentials, private Git metadata, account IDs, Library IDs, game source, sealed challenge material or key. Full public seed still requires reviewed historical 001–051 exports; no license change."
+}
