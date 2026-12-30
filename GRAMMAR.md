@@ -130,6 +130,10 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### A single supporting timing (draft)
+
+In the [witness proposal](proposals/witness.md), `zuvlamar` asks whether at least one admissible timing has A strictly enclosing B. The same timing must meet both endpoint conditions. `nim zuvlamar` excludes enclosure from the whole set. The existing `zuvlek` handles identical endpoints. These questions take no explicit arguments and use the two events fixed by context.
+
 ### Scope in the order proposal
 
 Fix the two events before asking a question. In `kev zuvladaf zuvlavok`, each predicate tests possibility separately. The first can be true because of one timing and the second because of another. In `kev zuvmadaf zuvmavok`, both statements must hold for every timing. No new meaning for **kev** is required. See the [two possible sightings](proposals/order.md).
