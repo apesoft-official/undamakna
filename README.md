@@ -14,6 +14,8 @@ Change the first word to **sha**, seven. The answer needs a fraction. **Sha div 
 
 ## Dictionary
 
+[Machine-readable dictionary (TSV)](dictionary.tsv) · UTF-8 · One row per headword
+
 - [abren – beshkrevun](dictionary/abren.md) (200)
 - [beshnel – darun](dictionary/beshnel.md) (200)
 - [dasel – elgapven](dictionary/dasel.md) (200)
