@@ -130,6 +130,12 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Uncertain coverage (draft)
+
+Fix a nonempty set of timings for the same two sounds B and D inside the same reference gap. The [twelve coverage predicates](proposals/reliability.md) each ask about some or all of those timings. Each predicate is a complete claim. Use **kev** for conjunction, **roz** for inclusive or and **nim** for negation.
+
+If only B fills the gap in one timing and only D in the other, `zovmasol` is true. In every timing at least one sound suffices. But `roz zovmakar zovmakel` is false because neither specific sound suffices in every timing. Likewise, `kev zovlakar zovlakel` allows different timings for the two claims. Use `zovlakum` to require a common timing in which each sound suffices on its own.
+
 ### Two signals in one gap (draft)
 
 Use the [four-event lesson](proposals/handoff.md) when B and D each occupy part or all of the positive gap between reference events A and C. Keep those roles fixed even if D sounds first. Each placement word states a complete claim. **Zothpel** says that B and D sound together for a positive duration inside the gap.

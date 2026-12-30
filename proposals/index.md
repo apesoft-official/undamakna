@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 75 written proposals across six studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 87 written proposals across seven studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -45,6 +45,18 @@
 | zothven | Silence remains only before the first signal in the gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothver | Silence remains before and between the signals, but not after them. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothvos | Silence remains before, between and after the signals. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zovlakar | In at least one admissible timing, B covers the entire gap on its own, regardless of D. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovlakel | In at least one admissible timing, D covers the entire gap on its own, regardless of B. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovlakum | In at least one admissible timing, each of B and D covers the entire gap on its own. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovlaren | In at least one admissible timing, B and D together cover the entire gap and neither covers it alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovlasol | In at least one admissible timing, at least one of B and D covers the entire gap alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovlavak | In at least one admissible timing, B and D together cover the entire gap, even if one is sufficient. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovmakar | In every admissible timing, B covers the entire gap on its own, regardless of D. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovmakel | In every admissible timing, D covers the entire gap on its own, regardless of B. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovmakum | In every admissible timing, each of B and D covers the entire gap on its own. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovmaren | In every admissible timing, B and D together cover the entire gap and neither covers it alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovmasol | In every admissible timing, at least one of B and D covers the entire gap alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovmavak | In every admissible timing, B and D together cover the entire gap, even if one is sufficient. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zuvladaf | A starts before B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
 | zuvladov | A starts after B in at least one admissible timing. | [order](order.md) | [TSV](order.tsv) |
 | zuvlakal | In at least one admissible timing, B starts first and ends strictly inside A. | [witness](witness.md) | [TSV](witness.tsv) |

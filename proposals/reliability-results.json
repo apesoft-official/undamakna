@@ -1,0 +1,18 @@
+{
+  "draftWords": 12,
+  "indexedDrafts": 87,
+  "clippedPairs": 225,
+  "patterns": 15,
+  "families": 32767,
+  "atomicChecks": 393204,
+  "compositionChecks": 131068,
+  "distinctPredicates": 12,
+  "coverageOnlyProfiles": 3,
+  "fullProfiles": 22,
+  "certainSolo": 7,
+  "varyingWinner": 2,
+  "disjointPossibilities": 4096,
+  "certainRelay": 3,
+  "examples": 3,
+  "invalidRejected": 11
+}

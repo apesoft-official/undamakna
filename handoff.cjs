@@ -40,7 +40,8 @@ const draftRows=tables.flatMap((path,i)=>{
  const key=path.slice(10,-4)
  return read(path).map(r=>'| '+r[0]+' | '+r[[1,3,3,2,3,2][i]]+' | ['+key+']('+key+'.md) | [TSV]('+key+'.tsv) |')
 }).sort()
-const index=require('node:fs').readFileSync('proposals/index.md','utf8').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s))
+// Later studies also use this index. Keep the original six-study comparison reproducible.
+const index=require('node:fs').readFileSync('proposals/index.md','utf8').split('\n').filter(s=>/^\| [a-z]+ \|/.test(s)&&tables.some(p=>s.endsWith('[TSV]('+p.slice(10)+') |')))
 check(draftRows.length===index.length&&index.every((s,i)=>s===draftRows[i]),'draft index')
 check(names.size===prior.length+inventory.length,'duplicate proposal or registered spelling')
 

@@ -1,0 +1,13 @@
+proposal	mode	condition	definition
+zovlavak	some	full	In at least one admissible timing, B and D together cover the entire gap, even if one is sufficient.
+zovmavak	every	full	In every admissible timing, B and D together cover the entire gap, even if one is sufficient.
+zovlaren	some	relay	In at least one admissible timing, B and D together cover the entire gap and neither covers it alone.
+zovmaren	every	relay	In every admissible timing, B and D together cover the entire gap and neither covers it alone.
+zovlasol	some	single	In at least one admissible timing, at least one of B and D covers the entire gap alone.
+zovmasol	every	single	In every admissible timing, at least one of B and D covers the entire gap alone.
+zovlakar	some	B	In at least one admissible timing, B covers the entire gap on its own, regardless of D.
+zovmakar	every	B	In every admissible timing, B covers the entire gap on its own, regardless of D.
+zovlakel	some	D	In at least one admissible timing, D covers the entire gap on its own, regardless of B.
+zovmakel	every	D	In every admissible timing, D covers the entire gap on its own, regardless of B.
+zovlakum	some	both	In at least one admissible timing, each of B and D covers the entire gap on its own.
+zovmakum	every	both	In every admissible timing, each of B and D covers the entire gap on its own.

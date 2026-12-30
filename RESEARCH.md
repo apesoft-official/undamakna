@@ -2,19 +2,27 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Uncertain coverage
+
+[Lesson](proposals/reliability.md) · [Definitions](proposals/reliability.tsv) · [Test](reliability.cjs) · [Results](proposals/reliability-results.json)
+
+This unnumbered study adds twelve proposed questions about two sounds in a gap. It tests 32,767 nonempty sets of the 15 observed timing patterns. In seven sets at least one sound always suffices alone. In two of those seven, which sound suffices depends on the timing. The twelve questions distinguish 22 answer patterns, compared with three for possible and certain full coverage alone. This is a guided finite test. It measures neither real-world frequency nor unaided understanding.
+
+The [draft index](proposals/index.md) now covers 87 proposals. The earlier handoff check reads its original six tables from that index so its 75-entry result remains reproducible. The new check covers all seven tables. No active headword, definition, code or numbered edition changed.
+
 ## Checking the record guide
 
 30 December 2026 · [Reproduce with Node](check-guide-071.cjs) · [Results](guide-071-results.json)
 
 Run `node check-guide-071.cjs` from the repository root. All 48 examples in the [record guide](RECORDS.md) matched their source records and dictionary pages. Their cumulative total was 3,028. The next 22 registered records, 050 through 071, brought the total to 4,436, including 128 lexicalized compounds. Record 049 remains unregistered.
 
-The [archived 071 summary](research/Undamakna-071-Results.json) reports 62 excluded drafts. That matches the first five timing studies. The [six-study index](proposals/index.md) includes another 13 from the handoff study, giving 75 distinct proposals. None shares a spelling with the active register. The original experiment file is preserved. This is a publication check and adds no experimental trials.
+The [archived 071 summary](research/Undamakna-071-Results.json) reports 62 excluded drafts. That matches the first five timing studies. The [six-study comparison](guide-071-results.json) includes another 13 from the handoff study, giving 75 distinct proposals. None shares a spelling with the active register. The original experiment file is preserved. This is a publication check and adds no experimental trials.
 
 ## 30 December 2026 · When two sounds fill one gap
 
 [Lesson and definitions](proposals/handoff.md) · [Test](handoff.cjs) · [Measurements](proposals/handoff-results.json) · [All drafts](proposals/index.md)
 
-The new unnumbered study adds 12 proposed placement words and one proposed shared-duration predicate. All 75 draft terms remain outside the register. At the time of this unnumbered study, the numbered edition was 070 with 4,372 headwords; the 75 draft terms remain excluded in edition 071. Comparing with [048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) again found all 3,028 earlier rows, the same results file and every nonempty line of the earlier grammar and research log apart from the edition headings. No registered spelling, sense or code changed.
+The new unnumbered study adds 12 proposed placement words and one proposed shared-duration predicate. The 75 draft terms then indexed remain outside the register. At the time of this unnumbered study, the numbered edition was 070 with 4,372 headwords; the 75 draft terms remain excluded in edition 071. Comparing with [048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) again found all 3,028 earlier rows, the same results file and every nonempty line of the earlier grammar and research log apart from the edition headings. No registered spelling, sense or code changed.
 
 The new test evaluated 63,726 valid assignments of four measured intervals. Describing each sound separately left 31 of 196 groups ambiguous, affecting 8,634 assignments. Comparing the sounds as separated, touching or overlapping resolved all 31 on this grid. Each of the three yes/no questions in isolation still left 31 ambiguous groups. In 3,960 assignments the two sounds filled the gap together while neither could do so alone.
 
