@@ -96,7 +96,7 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 - [068](research/Undamakna-068.md): 64 additions, 4,244 active, zero retired; [artifact manifest](research/Undamakna-068-Public-Export-Manifest.json).
 
-- [069](research/Undamakna-069.md): 64 additions, 4,308 active, zero retired; [artifact manifest](research/Undamakna-069-Public-Export-Manifest.json).
+- [069](research/Undamakna-069.md): 64 additions, 4,308 active, zero retired; [artifact manifest](research/Undamakna-069-Public-Export-Manifest.json). See the [paired holdout results](RESEARCH.md#paired-comparison-for-edition-069).
 
 ## Unnumbered studies
 
