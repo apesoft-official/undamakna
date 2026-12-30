@@ -2,6 +2,12 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · A signal between two flashes
+
+The [three-event study](proposals/gap.md) adds 12 proposed placement labels and a separate coverage predicate. Of 46,656 ordered interval triples, 2,772 were in scope. For two placements, the same label applied whether or not the middle event filled the gap. The additional predicate distinguished those cases. The [test](gap.cjs) checked 66,528 qualified expressions against endpoint comparisons and earlier pairwise constraints. [Recorded results](proposals/gap-results.json) describe a finite guided simulation. There was no blind inference or acoustic test.
+
+The grammar heading now matches edition 069. A comparison with [edition 048](https://github.com/apesoft-official/undamakna/tree/4a197f9803cebab0d8b4ea522bb7bf946d11ff25) found all 3,028 earlier dictionary rows unchanged, the same results file and every nonempty grammar and research line preserved apart from the edition headings. No active entry, spelling or code changed. All 62 timing proposals remain excluded from the 4,308 registered headwords.
+
 ## Paired comparison for edition 069
 
 **30 December 2026.** The [register check](register-069-results.json) confirms 4,308 distinct active headwords, including the 64 additions from [record 069](research/Undamakna-069.md). The 36 dictionary pages match the TSV. Records 001–048 still account for 3,028 entries. This review changes no spellings, codes or active senses.
