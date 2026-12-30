@@ -1,0 +1,3202 @@
+{
+  "ledger": {
+    "previous": 4628,
+    "added": 64,
+    "retired": 0,
+    "active": 4692,
+    "base": 4564,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 111
+  },
+  "experiment": {
+    "seed": 75031,
+    "policies": [
+      "full0",
+      "full1",
+      "full2",
+      "rank",
+      "rank-amb0",
+      "rank-amb1",
+      "rank-amb2",
+      "rank-zero",
+      "rank-zero-amb1"
+    ],
+    "audit": {
+      "freshCaptures": 3600,
+      "observedSlots": 1800,
+      "absentSlots": 360,
+      "thresholdErrors": 0,
+      "intersectionErrors": 0,
+      "oracleCases": 520,
+      "oracleErrors": 0,
+      "subsetChecks": 1040,
+      "subsetErrors": 0,
+      "projectionChecks": 6240,
+      "projectionErrors": 0,
+      "tupleTrials": 1248520
+    },
+    "summaries": {
+      "calibration-clean": {
+        "cases": 48,
+        "actualMisses": {
+          "0": 48
+        },
+        "families": [
+          {
+            "cases": 48,
+            "within": 48,
+            "retained": 48,
+            "unique": 46,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 282,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 48,
+            "within": 48,
+            "retained": 48,
+            "unique": 23,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 138,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 48,
+            "within": 48,
+            "retained": 48,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 48,
+            "decided": 46,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "full1": {
+            "cases": 48,
+            "decided": 23,
+            "wrong": 0,
+            "abstain": 25
+          },
+          "full2": {
+            "cases": 48,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 48
+          },
+          "rank": {
+            "cases": 48,
+            "decided": 46,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "rank-amb0": {
+            "cases": 48,
+            "decided": 23,
+            "wrong": 0,
+            "abstain": 25
+          },
+          "rank-amb1": {
+            "cases": 48,
+            "decided": 41,
+            "wrong": 0,
+            "abstain": 7
+          },
+          "rank-amb2": {
+            "cases": 48,
+            "decided": 46,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "rank-zero": {
+            "cases": 48,
+            "decided": 46,
+            "wrong": 0,
+            "abstain": 2
+          },
+          "rank-zero-amb1": {
+            "cases": 48,
+            "decided": 41,
+            "wrong": 0,
+            "abstain": 7
+          }
+        }
+      },
+      "calibration-aligned": {
+        "cases": 48,
+        "actualMisses": {
+          "0": 3,
+          "1": 45
+        },
+        "families": [
+          {
+            "cases": 48,
+            "within": 3,
+            "retained": 3,
+            "unique": 10,
+            "wrong": 8,
+            "empty": 36,
+            "coordinates": 66,
+            "wrongCoordinates": 26,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 48,
+            "within": 48,
+            "retained": 48,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 48,
+            "within": 48,
+            "retained": 48,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 48,
+            "decided": 10,
+            "wrong": 8,
+            "abstain": 38
+          },
+          "full1": {
+            "cases": 48,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 48
+          },
+          "full2": {
+            "cases": 48,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 48
+          },
+          "rank": {
+            "cases": 48,
+            "decided": 28,
+            "wrong": 8,
+            "abstain": 20
+          },
+          "rank-amb0": {
+            "cases": 48,
+            "decided": 16,
+            "wrong": 0,
+            "abstain": 32
+          },
+          "rank-amb1": {
+            "cases": 48,
+            "decided": 22,
+            "wrong": 3,
+            "abstain": 26
+          },
+          "rank-amb2": {
+            "cases": 48,
+            "decided": 25,
+            "wrong": 5,
+            "abstain": 23
+          },
+          "rank-zero": {
+            "cases": 48,
+            "decided": 10,
+            "wrong": 8,
+            "abstain": 38
+          },
+          "rank-zero-amb1": {
+            "cases": 48,
+            "decided": 4,
+            "wrong": 3,
+            "abstain": 44
+          }
+        }
+      },
+      "calibration-reversed": {
+        "cases": 24,
+        "actualMisses": {
+          "0": 2,
+          "1": 22
+        },
+        "families": [
+          {
+            "cases": 24,
+            "within": 2,
+            "retained": 2,
+            "unique": 4,
+            "wrong": 2,
+            "empty": 19,
+            "coordinates": 25,
+            "wrongCoordinates": 7,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 24,
+            "decided": 4,
+            "wrong": 2,
+            "abstain": 20
+          },
+          "full1": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "full2": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank": {
+            "cases": 24,
+            "decided": 16,
+            "wrong": 14,
+            "abstain": 8
+          },
+          "rank-amb0": {
+            "cases": 24,
+            "decided": 9,
+            "wrong": 9,
+            "abstain": 15
+          },
+          "rank-amb1": {
+            "cases": 24,
+            "decided": 16,
+            "wrong": 14,
+            "abstain": 8
+          },
+          "rank-amb2": {
+            "cases": 24,
+            "decided": 16,
+            "wrong": 14,
+            "abstain": 8
+          },
+          "rank-zero": {
+            "cases": 24,
+            "decided": 4,
+            "wrong": 2,
+            "abstain": 20
+          },
+          "rank-zero-amb1": {
+            "cases": 24,
+            "decided": 4,
+            "wrong": 2,
+            "abstain": 20
+          }
+        }
+      },
+      "holdout-clean": {
+        "cases": 30,
+        "actualMisses": {
+          "0": 30
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 23,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 152,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 7,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 42,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 23,
+            "wrong": 0,
+            "abstain": 7
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 7,
+            "wrong": 0,
+            "abstain": 23
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 23,
+            "wrong": 0,
+            "abstain": 7
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 7,
+            "wrong": 0,
+            "abstain": 23
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 14,
+            "wrong": 0,
+            "abstain": 16
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 22,
+            "wrong": 0,
+            "abstain": 8
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 23,
+            "wrong": 0,
+            "abstain": 7
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 14,
+            "wrong": 0,
+            "abstain": 16
+          }
+        }
+      },
+      "holdout-aligned": {
+        "cases": 30,
+        "actualMisses": {
+          "0": 3,
+          "1": 27
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 3,
+            "retained": 3,
+            "unique": 7,
+            "wrong": 5,
+            "empty": 21,
+            "coordinates": 43,
+            "wrongCoordinates": 16,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 7,
+            "wrong": 5,
+            "abstain": 23
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 12,
+            "wrong": 5,
+            "abstain": 18
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 0,
+            "abstain": 29
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 6,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 10,
+            "wrong": 4,
+            "abstain": 20
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 7,
+            "wrong": 5,
+            "abstain": 23
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 0,
+            "abstain": 29
+          }
+        }
+      },
+      "holdout-reversed": {
+        "cases": 30,
+        "actualMisses": {
+          "0": 2,
+          "1": 28
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 2,
+            "retained": 2,
+            "unique": 14,
+            "wrong": 12,
+            "empty": 14,
+            "coordinates": 90,
+            "wrongCoordinates": 42,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 14,
+            "wrong": 12,
+            "abstain": 16
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 22,
+            "wrong": 20,
+            "abstain": 8
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 6,
+            "wrong": 6,
+            "abstain": 24
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 11,
+            "wrong": 10,
+            "abstain": 19
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 16,
+            "wrong": 14,
+            "abstain": 14
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 14,
+            "wrong": 12,
+            "abstain": 16
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 3,
+            "wrong": 2,
+            "abstain": 27
+          }
+        }
+      },
+      "holdout-two-error": {
+        "cases": 30,
+        "actualMisses": {
+          "0": 1,
+          "2": 29
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 1,
+            "retained": 1,
+            "unique": 15,
+            "wrong": 15,
+            "empty": 11,
+            "coordinates": 99,
+            "wrongCoordinates": 59,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 1,
+            "retained": 1,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 15,
+            "wrong": 15,
+            "abstain": 15
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 17,
+            "wrong": 17,
+            "abstain": 13
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 2,
+            "wrong": 2,
+            "abstain": 28
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 6,
+            "wrong": 6,
+            "abstain": 24
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 11,
+            "wrong": 11,
+            "abstain": 19
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 15,
+            "wrong": 15,
+            "abstain": 15
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 4,
+            "wrong": 4,
+            "abstain": 26
+          }
+        }
+      },
+      "holdout-three-error": {
+        "cases": 30,
+        "actualMisses": {
+          "2": 9,
+          "3": 21
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 0,
+            "retained": 0,
+            "unique": 8,
+            "wrong": 8,
+            "empty": 18,
+            "coordinates": 56,
+            "wrongCoordinates": 40,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 0,
+            "retained": 0,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 9,
+            "retained": 9,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 8,
+            "wrong": 8,
+            "abstain": 22
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 15,
+            "wrong": 15,
+            "abstain": 15
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 4,
+            "wrong": 4,
+            "abstain": 26
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 8,
+            "wrong": 8,
+            "abstain": 22
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 13,
+            "wrong": 13,
+            "abstain": 17
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 8,
+            "wrong": 8,
+            "abstain": 22
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          }
+        }
+      },
+      "holdout-support-loss": {
+        "cases": 30,
+        "actualMisses": {
+          "1": 3,
+          "2": 27
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 0,
+            "retained": 0,
+            "unique": 15,
+            "wrong": 15,
+            "empty": 14,
+            "coordinates": 93,
+            "wrongCoordinates": 57,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 3,
+            "retained": 3,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 15,
+            "wrong": 15,
+            "abstain": 15
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 19,
+            "wrong": 19,
+            "abstain": 11
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 2,
+            "wrong": 2,
+            "abstain": 28
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 8,
+            "wrong": 8,
+            "abstain": 22
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 15,
+            "wrong": 15,
+            "abstain": 15
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 15,
+            "wrong": 15,
+            "abstain": 15
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 4,
+            "wrong": 4,
+            "abstain": 26
+          }
+        }
+      },
+      "holdout-two-erasure": {
+        "cases": 30,
+        "actualMisses": {
+          "0": 1,
+          "1": 29
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 1,
+            "retained": 1,
+            "unique": 1,
+            "wrong": 1,
+            "empty": 0,
+            "coordinates": 67,
+            "wrongCoordinates": 17,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 30,
+            "retained": 30,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 30
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          }
+        }
+      },
+      "holdout-coherent": {
+        "cases": 30,
+        "actualMisses": {
+          "2": 9,
+          "3": 21
+        },
+        "families": [
+          {
+            "cases": 30,
+            "within": 0,
+            "retained": 0,
+            "unique": 29,
+            "wrong": 29,
+            "empty": 0,
+            "coordinates": 177,
+            "wrongCoordinates": 88,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 0,
+            "retained": 0,
+            "unique": 11,
+            "wrong": 11,
+            "empty": 0,
+            "coordinates": 101,
+            "wrongCoordinates": 55,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 30,
+            "within": 9,
+            "retained": 9,
+            "unique": 1,
+            "wrong": 1,
+            "empty": 0,
+            "coordinates": 6,
+            "wrongCoordinates": 3,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 30,
+            "decided": 29,
+            "wrong": 29,
+            "abstain": 1
+          },
+          "full1": {
+            "cases": 30,
+            "decided": 11,
+            "wrong": 11,
+            "abstain": 19
+          },
+          "full2": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank": {
+            "cases": 30,
+            "decided": 29,
+            "wrong": 29,
+            "abstain": 1
+          },
+          "rank-amb0": {
+            "cases": 30,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 29
+          },
+          "rank-amb1": {
+            "cases": 30,
+            "decided": 6,
+            "wrong": 6,
+            "abstain": 24
+          },
+          "rank-amb2": {
+            "cases": 30,
+            "decided": 19,
+            "wrong": 19,
+            "abstain": 11
+          },
+          "rank-zero": {
+            "cases": 30,
+            "decided": 29,
+            "wrong": 29,
+            "abstain": 1
+          },
+          "rank-zero-amb1": {
+            "cases": 30,
+            "decided": 6,
+            "wrong": 6,
+            "abstain": 24
+          }
+        }
+      },
+      "replay-calibration": {
+        "cases": 40,
+        "actualMisses": {
+          "0": 9,
+          "1": 31
+        },
+        "families": [
+          {
+            "cases": 40,
+            "within": 9,
+            "retained": 9,
+            "unique": 2,
+            "wrong": 2,
+            "empty": 20,
+            "coordinates": 33,
+            "wrongCoordinates": 10,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 40,
+            "within": 40,
+            "retained": 40,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 40,
+            "within": 40,
+            "retained": 40,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 40,
+            "decided": 2,
+            "wrong": 2,
+            "abstain": 38
+          },
+          "full1": {
+            "cases": 40,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 40
+          },
+          "full2": {
+            "cases": 40,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 40
+          },
+          "rank": {
+            "cases": 40,
+            "decided": 19,
+            "wrong": 11,
+            "abstain": 21
+          },
+          "rank-amb0": {
+            "cases": 40,
+            "decided": 16,
+            "wrong": 9,
+            "abstain": 24
+          },
+          "rank-amb1": {
+            "cases": 40,
+            "decided": 17,
+            "wrong": 9,
+            "abstain": 23
+          },
+          "rank-amb2": {
+            "cases": 40,
+            "decided": 18,
+            "wrong": 10,
+            "abstain": 22
+          },
+          "rank-zero": {
+            "cases": 40,
+            "decided": 2,
+            "wrong": 2,
+            "abstain": 38
+          },
+          "rank-zero-amb1": {
+            "cases": 40,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 40
+          }
+        }
+      },
+      "replay-aligned": {
+        "cases": 24,
+        "actualMisses": {
+          "0": 4,
+          "1": 20
+        },
+        "families": [
+          {
+            "cases": 24,
+            "within": 4,
+            "retained": 4,
+            "unique": 3,
+            "wrong": 3,
+            "empty": 12,
+            "coordinates": 27,
+            "wrongCoordinates": 12,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 24,
+            "decided": 3,
+            "wrong": 3,
+            "abstain": 21
+          },
+          "full1": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "full2": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank": {
+            "cases": 24,
+            "decided": 11,
+            "wrong": 3,
+            "abstain": 13
+          },
+          "rank-amb0": {
+            "cases": 24,
+            "decided": 6,
+            "wrong": 0,
+            "abstain": 18
+          },
+          "rank-amb1": {
+            "cases": 24,
+            "decided": 8,
+            "wrong": 0,
+            "abstain": 16
+          },
+          "rank-amb2": {
+            "cases": 24,
+            "decided": 11,
+            "wrong": 3,
+            "abstain": 13
+          },
+          "rank-zero": {
+            "cases": 24,
+            "decided": 3,
+            "wrong": 3,
+            "abstain": 21
+          },
+          "rank-zero-amb1": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          }
+        }
+      },
+      "replay-reversed": {
+        "cases": 24,
+        "actualMisses": {
+          "0": 5,
+          "1": 19
+        },
+        "families": [
+          {
+            "cases": 24,
+            "within": 5,
+            "retained": 5,
+            "unique": 1,
+            "wrong": 0,
+            "empty": 11,
+            "coordinates": 22,
+            "wrongCoordinates": 5,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 24,
+            "decided": 1,
+            "wrong": 0,
+            "abstain": 23
+          },
+          "full1": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "full2": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank": {
+            "cases": 24,
+            "decided": 8,
+            "wrong": 7,
+            "abstain": 16
+          },
+          "rank-amb0": {
+            "cases": 24,
+            "decided": 6,
+            "wrong": 6,
+            "abstain": 18
+          },
+          "rank-amb1": {
+            "cases": 24,
+            "decided": 8,
+            "wrong": 7,
+            "abstain": 16
+          },
+          "rank-amb2": {
+            "cases": 24,
+            "decided": 8,
+            "wrong": 7,
+            "abstain": 16
+          },
+          "rank-zero": {
+            "cases": 24,
+            "decided": 1,
+            "wrong": 0,
+            "abstain": 23
+          },
+          "rank-zero-amb1": {
+            "cases": 24,
+            "decided": 1,
+            "wrong": 0,
+            "abstain": 23
+          }
+        }
+      },
+      "replay-independent": {
+        "cases": 24,
+        "actualMisses": {
+          "0": 2,
+          "1": 22
+        },
+        "families": [
+          {
+            "cases": 24,
+            "within": 2,
+            "retained": 2,
+            "unique": 1,
+            "wrong": 1,
+            "empty": 13,
+            "coordinates": 16,
+            "wrongCoordinates": 7,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 24,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 23
+          },
+          "full1": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "full2": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank": {
+            "cases": 24,
+            "decided": 11,
+            "wrong": 10,
+            "abstain": 13
+          },
+          "rank-amb0": {
+            "cases": 24,
+            "decided": 10,
+            "wrong": 9,
+            "abstain": 14
+          },
+          "rank-amb1": {
+            "cases": 24,
+            "decided": 10,
+            "wrong": 9,
+            "abstain": 14
+          },
+          "rank-amb2": {
+            "cases": 24,
+            "decided": 10,
+            "wrong": 9,
+            "abstain": 14
+          },
+          "rank-zero": {
+            "cases": 24,
+            "decided": 1,
+            "wrong": 1,
+            "abstain": 23
+          },
+          "rank-zero-amb1": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          }
+        }
+      },
+      "replay-clean": {
+        "cases": 24,
+        "actualMisses": {
+          "0": 24
+        },
+        "families": [
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 13,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 91,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 7,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 42,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 24,
+            "decided": 13,
+            "wrong": 0,
+            "abstain": 11
+          },
+          "full1": {
+            "cases": 24,
+            "decided": 7,
+            "wrong": 0,
+            "abstain": 17
+          },
+          "full2": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank": {
+            "cases": 24,
+            "decided": 13,
+            "wrong": 0,
+            "abstain": 11
+          },
+          "rank-amb0": {
+            "cases": 24,
+            "decided": 7,
+            "wrong": 0,
+            "abstain": 17
+          },
+          "rank-amb1": {
+            "cases": 24,
+            "decided": 11,
+            "wrong": 0,
+            "abstain": 13
+          },
+          "rank-amb2": {
+            "cases": 24,
+            "decided": 13,
+            "wrong": 0,
+            "abstain": 11
+          },
+          "rank-zero": {
+            "cases": 24,
+            "decided": 13,
+            "wrong": 0,
+            "abstain": 11
+          },
+          "rank-zero-amb1": {
+            "cases": 24,
+            "decided": 11,
+            "wrong": 0,
+            "abstain": 13
+          }
+        }
+      },
+      "replay-two-error": {
+        "cases": 24,
+        "actualMisses": {
+          "0": 2,
+          "1": 5,
+          "2": 17
+        },
+        "families": [
+          {
+            "cases": 24,
+            "within": 2,
+            "retained": 2,
+            "unique": 7,
+            "wrong": 7,
+            "empty": 8,
+            "coordinates": 53,
+            "wrongCoordinates": 26,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 7,
+            "retained": 7,
+            "unique": 2,
+            "wrong": 2,
+            "empty": 0,
+            "coordinates": 12,
+            "wrongCoordinates": 6,
+            "inContractWrong": 0
+          },
+          {
+            "cases": 24,
+            "within": 24,
+            "retained": 24,
+            "unique": 0,
+            "wrong": 0,
+            "empty": 0,
+            "coordinates": 0,
+            "wrongCoordinates": 0,
+            "inContractWrong": 0
+          }
+        ],
+        "policies": {
+          "full0": {
+            "cases": 24,
+            "decided": 7,
+            "wrong": 7,
+            "abstain": 17
+          },
+          "full1": {
+            "cases": 24,
+            "decided": 2,
+            "wrong": 2,
+            "abstain": 22
+          },
+          "full2": {
+            "cases": 24,
+            "decided": 0,
+            "wrong": 0,
+            "abstain": 24
+          },
+          "rank": {
+            "cases": 24,
+            "decided": 13,
+            "wrong": 13,
+            "abstain": 11
+          },
+          "rank-amb0": {
+            "cases": 24,
+            "decided": 8,
+            "wrong": 8,
+            "abstain": 16
+          },
+          "rank-amb1": {
+            "cases": 24,
+            "decided": 11,
+            "wrong": 11,
+            "abstain": 13
+          },
+          "rank-amb2": {
+            "cases": 24,
+            "decided": 12,
+            "wrong": 12,
+            "abstain": 12
+          },
+          "rank-zero": {
+            "cases": 24,
+            "decided": 7,
+            "wrong": 7,
+            "abstain": 17
+          },
+          "rank-zero-amb1": {
+            "cases": 24,
+            "decided": 5,
+            "wrong": 5,
+            "abstain": 19
+          }
+        }
+      }
+    },
+    "calibration": {
+      "full0": {
+        "cases": 120,
+        "decided": 60,
+        "wrong": 10,
+        "abstain": 60
+      },
+      "full1": {
+        "cases": 120,
+        "decided": 23,
+        "wrong": 0,
+        "abstain": 97
+      },
+      "full2": {
+        "cases": 120,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 120
+      },
+      "rank": {
+        "cases": 120,
+        "decided": 90,
+        "wrong": 22,
+        "abstain": 30
+      },
+      "rank-amb0": {
+        "cases": 120,
+        "decided": 48,
+        "wrong": 9,
+        "abstain": 72
+      },
+      "rank-amb1": {
+        "cases": 120,
+        "decided": 79,
+        "wrong": 17,
+        "abstain": 41
+      },
+      "rank-amb2": {
+        "cases": 120,
+        "decided": 87,
+        "wrong": 19,
+        "abstain": 33
+      },
+      "rank-zero": {
+        "cases": 120,
+        "decided": 60,
+        "wrong": 10,
+        "abstain": 60
+      },
+      "rank-zero-amb1": {
+        "cases": 120,
+        "decided": 49,
+        "wrong": 5,
+        "abstain": 71
+      }
+    },
+    "eligible": [
+      "full1"
+    ],
+    "selected": "full1",
+    "holdout": {
+      "holdout-clean": {
+        "cases": 30,
+        "decided": 7,
+        "wrong": 0,
+        "abstain": 23
+      },
+      "holdout-aligned": {
+        "cases": 30,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 30
+      },
+      "holdout-reversed": {
+        "cases": 30,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 30
+      },
+      "holdout-two-error": {
+        "cases": 30,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 30
+      },
+      "holdout-three-error": {
+        "cases": 30,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 30
+      },
+      "holdout-support-loss": {
+        "cases": 30,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 30
+      },
+      "holdout-two-erasure": {
+        "cases": 30,
+        "decided": 0,
+        "wrong": 0,
+        "abstain": 30
+      },
+      "holdout-coherent": {
+        "cases": 30,
+        "decided": 11,
+        "wrong": 11,
+        "abstain": 19
+      }
+    },
+    "witnesses": {
+      "radiusLoss": {
+        "phase": "calibration",
+        "mode": "clean",
+        "t": 1,
+        "counts": [
+          1,
+          1,
+          61
+        ],
+        "truth": [
+          3,
+          0,
+          3,
+          6
+        ],
+        "supports": [
+          8,
+          1,
+          8,
+          null,
+          32,
+          2
+        ]
+      },
+      "falseRank": {
+        "phase": "calibration",
+        "mode": "aligned",
+        "t": 6,
+        "truth": [
+          4,
+          0,
+          3,
+          2
+        ],
+        "supports": [
+          36,
+          65,
+          72,
+          4,
+          null,
+          1
+        ],
+        "rank": [
+          730
+        ],
+        "counts": [
+          1,
+          24,
+          188
+        ]
+      }
+    }
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "constructed split witness",
+        "F": [
+          0,
+          343
+        ]
+      },
+      {
+        "label": "constructed singleton",
+        "F": [
+          0
+        ]
+      },
+      {
+        "label": "constructed empty",
+        "F": []
+      },
+      {
+        "label": "clean holdout batch 0 radius one",
+        "F": [
+          1952,
+          2246,
+          2288,
+          2294,
+          2295
+        ]
+      },
+      {
+        "label": "aligned holdout batch 0 radius one",
+        "F": [
+          230,
+          349,
+          720,
+          888,
+          1406,
+          1574,
+          1715,
+          1717,
+          1721,
+          1728,
+          1742,
+          1746,
+          1748,
+          1749,
+          1770,
+          1868,
+          1914,
+          1916,
+          1917,
+          1940,
+          1945,
+          1959,
+          2043,
+          2064
+        ]
+      },
+      {
+        "label": "reversed holdout batch 0 radius one",
+        "F": [
+          74,
+          431,
+          1376,
+          1439,
+          1445,
+          1453,
+          1461,
+          1467,
+          1481
+        ]
+      },
+      {
+        "label": "two-error holdout batch 0 radius one",
+        "F": [
+          8,
+          50,
+          52,
+          148,
+          201,
+          246,
+          323,
+          1030,
+          1107,
+          1179,
+          1275,
+          2157
+        ]
+      },
+      {
+        "label": "coherent holdout batch 0 radius one",
+        "F": [
+          397,
+          418,
+          662,
+          1202,
+          1349
+        ]
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 35328,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 48,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulvar varkal zulqem zulmin",
+        1,
+        2
+      ],
+      [
+        "zulvar zulqem",
+        0,
+        2
+      ],
+      [
+        "zulvar zulmin",
+        0,
+        2
+      ],
+      [
+        "zulkav zulqem",
+        1,
+        2
+      ],
+      [
+        "zulkav zulmin",
+        1,
+        2
+      ],
+      [
+        "zulkav varkor zulqem zulmin",
+        0,
+        2
+      ],
+      [
+        "zulvar varkal zulqem krevneg zulqem",
+        1,
+        2
+      ],
+      [
+        "zulkav varkor zulqem krevneg zulqem",
+        0,
+        2
+      ]
+    ],
+    "grammarScenes": [
+      "zulvar varkal zulqem zulmin",
+      "zulvar zulqem",
+      "zulvar zulmin",
+      "zulkav zulqem",
+      "zulkav zulmin",
+      "zulkav varkor zulqem zulmin",
+      "zulvar varkal zulqem krevneg zulqem",
+      "zulkav varkor zulqem krevneg zulqem",
+      "zulkav varkal zulmin zulpem",
+      "zulvar varkor zulpem zulmin",
+      "zulkav varkor zulmur zulsol",
+      "zulvar varkal varkor zulqem zulqem zultor",
+      "zulkav varkal varkor zulqem zultor zulmur",
+      "zulvar varkor varkor zulqem zulsol zulsek",
+      "zulkav varkor varkor zulqem zulrel zulrel",
+      "zulvar varkal varkal zulqem zulmin zulpem",
+      "zulkav varkor varkal zulqem zulpem zulqem",
+      "zulvar varkor varkal zulqem zulmur zulsol",
+      "zulkav varkal varkor zulmin zulqem zulmin",
+      "zulvar varkal varkor zulmin zultor zulmur",
+      "zulkav varkor varkor zulmin zulsol zultor",
+      "zulvar varkor varkor zulmin zulrel zulrel",
+      "zulkav varkal varkal zulmin zulmin zulsek",
+      "zulvar varkor varkal zulmin zulpem zulqem",
+      "zulkav varkor varkal zulmin zulmur zulpem",
+      "zulvar varkal varkor zultor zulqem zulmin",
+      "zulkav varkal varkor zultor zultor zulsol",
+      "zulvar varkor varkor zultor zulsol zultor",
+      "zulkav varkor varkor zultor zulrel zulmur",
+      "zulvar varkal varkal zultor zulmin zulsek",
+      "zulkav varkal varkal zultor zulsek zulrel",
+      "zulvar varkor varkal zultor zulmur zulpem",
+      "zulkav varkal varkor zulsek zulqem zulqem",
+      "zulvar varkal varkor zulsek zultor zulsol",
+      "zulkav varkor varkor zulsek zulsol zulmin",
+      "zulvar varkor varkor zulsek zulrel zulmur",
+      "zulkav varkal varkal zulsek zulmin zultor",
+      "zulvar varkal varkal zulsek zulsek zulrel",
+      "zulkav varkor varkal zulsek zulmur zulsek",
+      "zulvar varkal varkor zulpem zulqem zulqem",
+      "zulkav varkal varkor zulpem zultor zulpem",
+      "zulvar varkor varkor zulpem zulsol zulmin",
+      "zulkav varkor varkor zulpem zulrel zulsol",
+      "zulvar varkal varkal zulpem zulmin zultor",
+      "zulkav varkal varkal zulpem zulsek zulmur",
+      "zulvar varkor varkal zulpem zulmur zulsek",
+      "zulkav varkor varkor zulsol zulqem zulrel",
+      "zulvar varkal varkor zulsol zultor zulpem",
+      "zulkav varkor varkor zulsol zulsol zulqem",
+      "zulvar varkor varkor zulsol zulrel zulsol",
+      "zulkav varkal varkal zulsol zulmin zulmin",
+      "zulvar varkal varkal zulsol zulsek zulmur",
+      "zulkav varkor varkal zulsol zulmur zultor",
+      "zulvar varkor varkor zulmur zulqem zulrel",
+      "zulkav varkal varkor zulmur zultor zulsek",
+      "zulvar varkor varkor zulmur zulsol zulqem",
+      "zulkav varkor varkor zulmur zulrel zulpem",
+      "zulvar varkal varkal zulmur zulmin zulmin",
+      "zulkav varkal varkal zulmur zulsek zulsol",
+      "zulvar varkor varkal zulmur zulmur zultor",
+      "zulkav varkor varkor zulrel zulqem zulmur",
+      "zulvar varkal varkor zulrel zultor zulsek",
+      "zulkav varkal varkor zulrel zulpem zulrel",
+      "zulvar varkor varkor zulrel zulrel zulpem"
+    ]
+  },
+  "wire": {
+    "old": 4628,
+    "new": 64,
+    "retired": 0,
+    "active": 4692,
+    "base": 4564,
+    "lexicalizedCompounds": 128,
+    "oldForms": 4628,
+    "oldNormalizedGlosses": 4628,
+    "allCodes": 4692,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 43692,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 4692,
+    "opticalWords": 4692,
+    "grammarStatements": 64,
+    "grammarWordTokens": 356,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "zulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          9
+        ]
+      ],
+      [
+        "zulmin",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          10
+        ]
+      ],
+      [
+        "zultor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          11
+        ]
+      ],
+      [
+        "zulsek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          12
+        ]
+      ],
+      [
+        "zulpem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          13
+        ]
+      ],
+      [
+        "zulsol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          14
+        ]
+      ],
+      [
+        "zulmur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          15
+        ]
+      ],
+      [
+        "zulrel",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          16
+        ]
+      ],
+      [
+        "zulvar",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          9,
+          17
+        ]
+      ],
+      [
+        "zulkav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          9
+        ]
+      ],
+      [
+        "azulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          10
+        ]
+      ],
+      [
+        "bzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          11
+        ]
+      ],
+      [
+        "czulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          12
+        ]
+      ],
+      [
+        "dzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          13
+        ]
+      ],
+      [
+        "ezulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          14
+        ]
+      ],
+      [
+        "fzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          15
+        ]
+      ],
+      [
+        "gzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          16
+        ]
+      ],
+      [
+        "hzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          10,
+          17
+        ]
+      ],
+      [
+        "izulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          9
+        ]
+      ],
+      [
+        "jzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          10
+        ]
+      ],
+      [
+        "kzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          11
+        ]
+      ],
+      [
+        "lzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          12
+        ]
+      ],
+      [
+        "mzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          13
+        ]
+      ],
+      [
+        "nzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          14
+        ]
+      ],
+      [
+        "ozulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          15
+        ]
+      ],
+      [
+        "pzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          16
+        ]
+      ],
+      [
+        "qzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          11,
+          17
+        ]
+      ],
+      [
+        "rzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          9
+        ]
+      ],
+      [
+        "szulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          10
+        ]
+      ],
+      [
+        "tzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          11
+        ]
+      ],
+      [
+        "uzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          12
+        ]
+      ],
+      [
+        "vzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          13
+        ]
+      ],
+      [
+        "wzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          14
+        ]
+      ],
+      [
+        "xzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          15
+        ]
+      ],
+      [
+        "yzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          16
+        ]
+      ],
+      [
+        "zzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          12,
+          17
+        ]
+      ],
+      [
+        "avzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          9
+        ]
+      ],
+      [
+        "bvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          10
+        ]
+      ],
+      [
+        "cvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          11
+        ]
+      ],
+      [
+        "dvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          12
+        ]
+      ],
+      [
+        "evzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          13
+        ]
+      ],
+      [
+        "fvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          14
+        ]
+      ],
+      [
+        "gvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          15
+        ]
+      ],
+      [
+        "hvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          16
+        ]
+      ],
+      [
+        "ivzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          13,
+          17
+        ]
+      ],
+      [
+        "jvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          9
+        ]
+      ],
+      [
+        "kvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          10
+        ]
+      ],
+      [
+        "lvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          11
+        ]
+      ],
+      [
+        "mvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          12
+        ]
+      ],
+      [
+        "nvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          13
+        ]
+      ],
+      [
+        "ovzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          14
+        ]
+      ],
+      [
+        "pvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          15
+        ]
+      ],
+      [
+        "qvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          16
+        ]
+      ],
+      [
+        "rvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          14,
+          17
+        ]
+      ],
+      [
+        "svzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          9
+        ]
+      ],
+      [
+        "tvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          10
+        ]
+      ],
+      [
+        "uvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          11
+        ]
+      ],
+      [
+        "wvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          12
+        ]
+      ],
+      [
+        "xvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          13
+        ]
+      ],
+      [
+        "yvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          14
+        ]
+      ],
+      [
+        "zvzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          15
+        ]
+      ],
+      [
+        "avunzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          16
+        ]
+      ],
+      [
+        "bvunzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          15,
+          17
+        ]
+      ],
+      [
+        "cvunzulqem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          16,
+          16,
+          9
+        ]
+      ]
+    ]
+  }
+}

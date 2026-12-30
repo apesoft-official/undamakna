@@ -1,4 +1,4 @@
-# Undamakna grammar · 074
+# Undamakna grammar · 075
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [074 export](research/Undamakna-074-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [075 export](research/Undamakna-075-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-074.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-075.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -245,3 +245,7 @@ Use **fenmin** for feasibility with at most one miss among all six modulo-seven 
 ## Reliability preference is not certainty · 074
 
 **Relqem** detects distinct weighted score levels; **relmin** detects contraction relative to the minimum-count family; **reltor** reports a weighted singleton; **relsek** reports disagreement between opposite weights; **relpem** detects enlargement when both orientations are admitted; **relsol** detects singleton erased-symbol recovery under chosen weights, while **relmur** requires a singleton across both orientations; **relrel** detects contraction from minimum-count preference itself. Empty candidate families make these predicates unknown. **Varkor relmin reltor** expresses that weighting narrows the unweighted minimum family and gives a singleton. True on both aligned and reversed batch 3; only the aligned singleton is original. Thus this is a statement about the evidence-conditioned candidate sets, not a fact about the hidden original. See [definitions](dictionary/sweep-074.md) and [worked examples](research/Undamakna-074.md).
+
+## Candidate-scoped uncertainty · 075
+
+**Zulvar** means every candidate satisfies the following complete proposition; **zulkav** means at least one candidate satisfies it. Evaluate the proposition on the same payload before applying the scope, returning unknown for an empty family. **Zulqem** means its first residue equals zero, **zulmin** means its first residue equals one. In a family with just (0,0,0,0) and (1,0,0,0), **zulvar varkal zulqem zulmin** is true although neither individual universal claim is true. Both individual existential claims hold, but **zulkav varkor zulqem zulmin** is false. See the [definitions](dictionary/sweep-075.md), [record](research/Undamakna-075.md), and [grammar test](research/Undamakna-075-Grammar.js).

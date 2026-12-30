@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 074 · 30 December 2026**
+**Public edition 075 · 30 December 2026**
 
-The register contains 4,628 distinct provisional headwords from research records 001–048 and verified records 050–074. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,692 distinct provisional headwords from research records 001–048 and verified records 050–075. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 075](research/Undamakna-075.md) adds 64 defined words and separates forced conclusions from suggestions. A policy with zero calibration errors made 11 wrong decisions under coherent codeword replacement.
 
 - [Did the first sound last longer?](proposals/starter.md) adds 12 written proposals. Across 8,191 sets of timings the number of distinct answer sets rose from 616 to 1,714. Two disjoint sets still gave identical answers to all 36 questions. [Read the results](proposals/starter-results.json).
 
@@ -62,9 +64,11 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 074 guide check](guide-074-results.json) · All 48 early examples, 25 later record totals and 4,628 definitions on 41 pages agree with the register. The edition archived 111 drafts. All [123 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-074.cjs` and `node check-publication.cjs` from the repository root.
+[Edition 075 guide check](guide-075-results.json) · All 48 early examples, 26 later record totals and 4,692 definitions on 42 pages agree with the register. The edition archived 111 drafts. All [123 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-075.cjs` and `node check-publication.cjs` from the repository root.
 
-[Register comparison](register-074-results.json) · All 4,628 headwords match the [074 research export](research/Undamakna-074-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-074.cjs` to reproduce the comparison.
+[Register comparison](register-075-results.json) · All 4,692 headwords match the [075 research export](research/Undamakna-075-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-075.cjs` to reproduce the comparison.
+
+The [075 experiment](research/Undamakna-075.md) tested 3,600 new simulated captures, 160 replayed batches, and 4,416 scoped grammatical structures; coherent replacement defeated the frozen selective policy. No independent blind recovery.
 
 The [074 experiment](research/Undamakna-074.md) processed 2,000 simulated pulse captures. Calibration-based preference improved some recovery and introduced false certainty after reversal; no blind recovery.
 
@@ -135,5 +139,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 072 additions](dictionary/sweep-072.md) (64)
 - [Sweep 073 additions](dictionary/sweep-073.md) (64)
 - [Sweep 074 additions](dictionary/sweep-074.md) (64)
+- [Sweep 075 additions](dictionary/sweep-075.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

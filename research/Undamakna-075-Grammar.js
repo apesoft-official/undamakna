@@ -1,0 +1,18 @@
+function grammar75(ex){
+const A=["zulqem","zulmin","zultor","zulsek","zulpem","zulsol","zulmur","zulrel"],ALL="zulvar",ANY="zulkav",AND="varkor",OR="varkal",NOT="krevneg";
+const assert=(x,m)=>{if(!x)throw Error(m)},digits=k=>[Math.floor(k/343),Math.floor(k/49)%7,Math.floor(k/7)%7,k%7],atom=(k)=>{let [a,b,c,d]=digits(k);return [a===0,a===1,a<b,a===b,c===0,d===0,(a+b+c+d)%7===0,(a+2*b+3*c+4*d)%7===0]};
+function parse(s){let t=s.split(" "),i=0,q=t[i++];if(q!==ALL&&q!==ANY)throw Error("scope");function expr(){let x=t[i++];if(A.includes(x))return x;if(x===NOT)return [x,expr()];if(x===AND||x===OR)return [x,expr(),expr()];throw Error("bad token")}let a=expr();if(i!==t.length)throw Error("trailing");return [q,a]}
+const serial=t=>typeof t==="string"?t:t.map(serial).join(" ");
+function point(t,k){if(typeof t==="string")return atom(k)[A.indexOf(t)];if(t[0]===NOT)return !point(t[1],k);return t[0]===AND?point(t[1],k)&&point(t[2],k):point(t[1],k)||point(t[2],k)}
+function make(F){let universe=(1n<<BigInt(F.length))-1n,bits=A.map((_,i)=>F.reduce((b,k,j)=>atom(k)[i]?b|1n<<BigInt(j):b,0n));function ev(t){if(typeof t==="string")return bits[A.indexOf(t)];let a=ev(t[1]);if(t[0]===NOT)return a^universe;return t[0]===AND?a&ev(t[2]):a|ev(t[2])}return t=>F.length?Number(t[0]===ALL?ev(t[1])===universe:ev(t[1])!==0n):2}
+function oracle(t,F){if(!F.length)return 2;return Number(t[0]===ALL?F.every(k=>point(t[1],k)):F.some(k=>point(t[1],k)))}
+let contexts=[{label:"constructed split witness",F:[0,343]},{label:"constructed singleton",F:[0]},{label:"constructed empty",F:[]}];
+for(let mode of ["clean","aligned","reversed","two-error","coherent"]){let l=ex.logs.find(x=>x.phase==="holdout"&&x.mode===mode&&x.families[1].length>1);contexts.push({label:mode+" holdout batch "+l.t+" radius one",F:l.families[1]})}
+let evals=contexts.map(x=>make(x.F)),levels=[A],forms=A.slice();for(let d=1;d<=2;d++){let out=[];for(let t of levels[d-1])for(let op of [AND,OR])for(let a of A)out.push([op,t,a]);levels.push(out);forms.push(...out)}forms.push(...A.map(a=>[NOT,a]),...A.flatMap(a=>[[AND,a,[NOT,a]],[OR,a,[NOT,a]]]));let structures=forms.flatMap(t=>[[ALL,t],[ANY,t]]),errors=0,roundtrip=0,evaluations=0,profiles=new Set();
+for(let t of structures){let p=parse(serial(t));roundtrip+=serial(p)!==serial(t);let v=contexts.map((x,i)=>{let y=evals[i](p);evaluations++;errors+=y!==oracle(t,x.F);return y});profiles.add(v.join(""))}
+let examples=[ALL+" "+OR+" zulqem zulmin",ALL+" zulqem",ALL+" zulmin",ANY+" zulqem",ANY+" zulmin",ANY+" "+AND+" zulqem zulmin",ALL+" "+OR+" zulqem "+NOT+" zulqem",ANY+" "+AND+" zulqem "+NOT+" zulqem"].map(s=>[s,evals[0](parse(s)),evals[2](parse(s))]);
+assert(JSON.stringify(examples.map(x=>x[1]))==="[1,0,0,1,1,0,1,0]","correlation witness");
+let malformed=["","zulqem",ALL,ANY+" "+ALL+" zulqem",ALL+" "+AND+" zulqem",ALL+" zulqem zulmin",ANY+" badword",ANY+"  zulqem"],rejected=0;for(let s of malformed)try{parse(s)}catch{rejected++}assert(!errors&&!roundtrip&&rejected===malformed.length,"grammar");
+let chosen=new Set(examples.map(x=>x[0]));for(let j=0;j<structures.length&&chosen.size<64;j++){chosen.add(serial(structures[(j*73)%structures.length]))}let scenes=[...chosen];assert(scenes.length===64,"scene count");return {contexts,depthCounts:levels.map(x=>x.length),structures:structures.length,uniqueSyntax:new Set(structures.map(serial)).size,evaluations,errors,roundtrip,profiles:profiles.size,malformed:malformed.length,rejected,examples,grammarScenes:scenes}
+}
+module.exports=grammar75;

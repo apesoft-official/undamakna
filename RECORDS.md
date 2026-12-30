@@ -1,4 +1,4 @@
-# A guide to records 001–074
+# A guide to records 001–075
 
 [Home](README.md) · [Grammar lessons](GRAMMAR.md) · [Evidence](RESEARCH.md)
 
@@ -108,7 +108,9 @@ Use the three-digit record in the last column of the [dictionary](dictionary.tsv
 
 - [074](research/Undamakna-074.md): 64 additions, 4,628 active, zero retired; [artifact manifest](research/Undamakna-074-Public-Export-Manifest.json).
 
-[Record counts and example check](guide-074-results.json) · Run `node check-guide-074.cjs` to compare all entries through 074 with the register and linked dictionary pages. [Earlier comparison](guide-073-results.json).
+- [075](research/Undamakna-075.md): 64 additions, 4,692 active, zero retired; [artifact manifest](research/Undamakna-075-Public-Export-Manifest.json).
+
+[Record counts and example check](guide-075-results.json) · Run `node check-guide-075.cjs` to compare all entries through 075 with the register and linked dictionary pages. [Earlier comparison](guide-074-results.json).
 
 ## Unnumbered studies
 

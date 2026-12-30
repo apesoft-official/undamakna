@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),read=n=>fs.readFileSync(path.join(__dirname,n),'utf8'),parse=n=>JSON.parse(read(n)),rows=n=>read(n).trimEnd().split('\n').map(JSON.parse),eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b),check=(x,m)=>{if(!x)throw Error(m)},p='Undamakna-075-',pad=n=>String(n).padStart(2,'0');
+const replay=Array.from({length:7},(_,i)=>rows('Undamakna-074-Inference-Log-'+pad(i+1)+'.jsonl')).flat();
+const e=require('./'+p+'Experiment.js')(replay),g=require('./'+p+'Grammar.js')(e),w=parse(p+'Words.json'),prior=rows('Undamakna-074-Dictionary.jsonl'),v=require('./'+p+'Lexicon.js')(prior,w,g.grammarScenes),r=parse(p+'Results.json');
+const {source,logs,...summary}=e;check(eq(summary,r.experiment),'experiment');check(eq(g,r.grammar),'grammar');check(eq(v,r.wire),'wire');
+const compact=source.map(b=>({...b,captures:b.captures.map(c=>c===null?null:c.map(x=>({mask:x.mask,measured:x.measured,means:x.samples.map(a=>a.reduce((s,t)=>s+t,0)/6)})))}));
+for(let i=0;i<source.length;i+=60)check(eq(compact.slice(i,i+60),rows(p+'Wave-Log-'+pad(i/60+1)+'.jsonl')),'wave log');
+for(let i=0;i<logs.length;i+=40)check(eq(logs.slice(i,i+40),rows(p+'Inference-Log-'+pad(i/40+1)+'.jsonl')),'inference log');
+check(eq(rows(p+'Dictionary.jsonl'),[...prior,...w.map(([n,d])=>[n,d,75,'base'])]),'dictionary');check(eq(g.grammarScenes,parse(p+'Statements.json')),'statements');
+console.log(JSON.stringify({active:v.active,freshCaptures:e.audit.freshCaptures,oracleCases:e.audit.oracleCases,tupleTrials:e.audit.tupleTrials,grammar:g.structures,wireDigits:v.digits,selected:e.selected,allResultsAndLogsMatch:true}));
