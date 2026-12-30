@@ -87,3 +87,5 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 066 — Exact double-budget separation by repeated captures](research/Undamakna-066.md) — exact research, reproducible source, results and limitations.
 
 - [Undamakna 067 — Asymmetric corruption profiles and identity-conditioned sensing](research/Undamakna-067.md) — exact records, source, simulated failures and limitations.
+
+- [Undamakna 068 — Unknown corruption policy and shared-world inference](research/Undamakna-068.md) — exact records, 64 definitions, reproducible source, raw simulations and model violations.

@@ -1,0 +1,258 @@
+[
+  [
+    "zundren",
+    "Same-policy full-separation predicate: every unordered source pair is incompatible with a shared member of the stated allowance-policy family in both rival worlds."
+  ],
+  [
+    "zunmin",
+    "Cross-policy full-separation predicate: every unordered source pair is incompatible even when the two rival worlds may select different members of the stated allowance-policy family."
+  ],
+  [
+    "zuntor",
+    "Envelope full-separation predicate: all rival pairs remain incompatible after independently maximizing each candidate's deletion and insertion allowances over the policy family."
+  ],
+  [
+    "zunsek",
+    "Hidden-policy separation-loss predicate: at least one pair incompatible under every shared policy becomes compatible when rival worlds can select distinct policies."
+  ],
+  [
+    "zunpem",
+    "Envelope separation-loss predicate: at least one pair incompatible under all rival policy choices becomes compatible under their coordinatewise budget envelope."
+  ],
+  [
+    "zunsol",
+    "Zero cross-policy coverage predicate: no rival pair is incompatible under every ordered selection of two policies from the declared family."
+  ],
+  [
+    "zunmur",
+    "Three-capture triangle optimum predicate: with sum-bounded edits per identity, a fully separating nonempty schedule of at most three captures exists."
+  ],
+  [
+    "zunrel",
+    "Triangle relaxation gap predicate: for some tested schedule, more source pairs are excluded by sum-bounded edit allowances than by their rectangular hull."
+  ],
+  [
+    "arvzunen",
+    "Policy family: a specified nonempty set of functions from source identities to aggregate edit allowance pairs."
+  ],
+  [
+    "bervzunen",
+    "World-indexed policy selection: independently choosing an allowed budget-labeling function for each counterfactual source hypothesis."
+  ],
+  [
+    "cirvzunen",
+    "Shared-world policy selection: all messages in one candidate world use one common member of the allowed family."
+  ],
+  [
+    "dorvzunen",
+    "Policy-support set: members of the family under which a stated source identity can explain the complete observed capture sequence."
+  ],
+  [
+    "ervzunen",
+    "Joint source-policy survivor: ordered pair of source identity and policy that jointly fits a specified observation."
+  ],
+  [
+    "forvzunen",
+    "Policy marginal: set of policy indices appearing in at least one observation-compatible source-policy pair."
+  ],
+  [
+    "gervzunen",
+    "Source marginal: projection of a source-policy survivor relation onto its source-identity coordinate."
+  ],
+  [
+    "horvzunen",
+    "Policy fiber size: number of compatible source identities for one fixed policy after a stated observation."
+  ],
+  [
+    "irvzunen",
+    "Source fiber size: number of compatible policies for one fixed source identity after a stated observation."
+  ],
+  [
+    "jorvzunen",
+    "Policy-confounded source pair: two rival identities compatible with the same observations only through disjoint nonempty policy-support sets."
+  ],
+  [
+    "kervzunen",
+    "Policy-exclusive observation: observation compatible with at least one source under exactly one allowed policy."
+  ],
+  [
+    "lorvzunen",
+    "Source-exclusive observation: observation compatible with exactly one source despite multiple possible policy explanations."
+  ],
+  [
+    "mervzunen",
+    "Joint-exclusive observation: observation with exactly one surviving ordered source-policy pair."
+  ],
+  [
+    "norvzunen",
+    "Family-wide emptiness: no source-policy pair in the stated family can account for the observed sequence."
+  ],
+  [
+    "orvzunen",
+    "Same-policy rival diagonal: ordered policy choices constrained to have identical first and second policy indices."
+  ],
+  [
+    "porvzunen",
+    "Off-diagonal rival policy cell: ordered pair of unequal policy indices assigned to competing source hypotheses."
+  ],
+  [
+    "qervzunen",
+    "Rival policy matrix: binary matrix indexed by ordered policy choices, marking whether each admits a common observation of the fixed rival identities."
+  ],
+  [
+    "rorvzunen",
+    "Policy matrix diagonal count: number of feasible common-observation entries lying on the diagonal of that matrix."
+  ],
+  [
+    "servzunen",
+    "Policy matrix off-diagonal count: number of feasible common-observation entries whose two policy indices differ."
+  ],
+  [
+    "torvzunen",
+    "Cross-only rival cell witness: feasible off-diagonal cell of a rival policy matrix having an entirely infeasible diagonal."
+  ],
+  [
+    "urvzunen",
+    "Candidate budget-image set: distinct allowance pairs assigned to one identity by at least one member of a policy family."
+  ],
+  [
+    "vorvzunen",
+    "Unrealized envelope pair: coordinatewise maximum of a candidate's budget-image set that is absent from that image set."
+  ],
+  [
+    "wervzunen",
+    "Envelope-only compatibility witness: common observation admitted under the two candidate envelopes but under no actual ordered assignment of allowed policies."
+  ],
+  [
+    "xorvzunen",
+    "Budget-image incomparability: two allowance pairs in the image of one candidate, each exceeding the other in one coordinate."
+  ],
+  [
+    "yervzunen",
+    "Policy-product duplication: two distinct ordered policy choices induce identical rival allowance quadruples."
+  ],
+  [
+    "zorvzunen",
+    "Diagonal budget quotient: set of distinct ordered rival allowance quadruples attained by choosing one same policy for both sources."
+  ],
+  [
+    "avzunen",
+    "Cross budget quotient: set of distinct ordered rival allowance quadruples attained by independently choosing each source's policy."
+  ],
+  [
+    "bevzunen",
+    "Diagonal quotient deficit: number of cross-budget quotient elements absent from the diagonal budget quotient."
+  ],
+  [
+    "cavzunen",
+    "Family restriction certificate: verify that every remaining policy was in the original family before removing unneeded policies."
+  ],
+  [
+    "devzunen",
+    "Family monotone coverage test: check that expanding the policy family cannot increase the number of robustly excluded pairs for fixed observations or schedule."
+  ],
+  [
+    "evzunen",
+    "Total-edit cap: upper bound on the sum of deletion and insertion counts across all captures for one candidate."
+  ],
+  [
+    "fevzunen",
+    "Integer triangular allowance: set of nonnegative integer deletion and insertion pairs with each component at most two and total at most a declared bound."
+  ],
+  [
+    "gavzunen",
+    "Triangular allowance boundary: integer pairs in the triangular allowance attaining its declared sum cap."
+  ],
+  [
+    "hevzunen",
+    "Triangle rectangular hull: smallest axis-aligned nonnegative integer budget box containing an integer triangular allowance."
+  ],
+  [
+    "ivzunen",
+    "Hull excess cell: deletion-insertion pair inside the rectangular hull but outside the corresponding triangular allowance."
+  ],
+  [
+    "jevzunen",
+    "Sum-cap residual: total allowed edits minus the aggregate deletion plus insertion count of a candidate witness."
+  ],
+  [
+    "kevzunen",
+    "Joint triangular rival filter: require each rival's respective edit-count pair to satisfy its own triangular allowance."
+  ],
+  [
+    "levzunen",
+    "Triangular relaxation-only rival: candidate pair with a common-observation cost in the two rectangular hulls but none in the exact triangles."
+  ],
+  [
+    "mevzunen",
+    "Triangle lattice size: count of allowable integer deletion-insertion pairs for a stated component and total cap."
+  ],
+  [
+    "nevzunen",
+    "Triangular optimum parity: exact triangular and hull-relaxed design models attain the same least separating length for a specified ordered sum-cap pair."
+  ],
+  [
+    "ovzunen",
+    "Shared-policy batch: finite sequence of distinct message instances constrained to one common latent policy while allowing separate source identities."
+  ],
+  [
+    "pevzunen",
+    "Independent-policy batch relaxation: let each message instance independently choose a fitting policy from the declared family."
+  ],
+  [
+    "qevzunen",
+    "Batch policy intersection: intersect nonempty policy marginals from individual messages to obtain those simultaneously compatible with the whole batch."
+  ],
+  [
+    "revzunen",
+    "Pooled source projection: retain a message's identity only if a supporting policy is in the batch policy intersection."
+  ],
+  [
+    "sevzunen",
+    "Pooling rejection increment: number of independently retained per-message source candidates removed by imposing the batch's shared policy."
+  ],
+  [
+    "tevzunen",
+    "Batch tuple survivor: ordered list of one source identity per message for which at least one same policy supports every entry."
+  ],
+  [
+    "uvzunen",
+    "Tuple-policy incidence: relation associating surviving source tuples with the exact policies supporting all their components."
+  ],
+  [
+    "vevzunen",
+    "Projection-product excess: tuple count obtained by independently multiplying pooled source-marginal sizes minus the actual shared-policy tuple count."
+  ],
+  [
+    "wevzunen",
+    "Cross-message incompatibility witness: independently possible identities at distinct messages whose supporting policy sets have empty intersection."
+  ],
+  [
+    "xevzunen",
+    "Mixed-policy violation: a batch generated by different policies at different messages despite a decoder assuming a single batch-wide policy."
+  ],
+  [
+    "yevzunen",
+    "Batch-wide policy misspecification exclusion: a real source tuple omitted because no allowed common policy supports all its observations."
+  ],
+  [
+    "zevzunen",
+    "Policy-neutral batch message: message observation whose policy marginal includes the entire declared family."
+  ],
+  [
+    "avunzunen",
+    "Per-message policy necessity: policy index appearing in every feasible batch explanation of a specified message identity."
+  ],
+  [
+    "beunzunen",
+    "Onset-support completion: choose a set of possibly overlapping allowed-width pulses whose sample mask matches the specified binary observation."
+  ],
+  [
+    "ceunzunen",
+    "Observation-conditioned edit frontier: nondominated aggregate deletion-insertion costs for a fixed candidate matched to one observed capture sequence."
+  ],
+  [
+    "deunzunen",
+    "Out-width contradiction: a binary pulse support not representable by the declared width alphabet and admitted gaps, regardless of source-onset edits."
+  ]
+]

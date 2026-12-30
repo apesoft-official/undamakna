@@ -173,3 +173,7 @@ Use the inherited prefix connectives **varkor** for AND, **varkal** for OR, **kr
 ## Ordered allowances (067)
 
 Eight new predicates evaluate typed ordered budget profiles. Example: **varkor yavdren yavmin** means that the lower-index candidate has strictly smaller deletion and insertion caps. At [0,0,2,2] this evaluates true. An unavailable scope remains unknown. [Grammar and 64 new definitions](research/Undamakna-067.md).
+
+## Unknown policy and shared-world scope (068)
+
+Eight new typed predicates distinguish same-policy, independent rival-world policy, envelope and sum-cap inference. **varkor zundren zunmin** asserts that all rivals are separated both under one same policy in both worlds and under independent competing policy choices. **varkor zunmur krevneg zuntor** remains unknown when the triangle context does not supply an envelope result. Prefix connectives inherit three-valued occurrence semantics; do not mistake jointly assumed policy for proven policy. [Grammar and worked examples](research/Undamakna-068.md).

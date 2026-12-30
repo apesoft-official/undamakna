@@ -1,13 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 067 · 30 December 2026**
+**Public edition 068 · 30 December 2026**
 
-The register contains 4,180 distinct provisional headwords from research records 001–048 and verified records 050–067. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,244 distinct provisional headwords from research records 001–048 and verified records 050–068. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
 
+- [Edition 068](research/Undamakna-068.md) adds 64 defined words and tests rival-world policy uncertainty, sum-bounded edit allowances, and shared-policy batch decoding. Pooling helped in-model but produced false unique answers under policy misspecification.
 - [Edition 067](research/Undamakna-067.md) adds 64 defined words and tests ordered corruption allowances, candidate-specific sensing and profile misspecification. Across 81 profiles, minimum lengths range from one to five under the bounded catalogue model.
 - [Edition 066](research/Undamakna-066.md) adds 64 words and reports 21 minimum-length capture designs in its bounded model. [See the record guide](RECORDS.md) for earlier additions and the gap at 049.
 - [Uncertain timing](proposals/timing.md) adds 12 experimental predicates to the [13 proposed interval relations](proposals/intervals.md).
@@ -33,7 +34,9 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 ## Evidence and limits
 
-[Register comparison](register-067-results.json) · All 4,180 headwords match the [067 research export](research/Undamakna-067-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-067.cjs` to reproduce the comparison.
+[Register comparison](register-068-results.json) · All 4,244 headwords match the [068 research export](research/Undamakna-068-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-068.cjs` to reproduce the comparison.
+
+The [068 experiment](research/Undamakna-068.md) records 726 of 864 unique correct pooled message decisions under the shared-policy premise versus 689 independent, and 3 false unique decisions in 144 mixed-policy messages. These are simulations, not independent semantic recovery.
 
 The [067 experiment](research/Undamakna-067.md) records 288/288 correct known-code simulated cases under the assigned budgets, and 203 conflicts under reversed budget assignment. Physical tests and independent decipherment remain untested.
 
@@ -97,5 +100,7 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 066 additions](dictionary/sweep-066.md) (64)
 
 - [Sweep 067 additions](dictionary/sweep-067.md) (64)
+
+- [Sweep 068 additions](dictionary/sweep-068.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.
