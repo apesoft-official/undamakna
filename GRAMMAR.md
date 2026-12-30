@@ -71,6 +71,29 @@ At least two of three claims must hold. The first two are true (1 + 1 = 2 and 2 
 
 When an observation is missing, **tevon** and a slot number refer to the same observation each time they recur. Ask whether a claim holds for every completion (**suran**), some completion (**melik**), both possible outcomes across completions (**navol**) or no completion (**helor**). In the two-source exercise **vesan** allows errors in individual reports and **kirav** allows whole sources to be ignored. Each accepts a budget of zero or one.
 
+## Boundaries and ratios · 004, 007–009
+
+In the counting grammar, **gal** and **gul** enclose unsigned base-eight digits, most significant first. The digits run from **nul** to **sha**. The sequence `gal pem nul gul` equals eight, also called **dol**. It is one representation of an existing number.
+
+Compare a 600 Hz tone in channel one with a 400 Hz tone in channel two. The ratio is exactly 3/2. The two following clauses differ by one word.
+
+| Clause | Interpretation | Result |
+|---|---|---|
+| `wir ser sela daro selak pem fra kis tov` | From 1 to 3/2, including both bounds | True |
+| `wir ser sela daro kivul pem fra kis tov` | From 1 up to, but excluding, 3/2 | False |
+
+**Rovak** excludes both bounds. **Tamir** includes only the upper one. If a measurement is missing, negating the test still leaves the answer unknown.
+
+For recorded event intervals, `sela ven daro` compares starts and `sela sen daro` compares durations. The first event can start earlier and last longer yet finish first. For example, 30–150 ms lasts 120 ms, while 90–180 ms lasts 90 ms. The [draft interval lesson](proposals/intervals.md) explores more precise relations outside the active grammar.
+
+## Tracing a report · 013
+
+Start with a row count. **Orun** marks firsthand evidence. **Relum** names its immediate parent by its one-based index. Each report supplies **yemir** (true) or **nof** (false). End with **lunek** to ask for the number of distinct declared origins.
+
+`tov orun yemir relum pem yemir lunek`
+
+Two reports agree, but the second copies the first. They have one declared origin. Following a chain of copies cannot establish that two declared origins are physically independent. See the [record guide](RECORDS.md) for the changes from copying to grouped reports and uncertain origins.
+
 ## Release 048 · When witnesses share a source
 
 Two labels can describe the same source. A listener who counts them as independent may accept a false lesson. Release 048 considers every allowed grouping and withholds a unique answer if the surviving explanations disagree.
