@@ -2,6 +2,12 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Register comparison
+
+The [comparison](check-register-067.cjs) matched every spelling and record number across the 067 export and the cumulative register. [Results](register-067-results.json) show 4,112 glosses matched after lowercasing and removing non-alphanumeric characters. The other 68 passed exact wording checks for four entries in 001 and eight stems with eight selectors each in 003. The arithmetic example and selector scope appear in the [grammar](GRAMMAR.md#reading-the-register).
+
+Four separate in-memory mutations were rejected, covering a reversed selector, a changed event gloss, an incorrect record and a duplicate spelling. This checks consistency between published sources. It does not measure independent comprehension or prove semantic equivalence. No changes to words, codes or experiment numbering.
+
 ## 30 December 2026 · Edition 067 asymmetric corruption profiles
 
 [Exact ordered-budget designs](research/Undamakna-067.md): 81 profiles, three identity-specific policies, 126 schedules, 296,352 pair-profile-schedule judgments; 2,916 small-domain comparisons with zero disagreement, 1,748 simulated traces, 288/288 in-model unique correct and 8/96 unique correct when a width falls outside the model. No physical or independent semantic test. 64 definitions added, zero retired; 4,180 active, fixed milestone score 90%.
