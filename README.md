@@ -42,6 +42,8 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 ## Evidence and limits
 
+[Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
+
 [Register comparison](register-070-results.json) · All 4,372 headwords match the [070 research export](research/Undamakna-070-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-070.cjs` to reproduce the comparison.
 
 The [070 experiment](research/Undamakna-070.md) recovered 1,500 simulated support captures and distinguishes an erased observation from a recovered source. No independent blind recovery.
