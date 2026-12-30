@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Two repetitions after ordered starts
+
+[Lesson](GRAMMAR.md#which-signal-returned-first) · [Check](check-onsets.cjs) · [Results](onset-results.json)
+
+Run `node check-onsets.cjs`. Over ticks 0 through 4, each signal has one start and at most one later repetition. All 16 nested forms from records 002 and 003 agreed with the supplied events on all 225 schedules, for 3,600 evaluations. Both signals repeated in 35 schedules where the flash began first. In 20 the flash returned first, in five the pulse returned first and in ten they returned together. Reversing the order of the clauses preserves the meaning.
+
+The enumeration supplies event identities and exact times. It tests scope and the limits of the inference. It measures neither human comprehension nor the likelihood of any schedule in nature. The register and the draft list are unchanged.
+
 ## 30 December 2026 · Redundant modular evaluations · 078
 
 [Record](research/Undamakna-078.md) · [Runner](research/Undamakna-078-Run.js) · [Results](research/Undamakna-078-Results.json) · [Manifest](research/Undamakna-078-Public-Export-Manifest.json)

@@ -2,6 +2,14 @@
   "definitions": 11,
   "pairs": 36,
   "checks": 216,
+  "schedules": 225,
+  "nestedForms": 16,
+  "nestedChecks": 3600,
+  "returnOrder": {
+    "flashFirst": 20,
+    "pulseFirst": 5,
+    "together": 10
+  },
   "scopedEvaluations": 5760,
   "orientedInputs": 576,
   "unknownRejected": 4,
@@ -13,5 +21,5 @@
     "nim dapdin ven pavdin": 21,
     "kev nim dapdin ven pavdin nim pavdin ven dapdin": 6
   },
-  "outsideFragment": 9
+  "outsideFragment": 11
 }

@@ -8,6 +8,8 @@ The register contains 4,884 distinct provisional headwords from research records
 
 ## What changed
 
+- [Which signal returned first?](GRAMMAR.md#which-signal-returned-first) shows why the order of the first two starts leaves the order of their repetitions open. [The guided check](onset-results.json) evaluated 16 forms on 225 schedules.
+
 - [Edition 078](research/Undamakna-078.md) adds 64 defined words and tests redundant modular evaluations. Six correctable probes recover from one substituted response; seven recover from one substitution plus one erasure in all 40 simulated cases. Coherent alternate responses defeat the consistency filter.
 
 - [How long was the pause?](proposals/pause.md) adds twelve written proposals for comparing a pause with the sounds around it. In 98 of 912 eligible one-tick changes, a longer pause became a shorter one without an equal step. [Examples and measured results](proposals/pause-results.json).

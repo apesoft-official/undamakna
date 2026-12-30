@@ -81,11 +81,45 @@ for(const [a,b] of [['dap','pav'],['pav','dap']]){
  }
 }
 check(unknown===4,'missing measurements')
-const outside=['kev dap nel nim','dapdin tas','pav vor nel','dap ven pav','dapdin lum pavdin','pavdin ven','kev dap nel','nim','dapdin ven pavdin nel']
+// Force both recurrences to be independently observed. Every schedule has
+// one start per signal and optionally one later occurrence per signal.
+const schedules=[]
+for(let first=0;first<5;first++){
+ schedules.push([first])
+ for(let next=first+1;next<5;next++)schedules.push([first,next])
+}
+const nested=new Map()
+for(const [a,b] of [['dap','pav'],['pav','dap']]){
+ for(const order of [a+'din ven '+b+'din',b+'din torf '+a+'din']){
+  for(const both of ['kev dap tas pav tas','kev pav tas dap tas']){
+   for(const line of ['kev '+order+' '+both,'kev '+both+' '+order])
+    nested.set(line,{fn:parse(line),early:a})
+  }
+ }
+}
+check(nested.size===16,'distinct nested forms')
+const returnOrder={flashFirst:0,pulseFirst:0,together:0}
+let nestedChecks=0
+for(const flash of schedules)for(const pulse of schedules){
+ const t={dapdin:flash[0],pavdin:pulse[0],daptas:flash.length===2,pavtas:pulse.length===2}
+ const two=flash.length+pulse.length===4
+ for(const {fn,early} of nested.values()){
+  const expected=two&&(early==='dap'?flash[0]<pulse[0]:pulse[0]<flash[0])
+  check(fn(t)===expected,'nested scope')
+  nestedChecks++
+ }
+ if(two&&flash[0]<pulse[0]){
+  returnOrder[flash[1]<pulse[1]?'flashFirst':flash[1]>pulse[1]?'pulseFirst':'together']++
+ }
+}
+for(const line of ['kev dapdin ven pavdin kev dap tas pav tas','kev kev pav tas dap tas pavdin torf dapdin'])
+ check(nested.has(line)&&grammar.includes('`'+line+'`'),'lesson '+line)
+check(Object.values(returnOrder).every(n=>n>0),'unconstrained recurrence order')
+const outside=['kev dapdin ven pavdin kev dap tas','kev dapdin ven pavdin dap tas pav tas','kev dap nel nim','dapdin tas','pav vor nel','dap ven pav','dapdin lum pavdin','pavdin ven','kev dap nel','nim','dapdin ven pavdin nel']
 for(const line of outside){
  let rejected=false
  try{parse(line)}catch(e){if(!(e instanceof SyntaxError))throw e;rejected=true}
  check(rejected,line)
 }
 console.log(JSON.stringify({definitions:Object.keys(definitions).length,pairs,checks:pairs*tests.length,
- scopedEvaluations:checks,orientedInputs:valid,unknownRejected:unknown,trueCases:Object.fromEntries(examples.map((line,i)=>[line,counts[i]])),outsideFragment:outside.length},null,2))
+ schedules:schedules.length**2,nestedForms:nested.size,nestedChecks,returnOrder,scopedEvaluations:checks,orientedInputs:valid,unknownRejected:unknown,trueCases:Object.fromEntries(examples.map((line,i)=>[line,counts[i]])),outsideFragment:outside.length},null,2))

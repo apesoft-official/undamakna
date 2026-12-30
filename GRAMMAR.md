@@ -84,6 +84,17 @@ Suppose the flash begins at tick 1, the pulse begins at tick 3 and a second puls
 
 Keep the first onset of each signal as the reference for these comparisons. **Nim** applies only to the following clause. A missing end measurement cannot justify `nim dap vor`. **Kev** joins two observations without saying which happened first. If the starts coincide, the last two claims are false even if the pulse repeats.
 
+### Which signal returned first?
+
+Suppose a flash starts at tick 0 and a pulse starts at tick 1. Both repeat. You can give the comparison first or last.
+
+| Unda | Reading |
+| --- | --- |
+| `kev dapdin ven pavdin kev dap tas pav tas` | The flash starts before the pulse, and both repeat. |
+| `kev kev pav tas dap tas pavdin torf dapdin` | The pulse and flash both repeat, and the pulse starts later than the flash. |
+
+The outer **kev** joins the comparison to a pair of observations. The inner **kev** takes the two repetition clauses. Both sentences hold if the pulse returns at tick 2 and the flash at tick 4. Swap those two returns or put both at tick 3. The sentences remain true. To decide which signal returned first, you need another observation.
+
 [Check the examples](check-onsets.cjs) · [Results](onset-results.json)
 
 ## Order changes the answer · 005
