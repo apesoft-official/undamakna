@@ -12,8 +12,9 @@ The register contains 4,244 distinct provisional headwords from research records
 - [Edition 067](research/Undamakna-067.md) adds 64 defined words and tests ordered corruption allowances, candidate-specific sensing and profile misspecification. Across 81 profiles, minimum lengths range from one to five under the bounded catalogue model.
 - [Edition 066](research/Undamakna-066.md) adds 64 words and reports 21 minimum-length capture designs in its bounded model. [See the record guide](RECORDS.md) for earlier additions and the gap at 049.
 - [Uncertain timing](proposals/timing.md) adds 12 experimental predicates to the [13 proposed interval relations](proposals/intervals.md).
-- [Can one flash do both?](proposals/order.md) adds 12 proposed order predicates. The combined questions distinguish 128 answer patterns, up from 12. All 37 draft labels remain outside the active count.
-- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension.
+- [Can one flash do both?](proposals/order.md) adds 12 proposed order predicates. The combined questions distinguish 128 answer patterns, up from 12.
+- [Can a single timing support the claim?](proposals/witness.md) adds 12 proposed questions that distinguish all 8,191 possible nonempty relation sets together with the existing equality question. All 49 draft labels remain outside the active count.
+- Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations.
 
 ## Your first sentence
 
