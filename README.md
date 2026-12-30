@@ -4,13 +4,28 @@
 
 The register contains 3,028 distinct provisional headwords from research records 001–048. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
-[Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md)
+[Grammar and worked examples](GRAMMAR.md) · [Research log](RESEARCH.md) · [Recorded results](results-048.txt)
 
 ## Your first sentence
 
 **Nek div tov es kis.** Six divided by two equals three.
 
 Change the first word to **sha**, seven. The answer needs a fraction. **Sha div tov es fra sha tov.** Seven divided by two equals seven halves. In both sentences the operation sits between the quantities, and **es** introduces the result.
+
+## Listening for changes
+
+A single word names an event. A second word tells you what changed.
+
+| Event | Begins | Repeats | Ends |
+|---|---|---|---|
+| Flash | `dap nel` | `dap tas` | `dap vor` |
+| Pulse | `pav nel` | `pav tas` | `pav vor` |
+
+Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begins and the flash ends. Use **tas** only when you observe repetition. See [the event grammar](GRAMMAR.md#listening-for-a-change--002003) for scope and grouping.
+
+## Evidence and limits
+
+The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that share sources. It records 48 successful guided waveform conditions and 12 ambiguous replays in which the learner withheld an answer. Independent blind decipherment and spoken pronunciation remain unverified.
 
 ## Dictionary
 
