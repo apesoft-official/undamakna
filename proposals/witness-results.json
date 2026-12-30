@@ -1,0 +1,25 @@
+{
+  "draftWords": 12,
+  "gridPairs": 441,
+  "sets": 8191,
+  "membershipChecks": 106483,
+  "compositionChecks": 16382,
+  "previousPatterns": 128,
+  "patterns": 8191,
+  "splitOnly": 3600,
+  "patternsWithout": {
+    "zuvlaveth": 6367,
+    "zuvlathal": 6367,
+    "zuvlakel": 4555,
+    "zuvlaner": 4404,
+    "zuvlamir": 4600,
+    "zuvlaroth": 4404,
+    "zuvlarith": 4404,
+    "zuvlamar": 4600,
+    "zuvlanar": 4404,
+    "zuvlakal": 4555,
+    "zuvlathel": 6367,
+    "zuvlavath": 6367
+  },
+  "invalidRejected": 9
+}
