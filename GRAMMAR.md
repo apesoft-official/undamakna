@@ -71,6 +71,21 @@ Suppose you heard a pulse and saw a flash. You know both happened during the obs
 
 If the flash starts at tick 2 and the pulse at tick 4, the second and third rows describe the same observation. Move both starts to tick 2. The first, fifth and sixth rows now hold. A missing timestamp gives no evidence of a tie.
 
+### Which signal ended first?
+
+A flash lasts from tick 1 to tick 5. A pulse starts at tick 2 and ends at tick 4. The flash starts first, yet the pulse ends first. Join **yafn** to the event stem to select its endpoint. Compare two known endpoints as instants.
+
+| Expression | Reading |
+| --- | --- |
+| `pavyafn ven dapyafn` | The pulse ends before the flash. |
+| `dapyafn torf pavyafn` | The flash ends after the pulse. |
+| `kev pavyafn ven dapyafn dap vor` | The pulse ends first and the flash ends too. |
+| `kev dap vor dapyafn torf pavyafn` | The flash ends, and its end comes after the pulse ends. |
+
+The last two expressions emphasize that the later event also ended. Compare the endpoints of the selected occurrences only. A tie makes both strict comparisons false. With an unknown end, withhold the comparison.
+
+[Check the examples](check-endpoints.cjs) · [Results](endpoints-results.json)
+
 ### What repeats, and what ends?
 
 Suppose the flash begins at tick 1, the pulse begins at tick 3 and a second pulse arrives at tick 5. At tick 1 you can observe that the flash has begun and has yet to end. At tick 5 you can report which signal began first and which repeated.

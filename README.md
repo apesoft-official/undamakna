@@ -8,6 +8,8 @@ The register contains 4,948 distinct provisional headwords from research records
 
 ## What changed
 
+- [Which signal ended first?](GRAMMAR.md#which-signal-ended-first) uses words from records 002 and 003. In [301 overlapping pairs](endpoints-results.json), the flash ended first in 105, the pulse in 105 and both ended together in 91. This lesson leaves the headword count unchanged.
+
 - [Edition 079](research/Undamakna-079.md) adds 64 defined words and tests coordinate association. Without labels only seven of 2,401 cubic payloads are unique; four correct tags identify all. Coherent affine mislabelling produces 40 false singletons in 40 simulated cases.
 
 - [Which signal took the lead?](proposals/returns.md) introduces 17 written proposals for comparing starts and returns. A shorter interval can let the later signal catch up, overtake or stay behind. [See three examples](GRAMMAR.md#comparing-returns-draft) and [441 timing comparisons](proposals/returns-results.json). The active register is unchanged.

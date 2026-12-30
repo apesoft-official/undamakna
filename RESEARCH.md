@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Comparing known endpoints
+
+[Grammar](GRAMMAR.md#which-signal-ended-first) · [Check](check-endpoints.cjs) · [Results](endpoints-results.json)
+
+Run `node check-endpoints.cjs`. Choose a positive interval per signal with integer endpoints from 0 through 6. Of 441 ordered pairs, 301 overlap for positive time. A flash ended first in 105 pairs, a pulse in 105 and both tied in 91. On this grid, starting together also occurred 91 times. The two sets differ. A flash from 1 to 5 and a pulse from 1 to 4 share only the start.
+
+The check parses 12 written forms from records 002 and 003, compares them with the supplied endpoints in 3,612 evaluations and rejects five malformed inputs. It withholds all twelve comparisons when either endpoint is missing. This guided grammar exercise gives no evidence of blind interpretation or pronunciation. Edition 079 retains 4,948 headwords and 176 separately indexed proposals.
+
 ## 30 December 2026 · Association ambiguity · 079
 
 [Record](research/Undamakna-079.md) · [Runner](research/Undamakna-079-Run.js) · [Results](research/Undamakna-079-Results.json) · [Manifest](research/Undamakna-079-Public-Export-Manifest.json)
