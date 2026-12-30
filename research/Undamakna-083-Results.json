@@ -1,0 +1,4764 @@
+{
+  "ledger": {
+    "previous": 5140,
+    "additions": 64,
+    "retired": 0,
+    "active": 5204,
+    "base": 5076,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 208
+  },
+  "experiment": {
+    "markerRows": 3072,
+    "markerSummary": {
+      "0,3": {
+        "n": 6,
+        "retained": 6,
+        "correct": 0,
+        "wrong": 0,
+        "ambiguous": 6,
+        "empty": 0
+      },
+      "1,2": {
+        "n": 108,
+        "retained": 108,
+        "correct": 0,
+        "wrong": 0,
+        "ambiguous": 108,
+        "empty": 0
+      },
+      "0,2": {
+        "n": 18,
+        "retained": 18,
+        "correct": 0,
+        "wrong": 0,
+        "ambiguous": 18,
+        "empty": 0
+      },
+      "2,1": {
+        "n": 648,
+        "retained": 0,
+        "correct": 0,
+        "wrong": 270,
+        "ambiguous": 360,
+        "empty": 18
+      },
+      "1,1": {
+        "n": 216,
+        "retained": 216,
+        "correct": 36,
+        "wrong": 0,
+        "ambiguous": 180,
+        "empty": 0
+      },
+      "0,1": {
+        "n": 18,
+        "retained": 18,
+        "correct": 18,
+        "wrong": 0,
+        "ambiguous": 0,
+        "empty": 0
+      },
+      "2,0": {
+        "n": 648,
+        "retained": 0,
+        "correct": 0,
+        "wrong": 90,
+        "ambiguous": 0,
+        "empty": 558
+      },
+      "1,0": {
+        "n": 108,
+        "retained": 108,
+        "correct": 108,
+        "wrong": 0,
+        "ambiguous": 0,
+        "empty": 0
+      },
+      "0,0": {
+        "n": 6,
+        "retained": 6,
+        "correct": 6,
+        "wrong": 0,
+        "ambiguous": 0,
+        "empty": 0
+      },
+      "3,0": {
+        "n": 1296,
+        "retained": 0,
+        "correct": 0,
+        "wrong": 480,
+        "ambiguous": 0,
+        "empty": 816
+      }
+    },
+    "markerMinDistance": 3,
+    "layoutMinDistance": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "hardSummary": {
+      "clean:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3288,
+          "wrong": 0,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3288,
+          "wrong": 0,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3780,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "oneMarker:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3288,
+          "wrong": 0,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2568,
+          "wrong": 390,
+          "ambiguous": 96,
+          "empty": 726
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3780,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "twoMarker:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2568,
+          "wrong": 390,
+          "ambiguous": 96,
+          "empty": 726
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2568,
+          "wrong": 390,
+          "ambiguous": 96,
+          "empty": 726
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 3780,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "commonMarker:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2568,
+          "wrong": 390,
+          "ambiguous": 96,
+          "empty": 726
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2568,
+          "wrong": 390,
+          "ambiguous": 96,
+          "empty": 726
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 3780,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "markerErasure:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3288,
+          "wrong": 0,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3288,
+          "wrong": 0,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3780,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "faultErasure:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3018,
+          "wrong": 0,
+          "ambiguous": 762,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2568,
+          "wrong": 390,
+          "ambiguous": 96,
+          "empty": 726
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 3780,
+          "empty": 0
+        }
+      },
+      "noMarker:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 3780
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 3780,
+          "empty": 0
+        }
+      },
+      "softMarker:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3018,
+          "wrong": 0,
+          "ambiguous": 762,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 1836,
+          "wrong": 0,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 2664,
+          "correct": 2664,
+          "wrong": 396,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3018,
+          "wrong": 0,
+          "ambiguous": 762,
+          "empty": 0
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 3780,
+          "empty": 0
+        }
+      },
+      "twoReference:weak": {
+        "joint": {
+          "n": 3780,
+          "retained": 432,
+          "correct": 0,
+          "wrong": 3288,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 3780,
+          "retained": 1764,
+          "correct": 0,
+          "wrong": 1836,
+          "ambiguous": 1944,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 3780,
+          "retained": 396,
+          "correct": 396,
+          "wrong": 2664,
+          "ambiguous": 0,
+          "empty": 720
+        },
+        "first": {
+          "n": 3780,
+          "retained": 432,
+          "correct": 0,
+          "wrong": 3288,
+          "ambiguous": 492,
+          "empty": 0
+        },
+        "marker": {
+          "n": 3780,
+          "retained": 3780,
+          "correct": 3780,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "clean:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "oneMarker:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 576,
+          "correct": 534,
+          "wrong": 54,
+          "ambiguous": 42,
+          "empty": 126
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "twoMarker:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 576,
+          "correct": 534,
+          "wrong": 54,
+          "ambiguous": 42,
+          "empty": 126
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 576,
+          "correct": 534,
+          "wrong": 54,
+          "ambiguous": 42,
+          "empty": 126
+        },
+        "marker": {
+          "n": 756,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 756,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "commonMarker:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 576,
+          "correct": 534,
+          "wrong": 54,
+          "ambiguous": 42,
+          "empty": 126
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 576,
+          "correct": 534,
+          "wrong": 54,
+          "ambiguous": 42,
+          "empty": 126
+        },
+        "marker": {
+          "n": 756,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 756,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "markerErasure:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "faultErasure:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 756,
+          "correct": 660,
+          "wrong": 0,
+          "ambiguous": 96,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 576,
+          "correct": 534,
+          "wrong": 54,
+          "ambiguous": 42,
+          "empty": 126
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 756,
+          "empty": 0
+        }
+      },
+      "noMarker:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 756
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 756,
+          "empty": 0
+        }
+      },
+      "softMarker:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 756,
+          "correct": 660,
+          "wrong": 0,
+          "ambiguous": 96,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 756,
+          "correct": 360,
+          "wrong": 0,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 756,
+          "correct": 660,
+          "wrong": 0,
+          "ambiguous": 96,
+          "empty": 0
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 756,
+          "empty": 0
+        }
+      },
+      "twoReference:strong": {
+        "joint": {
+          "n": 756,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 756,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 756,
+          "retained": 396,
+          "correct": 0,
+          "wrong": 360,
+          "ambiguous": 396,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 756,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 756,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 756,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 756,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 756,
+          "retained": 756,
+          "correct": 756,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      }
+    },
+    "hardRows": 40824,
+    "wave": {
+      "clean": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 17,
+          "wrong": 0,
+          "ambiguous": 23,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "oneMarker": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 19,
+          "wrong": 0,
+          "ambiguous": 21,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 32,
+          "correct": 28,
+          "wrong": 8,
+          "ambiguous": 4,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "twoMarker": {
+        "joint": {
+          "n": 40,
+          "retained": 32,
+          "correct": 26,
+          "wrong": 8,
+          "ambiguous": 6,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 19,
+          "wrong": 0,
+          "ambiguous": 21,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 32,
+          "correct": 26,
+          "wrong": 8,
+          "ambiguous": 6,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "commonMarker": {
+        "joint": {
+          "n": 40,
+          "retained": 30,
+          "correct": 27,
+          "wrong": 10,
+          "ambiguous": 3,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 17,
+          "wrong": 0,
+          "ambiguous": 23,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 30,
+          "correct": 27,
+          "wrong": 10,
+          "ambiguous": 3,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "markerErasure": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 18,
+          "wrong": 0,
+          "ambiguous": 22,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "faultErasure": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 32,
+          "wrong": 0,
+          "ambiguous": 8,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 21,
+          "wrong": 0,
+          "ambiguous": 19,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 34,
+          "correct": 32,
+          "wrong": 6,
+          "ambiguous": 2,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 40,
+          "empty": 0
+        }
+      },
+      "noMarker": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 19,
+          "wrong": 0,
+          "ambiguous": 21,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 19,
+          "wrong": 0,
+          "ambiguous": 21,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 40
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 40,
+          "empty": 0
+        }
+      },
+      "softMarker": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 27,
+          "wrong": 0,
+          "ambiguous": 13,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 17,
+          "wrong": 0,
+          "ambiguous": 23,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 40,
+          "correct": 27,
+          "wrong": 0,
+          "ambiguous": 13,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 40,
+          "empty": 0
+        }
+      },
+      "twoReference": {
+        "joint": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 21,
+          "correct": 0,
+          "wrong": 19,
+          "ambiguous": 21,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "weakLayout": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 27,
+          "wrong": 0,
+          "ambiguous": 13,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 40,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 40,
+          "correct": 27,
+          "wrong": 0,
+          "ambiguous": 13,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "weakOneMarker": {
+        "joint": {
+          "n": 40,
+          "retained": 40,
+          "correct": 27,
+          "wrong": 0,
+          "ambiguous": 13,
+          "empty": 0
+        },
+        "unmarked": {
+          "n": 40,
+          "retained": 40,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 40,
+          "empty": 0
+        },
+        "nominal": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "first": {
+          "n": 40,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 40,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "marker": {
+          "n": 40,
+          "retained": 40,
+          "correct": 40,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      }
+    },
+    "captures": 9040,
+    "soft": 120,
+    "detectorErrors": 0,
+    "checks": 1733088,
+    "fail": 0,
+    "modes": [
+      "clean",
+      "oneMarker",
+      "twoMarker",
+      "commonMarker",
+      "markerErasure",
+      "faultErasure",
+      "noMarker",
+      "softMarker",
+      "twoReference",
+      "weakLayout",
+      "weakOneMarker"
+    ]
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "separate witnesses",
+        "a": 1,
+        "r": [
+          4,
+          8,
+          16,
+          2
+        ],
+        "m": [
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      {
+        "label": "empty",
+        "a": 1,
+        "r": [
+          1,
+          2,
+          1,
+          2
+        ],
+        "m": [
+          1,
+          2,
+          4
+        ],
+        "F": []
+      },
+      {
+        "label": "all absent",
+        "a": 1,
+        "r": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "m": [
+          null,
+          null,
+          null
+        ],
+        "F": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "clean admitted",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          32,
+          64,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "clean rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          32,
+          64,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "oneMarker admitted",
+        "a": 4,
+        "r": [
+          2,
+          32,
+          2,
+          16
+        ],
+        "m": [
+          1,
+          64,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "oneMarker rival contexts",
+        "a": 4,
+        "r": [
+          2,
+          32,
+          2,
+          16
+        ],
+        "m": [
+          1,
+          64,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "twoMarker admitted",
+        "a": 4,
+        "r": [
+          2,
+          32,
+          2,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "twoMarker rival contexts",
+        "a": 4,
+        "r": [
+          2,
+          32,
+          2,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "commonMarker admitted",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "commonMarker rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "markerErasure admitted",
+        "a": 4,
+        "r": [
+          2,
+          32,
+          2,
+          16
+        ],
+        "m": [
+          32,
+          null,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "markerErasure rival contexts",
+        "a": 4,
+        "r": [
+          2,
+          32,
+          2,
+          16
+        ],
+        "m": [
+          32,
+          null,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "faultErasure admitted",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          1,
+          null,
+          1
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "faultErasure rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          1,
+          null,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "noMarker admitted",
+        "a": 4,
+        "r": [
+          2,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          null,
+          null,
+          null
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            2
+          ]
+        ]
+      },
+      {
+        "label": "noMarker rival contexts",
+        "a": 4,
+        "r": [
+          2,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          null,
+          null,
+          null
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "softMarker admitted",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          33,
+          66,
+          5
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "softMarker rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          32,
+          2,
+          1
+        ],
+        "m": [
+          33,
+          66,
+          5
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "twoReference admitted",
+        "a": 4,
+        "r": [
+          64,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          32,
+          64,
+          1
+        ],
+        "F": [
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "twoReference rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          32,
+          64,
+          1
+        ],
+        "F": [
+          [
+            1,
+            5
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "weakLayout admitted",
+        "a": 4,
+        "r": [
+          64,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "weakLayout rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      },
+      {
+        "label": "weakOneMarker admitted",
+        "a": 4,
+        "r": [
+          64,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          32,
+          2,
+          4
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ]
+      },
+      {
+        "label": "weakOneMarker rival contexts",
+        "a": 4,
+        "r": [
+          64,
+          8,
+          2,
+          1
+        ],
+        "m": [
+          32,
+          2,
+          4
+        ],
+        "F": [
+          [
+            1,
+            0
+          ],
+          [
+            6,
+            5
+          ]
+        ]
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 110400,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 100,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulkav threkav",
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav threkem",
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "zulkav varkor threkav threkem",
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulvar varkal threkav threkem",
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav threkun",
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav threkash",
+        0,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        "zulkav threkesh",
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav threkish",
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "grammarScenes": [
+      "zulkav threkav",
+      "zulkav threkem",
+      "zulkav varkor threkav threkem",
+      "zulvar varkal threkav threkem",
+      "zulkav threkun",
+      "zulkav threkash",
+      "zulkav threkesh",
+      "zulkav threkish",
+      "zulvar threkav",
+      "zulkav varkal threkem threkun",
+      "zulvar varkor threkun threkem",
+      "zulkav varkor threkesh threkash",
+      "zulvar varkal varkor threkav threkav threkir",
+      "zulkav varkal varkor threkav threkir threkesh",
+      "zulvar varkor varkor threkav threkash threkol",
+      "zulkav varkor varkor threkav threkish threkish",
+      "zulvar varkal varkal threkav threkem threkun",
+      "zulkav varkor varkal threkav threkun threkav",
+      "zulvar varkor varkal threkav threkesh threkash",
+      "zulkav varkal varkor threkem threkav threkem",
+      "zulvar varkal varkor threkem threkir threkesh",
+      "zulkav varkor varkor threkem threkash threkir",
+      "zulvar varkor varkor threkem threkish threkish",
+      "zulkav varkal varkal threkem threkem threkol",
+      "zulvar varkor varkal threkem threkun threkav",
+      "zulkav varkor varkal threkem threkesh threkun",
+      "zulvar varkal varkor threkir threkav threkem",
+      "zulkav varkal varkor threkir threkir threkash",
+      "zulvar varkor varkor threkir threkash threkir",
+      "zulkav varkor varkor threkir threkish threkesh",
+      "zulvar varkal varkal threkir threkem threkol",
+      "zulkav varkal varkal threkir threkol threkish",
+      "zulvar varkor varkal threkir threkesh threkun",
+      "zulkav varkal varkor threkol threkav threkav",
+      "zulvar varkal varkor threkol threkir threkash",
+      "zulkav varkor varkor threkol threkash threkem",
+      "zulvar varkor varkor threkol threkish threkesh",
+      "zulkav varkal varkal threkol threkem threkir",
+      "zulvar varkal varkal threkol threkol threkish",
+      "zulkav varkor varkal threkol threkesh threkol",
+      "zulvar varkal varkor threkun threkav threkav",
+      "zulkav varkal varkor threkun threkir threkun",
+      "zulvar varkor varkor threkun threkash threkem",
+      "zulkav varkor varkor threkun threkish threkash",
+      "zulvar varkal varkal threkun threkem threkir",
+      "zulkav varkal varkal threkun threkol threkesh",
+      "zulvar varkor varkal threkun threkesh threkol",
+      "zulkav varkor varkor threkash threkav threkish",
+      "zulvar varkal varkor threkash threkir threkun",
+      "zulkav varkor varkor threkash threkash threkav",
+      "zulvar varkor varkor threkash threkish threkash",
+      "zulkav varkal varkal threkash threkem threkem",
+      "zulvar varkal varkal threkash threkol threkesh",
+      "zulkav varkor varkal threkash threkesh threkir",
+      "zulvar varkor varkor threkesh threkav threkish",
+      "zulkav varkal varkor threkesh threkir threkol",
+      "zulvar varkor varkor threkesh threkash threkav",
+      "zulkav varkor varkor threkesh threkish threkun",
+      "zulvar varkal varkal threkesh threkem threkem",
+      "zulkav varkal varkal threkesh threkol threkash",
+      "zulvar varkor varkal threkesh threkesh threkir",
+      "zulkav varkor varkor threkish threkav threkesh",
+      "zulvar varkal varkor threkish threkir threkol",
+      "zulkav varkal varkor threkish threkun threkish"
+    ]
+  },
+  "wire": {
+    "old": 5140,
+    "new": 64,
+    "retired": 0,
+    "active": 5204,
+    "base": 5076,
+    "lexicalizedCompounds": 128,
+    "oldForms": 5140,
+    "oldNormalizedGlosses": 5140,
+    "allCodes": 5204,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 55746,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 5204,
+    "opticalWords": 5204,
+    "grammarStatements": 64,
+    "grammarWordTokens": 346,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "threkav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "threkem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "threkir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "threkol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "threkun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "threkash",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "threkesh",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "threkish",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "althren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "belthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "celthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "delthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "elthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "felthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "helthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "melthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "nelthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "pelthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "qelthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "relthren",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "althrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "belthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "celthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "delthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "elthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "felthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "gelthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "helthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "ilthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "jelthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "kelthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "melthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "nelthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "pelthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "qelthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "relthrek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "althror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "belthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "celthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "delthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "elthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "felthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "gelthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "helthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "ilthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "jelthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "kelthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "melthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "nelthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "pelthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "qelthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "relthror",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "althrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "belthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "celthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "delthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "elthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "felthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "gelthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "helthrut",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "guided": {
+    "train": [
+      {
+        "raw": [
+          -1,
+          -1,
+          -1
+        ],
+        "target": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "predictions": {
+          "shiftedRadiusOne": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "unshiftedRadiusOne": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "shiftedExact": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "first": [],
+          "all": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "none": []
+        }
+      },
+      {
+        "raw": [
+          4,
+          4,
+          5
+        ],
+        "target": [
+          3
+        ],
+        "predictions": {
+          "shiftedRadiusOne": [
+            3
+          ],
+          "unshiftedRadiusOne": [
+            4
+          ],
+          "shiftedExact": [],
+          "first": [
+            4
+          ],
+          "all": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "none": []
+        }
+      }
+    ],
+    "candidates": [
+      "shiftedRadiusOne",
+      "unshiftedRadiusOne",
+      "shiftedExact",
+      "first",
+      "all",
+      "none"
+    ],
+    "survivors": [
+      "shiftedRadiusOne"
+    ],
+    "held": 510,
+    "correct": 510
+  },
+  "digest": {
+    "markers": "9f4c3a983f2f2fafa6addf1d9257aa8fd3ab7bb2d0787b868565346a05574182",
+    "hard": "060fdfb2a988e9a4a1a665368a88396662ba339dcd3c49661331cc5556c61499",
+    "wave": "e6c67b09d005ea99ea0a75d440d450f8ce45177108e56211a0c012c059a51e86"
+  },
+  "hardExamples": [
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "clean",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        32,
+        64,
+        1
+      ],
+      "F": {
+        "joint": [
+          0
+        ],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [
+          0
+        ],
+        "marker": [
+          5
+        ],
+        "pairs": [
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "oneMarker",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        2,
+        64,
+        1
+      ],
+      "F": {
+        "joint": [
+          0
+        ],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [],
+        "marker": [
+          5
+        ],
+        "pairs": [
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "twoMarker",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        2,
+        4,
+        1
+      ],
+      "F": {
+        "joint": [],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [],
+        "marker": [
+          1
+        ],
+        "pairs": []
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "commonMarker",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        2,
+        4,
+        8
+      ],
+      "F": {
+        "joint": [],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [],
+        "marker": [
+          1
+        ],
+        "pairs": []
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "markerErasure",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        32,
+        null,
+        1
+      ],
+      "F": {
+        "joint": [
+          0
+        ],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [
+          0
+        ],
+        "marker": [
+          5
+        ],
+        "pairs": [
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "faultErasure",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        2,
+        null,
+        1
+      ],
+      "F": {
+        "joint": [
+          0
+        ],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [],
+        "marker": [
+          1,
+          5
+        ],
+        "pairs": [
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "noMarker",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        null,
+        null,
+        null
+      ],
+      "F": {
+        "joint": [
+          0,
+          1
+        ],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [],
+        "marker": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "pairs": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "softMarker",
+      "r": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        34,
+        68,
+        9
+      ],
+      "F": {
+        "joint": [
+          0
+        ],
+        "unmarked": [
+          0,
+          1
+        ],
+        "nominal": [
+          0
+        ],
+        "first": [
+          0
+        ],
+        "marker": [
+          1,
+          5
+        ],
+        "pairs": [
+          [
+            0,
+            5
+          ]
+        ]
+      }
+    },
+    {
+      "a": 1,
+      "b": 0,
+      "c": 1,
+      "k": 5,
+      "g": 0,
+      "l": 1,
+      "mode": "twoReference",
+      "r": [
+        2,
+        2,
+        2,
+        1
+      ],
+      "m": [
+        32,
+        64,
+        1
+      ],
+      "F": {
+        "joint": [
+          1
+        ],
+        "unmarked": [
+          1
+        ],
+        "nominal": [
+          1
+        ],
+        "first": [
+          1
+        ],
+        "marker": [
+          5
+        ],
+        "pairs": [
+          [
+            1,
+            5
+          ]
+        ]
+      }
+    }
+  ]
+}

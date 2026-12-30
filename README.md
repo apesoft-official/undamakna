@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 082 · 30 December 2026**
+**Public edition 083 · 30 December 2026**
 
-The register contains 5,140 distinct provisional headwords from research records 001–048 and verified records 050–082. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 5,204 distinct provisional headwords from research records 001–048 and verified records 050–083. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt) · [048 transmission codes](research/wire-048.tsv)
 
 ## What changed
+
+- [Edition 083](research/Undamakna-083.md) adds 64 definitions and independently coded topology markers. Under one reference-group and one marker substitution, all 756 strong-layout hard cases and all 40 simulated sources recover uniquely; common-mode corruption still causes errors.
 
 - [Which signal changes next?](proposals/edges.md) Twelve written proposals distinguish a gap, overlap or direct handoff even when two readings look identical. [Try the grammar](GRAMMAR.md#the-next-change-draft) · [See the counts](proposals/edges-results.json).
 - [Look up the original 3,028 symbol sequences](research/wire-048.tsv) from the public 048 export. The [historical check](wire-results.json) found no duplicate codes or prefixes. Use the active dictionary for current wording. The archive adds no active entries.
@@ -107,6 +109,8 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
+[Edition 083 guide check](guide-083-results.json) · Full register through 083; 5,204 definitions, 208 archived drafts; 220 current drafts excluded. [Register comparison](register-083-results.json).
+
 [Edition 082 guide check](guide-082-results.json) · All 48 early examples, 33 later record totals and 5,140 definitions on 49 pages agree with the register. The edition archived 192 drafts through [shared time](proposals/shares.md). All [220 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-082.cjs` from the repository root.
 
 [Register comparison](register-082-results.json) · All 5,140 headwords match the [082 research export](research/Undamakna-082-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-082.cjs` to reproduce the comparison.
@@ -204,5 +208,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 - [Sweep 080 additions](dictionary/sweep-080.md) (64)
 - [Sweep 081 additions](dictionary/sweep-081.md) (64)
 - [Sweep 082 additions](dictionary/sweep-082.md) (64)
+- [Sweep 083 additions](dictionary/sweep-083.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

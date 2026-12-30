@@ -1,6 +1,12 @@
-# Undamakna research · 082
+# Undamakna research · 083
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Explicit topology markers · 083
+
+[Record](research/Undamakna-083.md) · [Runner](research/Undamakna-083-Run.js) · [Results](research/Undamakna-083-Results.json) · [Manifest](research/Undamakna-083-Public-Export-Manifest.json)
+
+64 new base words, 5,204 active, zero retired. 3,072 marker cases, 40,824 hard joint cases, 9,040 simulated scalar captures; 40/40 known strong-layout sources recover correctly with one marker substitution and one reference-group substitution. Two marker substitutions give eight wrong singletons. No physical tests or blind interpretation. Engineering 90% unchanged.
 
 ## 30 December 2026 · Next change after a tone
 
@@ -360,7 +366,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–082
+## Numbered continuation 050–083
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -415,3 +421,5 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 076 — Distinct observations and quorum](research/Undamakna-076.md) · [Measurements](research/Undamakna-076-Results.json) · [Register comparison](register-076-results.json)
 - [Undamakna 075 — Scoped contract and abstention](research/Undamakna-075.md) · [Measurements](research/Undamakna-075-Results.json) · [Register comparison](register-075-results.json)
 - [Undamakna 074 — Reliability ranking](research/Undamakna-074.md) · [Measurements](research/Undamakna-074-Results.json) · [Register comparison](register-074-results.json)
+
+- [Undamakna 083 — Explicit topology markers](research/Undamakna-083.md) · [Measurements](research/Undamakna-083-Results.json) · [Register comparison](register-083-results.json)

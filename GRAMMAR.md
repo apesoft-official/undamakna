@@ -1,4 +1,4 @@
-# Undamakna grammar · 082
+# Undamakna grammar · 083
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -492,3 +492,8 @@ Eight new atoms measure admission by the six layouts and particular evidence pat
 Eight atoms and two binary operators with an eight-choice right operand yield 16-fold branching per depth: 8,128,2,048 left-branch expressions at depths zero through two. Eight unary and sixteen complement controls plus two scopes give 4,416 different syntactic structures. Evaluated across 42 contexts (including explicit hard miss masks and missing/off-support cases), 185,472 direct-versus-bitset evaluations, zero mismatches or parser round-trip failures; 8/8 malformed inputs rejected. 76 observed finite-context truth profiles; not 4,416 distinct meanings, not a universal equivalence test.
 
 See [record 082](research/Undamakna-082.md) and [definitions](dictionary/sweep-082.md).
+
+
+## Joint topology and offset witness · 083
+
+**Zulkav threkav**: some nominated joint candidate fits all acquired reference groups. **Zulkav threkem**: some candidate fits every acquired topology marker. Both may be true while **zulkav varkor threkav threkem** is false if they refer to different joint witnesses. Eight atoms with existing prefix Boolean and scope operators yield 4,416 tested syntactic structures across 25 contexts; 100 finite truth profiles. No independent interpretation claim. [Record](research/Undamakna-083.md) · [Definitions](dictionary/sweep-083.md).

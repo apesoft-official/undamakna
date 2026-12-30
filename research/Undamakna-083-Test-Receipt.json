@@ -1,0 +1,56 @@
+{
+  "runtime": "Native Node.js, deterministic software simulations; no physical captures",
+  "checks": {
+    "active": 5204,
+    "draftsExcluded": 208,
+    "markerRows": 3072,
+    "hardRows": 40824,
+    "waveRows": 440,
+    "captures": 9040,
+    "softCaptures": 120,
+    "detectorErrors": 0,
+    "oracleChecks": 1733088,
+    "grammar": 4416,
+    "evaluations": 110400,
+    "profiles": 100,
+    "wireDigits": 55746,
+    "wireWords": 5204,
+    "wireStatements": 64,
+    "wireErrors": 0,
+    "guided": 510,
+    "allOutputs": "exact match"
+  },
+  "prior082Reproduced": true,
+  "prior082ManifestPathsVerified": 77,
+  "prior082DependenciesVerified": 25,
+  "registerCheck": {
+    "edition": "083",
+    "headwords": 5204,
+    "compounds": 128,
+    "normalizedMatches": 5136,
+    "documentedVariants": 68
+  },
+  "guideCheck": {
+    "edition": "083",
+    "pages": 50,
+    "examples": 48,
+    "first48": 3028,
+    "later": 34,
+    "active": 5204,
+    "base": 5076,
+    "compounds": 128,
+    "archivedDraftCount": 208,
+    "sixteenStudyDraftCount": 208,
+    "activeDraftOverlap": 0
+  },
+  "concurrentDraftsExcluded": 220,
+  "concurrentDraftCollisions": 0,
+  "concurrentChecks": [
+    "edges.cjs",
+    "check-wire.cjs",
+    "probes.cjs",
+    "check-recurrence.cjs"
+  ],
+  "initialFailures": [],
+  "blind": "untested; sealed materials untouched"
+}
