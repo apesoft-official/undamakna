@@ -1,4 +1,4 @@
-# Undamakna grammar · 072
+# Undamakna grammar · 073
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [072 export](research/Undamakna-072-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [073 export](research/Undamakna-073-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-072.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-073.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -225,3 +225,7 @@ Eight typed predicates describe joint residue-check support under declared data 
 ## Prime-field support and unknown error location · 072
 
 Use **fenmin** for feasibility with at most one miss among all six modulo-seven coordinates, not only the four data coordinates. Use **fentor** for recovery of feasibility from an empty strict family. In the guided one-data example, **varkor fenmin fentor** is true; in clean batch zero it is false. An absent context is unknown, and **krevneg fentor** remains unknown. **fensek** asserts singleton complete-payload feasibility; it is unknown when there is no candidate. **fenpem** detects an empty data-only radius-one family with a nonempty total-one family. **fensol** compares coordinate-projection advantage with the modulo-eight branch. **fenmur** tests strict expansion upon increasing the allowance; **fenrel** tests candidates added when a check miss is allowed. See the precise [definitions](dictionary/sweep-072.md), [worked proof and limitations](research/Undamakna-072.md) and [grammar test](research/Undamakna-072-Grammar.js).
+
+## Declared erasures and observed-invalid supports · 073
+
+**Zelqem** reports a declared missing coordinate; **zelmin** reports zero-mismatch feasibility after excluding those coordinates. **Zeltor** reports a singleton erased-data projection; **zelsek** reports singleton strict reconstruction of every erased coordinate, unknown without an erasure or candidate. **Zelpem** permits at most one observed mismatch; **zelsol** detects an observed empty support (not an erasure); **zelmur** detects radius-one rescue after such a contradiction; **zelrel** detects candidate-set expansion if empty support is incorrectly treated as missing. **Varkor zelqem zelsek** is true when a data position is absent but the two known checks and three observed residues determine it uniquely, such as batch erase1data 1. In a clean context the first predicate is false; in an absent context both are unknown. See the [worked examples and tests](research/Undamakna-073.md) and [definitions](dictionary/sweep-073.md).

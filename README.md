@@ -1,12 +1,14 @@
 # Undamakna · Unda
 
-**Public edition 072 · 30 December 2026**
+**Public edition 073 · 30 December 2026**
 
-The register contains 4,500 distinct provisional headwords from research records 001–048 and verified records 050–072. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
+The register contains 4,564 distinct provisional headwords from research records 001–048 and verified records 050–073. Record 049 remained unregistered. The count includes 128 lexicalized event compounds. Expressions built from words do not increase that count.
 
 [Active dictionary](#dictionary) · [Grammar and worked examples](GRAMMAR.md) · [Record guide](RECORDS.md) · [Research log](RESEARCH.md) · [048 results](results-048.txt)
 
 ## What changed
+
+- [Edition 073](research/Undamakna-073.md) adds 64 defined words and tests recovery with missing and corrupted coordinates. The exact prime-code bound holds; at one erasure plus one substitution, all 180 zero-origin patterns are ambiguous.
 
 - [Which sound hands over to the other?](proposals/direction.md) adds 12 provisional questions about direction. In nine of the 15 cases where a handoff was certain, either sound could start it. Run `node direction.cjs` to reproduce the [results](proposals/direction-results.json).
 
@@ -56,7 +58,9 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 072 guide check](guide-072-results.json) · All 48 early examples, 23 later record totals and 4,500 definitions on 39 dictionary pages agree with the register. The archived ledger excludes 87 proposals. The subsequent direction study brings the [draft index](proposals/index.md) to 99, all outside the register. Run `node check-guide-072.cjs` from the repository root.
 
-[Register comparison](register-072-results.json) · All 4,500 headwords match the [072 research export](research/Undamakna-072-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-072.cjs` to reproduce the comparison.
+[Register comparison](register-073-results.json) · All 4,564 headwords match the [073 research export](research/Undamakna-073-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-073.cjs` to reproduce the comparison.
+
+The [073 experiment](research/Undamakna-073.md) processed 2,530 simulated captures; absent slots were not counted as captures. Exact hard-code and soft-support results remain distinct.
 
 The [072 experiment](research/Undamakna-072.md) compared 2,000 simulated pulse captures and exactly checked both modular codes; the prime-field hard guarantee did not improve total-one unique coordinate recovery on the one-data noisy supports.
 
@@ -121,5 +125,6 @@ The [048 study](RESEARCH.md) tests whether a learner can handle witnesses that s
 
 - [Sweep 071 additions](dictionary/sweep-071.md) (64)
 - [Sweep 072 additions](dictionary/sweep-072.md) (64)
+- [Sweep 073 additions](dictionary/sweep-073.md) (64)
 
 The last column gives the research record where the entry appeared. The register preserves experimental meanings. A listed headword alone does not validate every possible combination or establish a pronunciation.

@@ -1,6 +1,12 @@
-# Undamakna research · 072
+# Undamakna research · 073
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
+
+## 30 December 2026 · Mixed erasure and substitution · 073
+
+[Record](research/Undamakna-073.md) · [Runner](research/Undamakna-073-Run.js) · [Results](research/Undamakna-073-Results.json) · [Manifest](research/Undamakna-073-Public-Export-Manifest.json)
+
+64 additions, 4,564 active, no retirements. 42,474 exact mask/offset/radius decoder comparisons and 167,930 full-origin in-bound cases passed. The q7 mixed bound guarantees one substitution or two known erasures, not both one erasure and one substitution: all 180 such boundary offsets were ambiguous. Across 160 simulated batches, 2,530 pulse captures were measured and 270 physical-slot opportunities deliberately missing. A measured empty support is a contradiction that consumes a mismatch, not a free erasure. Nine milestones remain credited; independent blind evaluation untested.
 
 ## 30 December 2026 · Prime checks and unknown error location · 072
 
