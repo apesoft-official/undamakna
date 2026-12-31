@@ -1,0 +1,63 @@
+{
+  "runtime": "Native Node.js deterministic simulations; no physical captures",
+  "checks": {
+    "active": 5268,
+    "draftsExcluded": 220,
+    "probeRows": 16952,
+    "hardRows": 348480,
+    "waveRows": 480,
+    "captures": 13200,
+    "softCaptures": 960,
+    "detectorErrors": 0,
+    "oracleChecks": 2090880,
+    "guaranteed": 155910,
+    "grammar": 4416,
+    "evaluations": 119232,
+    "profiles": 210,
+    "wireDigits": 57884,
+    "wireWords": 5268,
+    "wireStatements": 64,
+    "wireErrors": 0,
+    "guided": 14149,
+    "allOutputs": "exact match"
+  },
+  "prior083Reproduced": true,
+  "prior083ManifestPathsVerified": 46,
+  "prior083DependenciesVerified": 27,
+  "registerCheck": {
+    "edition": "084",
+    "headwords": 5268,
+    "compounds": 128,
+    "normalizedMatches": 5200,
+    "documentedVariants": 68
+  },
+  "guideCheck": {
+    "edition": "084",
+    "pages": 51,
+    "examples": 48,
+    "first48": 3028,
+    "later": 35,
+    "active": 5268,
+    "base": 5140,
+    "compounds": 128,
+    "archivedDraftCount": 220,
+    "seventeenStudyDraftCount": 220,
+    "activeDraftOverlap": 0
+  },
+  "concurrentDraftsExcluded": 232,
+  "concurrentDraftCollisions": 0,
+  "concurrentChecks": [
+    "check-dual.cjs",
+    "window.cjs",
+    "verify.cjs",
+    "check-span.cjs"
+  ],
+  "initialFailures": [
+    {
+      "command": "verify.cjs",
+      "reason": "local copy lacked check-span.cjs and span-results.json from prior public index changes",
+      "resolution": "fetched exact pinned public files; rerun passed"
+    }
+  ],
+  "blind": "untested; sealed materials untouched"
+}

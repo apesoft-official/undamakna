@@ -1,4 +1,4 @@
-# Undamakna research · 083
+# Undamakna research · 084
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
@@ -19,6 +19,12 @@ The 3,028 headword rows through 048 agree with [the original register](https://g
 Using the registered clauses from 002–003, we tested both orders of a binary conjunction inside another. We enumerated positive-length intervals on integer ticks 0–6. For each overlapping pair we checked four subsequent observations (neither repeats, flash only, pulse only, both). Of 301 pairs, 91 tie at the end. Across 1,204 contexts and 16 expressions, 1,680 of 19,264 evaluations are true. Each requires both repetitions and the stated strict order of the original endings. This guided check supplies the meanings and reference events. It measures neither blind inference nor listener performance. No words or codes changed.
 
 The cumulative TSV now sorts entries alphabetically while the pages group them by record. The [page check](verify.cjs) compares exact rows independently of order and still rejects duplicate spellings. [Rebuilding the interval report](proposals/interval-results.json) updated its coverage to 5,204 rows across 50 pages. The [export check](check-register-083.cjs) reproduces the [083 comparison](register-083-results.json).
+
+## 30 December 2026 · Causal-domain probes · 084
+
+[Record](research/Undamakna-084.md) · [Runner](research/Undamakna-084-Run.js) · [Results](research/Undamakna-084-Results.json) · [Manifest](research/Undamakna-084-Public-Export-Manifest.json)
+
+64 new base words, 5,268 active. 16,952 modeled calibration trials, 348,480 hard marker cases and 13,200 simulated captures. Adaptive radius correctly recovered 155,910 hard cases within the mathematical distance bound; 100 altered calibration matrices gave wrong valid partitions. Hidden correlation yielded 40 wrong marker labels and 10 wrong payloads in 40 simulated scenarios. No physical or independent blind tests. Engineering 90% unchanged.
 
 ## 30 December 2026 · Explicit topology markers · 083
 
@@ -384,7 +390,7 @@ Wave simulations used the inherited two sampled-data representations, alternatin
 
 The 54 unseen payloads were each sent clean, with two flipped slots and with three flipped slots in each of 48 configurations. 2,592 clean and 2,592 two-flip reads recovered correctly; 2,592 three-flip cases refused. Total 5,184 successful holdout transmissions and 2,592 correct refusals. All trials are simulated, not physical lab or telescope measurements. [Recorded results for 048](results-048.txt)
 
-## Numbered continuation 050–083
+## Numbered continuation 050–084
 
 [Deletion-tolerant physical timing witnesses](research/Undamakna-050.md) — 7,500 exact oracle comparisons and 2,400 simulated wave cases, zero oracle failures and all truth supports contained; 2,192 grammar forms, 17,536 evaluations with zero mismatches. Guided acoustic and optical recovery of 3,092 known word labels per representation. No blind independent semantic recovery. Fixed checklist 90%. Record 049 is unregistered. Archive catch-up continues.
 
@@ -441,3 +447,5 @@ The 54 unseen payloads were each sent clean, with two flipped slots and with thr
 - [Undamakna 074 — Reliability ranking](research/Undamakna-074.md) · [Measurements](research/Undamakna-074-Results.json) · [Register comparison](register-074-results.json)
 
 - [Undamakna 083 — Explicit topology markers](research/Undamakna-083.md) · [Measurements](research/Undamakna-083-Results.json) · [Register comparison](register-083-results.json)
+
+- [Undamakna 084 — Causal-domain probes](research/Undamakna-084.md) · [Measurements](research/Undamakna-084-Results.json) · [Register comparison](register-084-results.json)

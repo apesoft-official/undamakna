@@ -1,0 +1,7564 @@
+{
+  "ledger": {
+    "previous": 5204,
+    "additions": 64,
+    "retired": 0,
+    "active": 5268,
+    "base": 5140,
+    "lexicalizedCompounds": 128,
+    "draftsExcluded": 220
+  },
+  "experiment": {
+    "partitions": 52,
+    "probeChecks": 16952,
+    "probeMismatch": 0,
+    "probeHist": {
+      "0": {
+        "total": 52,
+        "correct": 52,
+        "wrong": 0,
+        "rejected": 0
+      },
+      "1": {
+        "total": 1300,
+        "correct": 0,
+        "wrong": 0,
+        "rejected": 1300
+      },
+      "2": {
+        "total": 15600,
+        "correct": 0,
+        "wrong": 100,
+        "rejected": 15500
+      }
+    },
+    "hardRows": 348480,
+    "comparisons": 2090880,
+    "mismatch": 0,
+    "guaranteed": 155910,
+    "guaranteeFailures": 0,
+    "guardedOneCases": 289830,
+    "guardedOneLosses": 0,
+    "guardedTwoCases": 348480,
+    "guardedTwoLosses": 0,
+    "stat": {
+      "1,0": {
+        "slotFixed": {
+          "n": 49380,
+          "retained": 49380,
+          "correct": 17580,
+          "wrong": 0,
+          "ambiguous": 31800,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 49380,
+          "retained": 49380,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 49380,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 49380,
+          "retained": 49380,
+          "correct": 49380,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 49380,
+          "retained": 49380,
+          "correct": 49380,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 49380,
+          "retained": 49380,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 49380,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 49380,
+          "retained": 49380,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 49380,
+          "empty": 0
+        }
+      },
+      "0,0": {
+        "slotFixed": {
+          "n": 10890,
+          "retained": 10890,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 10890,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 10890,
+          "retained": 10890,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 10890,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 10890,
+          "retained": 10890,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 10890,
+          "empty": 0
+        },
+        "capped": {
+          "n": 10890,
+          "retained": 10890,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 10890,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 10890,
+          "retained": 10890,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 10890,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 10890,
+          "retained": 10890,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 10890,
+          "empty": 0
+        }
+      },
+      "1,1": {
+        "slotFixed": {
+          "n": 37230,
+          "retained": 22650,
+          "correct": 0,
+          "wrong": 14580,
+          "ambiguous": 22650,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 37230,
+          "retained": 37230,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 37230,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 37230,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 37230,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 37230,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 37230,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 37230,
+          "retained": 37230,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 37230,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 37230,
+          "retained": 37230,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 37230,
+          "empty": 0
+        }
+      },
+      "2,0": {
+        "slotFixed": {
+          "n": 47550,
+          "retained": 47550,
+          "correct": 47550,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 47550,
+          "retained": 47550,
+          "correct": 47550,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 47550,
+          "retained": 47550,
+          "correct": 47550,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 47550,
+          "retained": 47550,
+          "correct": 47550,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 47550,
+          "retained": 47550,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 47550,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 47550,
+          "retained": 47550,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 47550,
+          "empty": 0
+        }
+      },
+      "2,1": {
+        "slotFixed": {
+          "n": 86100,
+          "retained": 64050,
+          "correct": 17850,
+          "wrong": 17850,
+          "ambiguous": 46200,
+          "empty": 4200
+        },
+        "groupFixed": {
+          "n": 86100,
+          "retained": 86100,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 86100,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 86100,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 86100
+        },
+        "capped": {
+          "n": 86100,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 86100
+        },
+        "guardedOne": {
+          "n": 86100,
+          "retained": 86100,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 86100,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 86100,
+          "retained": 86100,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 86100,
+          "empty": 0
+        }
+      },
+      "2,2": {
+        "slotFixed": {
+          "n": 23700,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 23700,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 23700,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 23700,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 23700,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 23700,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 23700,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 23700,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 23700,
+          "retained": 23700,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 23700,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 23700,
+          "retained": 23700,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 23700,
+          "empty": 0
+        }
+      },
+      "3,0": {
+        "slotFixed": {
+          "n": 13350,
+          "retained": 13350,
+          "correct": 13350,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 13350,
+          "retained": 13350,
+          "correct": 13350,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 13350,
+          "retained": 13350,
+          "correct": 13350,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 13350,
+          "retained": 13350,
+          "correct": 13350,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 13350,
+          "retained": 13350,
+          "correct": 13350,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 13350,
+          "retained": 13350,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 13350,
+          "empty": 0
+        }
+      },
+      "3,1": {
+        "slotFixed": {
+          "n": 39150,
+          "retained": 33450,
+          "correct": 33450,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 5700
+        },
+        "groupFixed": {
+          "n": 39150,
+          "retained": 39150,
+          "correct": 39150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 39150,
+          "retained": 39150,
+          "correct": 39150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 39150,
+          "retained": 39150,
+          "correct": 39150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 39150,
+          "retained": 39150,
+          "correct": 39150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 39150,
+          "retained": 39150,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 39150,
+          "empty": 0
+        }
+      },
+      "3,2": {
+        "slotFixed": {
+          "n": 28350,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 23550,
+          "ambiguous": 0,
+          "empty": 4800
+        },
+        "groupFixed": {
+          "n": 28350,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 28350,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 28350,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 28350,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 28350,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 28350,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 28350,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 28350,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 28350,
+          "retained": 28350,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 28350,
+          "empty": 0
+        }
+      },
+      "4,0": {
+        "slotFixed": {
+          "n": 1200,
+          "retained": 1200,
+          "correct": 1200,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 1200,
+          "retained": 1200,
+          "correct": 1200,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 1200,
+          "retained": 1200,
+          "correct": 1200,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 1200,
+          "retained": 1200,
+          "correct": 1200,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 1200,
+          "retained": 1200,
+          "correct": 1200,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 1200,
+          "retained": 1200,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 1200,
+          "empty": 0
+        }
+      },
+      "4,1": {
+        "slotFixed": {
+          "n": 4800,
+          "retained": 4500,
+          "correct": 4500,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 300
+        },
+        "groupFixed": {
+          "n": 4800,
+          "retained": 4800,
+          "correct": 4800,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 4800,
+          "retained": 4800,
+          "correct": 4800,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 4800,
+          "retained": 4800,
+          "correct": 4800,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 4800,
+          "retained": 4800,
+          "correct": 4800,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 4800,
+          "retained": 4800,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 4800,
+          "empty": 0
+        }
+      },
+      "4,2": {
+        "slotFixed": {
+          "n": 6300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 6300
+        },
+        "groupFixed": {
+          "n": 6300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 6300
+        },
+        "adaptive": {
+          "n": 6300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 6300
+        },
+        "capped": {
+          "n": 6300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 6300
+        },
+        "guardedOne": {
+          "n": 6300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 6300
+        },
+        "guardedTwo": {
+          "n": 6300,
+          "retained": 6300,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 6300,
+          "empty": 0
+        }
+      },
+      "5,0": {
+        "slotFixed": {
+          "n": 30,
+          "retained": 30,
+          "correct": 30,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 30,
+          "retained": 30,
+          "correct": 30,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 30,
+          "retained": 30,
+          "correct": 30,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 30,
+          "retained": 30,
+          "correct": 30,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 30,
+          "retained": 30,
+          "correct": 30,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 30,
+          "retained": 30,
+          "correct": 30,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "5,1": {
+        "slotFixed": {
+          "n": 150,
+          "retained": 150,
+          "correct": 150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "groupFixed": {
+          "n": 150,
+          "retained": 150,
+          "correct": 150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "adaptive": {
+          "n": 150,
+          "retained": 150,
+          "correct": 150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 150,
+          "retained": 150,
+          "correct": 150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedOne": {
+          "n": 150,
+          "retained": 150,
+          "correct": 150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "guardedTwo": {
+          "n": 150,
+          "retained": 150,
+          "correct": 150,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      },
+      "5,2": {
+        "slotFixed": {
+          "n": 300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 300
+        },
+        "groupFixed": {
+          "n": 300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 300
+        },
+        "adaptive": {
+          "n": 300,
+          "retained": 300,
+          "correct": 300,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        },
+        "capped": {
+          "n": 300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 300
+        },
+        "guardedOne": {
+          "n": 300,
+          "retained": 0,
+          "correct": 0,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 300
+        },
+        "guardedTwo": {
+          "n": 300,
+          "retained": 300,
+          "correct": 300,
+          "wrong": 0,
+          "ambiguous": 0,
+          "empty": 0
+        }
+      }
+    },
+    "wave": {
+      "single": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "double": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "twoErased": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "threeErased": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "group3": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "group2": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          }
+        }
+      },
+      "sameDomain": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 40,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 40,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 40,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 40,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 30,
+            "correct": 27,
+            "wrong": 10,
+            "ambiguous": 3,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 30,
+            "correct": 27,
+            "wrong": 10,
+            "ambiguous": 3,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 30,
+            "correct": 27,
+            "wrong": 10,
+            "ambiguous": 3,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 30,
+            "correct": 27,
+            "wrong": 10,
+            "ambiguous": 3,
+            "empty": 0
+          }
+        }
+      },
+      "hiddenBridge": {
+        "probeCorrect": 0,
+        "probeWrong": 40,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 40,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 40,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 30,
+            "correct": 27,
+            "wrong": 10,
+            "ambiguous": 3,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 30,
+            "correct": 27,
+            "wrong": 10,
+            "ambiguous": 3,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "probeOneFlip": {
+        "probeCorrect": 0,
+        "probeWrong": 0,
+        "probeRejected": 40,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "probeFalseSplit": {
+        "probeCorrect": 0,
+        "probeWrong": 40,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "capped": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 0,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 40
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "probeErased": {
+        "probeCorrect": 0,
+        "probeWrong": 0,
+        "probeRejected": 40,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 17,
+            "wrong": 0,
+            "ambiguous": 23,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 40,
+            "wrong": 0,
+            "ambiguous": 0,
+            "empty": 0
+          }
+        }
+      },
+      "soft": {
+        "probeCorrect": 40,
+        "probeWrong": 0,
+        "probeRejected": 0,
+        "marker": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 0,
+            "wrong": 0,
+            "ambiguous": 40,
+            "empty": 0
+          }
+        },
+        "payload": {
+          "slotFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "groupFixed": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "adaptive": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "capped": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "guardedOne": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "guardedTwo": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          },
+          "oracleDomain": {
+            "n": 40,
+            "retained": 40,
+            "correct": 27,
+            "wrong": 0,
+            "ambiguous": 13,
+            "empty": 0
+          }
+        }
+      }
+    },
+    "captures": 13200,
+    "soft": 960,
+    "detectorErrors": 0,
+    "waveRows": 480
+  },
+  "grammar": {
+    "contexts": [
+      {
+        "label": "separate witnesses",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          32,
+          64,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "empty",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          32,
+          64,
+          1,
+          2,
+          4
+        ],
+        "F": []
+      },
+      {
+        "label": "all absent",
+        "p": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "m": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ]
+        ]
+      },
+      {
+        "label": "single inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          64,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "single contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          64,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "double inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "double contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "twoErased inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          64,
+          1,
+          null,
+          null
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "twoErased contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          64,
+          1,
+          null,
+          null
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "threeErased inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          32,
+          64,
+          null,
+          null,
+          null
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "threeErased contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          32,
+          64,
+          null,
+          null,
+          null
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "group3 inferred",
+        "p": [
+          3,
+          3,
+          12,
+          12,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "group3 contrast",
+        "p": [
+          3,
+          3,
+          12,
+          12,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "group2 inferred",
+        "p": [
+          7,
+          7,
+          7,
+          24,
+          24
+        ],
+        "m": [
+          1,
+          2,
+          4,
+          2,
+          4
+        ],
+        "F": []
+      },
+      {
+        "label": "group2 contrast",
+        "p": [
+          7,
+          7,
+          7,
+          24,
+          24
+        ],
+        "m": [
+          1,
+          2,
+          4,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "sameDomain inferred",
+        "p": [
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "m": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            0
+          ]
+        ]
+      },
+      {
+        "label": "sameDomain contrast",
+        "p": [
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "m": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "hiddenBridge inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          4,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ]
+        ]
+      },
+      {
+        "label": "hiddenBridge contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          4,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1,
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "probeOneFlip inferred",
+        "p": [
+          1,
+          3,
+          12,
+          12,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            1
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            2
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            3
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            4
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "probeOneFlip contrast",
+        "p": [
+          1,
+          3,
+          12,
+          12,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "probeFalseSplit inferred",
+        "p": [
+          1,
+          2,
+          12,
+          12,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": []
+      },
+      {
+        "label": "probeFalseSplit contrast",
+        "p": [
+          1,
+          2,
+          12,
+          12,
+          16
+        ],
+        "m": [
+          1,
+          2,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "probeErased inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          null
+        ],
+        "m": [
+          1,
+          64,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            1
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            2
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            3
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            4
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "probeErased contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          null
+        ],
+        "m": [
+          1,
+          64,
+          1,
+          2,
+          4
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "soft inferred",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          33,
+          66,
+          5,
+          10,
+          20
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      },
+      {
+        "label": "soft contrast",
+        "p": [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        "m": [
+          33,
+          66,
+          5,
+          10,
+          20
+        ],
+        "F": [
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            5
+          ],
+          [
+            [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ]
+            ],
+            0
+          ],
+          [
+            [
+              [
+                0,
+                1,
+                2,
+                3,
+                4
+              ]
+            ],
+            5
+          ]
+        ]
+      }
+    ],
+    "depthCounts": [
+      8,
+      128,
+      2048
+    ],
+    "structures": 4416,
+    "uniqueSyntax": 4416,
+    "evaluations": 119232,
+    "errors": 0,
+    "roundtrip": 0,
+    "profiles": 210,
+    "malformed": 8,
+    "rejected": 8,
+    "examples": [
+      [
+        "zulkav salkav",
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav salkem",
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        "zulkav varkor salkav salkem",
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        "zulvar varkal salkav salkem",
+        1,
+        2,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        "zulkav salkol",
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        "zulkav salkun",
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        "zulkav salkash",
+        0,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "zulkav salkish",
+        0,
+        2,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "grammarScenes": [
+      "zulkav salkav",
+      "zulkav salkem",
+      "zulkav varkor salkav salkem",
+      "zulvar varkal salkav salkem",
+      "zulkav salkol",
+      "zulkav salkun",
+      "zulkav salkash",
+      "zulkav salkish",
+      "zulvar salkav",
+      "zulkav varkal salkem salkun",
+      "zulvar varkor salkun salkem",
+      "zulkav varkor salkesh salkash",
+      "zulvar varkal varkor salkav salkav salkir",
+      "zulkav varkal varkor salkav salkir salkesh",
+      "zulvar varkor varkor salkav salkash salkol",
+      "zulkav varkor varkor salkav salkish salkish",
+      "zulvar varkal varkal salkav salkem salkun",
+      "zulkav varkor varkal salkav salkun salkav",
+      "zulvar varkor varkal salkav salkesh salkash",
+      "zulkav varkal varkor salkem salkav salkem",
+      "zulvar varkal varkor salkem salkir salkesh",
+      "zulkav varkor varkor salkem salkash salkir",
+      "zulvar varkor varkor salkem salkish salkish",
+      "zulkav varkal varkal salkem salkem salkol",
+      "zulvar varkor varkal salkem salkun salkav",
+      "zulkav varkor varkal salkem salkesh salkun",
+      "zulvar varkal varkor salkir salkav salkem",
+      "zulkav varkal varkor salkir salkir salkash",
+      "zulvar varkor varkor salkir salkash salkir",
+      "zulkav varkor varkor salkir salkish salkesh",
+      "zulvar varkal varkal salkir salkem salkol",
+      "zulkav varkal varkal salkir salkol salkish",
+      "zulvar varkor varkal salkir salkesh salkun",
+      "zulkav varkal varkor salkol salkav salkav",
+      "zulvar varkal varkor salkol salkir salkash",
+      "zulkav varkor varkor salkol salkash salkem",
+      "zulvar varkor varkor salkol salkish salkesh",
+      "zulkav varkal varkal salkol salkem salkir",
+      "zulvar varkal varkal salkol salkol salkish",
+      "zulkav varkor varkal salkol salkesh salkol",
+      "zulvar varkal varkor salkun salkav salkav",
+      "zulkav varkal varkor salkun salkir salkun",
+      "zulvar varkor varkor salkun salkash salkem",
+      "zulkav varkor varkor salkun salkish salkash",
+      "zulvar varkal varkal salkun salkem salkir",
+      "zulkav varkal varkal salkun salkol salkesh",
+      "zulvar varkor varkal salkun salkesh salkol",
+      "zulkav varkor varkor salkash salkav salkish",
+      "zulvar varkal varkor salkash salkir salkun",
+      "zulkav varkor varkor salkash salkash salkav",
+      "zulvar varkor varkor salkash salkish salkash",
+      "zulkav varkal varkal salkash salkem salkem",
+      "zulvar varkal varkal salkash salkol salkesh",
+      "zulkav varkor varkal salkash salkesh salkir",
+      "zulvar varkor varkor salkesh salkav salkish",
+      "zulkav varkal varkor salkesh salkir salkol",
+      "zulvar varkor varkor salkesh salkash salkav",
+      "zulkav varkor varkor salkesh salkish salkun",
+      "zulvar varkal varkal salkesh salkem salkem",
+      "zulkav varkal varkal salkesh salkol salkash",
+      "zulvar varkor varkal salkesh salkesh salkir",
+      "zulkav varkor varkor salkish salkav salkesh",
+      "zulvar varkal varkor salkish salkir salkol",
+      "zulkav varkal varkor salkish salkun salkish"
+    ]
+  },
+  "wire": {
+    "old": 5204,
+    "new": 64,
+    "retired": 0,
+    "active": 5268,
+    "base": 5140,
+    "lexicalizedCompounds": 128,
+    "oldForms": 5204,
+    "oldNormalizedGlosses": 5204,
+    "allCodes": 5268,
+    "prefixFree": true,
+    "oldCodesUnchanged": true,
+    "digits": 57884,
+    "acousticDigitErrors": 0,
+    "opticalDigitErrors": 0,
+    "acousticWords": 5268,
+    "opticalWords": 5268,
+    "grammarStatements": 64,
+    "grammarWordTokens": 346,
+    "acousticStatements": 64,
+    "opticalStatements": 64,
+    "newWordCodes": [
+      [
+        "salkav",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          9
+        ]
+      ],
+      [
+        "salkem",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          10
+        ]
+      ],
+      [
+        "salkir",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          11
+        ]
+      ],
+      [
+        "salkol",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          12
+        ]
+      ],
+      [
+        "salkun",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          13
+        ]
+      ],
+      [
+        "salkash",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          14
+        ]
+      ],
+      [
+        "salkesh",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          15
+        ]
+      ],
+      [
+        "salkish",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          16
+        ]
+      ],
+      [
+        "alsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          9,
+          17
+        ]
+      ],
+      [
+        "belsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          9
+        ]
+      ],
+      [
+        "celsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          10
+        ]
+      ],
+      [
+        "delsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          11
+        ]
+      ],
+      [
+        "elsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          12
+        ]
+      ],
+      [
+        "felsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          13
+        ]
+      ],
+      [
+        "gelsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          14
+        ]
+      ],
+      [
+        "helsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          15
+        ]
+      ],
+      [
+        "ilsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          16
+        ]
+      ],
+      [
+        "jelsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          10,
+          17
+        ]
+      ],
+      [
+        "kelsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          9
+        ]
+      ],
+      [
+        "melsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          10
+        ]
+      ],
+      [
+        "nelsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          11
+        ]
+      ],
+      [
+        "pelsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          12
+        ]
+      ],
+      [
+        "qelsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          13
+        ]
+      ],
+      [
+        "relsalvek",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          14
+        ]
+      ],
+      [
+        "alsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          15
+        ]
+      ],
+      [
+        "belsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          16
+        ]
+      ],
+      [
+        "celsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          11,
+          17
+        ]
+      ],
+      [
+        "delsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          9
+        ]
+      ],
+      [
+        "elsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          10
+        ]
+      ],
+      [
+        "felsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          11
+        ]
+      ],
+      [
+        "gelsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          12
+        ]
+      ],
+      [
+        "helsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          13
+        ]
+      ],
+      [
+        "ilsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          14
+        ]
+      ],
+      [
+        "jelsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          15
+        ]
+      ],
+      [
+        "kelsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          16
+        ]
+      ],
+      [
+        "melsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          12,
+          17
+        ]
+      ],
+      [
+        "nelsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          9
+        ]
+      ],
+      [
+        "pelsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          10
+        ]
+      ],
+      [
+        "qelsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          11
+        ]
+      ],
+      [
+        "relsalvor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          12
+        ]
+      ],
+      [
+        "alsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          13
+        ]
+      ],
+      [
+        "belsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          14
+        ]
+      ],
+      [
+        "celsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          15
+        ]
+      ],
+      [
+        "delsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          16
+        ]
+      ],
+      [
+        "elsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          13,
+          17
+        ]
+      ],
+      [
+        "felsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          9
+        ]
+      ],
+      [
+        "gelsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          10
+        ]
+      ],
+      [
+        "helsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          11
+        ]
+      ],
+      [
+        "ilsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          12
+        ]
+      ],
+      [
+        "jelsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          13
+        ]
+      ],
+      [
+        "kelsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          14
+        ]
+      ],
+      [
+        "melsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          15
+        ]
+      ],
+      [
+        "nelsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          16
+        ]
+      ],
+      [
+        "pelsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          14,
+          17
+        ]
+      ],
+      [
+        "qelsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          9
+        ]
+      ],
+      [
+        "relsalnor",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          10
+        ]
+      ],
+      [
+        "alsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          11
+        ]
+      ],
+      [
+        "belsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          12
+        ]
+      ],
+      [
+        "celsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          13
+        ]
+      ],
+      [
+        "delsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          14
+        ]
+      ],
+      [
+        "elsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          15
+        ]
+      ],
+      [
+        "felsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          16
+        ]
+      ],
+      [
+        "gelsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          15,
+          17
+        ]
+      ],
+      [
+        "helsalnur",
+        [
+          17,
+          13,
+          16,
+          10,
+          16,
+          10,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          17,
+          16,
+          9
+        ]
+      ]
+    ]
+  },
+  "guided": {
+    "train": [
+      {
+        "p": [
+          3,
+          3,
+          4,
+          8,
+          16
+        ],
+        "target": true,
+        "predictions": {
+          "partition": true,
+          "diagonal": true,
+          "symmetric": true,
+          "singleton": false,
+          "always": true,
+          "never": false
+        }
+      },
+      {
+        "p": [
+          3,
+          1,
+          4,
+          8,
+          16
+        ],
+        "target": false,
+        "predictions": {
+          "partition": false,
+          "diagonal": false,
+          "symmetric": false,
+          "singleton": false,
+          "always": true,
+          "never": false
+        }
+      },
+      {
+        "p": [
+          3,
+          7,
+          6,
+          8,
+          16
+        ],
+        "target": false,
+        "predictions": {
+          "partition": false,
+          "diagonal": true,
+          "symmetric": true,
+          "singleton": false,
+          "always": true,
+          "never": false
+        }
+      }
+    ],
+    "survivors": [
+      "partition"
+    ],
+    "held": 14149,
+    "correct": 14149,
+    "scope": "Given five framed positions and known binary coactivation semantics; selection among six supplied rule functions, not blind."
+  },
+  "digests": {
+    "probe": "f0620a2aa190f67c9096d7953568fa901b375a043c0f024e1ab04a464e25a912",
+    "hard": "1ab50096ce13407cd7ce00f1e64f477a788cba2c03dfb4563a1f8e724c25be8e",
+    "wave": "4691f50e442c651ec3e42ae5c1b3ba60bbf989232e6cbdc7f76032d075eaf59e"
+  },
+  "hardExamples": [
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "er": 0,
+      "d": 1,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          5
+        ],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 2,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        3
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          5
+        ],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        [
+          3
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 2,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        3,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 2,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 1,
+      "r": 1,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          5
+        ],
+        "adaptive": [
+          5
+        ],
+        "capped": [
+          5
+        ],
+        "guardedOne": [
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        3
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 1,
+      "r": 1,
+      "sets": {
+        "slotFixed": [
+          5
+        ],
+        "groupFixed": [
+          5
+        ],
+        "adaptive": [
+          5
+        ],
+        "capped": [
+          5
+        ],
+        "guardedOne": [
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        4
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 1,
+      "r": 1,
+      "sets": {
+        "slotFixed": [
+          5
+        ],
+        "groupFixed": [
+          5
+        ],
+        "adaptive": [
+          5
+        ],
+        "capped": [
+          5
+        ],
+        "guardedOne": [
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 2,
+      "r": 1,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 2,
+      "r": 1,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        3,
+        4
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 2,
+      "r": 1,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        2
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          5
+        ],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          2
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 2,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        3
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        2,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 1,
+      "r": 0,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          0,
+          5
+        ],
+        "adaptive": [],
+        "capped": [],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      "er": 0,
+      "d": 2,
+      "e": 2,
+      "r": 0,
+      "sets": {
+        "slotFixed": [
+          0
+        ],
+        "groupFixed": [
+          0
+        ],
+        "adaptive": [
+          0
+        ],
+        "capped": [
+          0
+        ],
+        "guardedOne": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        0,
+        1,
+        3
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 1,
+      "r": 1,
+      "sets": {
+        "slotFixed": [],
+        "groupFixed": [
+          5
+        ],
+        "adaptive": [
+          5
+        ],
+        "capped": [
+          5
+        ],
+        "guardedOne": [
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "g": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          2
+        ],
+        [
+          4
+        ]
+      ],
+      "k": 5,
+      "l": 0,
+      "fault": [
+        2
+      ],
+      "er": 0,
+      "d": 3,
+      "e": 1,
+      "r": 1,
+      "sets": {
+        "slotFixed": [
+          5
+        ],
+        "groupFixed": [
+          5
+        ],
+        "adaptive": [
+          5
+        ],
+        "capped": [
+          5
+        ],
+        "guardedOne": [
+          5
+        ],
+        "guardedTwo": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    }
+  ]
+}

@@ -86,6 +86,10 @@ alrenkem	Matching recursion pivot, choose one vertex of the induced mask and spl
 alrenpil	Deletion-pilot support emptiness status, no feasible ordinal and period branch under the supplied bounds so physical pair exclusion is withheld	050
 alrespar	eligible pair relation, unordered observed-label pairs allowed to share a source in the restricted single-merge family.	048
 alrhelven	continuous affine clock parameter domain, bounded rectangle of possible real scale and offset rather than finitely sampled values.	036
+alsalnor	Probe-generation partition: causal block assignment used to synthesize the calibration response matrix.	084
+alsalnur	One-domain retention guarantee: the generating marker label remains in the one-domain guarded output under a correct partition and at most one domain discrepancy.	084
+alsalvek	Intervention index: the selected physical control channel whose disturbance is applied alone during a calibration trial.	084
+alsalvor	Restricted growth partition enumeration: append each indexed slot either to an existing block or to one newly created last block.	084
 alsarnvek	request schedule tick, transmitter-side discrete time of an indexed challenge.	035
 alshar	minimum code distance, least Hamming distance between distinct codewords of a code with at least two members.	017
 alshervin	bounded discrepancy interrogation model, candidate truth predicates are stable and at most a stipulated number of accepted answers disagree.	032
@@ -346,6 +350,10 @@ belrenkem	Unmatched pivot branch, recursively maximize matching after removing o
 belrenpil	Detection-count validity gate, reject too few or too many detected edges relative to pilot-length and retention contract	050
 belrespar	restricted pair availability, excluded label set contains both members of at least one declared eligible pair.	048
 belrhelven	arrival uncertainty interval, closed lower and upper bounds on the true unquantized arrival time.	036
+belsalnor	Transmission-time partition: causal block assignment governing correlated marker substitutions during data reception.	084
+belsalnur	Two-domain retention guarantee: the generating marker label remains in the two-domain guarded output under a correct partition and at most two domain discrepancies.	084
+belsalvek	Coactivation response mask: binary vector identifying which marker positions react to a specified calibration intervention.	084
+belsalvor	Bell count at five slots: the number 52 of unlabeled set partitions of five indexed marker positions.	084
 belsarnvek	arrival tick, receiver-side measured discrete onset time of an indexed response event.	035
 belshar	readout slot, numbered interface used to request and report a measurement.	018
 belshervin	candidate discrepancy cost, number of accepted replies differing from one candidate's deterministic truthful answers.	032
@@ -643,6 +651,10 @@ celrenkem	Matched pivot branch, add one edge and recursively maximize after remo
 celrenpil	Nonmonotone onset rejection, detected timestamps cannot be assigned increasing retained ordinals if they are not strictly increasing	050
 celrespar	restricted one-pair source cost, excluded label count reduced by one exactly when an eligible pair is fully contained in the cut.	048
 celrhelven	delay-adjusted edge strip, clock points satisfying arrival lower bound minus delay cap through arrival upper bound for one request tick.	036
+celsalnor	Partition stationarity premise: calibration and transmission share the same domain assignment throughout the relevant acquisition window.	084
+celsalnur	Adaptive hard uniqueness stratum: hard-marker cases satisfying twice the observed erroneous-domain count strictly below acquired-domain distance.	084
+celsalvek	Full intervention matrix: ordered collection of five coactivation response masks from separate indexed interventions.	084
+celsalvor	Acquired-domain projection: discard every partition block whose marker slots are all erased.	084
 celsarnvek	finite joint clock hypothesis, candidate scale and additive offset converting request ticks to receiver ticks.	035
 celshervin	exact discrepancy layer, subset of candidates having a specified accumulated reply-disagreement count.	032
 celshreven	Residual component reach: number of samples between a proposed onset and the exclusive right boundary of its containing component.	064
@@ -941,6 +953,10 @@ delrenkem	Matching submask memoization, retain an already computed optimum cardi
 delrenpil	Per-pilot residual envelope, one bound including integer sampling roundoff, bounded timing jitter and assumed finite-window drift displacement	050
 delrespar	pair family external constraint, forbid hidden doubleton sources not in the declared eligible pair relation.	048
 delrhelven	lower strip envelope, maximum of all affine lower offset bounds at a chosen clock scale.	036
+delsalnor	Unseen common-mode bridge: a later disturbance links multiple separately calibrated groups and changes their markers jointly.	084
+delsalnur	Reduced-distance ambiguity counterexample: two acquired domains each support a different valid dephased label, so one-error correction cannot identify either uniquely.	084
+delsalvek	Coactivation diagonal: five self-response entries of the intervention matrix.	084
+delsalvor	Domain multiplicity profile: sorted multiset of the number of slots in each block of a proposed partition.	084
 delsarnvek	scaled request prediction, product of candidate clock scale and request tick plus offset before propagation delay.	035
 delshervin	disjoint layered hypothesis state, ordered bitsets by exact discrepancy cost with no candidate repeated across layers.	032
 delshreven	Pointwise fitting width domain: subset of allowed widths no larger than the residual component reach at a specific onset.	064
@@ -1291,6 +1307,10 @@ elrenkem	Empty matching base case, recurrence returns cardinality zero on the em
 elrenpil	Quadratic finite-window drift fixture, synthetic onset displacement proportional to squared fraction of pilot span	050
 elrespar	partial-pair cut exclusion, exact label cut contains only one member of a source block and hence cannot arise from excluding that block.	048
 elrhelven	upper strip envelope, minimum of all affine upper offset bounds at a chosen clock scale.	036
+elsalnor	Calibration false separation: an inferred partition splits slots that share a transmission-time fault domain.	084
+elsalnur	Guarded retention versus resolution tradeoff: compare false exclusion avoided by withholding a marker restriction with additional surviving layout labels.	084
+elsalvek	Intervention reflexivity violation: at least one tested control fails to evoke a response in its own indexed slot.	084
+elsalvor	Domain occupancy count: number of acquired slots within a nominated domain after applying an erasure mask.	084
 elsarnvek	nonnegative delay residual, arrival tick minus the scaled request prediction.	035
 elshar	error-and-erasure bound, condition twice the error count plus erasure count is strictly below minimum distance for guaranteed unique decoding.	017
 elshervin	zero-discrepancy starting layer, initial compatible candidates before any accepted binary response.	032
@@ -1548,6 +1568,10 @@ felrenkem	Pair-merge expenditure saturation, adding eligible edges cannot lower 
 felrenpil	First-sample threshold margin, minimum pulse gain times leading-shape amplitude minus maximum baseline disturbance minus detector threshold; positivity guarantees first sample detection under the envelope model	050
 felrespar	union-of-source-cuts representation, list all bit masks produced by taking subsets of blocks of an admissible partition.	048
 felrhelven	offset elimination, existence of common offset is equivalent to every lower bound not exceeding every upper bound.	036
+felsalnor	Calibration false fusion: an inferred partition merges slots that occupy distinct transmission-time domains.	084
+felsalnur	Domain-radius out-of-model singleton: a unique marker interpretation obtained after the actual number of altered domains exceeds the assumed correction radius.	084
+felsalvek	Coactivation reciprocity violation: a tested intervention affects another slot whose own intervention does not affect the first slot.	084
+felsalvor	Complete-domain erasure cardinality: count blocks with no surviving marker positions, distinct from the count of erased scalar slots.	084
 felsarnvek	bounded response window, set of arrival ticks between clock-converted request time and its maximum allowed delay.	035
 felshervin	layer promotion, move a candidate to the next higher exact discrepancy layer after one incompatible accepted answer.	032
 felshreven	Noncontiguous width-domain truncation: retain permissible widths at or below a specified residual reach without filling absent intermediate widths.	064
@@ -1860,6 +1884,10 @@ gelrenkem	Matching restriction monotonicity, removal of eligible edges cannot in
 gelrenpil	Bounded-deletion waveform truth retention, actual nominal oscillation period remains a member of the recovered support after permitted missing pulses	050
 gelrespar	partition-family oracle, enumerate candidate partitions and their whole-block cuts to check a closed-form cost.	048
 gelrhelven	scale cross-bound inequality, one lower-versus-upper strip comparison yields a linear inequality in scale alone.	036
+gelsalnor	Concealed bridge counterexample: correct singleton calibration masks followed by a disturbance changing three of the five marker slots to a rival code.	084
+gelsalnur	Causal probe false-certainty rate: fraction of calibration observations passing partition validation while reconstructing a wrong generating domain assignment.	084
+gelsalvek	Coactivation transitivity violation: two activated pair relations imply a third pair relation absent from the observed matrix.	084
+gelsalvor	Partial-domain erasure cardinality: count blocks with at least one surviving and at least one absent marker position.	084
 gelsarnvek	timing compatibility graph, bipartite request and arrival vertices joined exactly when the delay residual is allowed.	035
 gelshar	domain radius, maximum number of distinct faulty declared domains permitted in one response collection.	018
 gelshervin	layer preservation, keep a candidate at its current exact cost after a compatible accepted answer.	032
@@ -2138,6 +2166,10 @@ helrenkem	All-graph small-order oracle, enumerate every undirected graph on a fi
 helrenpil	Full-span baseline false split, an estimator that divides first-to-last duration by ten excludes a truly paired clock after endpoint losses or scale variation	050
 helrespar	unrestricted versus restricted cut divergence, a label cut has lower cost under arbitrary pair merging than under the specified eligible pairs.	048
 helrhelven	parallel cross-bound contradiction, equal request-time coefficients but lower intercept exceeds upper intercept.	036
+helsalnor	Domain-aware rejection margin: the number of additional domain discrepancies needed to exceed a candidate's current acceptance radius.	084
+helsalnur	Probe-to-transmission mismatch rate: fraction of accepted calibration partitions differing from the actual later transmission grouping.	084
+helsalvek	Partition-equivalence certificate: complete binary response matrix defines a reflexive, symmetric and transitive relation on tested slots.	084
+helsalvor	Acquired-domain code distance: minimum grouped disagreement among distinct five-slot marker labels after omitting entirely erased domains.	084
 helsarnvek	arrival edge incidence mask, set of outstanding request indices compatible with one observed arrival under a clock candidate.	035
 helshervin	discrepancy exhaustion, remove a candidate whose accumulated mismatch count exceeds the stipulated allowance.	032
 helshreven	Mixed-width terminal onset range: set of component-contained onset positions from which an allowed duration ends exactly at that component's exclusive boundary.	064
@@ -2324,6 +2356,9 @@ ilprilen	Common-output minimum support threshold: smallest number of retained id
 ilqezvok	Prime-probe exact fiber size: 7 raised to the exponent (4 minus coefficient rank) when augmented rank equals coefficient rank, otherwise zero.	077
 ilqulven	positive-rate-change cell, linearized hinge constraints under nonnegative d.	038
 ilrhelven	sign-sensitive scale clipping, positive cross-bound coefficient restricts scale above and negative coefficient below.	036
+ilsalnor	Probe rejection fallback: retain the full marker-layout hypothesis set when the intervention partition cannot be validated.	084
+ilsalvek	Coactivation class extraction: take the distinct response rows of a valid partition matrix as disjoint domain membership masks.	084
+ilsalvor	Domain discrepancy indicator: score one if any surviving marker coordinate in a block excludes the candidate code, zero otherwise.	084
 ilsarnvek	clock-conditioned injective partial alignment, each arrival assigned to at most one request and each request used at most once.	035
 ilshak	linear binary code, vector subspace of a fixed-dimensional space over the two-element field.	017
 ilshervin	unspent discrepancy capacity, permitted total disagreements minus current exact candidate cost.	032
@@ -2444,6 +2479,9 @@ jelplenor	Layout fiber of an offset: subset of pair placements supporting a part
 jelprilen	Retention floor under deletion allowance: maximum of the minimum required matches and the candidate length minus its permitted deletions.	061
 jelqulven	negative-rate-change cell, linearized hinge constraints under nonpositive d.	038
 jelrhelven	exact closed projected scale interval, set of all scales supporting at least one offset within a single strip intersection.	036
+jelsalnor	Conditional oracle partition: use the generating transmission-time grouping as a diagnostic comparator rather than a deployable inferred grouping.	084
+jelsalvek	Partition reconstruction by exhaustive matching: identify the enumerated domain assignment whose full response matrix equals all observations.	084
+jelsalvor	Uncapped adaptive correction radius: floor of half the acquired-domain distance minus one half, with zero for absent evidence.	084
 jelsarnvek	used-request subset state, bitmask of request indices consumed by previously processed arrivals.	035
 jelshervin	layered candidate projection, union the disjoint cost layers to obtain surviving model identities.	032
 jelshreven	Maximal-fit interval enlargement: replace any fitting onset duration by the greatest fitting allowed duration while keeping the onset unchanged.	064
@@ -2579,6 +2617,9 @@ kelplenor	Offset fiber of a layout: subset of offsets supported by one specified
 kelprilen	Exclusive retention deficit: positive part of a model's retention floor minus the number of common ideal onsets.	061
 kelqulven	positive jump intercept wedge, constrain -d*upper_k <= e <= -d*lower_k for nonnegative change.	038
 kelrhelven	conditional offset slice, closed admissible offset interval for a fixed feasible scale.	036
+kelsalnor	Marker-label truth without payload truth: generating layout survives marker filtering but no reconstructed source matches the original.	084
+kelsalvek	Partial calibration matrix: intervention matrix with at least one entire response row unavailable.	084
+kelsalvor	Capped adaptive correction radius: the smaller of one and the nonnegative uncapped domain radius.	084
 kelsarnvek	arrival-prefix matching state, used-request subset and accumulated routing, detector and extraneous-event costs.	035
 kelshervin	binary truth partition bitset, represent which candidate identities satisfy a proposed Boolean interrogation.	032
 kelshreven	Union sandwich invariance: if every enlarged interval contains its original and remains inside the original support union, their aggregate union is exactly unchanged.	064
@@ -2992,6 +3033,9 @@ melplenor	Layout fiber cardinality: number of pair-placement hypotheses admittin
 melprilen	Exclusive retention box: Cartesian product of the integer ranges of first-only and second-only retained onset counts.	061
 melqulven	zero-jump collapsed wedge, d=0 forces e=0 irrespective of represented breakpoint.	038
 melrhelven	duplicate-tick strip inconsistency, same transmitter time has mutually incompatible predicted-arrival intervals.	036
+melsalnor	Marker-label loss with payload retention: generating layout is excluded while some alternative admitted layout still yields the original payload.	084
+melsalvek	Conservative calibration rejection: refuse to assert a partition whenever a required row is absent or the matrix fails equivalence consistency.	084
+melsalvor	One-domain budget guard: make no marker restriction if fewer than three domains are acquired; otherwise admit candidates within one domain discrepancy.	084
 melsarnvek	unmatched arrival clutter, detected event assigned to no request and charged against extraneous-event allowance.	035
 melshervin	valid-answer horizon, number of remaining accepted binary replies available for future interrogation.	032
 melshreven	Width-witness compression: retain only the onset set and reconstruct a valid width witness deterministically using maximal-fitting selection.	064
@@ -3190,6 +3234,9 @@ nelplenor	Layout-disagreement offset set: candidates admitted in some but not al
 nelprilen	Support-filtered cost enumeration: map every exclusive retention pair meeting both matching floors to its four-coordinate edit cost.	061
 nelqulven	undefined physical breakpoint, no distinguished change location exists when both rates coincide.	038
 nelrhelven	region-bearing prefix state, event-matching costs and used-request subset accompanied by accumulated clock strips.	036
+nelsalnor	Calibration overhead ratio: number of intervention-mask captures divided by the number of scalar marker captures in one framed transmission.	084
+nelsalvek	Asymmetric calibration bit flip: toggle a non-diagonal cell without toggling its reciprocal cell.	084
+nelsalvor	Two-domain budget guard: make no marker restriction if fewer than five domains are acquired; otherwise admit candidates within two domain discrepancies.	084
 nelsarnvek	unmatched scheduled omission, request with no assigned arrival at the end of a candidate alignment.	035
 nelshervin	erasure retry allowance, maximum missing or rejected answer attempts tolerated without consuming valid-answer horizon.	032
 nelshreven	Latent width assignment equivalence class: all width assignments for a single fixed onset set producing identical support components.	064
@@ -3464,6 +3511,9 @@ pelplenor	Layout-conditioned wrongful singleton: a unique offset selected under 
 pelprilen	Common-output witness reconstruction: recover a concrete common received onset list from a feasible exclusive-retention choice, for direct edit-count verification.	061
 pelqulven	four-coordinate timing strip, bound a*s+d*s*post+e*post+b from one matched arrival.	038
 pelrhelven	infeasible-region branch pruning, discard candidate match additions whose common scale-offset intersection is empty.	036
+pelsalnor	Calibration replay vulnerability: historical valid response matrix is reused despite a changed transmission-time fault assignment.	084
+pelsalvek	Reciprocal calibration split: simultaneously delete both directed coactivations between two slots while preserving their self-responses.	084
+pelsalvor	Low-distance abstention: retain every layout label when available domain distance is insufficient to justify the declared fault budget.	084
 pelsarnvek	terminal omission constraint, reject a partial alignment whose unconsumed request count exceeds the omission cap.	035
 pelshervin	reply-window correlation, check that a received response identifier equals the currently outstanding numbered request.	032
 pelshreven	Width-domain minimum span: the least possible observed length of a nonempty positive-support component when each pulse may have its own allowed width.	064
@@ -3628,6 +3678,9 @@ qelplenor	Actual-layout retention comparison: score whether the generating offse
 qelprilen	Four-cost dominance pruning: remove a feasible common-output cost vector when another is componentwise no larger and strictly smaller in at least one coordinate.	061
 qelqulven	piecewise linear parameter polyhedron, compact feasible region in first rate, signed jump, intercept displacement and base intercept.	038
 qelrhelven	continuous-clock matching certificate, explicit feasible matching with rational scale-offset witness and budget costs.	036
+qelsalnor	Intervention coverage boundary: class of fault mechanisms actually exercised by the finite set of calibration controls.	084
+qelsalvek	Valid false partition: an altered response matrix still passes equivalence validation but encodes a different domain assignment than the generating one.	084
+qelsalvor	Adaptive-radius contraction: reduction in the computed marker radius caused by erasing the last acquired slot in one or more domains.	084
 qelsarnvek	request reuse exclusion, forbid a second arrival from consuming a request already assigned in the same latent matching.	035
 qelshervin	stale-number rejection, discard a reply carrying a request identifier other than the current one.	032
 qelshreven	Width-domain single-pulse span test: a component is explainable by one pulse exactly when its length itself belongs to the allowed width domain.	064
@@ -3777,6 +3830,9 @@ relqem	Distinct weighted-score levels predicate: at least two different calibrat
 relqulven	two-stage variable elimination, remove base intercept then first rate to obtain the jump-displacement projection.	038
 relrel	Minimum-miss contraction predicate: minimum unweighted mismatch count selects a strict subset of the nonempty punctured radius-one family.	074
 relrhelven	region-labeled profile projection, associate each behavioral-profile hypothesis with all feasible strip intersections.	036
+relsalnor	Stationarity falsification witness: observed later joint response inconsistent with the previously inferred domain assignment.	084
+relsalvek	Probe-model identifiability limit: two physical fault models give identical responses to every executed calibration intervention but differ at transmission.	084
+relsalvor	Adaptive-radius expansion: increase from radius one to radius two when five independent domains are acquired.	084
 relsarnvek	causality window exclusion, a negative delay residual is inadmissible even when response bits match.	035
 relsek	Opposite-ranking disagreement predicate: calibrated and swapped two-class penalties yield unequal minimum-cost payload sets inside a nonempty radius-one family.	074
 relshervin	consumed-request ledger, prevent the same request identifier from contributing more than one accepted answer.	032
@@ -3926,6 +3982,14 @@ rymtor	One-data rescue predicate: both-check zero-mismatch family is empty but t
 rzulqem	Radius-expanded false exclusivity: an out-of-contract observation makes radius two uniquely select a nonoriginal payload.	075
 saden	conversion factor, numerical value of one source unit in target units of the same kind with a common zero.	007
 sadur	positive support count for a specified slot.	012
+salkash	At least one nominated causal domain has lost every one of its marker slots to erasure.	084
+salkav	At least three distinct nominated causal domains retain one or more acquired marker slots.	084
+salkem	No acquired marker domain contains a residue incompatible with the nominated five-slot topology code.	084
+salkesh	Some nominated domain has both an erased marker slot and an acquired marker slot.	084
+salkir	The nominated layout satisfies the uncapped adaptive domain-distance radius computed from the nominated acquisition partition.	084
+salkish	Some domain containing at least two acquired marker slots has at least one unsupported predicted residue.	084
+salkol	The complete observed intervention matrix exactly equals the coactivation matrix predicted by the nominated causal partition.	084
+salkun	All five acquired marker slots occupy distinct acquired domains under the nominated partition.	084
 salum	Hamming weight, count of ones in a binary word.	011
 samil	midrange of a bounded nonempty real set, halfway between infimum and supremum.	009
 samor	restriction of a function to a specified subdomain.	009

@@ -1,4 +1,4 @@
-# Undamakna grammar · 083
+# Undamakna grammar · 084
 
 [Dictionary](README.md) · [Research](RESEARCH.md)
 
@@ -524,3 +524,8 @@ See [record 082](research/Undamakna-082.md) and [definitions](dictionary/sweep-0
 ## Joint topology and offset witness · 083
 
 **Zulkav threkav**: some nominated joint candidate fits all acquired reference groups. **Zulkav threkem**: some candidate fits every acquired topology marker. Both may be true while **zulkav varkor threkav threkem** is false if they refer to different joint witnesses. Eight atoms with existing prefix Boolean and scope operators yield 4,416 tested syntactic structures across 25 contexts; 100 finite truth profiles. No independent interpretation claim. [Record](research/Undamakna-083.md) · [Definitions](dictionary/sweep-083.md).
+
+
+## Causal partition and marker distance · 084
+
+**Zulkav salkav** means some nominated partition-rank witness has at least three acquired domains; **zulkav salkem** means some witness exactly fits the markers. Both can be true with no common witness, so **zulkav varkor salkav salkem** may be false. Eight atoms and existing prefix grammar give 4,416 tested structures across 27 contexts, 210 finite truth profiles. [Record](research/Undamakna-084.md) · [Definitions](dictionary/sweep-084.md).
