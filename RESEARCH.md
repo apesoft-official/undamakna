@@ -2,6 +2,16 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · How long was the pulse alone?
+
+[Study](proposals/window.md) · [Definitions](proposals/window.tsv) · [Grammar](GRAMMAR.md#time-between-readings-draft) · [Checker](window.cjs) · [Results](proposals/window-results.json)
+
+Twelve written proposals compare the duration of each of four signal states with half the time between two tone onsets. The denominator stays fixed even when a signal starts before the window or ends after it. Sum separated stretches of the same state. The [draft index](proposals/index.md) now covers 232 proposals across 18 studies. Edition 083 retains 5,204 active headwords and its original codes. No pronunciation or code is assigned to these drafts.
+
+Over 9,261 integer timelines, clipping and counting occupied slots agreed. All twelve predicates had distinct truth profiles and five worked expressions passed 46,305 guided evaluations. In the 6,895 cases shared with the next-change study, the two timed readings settled the pulse-alone comparison in 2,272 cases. Knowing which signal changed next raised that number to 3,843. Adding the tick of that change raised it to 5,456. The exact first change still left 1,439 cases ambiguous, including 407 with all three answers possible. The calculation assumes a single positive interval per signal and a common clock. The grid supplies exact timings and the test supplies meanings. Blind understanding and physical performance remain unmeasured.
+
+The 3,028 headword rows through 048 agree with [the original register](https://github.com/apesoft-official/undamakna/blob/4a197f9803cebab0d8b4ea522bb7bf946d11ff25/dictionary.tsv). The [guide](guide-083-results.json) covers all 50 dictionary pages. No numbered record or active definition changed in this study.
+
 ## 30 December 2026 · Comparing two repetitions
 
 [Lesson](GRAMMAR.md#did-both-signals-return) · [Checker](check-dual.cjs) · [Results](dual-results.json)
@@ -24,7 +34,7 @@ On ticks 0–6, choose one positive interval for each signal and a tone onset on
 
 Adding a later reading gave 6,895 cases. Grouped by just the two observed states, four of the 16 patterns forced the next change. The other twelve allowed all three orders. An initial assumption that adjacent samples always settle the question failed when the state stayed unchanged. At one tick of separation, 59 of 74 groups defined by exact ticks and readings had a unique answer, two had two answers and 13 had three. This depends on the integer grid and uninterrupted signals. Blind interpretation and physical testing remain open.
 
-Run `node edges.cjs`. The [draft index](proposals/index.md) now contains 220 proposals across 17 studies. The earlier two-reading checker counts only its original studies so its archived report stays reproducible. No active headwords or numbered releases were added.
+Run `node edges.cjs`. At the time of this study the [draft index](proposals/index.md) contained 220 proposals across 17 studies. The earlier two-reading checker counts only its original studies so its archived report stays reproducible. No active headwords or numbered releases were added.
 
 ## 30 December 2026 · Historic register and symbol sequences
 

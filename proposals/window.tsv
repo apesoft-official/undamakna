@@ -1,0 +1,13 @@
+proposal	state	share	definition
+zovnulkun	nul	kun	Between the two tone onsets, the state with neither signal present lasts for less than half of the time.
+zovnulvos	nul	vos	Between the two tone onsets, the state with neither signal present lasts for exactly half of the time.
+zovnulgan	nul	gan	Between the two tone onsets, the state with neither signal present lasts for more than half of the time.
+zovfeskun	fes	kun	Between the two tone onsets, the flash alone occupies less than half of the time.
+zovfesvos	fes	vos	Between the two tone onsets, the flash alone occupies exactly half of the time.
+zovfesgan	fes	gan	Between the two tone onsets, the flash alone occupies more than half of the time.
+zovpulkun	pul	kun	Between the two tone onsets, the pulse alone occupies less than half of the time.
+zovpulvos	pul	vos	Between the two tone onsets, the pulse alone occupies exactly half of the time.
+zovpulgan	pul	gan	Between the two tone onsets, the pulse alone occupies more than half of the time.
+zovdarkun	dar	kun	Between the two tone onsets, both signals together occupy less than half of the time.
+zovdarvos	dar	vos	Between the two tone onsets, both signals together occupy exactly half of the time.
+zovdargan	dar	gan	Between the two tone onsets, both signals together occupy more than half of the time.

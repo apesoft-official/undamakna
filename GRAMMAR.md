@@ -236,6 +236,22 @@ In [record 066](research/Undamakna-066.md), distinguish a question about **which
 
 These predicates require the stated experimental context. The [draft timing predicates](proposals/timing.md) and [order extension](proposals/order.md) use a separate experimental grammar outside the active register.
 
+### Time between readings (draft)
+
+Two tones start at ticks 0 and 6. A flash lasts from 0 to 2 and a pulse from 2 to 5. Count the time when only the pulse is present. Its three ticks fill half the six-tick interval. The flash gets two ticks and neither signal is present for the last tick.
+
+Each [proposed word](proposals/window.md) describes one state over that whole interval. Count the first onset and stop just before the second. Use the same recording for every clause. **Nim** negates one clause. **Kev** and **roz** each take two complete clauses.
+
+| Draft expression | Reading | Here |
+| --- | --- | --- |
+| `zovpulvos` | The pulse alone occupies half the time. | True |
+| `nim zovdarkun` | Both signals together occupy at least half the time. | False |
+| `kev zovpulvos zovnulkun` | The pulse alone takes half the time and silence takes less than half. | True |
+| `roz zovfesgan zovpulgan` | Either the flash alone or the pulse alone occupies a strict majority. | False |
+| `kev nim zovpulkun nim zovpulgan` | The pulse alone takes neither less nor more than half. | True |
+
+The last expression agrees with the first on every complete recording. If all you have is the two readings, leave the share unknown. Negation cannot supply a missing duration. Here **silence** means neither of the two signals is present, regardless of the sampling tones.
+
 ### The next change (draft)
 
 A flash lasts from tick 0 until tick 2. A pulse starts at tick 2 and ends at tick 5. At the tone onset at tick 1, only the flash is present. Both signals change together at tick 2.

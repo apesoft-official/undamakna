@@ -1,0 +1,61 @@
+{
+  "draftWords": 12,
+  "windows": 9261,
+  "counts": {
+    "zovnulkun": 6313,
+    "zovnulvos": 959,
+    "zovnulgan": 1989,
+    "zovfeskun": 6920,
+    "zovfesvos": 798,
+    "zovfesgan": 1543,
+    "zovpulkun": 6920,
+    "zovpulvos": 798,
+    "zovpulgan": 1543,
+    "zovdarkun": 6979,
+    "zovdarvos": 805,
+    "zovdargan": 1477
+  },
+  "evaluations": 46305,
+  "eligible": 6895,
+  "information": [
+    {
+      "given": "timed samples",
+      "groupsByPossibleBandCount": [
+        123,
+        102,
+        29
+      ],
+      "casesByPossibleBandCount": [
+        2272,
+        3195,
+        1428
+      ]
+    },
+    {
+      "given": "plus next change type",
+      "groupsByPossibleBandCount": [
+        344,
+        135,
+        43
+      ],
+      "casesByPossibleBandCount": [
+        3843,
+        2126,
+        926
+      ]
+    },
+    {
+      "given": "plus exact change tick",
+      "groupsByPossibleBandCount": [
+        1043,
+        106,
+        28
+      ],
+      "casesByPossibleBandCount": [
+        5456,
+        1032,
+        407
+      ]
+    }
+  ]
+}

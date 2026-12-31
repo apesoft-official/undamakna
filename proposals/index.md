@@ -2,7 +2,7 @@
 
 [Active register](../README.md#dictionary) · [Grammar](../GRAMMAR.md) · [Study guide](../RECORDS.md#unnumbered-studies)
 
-**30 December 2026 · 220 written proposals across seventeen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
+**30 December 2026 · 232 written proposals across eighteen studies.** None contributes to the active headword count. Each study fixes its own event roles and input conditions. Follow the study link before combining predicates. These words carry no assigned pronunciation or transmission code.
 
 | Draft | Definition | Study | Data |
 | --- | --- | --- | --- |
@@ -166,6 +166,12 @@
 | zothven | Silence remains only before the first signal in the gap. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothver | Silence remains before and between the signals, but not after them. | [handoff](handoff.md) | [TSV](handoff.tsv) |
 | zothvos | Silence remains before, between and after the signals. | [handoff](handoff.md) | [TSV](handoff.tsv) |
+| zovdargan | Between the two tone onsets, both signals together occupy more than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovdarkun | Between the two tone onsets, both signals together occupy less than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovdarvos | Between the two tone onsets, both signals together occupy exactly half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovfesgan | Between the two tone onsets, the flash alone occupies more than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovfeskun | Between the two tone onsets, the flash alone occupies less than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovfesvos | Between the two tone onsets, the flash alone occupies exactly half of the time. | [window](window.md) | [TSV](window.tsv) |
 | zovlakar | In at least one admissible timing, B covers the entire gap on its own, regardless of D. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zovlakel | In at least one admissible timing, D covers the entire gap on its own, regardless of B. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zovlakum | In at least one admissible timing, each of B and D covers the entire gap on its own. | [reliability](reliability.md) | [TSV](reliability.tsv) |
@@ -178,6 +184,12 @@
 | zovmaren | In every admissible timing, B and D together cover the entire gap and neither covers it alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zovmasol | In every admissible timing, at least one of B and D covers the entire gap alone. | [reliability](reliability.md) | [TSV](reliability.tsv) |
 | zovmavak | In every admissible timing, B and D together cover the entire gap, even if one is sufficient. | [reliability](reliability.md) | [TSV](reliability.tsv) |
+| zovnulgan | Between the two tone onsets, the state with neither signal present lasts for more than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovnulkun | Between the two tone onsets, the state with neither signal present lasts for less than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovnulvos | Between the two tone onsets, the state with neither signal present lasts for exactly half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovpulgan | Between the two tone onsets, the pulse alone occupies more than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovpulkun | Between the two tone onsets, the pulse alone occupies less than half of the time. | [window](window.md) | [TSV](window.tsv) |
+| zovpulvos | Between the two tone onsets, the pulse alone occupies exactly half of the time. | [window](window.md) | [TSV](window.tsv) |
 | zunlakar | In at least one admissible timing, B starts a necessary handoff and B covers more time than D inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
 | zunlakel | In at least one admissible timing, B starts a necessary handoff and D covers more time than B inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |
 | zunlakin | In at least one admissible timing, B starts a necessary handoff and both cover equal durations inside the gap. | [starter](starter.md) | [TSV](starter.tsv) |

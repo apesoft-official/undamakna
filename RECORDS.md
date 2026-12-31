@@ -134,7 +134,7 @@ The [048 lookup](research/wire-048.tsv) pairs each early spelling and original g
 
 ## Unnumbered studies
 
-The [draft dictionary](proposals/index.md) indexes 220 written proposals. They are excluded from the active register.
+The [draft dictionary](proposals/index.md) indexes 232 written proposals. They are excluded from the active register.
 
 | Study | Proposals | Results |
 | --- | ---: | --- |
@@ -155,3 +155,4 @@ The [draft dictionary](proposals/index.md) indexes 220 written proposals. They a
 | [Shared time](proposals/shares.md) | 16 | [Coverage of each signal](proposals/shares-results.json) |
 | [Two tone onsets](proposals/probes.md) | 16 | [Observation patterns](proposals/probes-results.json) |
 | [Next change](proposals/edges.md) | 12 | [Observation order](proposals/edges-results.json) |
+| [Time between readings](proposals/window.md) | 12 | [State durations](proposals/window-results.json) |

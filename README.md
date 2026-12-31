@@ -8,6 +8,8 @@ The register contains 5,204 distinct provisional headwords from research records
 
 ## What changed
 
+- [What happened between the tones?](proposals/window.md) Twelve new draft words compare a state's duration with half the interval between readings. Even knowing the exact first change left all three answers possible in 407 of 6,895 eligible cases. [Worked example](GRAMMAR.md#time-between-readings-draft) · [Definitions](proposals/window.tsv) · [Results](proposals/window-results.json)
+
 - [Did both signals return?](GRAMMAR.md#did-both-signals-return) compares a single repetition with two. All 16 forms agree with the [guided truth table](dual-results.json) across 1,204 contexts.
 
 - [Edition 083](research/Undamakna-083.md) adds 64 definitions and independently coded topology markers. Under one reference-group and one marker substitution, all 756 strong-layout hard cases and all 40 simulated sources recover uniquely; common-mode corruption still causes errors.
@@ -87,7 +89,7 @@ The register contains 5,204 distinct provisional headwords from research records
 - [Can one flash do both?](proposals/order.md) adds 12 proposed order predicates. The combined questions distinguish 128 answer patterns, up from 12.
 - [Can a single timing support the claim?](proposals/witness.md) adds 12 proposed questions that distinguish all 8,191 possible nonempty relation sets together with the existing equality question.
 
-- [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. The [draft dictionary](proposals/index.md) lists all 220 timing proposals across seventeen studies. All are excluded from the active count.
+- [Does the tone fill the silence?](proposals/gap.md) adds 13 proposed labels for three measured events. Two placements need an extra question to settle whether a tone fills a gap. The [draft dictionary](proposals/index.md) lists all 232 timing proposals across eighteen studies. All are excluded from the active count.
 - Run `node verify.cjs` to check the cumulative register and interval experiment. Run `node timing.cjs` for the uncertainty experiment and `node order.cjs` for the order extension. Run `node witness.cjs` for the individual relations and `node gap.cjs` for the three-event comparison. Run `node handoff.cjs` to test joint coverage and `node reliability.cjs` to check uncertain coverage. Run `node direction.cjs` for handoff direction and `node duration.cjs` for clipped duration. Run `node starter.cjs` for starter and duration. Run `node joint.cjs` for the three conditions together. Run `node silence.cjs` for coverage outside a handoff, `node pause.cjs` for the middle pause, `node returns.cjs` for return order, `node shares.cjs` for shared time, `node probes.cjs` for two observations, `node edges.cjs` for the next change, `node check-wire.cjs` for historical codes and `node check-publication.cjs` for the full [draft index](proposals/index.md).
 
 ## Your first sentence
@@ -111,7 +113,7 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 083 guide check](guide-083-results.json) · All 48 early examples, 34 later record totals and 5,204 definitions on 50 pages agree with the register. The edition archived 208 drafts. All [220 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-083.cjs`.
+[Edition 083 guide check](guide-083-results.json) · All 48 early examples, 34 later record totals and 5,204 definitions on 50 pages agree with the register. The edition archived 208 drafts. All [232 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-083.cjs`.
 
 [Register comparison](register-083-results.json) · All 5,204 headwords match the [083 research export](research/Undamakna-083-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-083.cjs` to reproduce the comparison.
 
