@@ -2,6 +2,14 @@
 
 [Dictionary](README.md) · [Grammar](GRAMMAR.md)
 
+## 30 December 2026 · Comparing two repetitions
+
+[Lesson](GRAMMAR.md#did-both-signals-return) · [Checker](check-dual.cjs) · [Results](dual-results.json)
+
+Using the registered clauses from 002–003, we tested both orders of a binary conjunction inside another. We enumerated positive-length intervals on integer ticks 0–6. For each overlapping pair we checked four subsequent observations (neither repeats, flash only, pulse only, both). Of 301 pairs, 91 tie at the end. Across 1,204 contexts and 16 expressions, 1,680 of 19,264 evaluations are true. Each requires both repetitions and the stated strict order of the original endings. This guided check supplies the meanings and reference events. It measures neither blind inference nor listener performance. No words or codes changed.
+
+The cumulative TSV now sorts entries alphabetically while the pages group them by record. The [page check](verify.cjs) compares exact rows independently of order and still rejects duplicate spellings. [Rebuilding the interval report](proposals/interval-results.json) updated its coverage to 5,204 rows across 50 pages. The [export check](check-register-083.cjs) reproduces the [083 comparison](register-083-results.json).
+
 ## 30 December 2026 · Explicit topology markers · 083
 
 [Record](research/Undamakna-083.md) · [Runner](research/Undamakna-083-Run.js) · [Results](research/Undamakna-083-Results.json) · [Manifest](research/Undamakna-083-Public-Export-Manifest.json)

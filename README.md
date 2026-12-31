@@ -8,6 +8,8 @@ The register contains 5,204 distinct provisional headwords from research records
 
 ## What changed
 
+- [Did both signals return?](GRAMMAR.md#did-both-signals-return) compares a single repetition with two. All 16 forms agree with the [guided truth table](dual-results.json) across 1,204 contexts.
+
 - [Edition 083](research/Undamakna-083.md) adds 64 definitions and independently coded topology markers. Under one reference-group and one marker substitution, all 756 strong-layout hard cases and all 40 simulated sources recover uniquely; common-mode corruption still causes errors.
 
 - [Which signal changes next?](proposals/edges.md) Twelve written proposals distinguish a gap, overlap or direct handoff even when two readings look identical. [Try the grammar](GRAMMAR.md#the-next-change-draft) · [See the counts](proposals/edges-results.json).
@@ -109,11 +111,9 @@ Read `kev dap nel dap vor` as two observations joined by **kev**. The flash begi
 
 [Edition 070 log check](erasure-070-results.json) · Run `node check-erasure-070.cjs` to compare 225 summary values with the recorded decisions. In the substitution test the all-mask rule withheld all 120 answers, including 100 clean ones. [How to interpret the result](RESEARCH.md#checking-the-070-logs).
 
-[Edition 083 guide check](guide-083-results.json) · Full register through 083; 5,204 definitions, 208 archived drafts; 220 current drafts excluded. [Register comparison](register-083-results.json).
+[Edition 083 guide check](guide-083-results.json) · All 48 early examples, 34 later record totals and 5,204 definitions on 50 pages agree with the register. The edition archived 208 drafts. All [220 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-083.cjs`.
 
-[Edition 082 guide check](guide-082-results.json) · All 48 early examples, 33 later record totals and 5,140 definitions on 49 pages agree with the register. The edition archived 192 drafts through [shared time](proposals/shares.md). All [220 current timing proposals](proposals/index.md) remain outside the register. Run `node check-guide-082.cjs` from the repository root.
-
-[Register comparison](register-082-results.json) · All 5,140 headwords match the [082 research export](research/Undamakna-082-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-082.cjs` to reproduce the comparison.
+[Register comparison](register-083-results.json) · All 5,204 headwords match the [083 research export](research/Undamakna-083-Dictionary.jsonl) by spelling and record number. For the 68 differently worded definitions, see [how the short forms work](GRAMMAR.md#reading-the-register). Run `node check-register-083.cjs` to reproduce the comparison.
 
 The [082 experiment](research/Undamakna-082.md) checked 350 catalogue designs, 4,536 coherent hard substitutions, 6,428 simulated captures and 4,416 scoped structures. A four-scalar optimum holds only within the declared catalogue.
 

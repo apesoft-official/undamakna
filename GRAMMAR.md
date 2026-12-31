@@ -32,9 +32,9 @@ Join a stem and a selector without a space. **Pav** means pulse. **Pavdin** mark
 
 ## Reading the register
 
-The concise [dictionary](dictionary.tsv) and the [082 export](research/Undamakna-082-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
+The concise [dictionary](dictionary.tsv) and the [083 export](research/Undamakna-083-Dictionary.jsonl) use different levels of detail. Read **ket** in operand order. In **kis ket pem es tov**, subtract one from three. The export gloss “subtract” leaves that order implicit.
 
-For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-082.cjs) lists both wordings for all eight selectors.
+For the eight event stems of record 003, first identify the event under discussion. **Daprev** means the immediately preceding flash. A tone between two flashes does not count as the preceding flash. **Dapzel** measures the interval between the selected flash onset and the next flash onset. Without a next flash, the interval remains undefined. The [comparison script](check-register-083.cjs) lists both wordings for all eight selectors.
 
 ## Listening for a change · 002–003
 
@@ -124,6 +124,17 @@ A flash ends at tick 2 and a pulse ends at tick 4. Neither is present at tick 5.
 **Kev** joins two observations. It does not encode the quiet interval or the order of the clauses. Those facts about the timeline require separate evidence. **Pav tas** allows a flash to repeat too. A tie at the first endings rules out either strict comparison, even when the repetition is clear.
 
 [Guided check](check-recurrence.cjs) · [Results](recurrence-results.json)
+
+### Did both signals return?
+
+Keep the first endings at ticks 2 and 4. Now the pulse returns at tick 6 and the flash at tick 8. Which part of the earlier report needs to change?
+
+- `kev dapyafn ven pavyafn kev dap tas pav tas` — The flash ended before the pulse, and both repeat.
+- `kev kev pav tas dap tas pavyafn torf dapyafn` — The pulse and flash repeat, and the pulse ended later than the flash.
+
+The inner **kev** takes two complete clauses. The outer **kev** joins that pair to the endpoint comparison. Cover the second flash and the earlier pulse-only observation still holds, but neither sentence above is supported. Exchange the return times and both sentences stay true. The quiet gap and the order of the returns come from observation.
+
+[Guided check](check-dual.cjs) · [Results](dual-results.json)
 
 ### What repeats, and what ends?
 

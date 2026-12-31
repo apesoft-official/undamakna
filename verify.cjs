@@ -7,7 +7,9 @@ const dict=new Map(rows.map(row=>row.split('\t').slice(0,2)))
 check(dict.size===rows.length,'duplicate spelling')
 const paths=Array.from(read('README.md').matchAll(/\]\((dictionary\/[^)]+\.md)\)/g),m=>m[1])
 const pages=paths.flatMap(path=>Array.from(read(path).matchAll(/^\| ([a-z]+) \| (.+) \| (\d+) \|$/gm),m=>m.slice(1).join('\t')))
-check(pages.length===rows.length&&rows.every((v,i)=>v===pages[i]),'Markdown and TSV diverge')
+// The cumulative TSV is alphabetical. Pages are grouped by edition.
+const pageRows=new Set(pages)
+check(pages.length===rows.length&&rows.every(v=>pageRows.has(v)),'Markdown and TSV diverge')
 for(const file of ['README.md','GRAMMAR.md','RESEARCH.md']){
  for(const m of read(file).matchAll(/\]\(([^)#]+)(?:#[^)]*)?\)/g))if(!m[1].includes('://'))read(m[1])
 }
